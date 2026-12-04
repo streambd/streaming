@@ -186,7 +186,7 @@ https://nkafmbewiff.gpcdn.net/tile_7/master.m3u8
 https://5dd3981940faa.streamlock.net/thikanatv/thikanatv/playlist.m3u8
 
 #EXTINF:-1 group-title="BD TV" tvg-logo="https://i.ibb.co.com/21Jj6JyF/sanonda.jpg" ,Sanonda TV
-https://live.sanandatelevision.in/sananda/index.m3u8
+http://27.124.71.27/Sun_Bangla/index.m3u8
 
 # --- Bangla Natok (1 Server) ---
 #EXTINF:-1 group-title="BD TV" tvg-logo="https://iili.io/ClcgnwX.th.jpg", Bangla Natok
