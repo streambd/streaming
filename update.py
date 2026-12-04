@@ -39,7 +39,7 @@ http://103.114.11.37:8081/PTV/index.m3u8?token=sbox
 https://tvsen7.aynaott.com/ssport2hd/index.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://i.ibb.co.com/YJtbyFB/images-18.jpg", Star Sports Select 1
-http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/7.m3u8
+http://103.114.11.37:8081/Star-select-1/index.m3u8?token=sbox
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://i.ibb.co.com/TFkR87R/images-1.png", Ten Cricket
 https://drk6xq0vhn.gpcdn.net/hls/ten_cricket_hd_720/index.m3u8
