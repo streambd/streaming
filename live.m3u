@@ -5,14 +5,15 @@
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://i.ibb.co.com/6J85C2sD/images-19.jpg", Ban VS South Africa ODI
 http://103.114.11.37:8081/T-Sports-FHD/index.m3u8?token=sbox
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/onvhgu8qdz/out/v1/7d360f6bc3004e8885e23e795c8caa80/cenc.mpd
 
 
-
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030060/1795674509894934_ISL26_OdishaFC_vs_BengaluruFC_landscape_thumb.jpg" group-title="Sports Live",Odisha FC vs Bengaluru FC - MG Indian Super League 2026-27
-https://sonydaimenew.akamaized.net/hls/live/2120307/footlive0412/ENG/master.m3u8?hdnea=exp=1796434956~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=f05b85315192f80bebeee494dc398df2fa5c038104611aa214840cda910e4c33
 
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030432/179611719504995_DP-World_27_Nedbank-Golf-Challenge_Day2_landscape_thumb.jpg" group-title="Sports Live",Nedbank Golf Challenge - Day 2 - DP World Tour
-https://sonydaimenew.akamaized.net/hls/live/2120306/Golf_Ned0412/ENG/master.m3u8?hdnea=exp=1796434956~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=f05b85315192f80bebeee494dc398df2fa5c038104611aa214840cda910e4c33
+https://sonydaimenew.akamaized.net/hls/live/2120306/Golf_Ned0412/ENG/master.m3u8?hdnea=exp=1796436830~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=3fa1b2398d3f11ac7059f027c688e00cb7642774d6c2f5a4fae64be7921e0a05
+
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030060/1795674509894934_ISL26_OdishaFC_vs_BengaluruFC_landscape_thumb.jpg" group-title="Sports Live",Odisha FC vs Bengaluru FC - MG Indian Super League 2026-27
+https://sonydaimenew.akamaized.net/hls/live/2120307/footlive0412/ENG/master.m3u8?hdnea=exp=1796436830~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=3fa1b2398d3f11ac7059f027c688e00cb7642774d6c2f5a4fae64be7921e0a05
 
 
 
