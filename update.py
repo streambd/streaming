@@ -6,9 +6,9 @@ from datetime import datetime, timezone
 M3U_FILE = "live.m3u"
 
 # External Playlist URLs
-WILLOW_EVENT_URL = "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/live_sports.m3u"
 SPORTS_URL = "https://gist.githubusercontent.com/albatr0ssss/3cff7a26be49b1d352c15f615067e7cd/raw/tapmad_bd.m3u"
 SONYLIV_URL = "https://raw.githubusercontent.com/srhady/SonyLiv/refs/heads/main/sonyliv_playlist.m3u"
+WILLOW_EVENT_URL = "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/live_sports.m3u"
 HINDI_MOVIES_URL = "https://raw.githubusercontent.com/streambd/streaming/refs/heads/main/hindimovies.m3u"
 BENGALI_MOVIES_URL = "https://raw.githubusercontent.com/streambd/streaming/refs/heads/main/banglamovies.m3u"
 ENGLISH_MOVIES_URL = "https://raw.githubusercontent.com/streambd/streaming/refs/heads/main/englishmovies.m3u"
@@ -19,15 +19,14 @@ PLAYLIST_TEMPLATE = """#EXTM3U
 # 🏆 Sports LIVE
 # ==========================================
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://i.ibb.co.com/6J85C2sD/images-19.jpg", South Africa vs. Bangladesh
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://i.ibb.co.com/6J85C2sD/images-19.jpg", Ban VS South Africa ODI
 http://103.114.11.37:8081/T-Sports-FHD/index.m3u8?token=sbox
-
-{DYNAMIC_WILLOW_EVENT}
 
 {DYNAMIC_CHANNELS}
 
 {DYNAMIC_SONYLIV}
 
+{DYNAMIC_WILLOW_EVENT}
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://iili.io/CjUgT6G.th.jpg", T Sports
 http://103.114.11.37:8081/T-Sports-FHD/index.m3u8?token=sbox
@@ -88,7 +87,6 @@ https://amg00966-amg00966c10-amgplt0201.playout.now3.amagi.tv/ts-eu-w1-n2/playli
 # 📺 BD TV
 # ==========================================
 
-# --- Bangla Vision ---
 #EXTINF:-1 group-title="BD TV" tvg-logo="https://iili.io/CjUVOHG.th.jpg", Bangla Vision
 https://tvsen5.aynaott.com/banglavision/tracks-v1a1/mono.ts.m3u8
 
@@ -104,26 +102,21 @@ https://box.bbaria.net/Nagorik_TV/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="local.264717e2eb106e90" tvg-name="SRK" tvg-logo="https://asset.bioscopelive.com/uploads/images/2025/08/11/thumbnails_58ebcef1efcc65837557de15952d2643_goplay_srk_tv_landscape.jpg" tvg-chno="108" group-title="BD TV",SRK
 https://srknowapp.ncare.live/srktvhlswodrm/srktv.stream/playlist.m3u8
 
-# --- ATN NEWS ---
 #EXTINF:-1 group-title="BD TV" tvg-logo="https://iili.io/CeMZ8fs.th.png",ATN News
 https://playztv-apps.pages.dev/atn-bangla/index.m3u8
 
 #EXTINF:-1 group-title="BD TV" tvg-logo="https://iili.io/CeMZ8fs.th.png", Rana Cable TV
 https://ranacable.duckdns.org/RanaMovie/tracks-v1a1/mono.m3u8
 
-# --- Somoy TV ---
 #EXTINF:-1 group-title="BD TV" tvg-logo="https://iili.io/CjUEHuV.th.jpg", Somoy TV
 https://tvsen6.aynaott.com/4XcqdovJzbbC9WdJA9gk/tracks-v1a1/mono.ts.m3u8
 
-# --- News 24 ---
 #EXTINF:-1 group-title="BD TV" tvg-logo="https://iili.io/CjUX1CN.th.png", News 24
 https://tvsen6.aynaott.com/cdgr3tw6WoG7JyRnLbi0/index.m3u8?e=1784102534&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=ff40b53535a0e90b724ac25ff41c590c
 
-# --- DBC News ---
 #EXTINF:-1 group-title="BD TV" tvg-logo="https://iili.io/CjUTzjj.th.jpg", DBC News
 https://tvsen6.aynaott.com/pF66Tkz0qFwP2aMMqHyt/index.m3u8?e=1784102535&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=d1848b7fd84cef719a89b61f0f5704ee
 
-# --- NTV ---
 #EXTINF:-1 group-title="BD TV" tvg-logo="https://iili.io/C5XhmFV.png", NTV
 https://playztv-apps.pages.dev/ntv/index.m3u8
 
@@ -136,15 +129,12 @@ https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF9
 #EXTINF:-1 tvg-logo="https://iili.io/CeM6ooG.th.jpg" group-title="BD TV",RTV
 https://tvsen6.aynaott.com/rtv/tracks-v1a1/mono.ts.m3u8
 
-# --- Channel I ---
 #EXTINF:-1 group-title="BD TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-01/images_99c9ba1977777337bdc037f79ed921ea_playmist_channel_i_500x296.jpg", Channel I
 https://playztv-apps.pages.dev/channel-i/index.m3u8
 
-# --- Ekhon TV ---
 #EXTINF:-1 group-title="BD TV" tvg-logo="https://iili.io/CjpNgix.th.jpg", Ekhon TV
 https://master-proxy.wispy-boat-fc77.workers.dev/?url=https://ekusheyserver.com/hls-live/livepkgr/_definst_/liveevent/livestream3.m3u8
 
-# --- Desh TV ---
 #EXTINF:-1 group-title="BD TV" tvg-logo="https://iili.io/CwNc0IS.th.jpg", Desh TV
 https://tvsen6.aynaott.com/ryFkXfd1a4CQ7mMdc820/index.m3u8?e=1784102570&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=78b23c868a34420397be9c985d04db9b
 
@@ -157,11 +147,9 @@ http://116.204.149.16/satv/index.m3u8
 #EXTINF:-1 group-title="BD TV" tvg-logo="https://i.ibb.co/LnTmZLD/Picsart-23-06-07-10-15-30-064.png",Bangla Tv
 https://tvsen6.aynaott.com/39ee93nUbCCmm5LsyD4t/index.m3u8
 
-# --- Deshe TV ---
 #EXTINF:-1 group-title="BD TV" tvg-logo="https://i.ibb.co.com/cKwm7GSD/download-3.png", Deshe Tv
 https://deshitv.deshitv24.net/live/myStream/playlist.m3u8
 
-# --- Independent TV ---
 #EXTINF:-1 group-title="BD TV" tvg-logo="https://iili.io/C76RVR9.png", Independent TV
 https://tvsen6.aynaott.com/39ee93nUbCCmm5LsyD4t/index.m3u8
 
@@ -171,25 +159,21 @@ https://tvsen6.aynaott.com/AkyX5dunzju4cpo26dr7/index.m3u8
 #EXTINF:-1 group-title="BD TV" tvg-logo="https://s4.gifyu.com/images/image534fa27d7683f33d.png",Ekushey TV
 https://m.mxonlive.xyz/proxy-5441/auto_proxy.php?url=http://210.4.72.204/hls-live/livepkgr/_definst_/liveevent/livestream3.m3u8
 
-# --- Ekattor TV ---
 #EXTINF:-1 group-title="BD TV" tvg-logo="https://iili.io/C5X9K1j.md.png", Ekattor TV
 https://playztv-apps.pages.dev/ekattor-tv/index.m3u8
 
-# --- Jamuna TV ---
 #EXTINF:-1 group-title="BD TV" tvg-logo="https://iili.io/C74OoNa.th.png", Jamuna TV
 https://playztv-apps.pages.dev/jamuna-tv/index.m3u8
 
 # #EXTINF:-1 group-title="BD TV" tvg-logo="https://i.ibb.co.com/zD6f8mT/images-3.png",Channel 9
 # https://nkafmbewiff.gpcdn.net/tile_7/master.m3u8
 
-# --- Thikana TV ---
 #EXTINF:-1 group-title="BD TV" tvg-logo="https://i.ibb.co.com/zh8zDdmp/5.jpg",Thikana Tv
 https://5dd3981940faa.streamlock.net/thikanatv/thikanatv/playlist.m3u8
 
 #EXTINF:-1 group-title="BD TV" tvg-logo="https://i.ibb.co.com/21Jj6JyF/sanonda.jpg",Sanonda TV
 http://27.124.71.27/Sun_Bangla/index.m3u8
 
-# --- Bangla Natok ---
 #EXTINF:-1 group-title="BD TV" tvg-logo="https://iili.io/ClcgnwX.th.jpg", Bangla Natok
 https://vods2.aynaott.com/gseriesDrama/tracks-v1a1/mono.ts.m3u8
 
@@ -201,7 +185,6 @@ https://m.mxonlive.xyz/proxy-5441/auto_proxy.php?url=http://alvetv.com/moviebang
 # 📺 INDIAN BANGLA TV
 # ==========================================
 
-# --- ZEE Bangla ---
 #EXTINF:-1 group-title="Indian Bangla" tvg-logo="https://iili.io/CEtU2af.th.jpg", ZEE Bangla
 https://d1rc86nwwc9fag.cloudfront.net/260723/smil:zeebangla.smil/chunklist_b896000.m3u8
 
@@ -211,11 +194,9 @@ http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/65.m3u8
 #EXTINF:-1 group-title="Indian Bangla" tvg-logo="https://iili.io/CEtU2af.th.jpg", Colors Bangla Cinema
 http://103.114.11.37:8081/Colors-bangla-cinema/index.m3u8?token=sboxcast
 
-# --- Star Jalsa ---
 #EXTINF:-1 group-title="Indian Bangla" tvg-logo="https://iili.io/CE2C1G2.th.jpg", Star Jalsa
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b1928000.m3u8
 
-# --- ZEE Bangla Sonar ---
 #EXTINF:-1 group-title="Indian Bangla" tvg-logo="https://iili.io/CwNMSCN.th.jpg", ZEE Bangla Sonar
 https://s3.itcnbd.live/server-5/stream/aW1nL3BsYXkucGhwP3N0cmVhbT0zMDU.m3u8
 
@@ -225,34 +206,27 @@ https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9banaen8yq/liveabr/playlist.m3u8
 #EXTINF:-1 group-title="Indian Bangla" tvg-logo="https://iili.io/Ckk5qiv.th.jpg",ZB Cinema
 https://server.zillarbarta.com/ZBCINEMA/index.m3u8
 
-# --- Enter 10 ---
 #EXTINF:-1 group-title="Indian Bangla" tvg-logo="https://iili.io/CwN1YYJ.th.jpg", Enter 10
 https://live-bangla.akamaized.net/liveabr/pub-iobanglakp3sff/live_240p/chunks.m3u8
 
-# --- Colors Bangla ---
 #EXTINF:-1 group-title="Indian Bangla" tvg-logo="https://iili.io/CjpIwzb.th.jpg", COLORS Bangla
 https://yupptvcatchupire.yuppcdn.net/preview/colorsbanglahd/800.m3u8
 
-# --- Rongeen TV ---
 #EXTINF:-1 group-title="Indian Bangla" tvg-logo="https://iili.io/CjL1Wnj.th.png", Rongeen TV
 https://server.thelegitpro.in/rongeentv/rongeentv/index.m3u8
 
-# --- Akash Ath ---
 # #EXTINF:-1 group-title="Indian Bangla" tvg-logo="https://iili.io/CjLENsf.th.jpg", Akash Ath
 # https://allinonereborn2.online/livtest3/stream_proxy.php?url=https%3A%2F%2Fallinonereborn2.online%2Fsony-new%2Fplaylists%2Fsony_aath.m3u8
 
-# --- Sun Bangla ---
 #EXTINF:-1 group-title="Indian Bangla" tvg-logo="https://iili.io/Ce1euqu.th.jpg", Sun Bangla
 http://27.124.71.27/Sun_Bangla/index.m3u8
 
 #EXTINF:-1 tvg-id="019de785-39a3-74dd-8ef6-fbe0295e1222" tvg-name="kolkata TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_067234e427ca902620258631b762cea8_playmist_kolkata_tv_400x400.jpg" group-title="Indian Bangla",kolkata TV
 https://tvsen6.aynaott.com/kolkatatv/index.m3u8
 
-# --- Sony Ath ---
 #EXTINF:-1 group-title="Indian Bangla" tvg-logo="https://iili.io/CwOJwUx.th.jpg", Sony Ath
 http://103.114.11.37:8081/Sony-8/tracks-v1a1/mono.m3u8?token=sbox
 
-# --- Bangla Plus ---
 #EXTINF:-1 group-title="Indian Bangla" tvg-logo="https://iili.io/CwN0v0g.th.jpg", Bangla Plus
 https://live-stream.utkalbongo.com/hls/livebanglatvstream.m3u8
 
@@ -297,7 +271,6 @@ https://streams.tangotv.in/B4UMUSIC/ORIGIN/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Indian Music" tvg-logo="https://pub-dbd59bcc344f405ab5a1f9697b81831f.r2.dev/channel-149.webp",Sangeet Bhojpuri
 https://cdn.pishow.tv/ott/live/1293/master.m3u8
 
-# --- Sangeet Bangla ---
 #EXTINF:-1 group-title="Indian Music" tvg-logo="https://tubextra.b-cdn.net/download%20(14).jpg", Sangeet Bangla
 https://mumt05.tangotv.in/87NeALx2SANGEETBANGLA/index.m3u8
 
@@ -442,3 +415,98 @@ https://stream.ottplus.live/live/pogo_sd_abr/index.m3u8
 https://stream.ottplus.live/live/discovery_kids_abr/index.m3u8
 
 #EXTINF:-1 tvg-id="ToonGoggles.us" tvg-name="Toon Goggles" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB1900004J9_20240520T214715SQUARE.png" tvg-chno="490" group-title="Kids",Toon Goggles
+https://d1eg24xrsfr6kv.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-b4b1bzxkt1uzo-prod/tg/tg/tg.m3u8
+
+#EXTINF:-1 tvg-id="SonyYay.in" tvg-name="Sony Yay" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SONY_YAY/images/LOGO_HD/image.png" tvg-chno="482" group-title="Kids",Sony Yay
+https://drk6xq0vhn.gpcdn.net/live/sony_yay_abr/index.m3u8
+
+#EXTINF:-1 tvg-name="Mr Bean Animated" group-title="CARTOON Drama",Mr Bean Animated
+https://amg00627-amg00627c29-rakuten-it-3989.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanitcc-rakutenit/playlist.m3u8
+
+#EXTINF:-1 group-title="Kids" tvg-logo="https://iili.io/CjUNsJ1.th.png", Cartoon Network
+https://vodzong.mjunoon.tv:8087/streamtest/cartoon-network-87/playlist.m3u8
+
+#EXTINF:-1 group-title="Cartoon" tvg-logo="https://imglink.cc/cdn/cZxNWhHkaZ.jpg", Oggy and the Cockroaches
+https://live20.bozztv.com/giatvplayout7/giatv-210728/tracks-v1a1/mono.ts.m3u8
+"""
+
+
+def fetch_and_parse_m3u(url, target_group_title, skip_first=False):
+    req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'})
+    try:
+        with urllib.request.urlopen(req, timeout=15) as response:
+            lines = response.read().decode('utf-8', errors='ignore').splitlines()
+    except Exception as e:
+        print(f"Error fetching external M3U ({url}): {e}")
+        return ""
+
+    dynamic_m3u = []
+    current_channel_block = []
+    first_skipped = False
+
+    for line in lines:
+        line = line.strip()
+        if not line or line == "#EXTM3U":
+            continue
+
+        if line.startswith("#EXTINF"):
+            if 'group-title="' in line:
+                line = re.sub(r'group-title="[^"]*"', f'group-title="{target_group_title}"', line)
+            else:
+                line = re.sub(r'(#EXTINF:[^,]+)', fr'\1 group-title="{target_group_title}"', line, count=1)
+            current_channel_block.append(line)
+
+        elif line.startswith(("#EXTVLCOPT", "#KODIPROP", "#EXTHTTP")):
+            current_channel_block.append(line)
+
+        elif not line.startswith("#"):
+            if current_channel_block:
+                current_channel_block.append(line)
+                if skip_first and not first_skipped:
+                    first_skipped = True
+                else:
+                    dynamic_m3u.append("\n".join(current_channel_block))
+                current_channel_block = []
+
+    return "\n\n".join(dynamic_m3u) + ("\n\n" if dynamic_m3u else "")
+
+
+def generate_m3u():
+    print("Fetching Sports channels...")
+    sports_data = fetch_and_parse_m3u(SPORTS_URL, "Sports Live")
+
+    print("Fetching SonyLiv channels...")
+    sonyliv_data = fetch_and_parse_m3u(SONYLIV_URL, "Sports Live")
+
+    print("Fetching Willow Event channels...")
+    willow_event_data = fetch_and_parse_m3u(WILLOW_EVENT_URL, "Sports Live")
+
+    print("Fetching Hindi Movies...")
+    movies_data = fetch_and_parse_m3u(HINDI_MOVIES_URL, "Hindi Movies")
+
+    print("Fetching Bengali Movies...")
+    bengali_movies_data = fetch_and_parse_m3u(BENGALI_MOVIES_URL, "Bengali Movies")
+
+    print("Fetching English Movies...")
+    english_movies_data = fetch_and_parse_m3u(ENGLISH_MOVIES_URL, "English Movies")
+
+    timestamp = datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M:%S')
+    timestamp_header = f"# Auto-Updated via Actions at: {timestamp} UTC\n\n"
+
+    if sports_data:
+        sports_data = timestamp_header + sports_data
+
+    final_m3u = PLAYLIST_TEMPLATE.replace("{DYNAMIC_CHANNELS}", sports_data)
+    final_m3u = final_m3u.replace("{DYNAMIC_SONYLIV}", sonyliv_data)
+    final_m3u = final_m3u.replace("{DYNAMIC_WILLOW_EVENT}", willow_event_data)
+    final_m3u = final_m3u.replace("{DYNAMIC_HINDI_MOVIES}", movies_data)
+    final_m3u = final_m3u.replace("{DYNAMIC_BENGALI_MOVIES}", bengali_movies_data)
+    final_m3u = final_m3u.replace("{DYNAMIC_ENGLISH_MOVIES}", english_movies_data)
+
+    with open(M3U_FILE, 'w', encoding='utf-8') as f:
+        f.write(final_m3u)
+        print(f"Successfully updated {M3U_FILE}")
+
+
+if __name__ == "__main__":
+    generate_m3u()
