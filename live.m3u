@@ -7,6 +7,14 @@
 http://103.114.11.37:8081/T-Sports-FHD/index.m3u8?token=sbox
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kyviiznwbf/out/v1/a91cb57f7de9467d8e91aecaa3140f8a/cenc.mpd
 
+# Auto-Updated via Actions at: 2026-12-04 12:50:23 UTC
+
+#EXTINF:-1 tvg-id="tapmad-20671" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963653401020x576.jpg" group-title="Sports Live", Al-Khaleej vs Al-Ittihad - MATCHDAY 14 - Saudi Pro League 2026/27 - Server 1
+https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8
+
+#EXTINF:-1 tvg-id="tapmad-20671" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963653401020x576.jpg" group-title="Sports Live", Al-Khaleej vs Al-Ittihad - MATCHDAY 14 - Saudi Pro League 2026/27 - Server 2
+https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8
+
 
 
 #EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030432/179611719504995_DP-World_27_Nedbank-Golf-Challenge_Day2_landscape_thumb.jpg" group-title="Sports Live",Nedbank Golf Challenge - Day 2 - DP World Tour
