@@ -24,7 +24,6 @@ PLAYLIST_TEMPLATE = """#EXTM3U
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://iili.io/CjUgT6G.th.jpg", T Sports
 http://103.114.11.37:8081/T-Sports-FHD/index.m3u8?token=sbox
-http://180.94.28.27:8080/live/FTPBD--LIVE/FTB-007053/10.m3u8
 
 # #EXTINF:-1 tvg-name="Willow TV" tvg-logo="https://i.ibb.co.com/KpXz60d6/images-17.jpg" group-title="Sports", Cricbuzz Live
 #http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/22.m3u8
