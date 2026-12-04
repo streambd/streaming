@@ -3,9 +3,6 @@
 # 🏆 Sports LIVE
 # ==========================================
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://i.ibb.co.com/6J85C2sD/images-19.jpg", South Africa vs. Bangladesh
-http://103.114.11.37:8081/T-Sports-FHD/index.m3u8?token=sbox
-
 #EXTINF:-1 tvg-id="B0HR9Z19YK" tvg-name="South Africa vs. Bangladesh" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.373c15a7-8824-4a64-a4bc-c84c6a09a2a3/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Sports Live",South Africa vs. Bangladesh
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -15,7 +12,7 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kyviiznwbf/out/v1
 
 
 
-# Auto-Updated via Actions at: 2026-12-04 19:50:24 UTC
+# Auto-Updated via Actions at: 2026-12-04 19:55:18 UTC
 
 #EXTINF:-1 tvg-id="tapmad-20740" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17962045091020x576.jpg" group-title="Sports Live", Hasanboy Dusmatov vs Roderick Bautista - Final - IBA Men's World Boxing Championships 2026 - Server 1
 https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8
