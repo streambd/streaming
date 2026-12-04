@@ -3,7 +3,7 @@
 # 🏆 Sports LIVE
 # ==========================================
 
-# Auto-Updated via Actions at: 2026-12-04 11:40:19 UTC
+# Auto-Updated via Actions at: 2026-12-04 11:40:47 UTC
 
 #EXTINF:-1 tvg-id="tapmad-20376" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963643541020x576.jpg" group-title="Sports Live", Mohammedan SC Ltd vs Bangladesh Police FC - Round 7 - Bangladesh Football League 2026/27
 https://t-prod-bd.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8
@@ -35,7 +35,7 @@ http://103.114.11.37:8081/PTV/index.m3u8?token=sbox
 https://tvsen7.aynaott.com/ssport2hd/index.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://i.ibb.co.com/YJtbyFB/images-18.jpg", Star Sports Select 1
-http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/7.m3u8
+http://103.114.11.37:8081/Star-select-1/index.m3u8?token=sbox
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://i.ibb.co.com/TFkR87R/images-1.png", Ten Cricket
 https://drk6xq0vhn.gpcdn.net/hls/ten_cricket_hd_720/index.m3u8
