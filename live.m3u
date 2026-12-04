@@ -3,7 +3,10 @@
 # 🏆 Sports LIVE
 # ==========================================
 
-# Auto-Updated via Actions at: 2026-12-04 11:40:47 UTC
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://i.ibb.co.com/6J85C2sD/images-19.jpg", Ban VS South Africa ODI
+http://103.114.11.37:8081/T-Sports-FHD/index.m3u8?token=sbox
+
+# Auto-Updated via Actions at: 2026-12-04 11:44:02 UTC
 
 #EXTINF:-1 tvg-id="tapmad-20376" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963643541020x576.jpg" group-title="Sports Live", Mohammedan SC Ltd vs Bangladesh Police FC - Round 7 - Bangladesh Football League 2026/27
 https://t-prod-bd.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8
