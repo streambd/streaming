@@ -6,9 +6,9 @@ from datetime import datetime, timezone
 M3U_FILE = "live.m3u"
 
 # External Playlist URLs
+WILLOW_EVENT_URL = "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/live_sports.m3u"
 SPORTS_URL = "https://gist.githubusercontent.com/albatr0ssss/3cff7a26be49b1d352c15f615067e7cd/raw/tapmad_bd.m3u"
 SONYLIV_URL = "https://raw.githubusercontent.com/srhady/SonyLiv/refs/heads/main/sonyliv_playlist.m3u"
-WILLOW_EVENT_URL = "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/live_sports.m3u"
 HINDI_MOVIES_URL = "https://raw.githubusercontent.com/streambd/streaming/refs/heads/main/hindimovies.m3u"
 BENGALI_MOVIES_URL = "https://raw.githubusercontent.com/streambd/streaming/refs/heads/main/banglamovies.m3u"
 ENGLISH_MOVIES_URL = "https://raw.githubusercontent.com/streambd/streaming/refs/heads/main/englishmovies.m3u"
@@ -19,14 +19,15 @@ PLAYLIST_TEMPLATE = """#EXTM3U
 # 🏆 Sports LIVE
 # ==========================================
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://i.ibb.co.com/6J85C2sD/images-19.jpg", Ban VS South Africa ODI
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://i.ibb.co.com/6J85C2sD/images-19.jpg", South Africa vs. Bangladesh
 http://103.114.11.37:8081/T-Sports-FHD/index.m3u8?token=sbox
+
+{DYNAMIC_WILLOW_EVENT}
 
 {DYNAMIC_CHANNELS}
 
 {DYNAMIC_SONYLIV}
 
-{DYNAMIC_WILLOW_EVENT}
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://iili.io/CjUgT6G.th.jpg", T Sports
 http://103.114.11.37:8081/T-Sports-FHD/index.m3u8?token=sbox
