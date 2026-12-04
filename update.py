@@ -18,6 +18,9 @@ PLAYLIST_TEMPLATE = """#EXTM3U
 # 🏆 Sports LIVE
 # ==========================================
 
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://i.ibb.co.com/6J85C2sD/images-19.jpg", Ban VS South Africa ODI
+http://103.114.11.37:8081/T-Sports-FHD/index.m3u8?token=sbox
+
 {DYNAMIC_CHANNELS}
 
 {DYNAMIC_SONYLIV}
