@@ -22,7 +22,7 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rxwrzbqvhd/
 
 
 
-# Auto-Updated via Actions at: 2026-12-04 16:10:23 UTC
+# Auto-Updated via Actions at: 2026-12-04 16:15:24 UTC
 
 #EXTINF:-1 tvg-id="tapmad-20740" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17962045091020x576.jpg" group-title="Sports Live", Hasanboy Dusmatov vs Roderick Bautista - Final - IBA Men's World Boxing Championships 2026 - Server 1
 https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8
@@ -412,6 +412,9 @@ https://flixhub.net/stream/movie/scene
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/18Lhkc3nf92bY1cacQomXIqihhN.jpg" group-title="Hindi Movies", Sigma
 https://flixhub.net/stream/movie/sigma
 
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/AmrCgmDPEJ6QxllS1rhjYwgO9Wb.jpg" group-title="Hindi Movies", Border 2
+https://flixhub.net/stream/movie/border-2
+
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/qrDFJdUBAqdiwcd0e0ajGpWtUPo.jpg" group-title="Hindi Movies", Sumo Didi
 https://flixhub.net/stream/movie/sumo-didi
 
@@ -435,6 +438,12 @@ https://flixhub.net/stream/movie/drishyam
 
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/q1wkN4VQuBTj1AeyTLLz2w6awMA.jpg" group-title="Hindi Movies",Sanju
 https://flixhub.net/stream/movie/sanju
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/mmFMgEsTRCAGAtwffGpuo3mJsxN.jpg" group-title="Hindi Movies",Chak De! India
+https://flixhub.net/stream/movie/chak-de-india
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/3zJLnrP9g9LSMpX5C1wau49gGUv.jpg" group-title="Hindi Movies",Dhoom 2
+https://flixhub.net/stream/movie/dhoom-2
 
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/oIQmtByV1LtEQSwM4EpdLTyoSlM.jpg" group-title="Hindi Movies",Cocktail 2 (2026)
 https://data.ctgfun.com/disk10/disk10/MOVIES%201080p/HINDI/Cocktail-2%20(2026)%20Hindi%201080p%20WEBRip%20x264%20ESub%20%5BDDN%5D/Cocktail-2%20%282026%29%20Hindi%201080p%20WEBRip%20x264%20ESub%20%5BDDN%5D.mp4
@@ -486,6 +495,9 @@ https://flixhub.net/stream/movie/3-idiots
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAxp7zi6TKNvrY48-HC8I4ggfEk5BDRvb7EA0XLbXpuw&s=10" group-title="Hindi Movies", Dangal
 https://media.ctgfun.com/disk3/Hindi%20Movies/2016/Dangal.2017.Hindi.1080p.BRRiP.6CH.ShAaNiG/Dangal.2017.Hindi.1080p.BRRiP.6CH.ShAaNiG.mkv
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/oarT8LL2XE0aPU9kXqrD249Z4rM.jpg" group-title="Hindi Movies",Sultan
+https://flixhub.net/stream/movie/sultan
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkFyLHJT8lyQBiNupyMyOGNj83cFowiqJiGjDgv-syc7nPXGRidjdYEp2H7d4UPVMRG6u76hMBmiE5S3FEUpPgh-QNmAFP17ea0TnXGNFgKA&s=10" group-title="Hindi Movies",PK
 https://flixhub.net/stream/movie/pk
