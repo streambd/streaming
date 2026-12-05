@@ -2,6 +2,13 @@
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTINF:-1 group-title="Sports Live" tvg-name="Chelsea vs Liverpool --- CH 3" tvg-logo="https://pbs.twimg.com/profile_images/1605140132847403008/29zfnVM0_400x400.jpg",Chelsea vs Liverpool --- CH 3
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558608_gqzm.m3u8?auth_key=1796476584-0-0-31f4629437a6a7579debe34a46065e78&token=d3659a54ac2e1140&device=4&platform=rrty
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+https://admin2.formaturamaxi.com.br/tnt.m3u8
 
 #EXTINF:-1 tvg-id="B0HTP4WGML" tvg-name="Womens Big Bash League 2026 - Final - Sydney Sixers Women vs Perth Scorchers Women" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.1921f270-cd9c-469c-a447-c2463d1e2e28/2/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Sports Live",Womens Big Bash League 2026 - Final - Sydney Sixers Women vs Perth Scorchers Women
 #KODIPROP:inputstream=inputstream.adaptive
@@ -12,7 +19,7 @@ https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/acho3s7j
 
 
 
-# Auto-Updated via Actions at: 2026-12-05 12:40:18 UTC
+# Auto-Updated via Actions at: 2026-12-05 12:40:47 UTC
 
 #EXTINF:-1 tvg-id="tapmad-19220" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963690741020x576.jpg" group-title="Sports Live", Sydney Sixers Women vs Perth Scorchers Women - Final - Women's Big Bash League 2026 - Server 1
 https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
