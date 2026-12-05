@@ -23,7 +23,7 @@ https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/akbj
 
 
 
-# Auto-Updated via Actions at: 2026-12-05 16:30:24 UTC
+# Auto-Updated via Actions at: 2026-12-05 16:35:18 UTC
 
 #EXTINF:-1 tvg-id="tapmad-20743" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963671281020x576.jpg" group-title="Sports Live", Rayo Vallecano vs Levante - MATCHDAY 15 - LaLiga 2026/27 - Server 1
 https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8
@@ -39,26 +39,19 @@ https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea
 
 
 
-#EXTINF:-1 tvg-id="amzn1.dv.gti.7f888592-32c3-432c-933e-c2bfa1fa4924" tvg-name="Inter Kashi vs Mohun Bagan Super Giant - 5 Dec 2026" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.7f888592-32c3-432c-933e-c2bfa1fa4924/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Sports Live",Inter Kashi vs Mohun Bagan Super Giant - 5 Dec 2026
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=65e15639d3a2d5a5db4ceda057dc583a:67dd846786e7ce75870b9c592603b9d5
-https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/0pjw3fych8/out/v1/b4d865949458427bb2170bca7b1d6601/cenc.mpd
-
 #EXTINF:-1 tvg-id="amzn1.dv.gti.3635d2da-beb7-4ff4-85ac-8cae6002ea79" tvg-name="Kon Honaar Crorepati" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.3635d2da-beb7-4ff4-85ac-8cae6002ea79/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Sports Live",Kon Honaar Crorepati
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=774fb72236aeeda02989dadb97e7bcdc:aebcb62ad429f02c8122568847505d29
-https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/af0wrzzbea/out/v1/8d8cdfda5b9740ecbcf19b498182d161/cenc.mpd
+https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/af0wrzzbea/out/v1/8d8cdfda5b9740ecbcf19b498182d161/cenc.mpd
 
 #EXTINF:-1 tvg-id="amzn1.dv.gti.a8b01a77-b5ed-49fb-a610-0cbbfd59353a" tvg-name="Family Full House With Rohit Sharma" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.a8b01a77-b5ed-49fb-a610-0cbbfd59353a/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Sports Live",Family Full House With Rohit Sharma
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=e395df4b36a031bd108796bfd6e96041:03d7118ab244759fc8a8a9e9043ce8f8
-https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/wdbmd2qmmv/out/v1/a867f31db4624996a66a064561596781/cenc.mpd
+https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/wdbmd2qmmv/out/v1/a867f31db4624996a66a064561596781/cenc.mpd
 
 
 
