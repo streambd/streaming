@@ -8,7 +8,7 @@ M3U_FILE = "live.m3u"
 # External Playlist URLs
 WILLOW_EVENT_URL = "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/live_sports.m3u"
 SPORTS_URL = "https://gist.githubusercontent.com/albatr0ssss/3cff7a26be49b1d352c15f615067e7cd/raw/tapmad_bd.m3u"
-SONYLIV_URL = "https://raw.githubusercontent.com/srhady/SonyLiv/refs/heads/main/sonyliv_playlist.m3u"
+SONYLIV_URL = "https://raw.githubusercontent.com/srhady/sonyliv_X_prime/refs/heads/main/live.m3u"
 HINDI_MOVIES_URL = "https://raw.githubusercontent.com/streambd/streaming/refs/heads/main/hindimovies.m3u"
 BENGALI_MOVIES_URL = "https://raw.githubusercontent.com/streambd/streaming/refs/heads/main/banglamovies.m3u"
 ENGLISH_MOVIES_URL = "https://raw.githubusercontent.com/streambd/streaming/refs/heads/main/englishmovies.m3u"
