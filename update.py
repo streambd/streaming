@@ -18,6 +18,15 @@ PLAYLIST_TEMPLATE = """#EXTM3U
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
+
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTINF:-1 group-title="Sports Live" tvg-name="Aston Villa vs Crystal Palace --- CH 2" tvg-logo="https://pbs.twimg.com/profile_images/1605140132847403008/29zfnVM0_400x400.jpg",Aston Villa vs Crystal Palace --- CH 2
+https://live01-cn-ali.kdptepw.cn/live/38399423_tsc.m3u8
+http://103.114.11.37:8081/Star-select-1/index.m3u8?token=sbox
+
+
 #EXTINF:-1 tvg-id="B0HRL7ZT9P" tvg-name="International League T20 2026 - 19th Match - Abu Dhabi Knight Riders vs Gulf Giants" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.2376076b-277d-4ef9-8ac3-afd1a4634513/2/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Sports Live",International League T20 2026 - 19th Match - Abu Dhabi Knight Riders vs Gulf Giants
 http://103.114.11.37:8081/T-Sports-FHD/index.m3u8?token=sbox
 
