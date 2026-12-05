@@ -18,6 +18,8 @@ PLAYLIST_TEMPLATE = """#EXTM3U
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
+#EXTINF:-1 tvg-id="B0HRL7ZT9P" tvg-name="International League T20 2026 - 19th Match - Abu Dhabi Knight Riders vs Gulf Giants" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.2376076b-277d-4ef9-8ac3-afd1a4634513/2/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Sports Live",International League T20 2026 - 19th Match - Abu Dhabi Knight Riders vs Gulf Giants
+http://103.114.11.37:8081/T-Sports-FHD/index.m3u8?token=sbox
 
 {DYNAMIC_WILLOW_EVENT}
 
