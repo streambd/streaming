@@ -19,7 +19,7 @@ https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/acho3s7j
 
 
 
-# Auto-Updated via Actions at: 2026-12-05 12:50:20 UTC
+# Auto-Updated via Actions at: 2026-12-05 12:52:02 UTC
 
 #EXTINF:-1 tvg-id="tapmad-19220" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963690741020x576.jpg" group-title="Sports Live", Sydney Sixers Women vs Perth Scorchers Women - Final - Women's Big Bash League 2026 - Server 1
 https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
@@ -189,6 +189,11 @@ https://vods2.aynaott.com/gseriesDrama/tracks-v1a1/mono.ts.m3u8
 
 #EXTINF:-1 group-title="BD TV" tvg-logo="https://imglink.cc/cdn/B1Dn0E5UKs.png", Movie Bangla
 https://m.mxonlive.xyz/proxy-5441/auto_proxy.php?url=http://alvetv.com/moviebanglatv/8080/index.m3u8
+
+#EXTINF:-1  group-title="BD TV" tvg-logo="https://raw.githubusercontent.com/srhady/CricketLive/main/posters/Nepal%20vs%20Canada.png", Nepal vs Canada - CricGo 6
+#EXTVLCOPT:http-referrer=https://playerr03.com/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+https://playerso.top/embed2.php?id=cricgo6
 
 
 # ==========================================
