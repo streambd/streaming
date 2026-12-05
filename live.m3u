@@ -5,13 +5,7 @@
 
 
 
-# Auto-Updated via Actions at: 2026-12-05 20:00:31 UTC
-
-#EXTINF:-1 tvg-id="tapmad-20968" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17964900781020x576.jpg" group-title="Sports Live", Dover Athletic vs Leicester City - 2nd Round - FA Cup 2026/27
-https://tencent-cdn.tapmad.com/v1/01a145b15ce115fc600b1e3e9683db/01a145b24db11ea557841e1612cf4c/main.m3u8
-
-#EXTINF:-1 tvg-id="tapmad-20741" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963671971020x576.jpg" group-title="Sports Live", Villarreal vs Real Sociedad - MATCHDAY 15 - LaLiga 2026/27
-https://tencent-cdn.tapmad.com/v1/01a145d823d515fc600b1e3e9683de/01a145dc15751ea540a81c2b41b754/main.m3u8
+# Auto-Updated via Actions at: 2026-12-05 20:05:19 UTC
 
 #EXTINF:-1 tvg-id="tapmad-20686" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963735881020x576.jpg" group-title="Sports Live", Adesanya vs Kopylov - Fight Night - UFC 2026 - Server 1
 https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8
@@ -34,6 +28,12 @@ https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115f
 #EXTINF:-1 tvg-id="tapmad-20654" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17961102091020x576.jpg" group-title="Sports Live", Lens vs Le Havre - MATCHDAY 13 - French Ligue 1 2026/27
 https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8
 
+#EXTINF:-1 tvg-id="tapmad-20969" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963879821020x576.jpg" group-title="Sports Live", Barrow AFC vs Kidderminster Harriers - 2nd Round - FA Cup 2026/27
+https://tencent-cdn.tapmad.com/v1/01a145b15ce115fc600b1e3e9683db/01a145b24db11ea557841e1612cf4c/main.m3u8
+
+#EXTINF:-1 tvg-id="tapmad-20748" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963672751020x576.jpg" group-title="Sports Live", Barcelona vs Celta - MATCHDAY 15 - LaLiga 2026/27
+https://tencent-cdn.tapmad.com/v1/01a145d823d515fc600b1e3e9683de/01a145dc15751ea540a81c2b41b754/main.m3u8
+
 
 
 #EXTINF:-1 tvg-id="amzn1.dv.gti.8bcba03b-8a4e-4a76-ab33-d27b98362291" tvg-name="UFC Fight Night - Israel Adesanya vs Roman Kopylov - 5 Dec 2026" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.8bcba03b-8a4e-4a76-ab33-d27b98362291/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Sports Live",UFC Fight Night - Israel Adesanya vs Roman Kopylov - 5 Dec 2026
@@ -41,14 +41,14 @@ https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15f
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=bc7db16dc62e0d90ebd24a234656e9ec:05470a55ce999f4c70f3332712ca46eb
-https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/p8f9gx285e/out/v1/d898566de2774640a5eceb98668b8d30/cenc.mpd
+https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/p8f9gx285e/out/v1/d898566de2774640a5eceb98668b8d30/cenc.mpd
 
 #EXTINF:-1 tvg-id="amzn1.dv.gti.35dfe4ad-635d-4a10-90b1-bd8c45875189" tvg-name="UFC Fight Night - Adesanya vs Magomedov - 5 Dec 2026" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.35dfe4ad-635d-4a10-90b1-bd8c45875189/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Sports Live",UFC Fight Night - Adesanya vs Magomedov - 5 Dec 2026
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=02072c3e304c456b725a25645a550e1f:9a3d259f447b2c76b399a70b5fbe0255
-https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/e4uhjelips/out/v1/0110766dde7f47b79b7d8dc6a4bf4cba/cenc.mpd
+https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/e4uhjelips/out/v1/0110766dde7f47b79b7d8dc6a4bf4cba/cenc.mpd
 
 
 
