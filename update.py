@@ -19,12 +19,6 @@ PLAYLIST_TEMPLATE = """#EXTM3U
 # 🏆 Sports LIVE
 # ==========================================
 
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTVLCOPT:http-origin=http://www.fawanews.sc
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTINF:-1 group-title="Sports Live" tvg-name="Athletic Bilbao vs Real Madrid --- CH 2" tvg-logo="https://pbs.twimg.com/profile_images/2120101039265214464/-Ral76vm.jpg",Athletic Bilbao vs Real Madrid --- CH 2
-http://103.114.11.37:8081/T-Sports-FHD/index.m3u8?token=sbox
-https://live01-cn-ali.kdptepw.cn/live/67556671_tsc.m3u8
 
 {DYNAMIC_WILLOW_EVENT}
 
