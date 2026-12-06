@@ -15,23 +15,26 @@ https://live01-cn-ali.kdptepw.cn/live/67556671_tsc.m3u8
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=f572e0a61cc9390f4ba8a8f734a5a0ec:e542014579843f2f24689c77631278a8
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/wu46ey9qnz/out/v1/85559f0b8cf54ecfb70c2eba6deca944/cenc.mpd
+https://ss-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/wu46ey9qnz/out/v1/85559f0b8cf54ecfb70c2eba6deca944/cenc.mpd
 
 
 
-# Auto-Updated via Actions at: 2026-12-06 15:30:26 UTC
-
-#EXTINF:-1 tvg-id="tapmad-20970" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963880871020x576.jpg" group-title="Sports Live", Salisbury vs Blackpool - 2nd Round - FA Cup 2026/27
-https://tencent-cdn.tapmad.com/v1/01a14a80166b1ea557841e1612cf55/01a14a8047211ea557841e1612cf58/main.m3u8
-
-#EXTINF:-1 tvg-id="tapmad-20747" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963673581020x576.jpg" group-title="Sports Live", Osasuna vs Elche - MATCHDAY 15 - LaLiga 2026/27
-https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
+# Auto-Updated via Actions at: 2026-12-06 15:35:16 UTC
 
 #EXTINF:-1 tvg-id="tapmad-20658" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17961111551020x576.jpg" group-title="Sports Live", Troyes vs OL - MATCHDAY 13 - French Ligue 1 2026/27
 https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
 
 #EXTINF:-1 tvg-id="tapmad-20971" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963881951020x576.jpg" group-title="Sports Live", AFC Fylde vs Luton Town - 2nd Round - FA Cup 2026/27
 https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8
+
+#EXTINF:-1 tvg-id="tapmad-20972" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963882991020x576.jpg" group-title="Sports Live", Crewe Alexandra vs Plymouth Argyle - 2nd Round - FA Cup 2026/27
+https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8
+
+#EXTINF:-1 tvg-id="tapmad-20744" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963674421020x576.jpg" group-title="Sports Live", Athletic vs Real Madrid - MATCHDAY 15 - LaLiga 2026/27
+https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8
+
+#EXTINF:-1 tvg-id="tapmad-20737" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17961282781020x576.jpg" group-title="Sports Live", Qualifier Leg - A Coruna (ESP) - Qualifier - Longines FEI Jumping World Cup 2026
+https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8
 
 
 
@@ -41,6 +44,13 @@ https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=70943d878e753e932514dd6dfc3ab558:621fa2b1b5e4a9c9ea7c8d0bbe9a1fbe
 https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/quyzkcp6nx/out/v1/0c42c879525c4693b48b0ffce5e6a9dc/cenc.mpd
+
+#EXTINF:-1 tvg-id="amzn1.dv.gti.3b32776b-96f1-4f54-9ac3-95e494a1e4ab" tvg-name="Family Full House With Rohit Sharma" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.3b32776b-96f1-4f54-9ac3-95e494a1e4ab/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Sports Live",Family Full House With Rohit Sharma
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=f7acde8cf6a9de7e19ecb7f926c45f60:d957337e6882715d4127380053bdd54e
+https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/wrwkyeuhab/out/v1/a9935307d49847a4a81201772cd9257b/cenc.mpd
 
 
 
