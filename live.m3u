@@ -8,11 +8,11 @@
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=f572e0a61cc9390f4ba8a8f734a5a0ec:e542014579843f2f24689c77631278a8
-https://ss-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/wu46ey9qnz/out/v1/85559f0b8cf54ecfb70c2eba6deca944/cenc.mpd
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/wu46ey9qnz/out/v1/85559f0b8cf54ecfb70c2eba6deca944/cenc.mpd
 
 
 
-# Auto-Updated via Actions at: 2026-12-06 15:00:29 UTC
+# Auto-Updated via Actions at: 2026-12-06 15:05:18 UTC
 
 #EXTINF:-1 tvg-id="tapmad-20970" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963880871020x576.jpg" group-title="Sports Live", Salisbury vs Blackpool - 2nd Round - FA Cup 2026/27
 https://tencent-cdn.tapmad.com/v1/01a14a80166b1ea557841e1612cf55/01a14a8047211ea557841e1612cf58/main.m3u8
@@ -28,19 +28,12 @@ https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea
 
 
 
-#EXTINF:-1 tvg-id="amzn1.dv.gti.9266edc4-1e44-4008-9d6a-51524ec9c46a" tvg-name="Nedbank Golf Challenge - Day 4 - 6 Dec 2026" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.9266edc4-1e44-4008-9d6a-51524ec9c46a/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Sports Live",Nedbank Golf Challenge - Day 4 - 6 Dec 2026
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=c4c745fca40ab63c1f0faff117d8d457:d97d6469791b96fc791b81a1a61a07d9
-https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/no7dtmarjs/out/v1/984d21511ea742a299b0a87e5f3a4632/cenc.mpd
-
 #EXTINF:-1 tvg-id="amzn1.dv.gti.5d00c847-96e1-4cbc-b624-8494b3cc52cb" tvg-name="NorthEast United FC vs Chennaiyin FC - 6 Dec 2026" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.5d00c847-96e1-4cbc-b624-8494b3cc52cb/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Sports Live",NorthEast United FC vs Chennaiyin FC - 6 Dec 2026
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=70943d878e753e932514dd6dfc3ab558:621fa2b1b5e4a9c9ea7c8d0bbe9a1fbe
-https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/quyzkcp6nx/out/v1/0c42c879525c4693b48b0ffce5e6a9dc/cenc.mpd
+https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/quyzkcp6nx/out/v1/0c42c879525c4693b48b0ffce5e6a9dc/cenc.mpd
 
 
 
