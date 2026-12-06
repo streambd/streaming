@@ -3,14 +3,11 @@
 # 🏆 Sports LIVE
 # ==========================================
 
-#EXTINF:-1 group-title="Spanish La Liga" tvg-name="Athletic Bilbao vs Real Madrid --- CH 2" tvg-logo="https://pbs.twimg.com/profile_images/2120101039265214464/-Ral76vm.jpg",Athletic Bilbao vs Real Madrid --- CH 2
-http://103.114.11.37:8081/T-Sports-FHD/index.m3u8?token=sbox
-
-
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTVLCOPT:http-origin=http://www.fawanews.sc
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTINF:-1 group-title="Spanish La Liga" tvg-name="Athletic Bilbao vs Real Madrid --- CH 2" tvg-logo="https://pbs.twimg.com/profile_images/2120101039265214464/-Ral76vm.jpg",Athletic Bilbao vs Real Madrid --- CH 2
+#EXTINF:-1 group-title="Sports Live" tvg-name="Athletic Bilbao vs Real Madrid --- CH 2" tvg-logo="https://pbs.twimg.com/profile_images/2120101039265214464/-Ral76vm.jpg",Athletic Bilbao vs Real Madrid --- CH 2
+http://103.114.11.37:8081/T-Sports-FHD/index.m3u8?token=sbox
 https://live01-cn-ali.kdptepw.cn/live/67556671_tsc.m3u8
 
 #EXTINF:-1 tvg-id="B0HKSWFT94" tvg-name="International League T20 2026 - 21st Match - Dubai Capitals vs Desert Vipers" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.bd34a355-4e05-4780-ae9e-662c3aeafe21/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Sports Live",International League T20 2026 - 21st Match - Dubai Capitals vs Desert Vipers
@@ -22,7 +19,7 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/wu46ey9qnz/out/v1
 
 
 
-# Auto-Updated via Actions at: 2026-12-06 15:17:33 UTC
+# Auto-Updated via Actions at: 2026-12-06 15:20:21 UTC
 
 #EXTINF:-1 tvg-id="tapmad-20970" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963880871020x576.jpg" group-title="Sports Live", Salisbury vs Blackpool - 2nd Round - FA Cup 2026/27
 https://tencent-cdn.tapmad.com/v1/01a14a80166b1ea557841e1612cf55/01a14a8047211ea557841e1612cf58/main.m3u8
