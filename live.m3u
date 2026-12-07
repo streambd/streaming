@@ -20,7 +20,7 @@ https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ll4uplon
 
 
 
-# Auto-Updated via Actions at: 2026-12-07 17:05:21 UTC
+# Auto-Updated via Actions at: 2026-12-07 17:10:23 UTC
 
 #EXTINF:-1 tvg-id="tapmad-20484" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17961983861020x576.jpg" group-title="Sports Live", Al Wasl FC (UAE) vs Al Ittihad Club (KSA) - MATCHDAY 6 - AFC Champions League Elite 2026/27
 https://multiregion-asia-cdn.tapmad.com/v1/01a154de56151ea540a81c2b41b77a/01a154de85c41567ee931e109fa5a5/main.m3u8
@@ -35,7 +35,7 @@ https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=fd9c8ad5096afe6a6aa59fc42a29afdd:e72fb58bc4fa1586656ee7f26d813a5f
-https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/dhmigbxixm/out/v1/24b79fc879c149c580174579cbe6a87c/cenc.mpd
+https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/dhmigbxixm/out/v1/24b79fc879c149c580174579cbe6a87c/cenc.mpd
 
 #EXTINF:-1 tvg-id="amzn1.dv.gti.be5ca5ef-117c-4503-a5e3-4cd51c720c17" tvg-name="APV Soak Test Asset 1 - 7 Dec 2026" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.be5ca5ef-117c-4503-a5e3-4cd51c720c17/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Sports Live",APV Soak Test Asset 1 - 7 Dec 2026
 #KODIPROP:inputstream=inputstream.adaptive
@@ -49,7 +49,7 @@ https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/wvziwy47fn/
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=6b38e4115a77e03fad22a20772e067a2:b2c278b9a326527eb8ea4fc8b31fa166
-https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/itsd6fj2dx/out/v1/6fdee11a4dad4fb59ed11b7dcadbb016/cenc.mpd
+https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/itsd6fj2dx/out/v1/6fdee11a4dad4fb59ed11b7dcadbb016/cenc.mpd
 
 #EXTINF:-1 tvg-id="amzn1.dv.gti.84a7a408-2049-4877-bfb3-8dda102fd0ec" tvg-name="Kon Honaar Crorepati" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.84a7a408-2049-4877-bfb3-8dda102fd0ec/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Sports Live",Kon Honaar Crorepati
 #KODIPROP:inputstream=inputstream.adaptive
