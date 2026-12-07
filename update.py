@@ -107,7 +107,7 @@ https://srknowapp.ncare.live/srktvhlswodrm/srktv.stream/playlist.m3u8
 #EXTINF:-1 group-title="BD TV" tvg-logo="https://iili.io/CeMZ8fs.th.png",ATN News
 https://playztv-apps.pages.dev/atn-bangla/index.m3u8
 
-#EXTINF:-1 group-title="BD TV" tvg-logo="https://iili.io/CeMZ8fs.th.png", Rana Cable TV
+#EXTINF:-1 group-title="BD TV" tvg-logo="https://i.ibb.co.com/fV9sQ582/images-16.jpg", Rana Cable TV
 https://ranacable.duckdns.org/RanaMovie/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 group-title="BD TV" tvg-logo="https://iili.io/CjUEHuV.th.jpg", Somoy TV
@@ -193,7 +193,7 @@ https://d1rc86nwwc9fag.cloudfront.net/260723/smil:zeebangla.smil/chunklist_b8960
 http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/65.m3u8
 
 #EXTINF:-1 group-title="Indian Bangla" tvg-logo="https://iili.io/CEtU2af.th.jpg", Colors Bangla Cinema
-http://103.114.11.37:8081/Colors-bangla-cinema/index.m3u8?token=sboxcast
+http://live.balajibroadband.com:3500/live/756.m3u8
 
 #EXTINF:-1 group-title="Indian Bangla" tvg-logo="https://iili.io/CE2C1G2.th.jpg", Star Jalsa
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b1928000.m3u8
