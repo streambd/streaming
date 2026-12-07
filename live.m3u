@@ -6,7 +6,7 @@
 
 
 
-# Auto-Updated via Actions at: 2026-12-07 23:35:23 UTC
+# Auto-Updated via Actions at: 2026-12-07 23:40:23 UTC
 
 #EXTINF:-1 tvg-id="tapmad-20978" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963910241020x576.jpg" group-title="Sports Live", FA Cup Round 2 Review Show - 2nd Round - FA Cup 2026/27
 https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
@@ -18,7 +18,7 @@ https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc0642156
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=fd9c8ad5096afe6a6aa59fc42a29afdd:e72fb58bc4fa1586656ee7f26d813a5f
-https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/dhmigbxixm/out/v1/24b79fc879c149c580174579cbe6a87c/cenc.mpd
+https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/dhmigbxixm/out/v1/24b79fc879c149c580174579cbe6a87c/cenc.mpd
 
 #EXTINF:-1 tvg-id="amzn1.dv.gti.be5ca5ef-117c-4503-a5e3-4cd51c720c17" tvg-name="APV Soak Test Asset 1 - 7 Dec 2026" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.be5ca5ef-117c-4503-a5e3-4cd51c720c17/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Sports Live",APV Soak Test Asset 1 - 7 Dec 2026
 #KODIPROP:inputstream=inputstream.adaptive
