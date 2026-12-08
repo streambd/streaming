@@ -9,7 +9,7 @@
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=62cb6a1bc971fe6c6e43131b02419d74:af197f9c7615276d0f69e3feda103657
-https://ss-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/wxvwm40cus/out/v1/bf7c657addef43d0886e03363b4d6db7/cenc.mpd
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/wxvwm40cus/out/v1/bf7c657addef43d0886e03363b4d6db7/cenc.mpd
 
 
 
@@ -20,7 +20,7 @@ https://ss-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/wxvwm40cus
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=f6de44d75c0aa27639dbd0ed312c1b87:c549d60751dbc9e70811c983ec526782
-https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/baiaxcjpbi/out/v1/9b1ae077eba1455280c6bc045adb4508/cenc.mpd
+https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/baiaxcjpbi/out/v1/9b1ae077eba1455280c6bc045adb4508/cenc.mpd
 
 #EXTINF:-1 tvg-id="amzn1.dv.gti.a1160da8-5aca-4b75-a894-c95f17b0b94e" tvg-name="Kaun Banega Crorepati" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.a1160da8-5aca-4b75-a894-c95f17b0b94e/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Sports Live",Kaun Banega Crorepati
 #KODIPROP:inputstream=inputstream.adaptive
@@ -34,7 +34,7 @@ https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/720gutu3gg/out/v1
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=7171825e66062fa94fa887c2edb38fa6:b34b6e748b0a4a6c01a1051499b22f41
-https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/rfzsdyhk4t/out/v1/16b072c6f7144cc5b727edb298cd0c7b/cenc.mpd
+https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/rfzsdyhk4t/out/v1/16b072c6f7144cc5b727edb298cd0c7b/cenc.mpd
 
 
 
