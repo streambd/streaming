@@ -120,7 +120,7 @@ https://tvsen6.aynaott.com/cdgr3tw6WoG7JyRnLbi0/index.m3u8?e=1784102534&u=ee5437
 https://tvsen6.aynaott.com/pF66Tkz0qFwP2aMMqHyt/index.m3u8?e=1784102535&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=d1848b7fd84cef719a89b61f0f5704ee
 
 #EXTINF:-1 group-title="BD TV" tvg-logo="https://iili.io/C5XhmFV.png", NTV
-https://playztv-apps.pages.dev/ntv/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=ntv_hd&sm=.m3u8
 
 #EXTINF:-1 group-title="BD TV" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/09/images_42c7bce47c64da73636596cb922d4ff3_goplay_channel_9.png",Channel 9
 https://drk6xq0vhn.gpcdn.net/hls/channel_9.m3u8
@@ -150,7 +150,7 @@ http://103.114.11.37:8081/Duronto/tracks-v1a1/mono.m3u8?token=sbox
 https://nkafmbewiff.gpcdn.net/tile_3/1080p.m3u8
 
 #EXTINF:-1 group-title="BD TV" tvg-logo="https://i.ibb.co/LnTmZLD/Picsart-23-06-07-10-15-30-064.png",Bangla Tv
-https://tvsen6.aynaott.com/39ee93nUbCCmm5LsyD4t/index.m3u8
+https://drk6xq0vhn.gpcdn.net/hls/bangla_tv_hd_720/index.m3u8
 
 #EXTINF:-1 group-title="BD TV" tvg-logo="https://i.ibb.co.com/cKwm7GSD/download-3.png", Deshe Tv
 https://deshitv.deshitv24.net/live/myStream/playlist.m3u8
