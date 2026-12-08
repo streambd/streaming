@@ -20,14 +20,14 @@ https://ss-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/wxvwm40cus
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=f6de44d75c0aa27639dbd0ed312c1b87:c549d60751dbc9e70811c983ec526782
-https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/baiaxcjpbi/out/v1/9b1ae077eba1455280c6bc045adb4508/cenc.mpd
+https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/baiaxcjpbi/out/v1/9b1ae077eba1455280c6bc045adb4508/cenc.mpd
 
 #EXTINF:-1 tvg-id="amzn1.dv.gti.a1160da8-5aca-4b75-a894-c95f17b0b94e" tvg-name="Kaun Banega Crorepati" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.a1160da8-5aca-4b75-a894-c95f17b0b94e/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Sports Live",Kaun Banega Crorepati
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=77ba30115527d0d33a4ca5962b31babc:3bb4ab2f80562685f49719cc699fdb6b
-https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/720gutu3gg/out/v1/c72baa29a2b2401996d342a164c5aa9e/cenc.mpd
+https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/720gutu3gg/out/v1/c72baa29a2b2401996d342a164c5aa9e/cenc.mpd
 
 #EXTINF:-1 tvg-id="amzn1.dv.gti.d1590d06-b4d6-4f0c-8346-c1b895c2dfd0" tvg-name="Kon Honaar Crorepati" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.d1590d06-b4d6-4f0c-8346-c1b895c2dfd0/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Sports Live",Kon Honaar Crorepati
 #KODIPROP:inputstream=inputstream.adaptive
