@@ -9,25 +9,32 @@
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=62cb6a1bc971fe6c6e43131b02419d74:af197f9c7615276d0f69e3feda103657
-https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/wxvwm40cus/out/v1/bf7c657addef43d0886e03363b4d6db7/cenc.mpd
+https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/wxvwm40cus/out/v1/bf7c657addef43d0886e03363b4d6db7/cenc.mpd
 
 
 
 
-
-#EXTINF:-1 tvg-id="amzn1.dv.gti.8d4ff23b-4a19-448b-9f2d-c3feb191faf7" tvg-name="Napoli vs Club Brugge - MD 6 - 8 Dec 2026" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.8d4ff23b-4a19-448b-9f2d-c3feb191faf7/2/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Sports Live",Napoli vs Club Brugge - MD 6 - 8 Dec 2026
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=5c04b33f7ed83fb3df51d7d05c732f72:faa426486f61b9081f09ef407d74a7e0
-https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/ak8l2banqj/out/v1/00e2c94619fe4fbaab7c39b2f6cd414a/cenc.mpd
 
 #EXTINF:-1 tvg-id="amzn1.dv.gti.13feed78-7459-4f78-96ea-815e93e3545b" tvg-name="Bayern Munich vs Slavia Praha - MD 6 - 8 Dec 2026" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.13feed78-7459-4f78-96ea-815e93e3545b/2/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Sports Live",Bayern Munich vs Slavia Praha - MD 6 - 8 Dec 2026
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=f6de44d75c0aa27639dbd0ed312c1b87:c549d60751dbc9e70811c983ec526782
-https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/baiaxcjpbi/out/v1/9b1ae077eba1455280c6bc045adb4508/cenc.mpd
+https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/baiaxcjpbi/out/v1/9b1ae077eba1455280c6bc045adb4508/cenc.mpd
+
+#EXTINF:-1 tvg-id="amzn1.dv.gti.a1160da8-5aca-4b75-a894-c95f17b0b94e" tvg-name="Kaun Banega Crorepati" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.a1160da8-5aca-4b75-a894-c95f17b0b94e/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Sports Live",Kaun Banega Crorepati
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=77ba30115527d0d33a4ca5962b31babc:3bb4ab2f80562685f49719cc699fdb6b
+https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/720gutu3gg/out/v1/c72baa29a2b2401996d342a164c5aa9e/cenc.mpd
+
+#EXTINF:-1 tvg-id="amzn1.dv.gti.d1590d06-b4d6-4f0c-8346-c1b895c2dfd0" tvg-name="Kon Honaar Crorepati" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.d1590d06-b4d6-4f0c-8346-c1b895c2dfd0/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Sports Live",Kon Honaar Crorepati
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=7171825e66062fa94fa887c2edb38fa6:b34b6e748b0a4a6c01a1051499b22f41
+https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/rfzsdyhk4t/out/v1/16b072c6f7144cc5b727edb298cd0c7b/cenc.mpd
 
 
 
@@ -95,7 +102,7 @@ https://amg00966-amg00966c10-amgplt0201.playout.now3.amagi.tv/ts-eu-w1-n2/playli
 # ==========================================
 
 #EXTINF:-1 group-title="BD TV" tvg-logo="https://iili.io/CjUVOHG.th.jpg", Bangla Vision
-https://tvsen5.aynaott.com/banglavision/tracks-v1a1/mono.ts.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=bangla_vision&sm=.m3u8
 
 #EXTINF:-1 tvg-id="019de785-3978-7f99-9708-4a0d34e53511" tvg-name="Boishakhi TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_8a69251df11b66c4e85e7a2fe6d89286_playmist_boishakhi_tv_400x400.jpg" group-title="BD TV",Boishakhi TV
 https://boishakhi.sonarbanglatv.com/boishakhi/boishakhitv/index.m3u8
@@ -125,7 +132,7 @@ https://tvsen6.aynaott.com/cdgr3tw6WoG7JyRnLbi0/index.m3u8?e=1784102534&u=ee5437
 https://tvsen6.aynaott.com/pF66Tkz0qFwP2aMMqHyt/index.m3u8?e=1784102535&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=d1848b7fd84cef719a89b61f0f5704ee
 
 #EXTINF:-1 group-title="BD TV" tvg-logo="https://iili.io/C5XhmFV.png", NTV
-https://playztv-apps.pages.dev/ntv/index.m3u8
+http://2nd.sm-monirul.top/@sm_iptv_bd/ultra_stream.php?id=ntv_hd&sm=.m3u8
 
 #EXTINF:-1 group-title="BD TV" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/09/images_42c7bce47c64da73636596cb922d4ff3_goplay_channel_9.png",Channel 9
 https://drk6xq0vhn.gpcdn.net/hls/channel_9.m3u8
@@ -155,7 +162,7 @@ http://103.114.11.37:8081/Duronto/tracks-v1a1/mono.m3u8?token=sbox
 https://nkafmbewiff.gpcdn.net/tile_3/1080p.m3u8
 
 #EXTINF:-1 group-title="BD TV" tvg-logo="https://i.ibb.co/LnTmZLD/Picsart-23-06-07-10-15-30-064.png",Bangla Tv
-https://tvsen6.aynaott.com/39ee93nUbCCmm5LsyD4t/index.m3u8
+https://drk6xq0vhn.gpcdn.net/hls/bangla_tv_hd_720/index.m3u8
 
 #EXTINF:-1 group-title="BD TV" tvg-logo="https://i.ibb.co.com/cKwm7GSD/download-3.png", Deshe Tv
 https://deshitv.deshitv24.net/live/myStream/playlist.m3u8
