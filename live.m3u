@@ -6,39 +6,37 @@
 
 
 
-# Auto-Updated via Actions at: 2026-12-08 20:00:35 UTC
-
-#EXTINF:-1 tvg-id="tapmad-21070" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17966299641020x576.jpg" group-title="Sports Live", Viking vs Feyenoord - MATCHDAY 6 - UEFA Champions League 2026/27
-https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8
-
-#EXTINF:-1 tvg-id="tapmad-21069" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17966298341020x576.jpg" group-title="Sports Live", Villarreal vs Sabah - MATCHDAY 6 - UEFA Champions League 2026/27
-https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8
+# Auto-Updated via Actions at: 2026-12-08 20:05:18 UTC
 
 #EXTINF:-1 tvg-id="tapmad-20509" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17962845601020x576.jpg" group-title="Sports Live", Al Ahli Saudi FC (KSA) vs Shabab Al Ahli (UAE) - MATCHDAY 6 - AFC Champions League Elite 2026/27
 https://multiregion-asia-cdn.tapmad.com/v1/01a154e351d61ea557841e1612cf79/01a154e3809215fc60e91e1786b098/main.m3u8
 
+#EXTINF:-1 tvg-id="tapmad-21077" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17966335361020x576.jpg" group-title="Sports Live", Napoli vs Club Brugge - MATCHDAY 6 - UEFA Champions League 2026/27
+https://tencent-cdn.tapmad.com/v1/01a145b15ce115fc600b1e3e9683db/01a145b24db11ea557841e1612cf4c/main.m3u8
+
+#EXTINF:-1 tvg-id="tapmad-21076" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17966333981020x576.jpg" group-title="Sports Live", AEK Athens vs Galatasaray - MATCHDAY 6 - UEFA Champions League 2026/27
+https://tencent-cdn.tapmad.com/v1/01a14a80166b1ea557841e1612cf55/01a14a8047211ea557841e1612cf58/main.m3u8
+
+#EXTINF:-1 tvg-id="tapmad-21075" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17966309921020x576.jpg" group-title="Sports Live", Barcelona vs Manchester City - MATCHDAY 6 - UEFA Champions League 2026/27
+https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8
+
+#EXTINF:-1 tvg-id="tapmad-21074" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17966308631020x576.jpg" group-title="Sports Live", Manchester United vs RB Leipzig - MATCHDAY 6 - UEFA Champions League 2026/27
+https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
+
+#EXTINF:-1 tvg-id="tapmad-21073" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17966307101020x576.jpg" group-title="Sports Live", Roma vs Sporting CP - MATCHDAY 6 - UEFA Champions League 2026/27
+https://tencent-cdn.tapmad.com/v1/01a14a5b5bd11ea540a81c2b41b75b/01a14a5b94ea15fc600b1e3e9683eb/main.m3u8
+
+#EXTINF:-1 tvg-id="tapmad-21072" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17966305791020x576.jpg" group-title="Sports Live", Aston Villa vs Paris Saint-Germain - MATCHDAY 6 - UEFA Champions League 2026/27
+https://tencent-cdn.tapmad.com/v1/01a14a4cd93615fc600b1e3e9683e8/01a14a5761541567ee931e109fa576/main.m3u8
 
 
-#EXTINF:-1 tvg-id="amzn1.dv.gti.76cc0953-c436-4a20-864a-a1961d01a549" tvg-name="Villarreal vs. Sabah" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.76cc0953-c436-4a20-864a-a1961d01a549/2/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png" group-title="Sports Live",Villarreal vs. Sabah
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=7a89a8222d5f825c3fdf9855bfddc5ba:3befc0ea675414fcd748b03cb64e197a
-https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/zxxkb6qjeq/out/v1/7c45691425574188a13a1ea35a0f1d08/cenc.mpd
-
-#EXTINF:-1 tvg-id="amzn1.dv.gti.7a42712c-9c70-4c77-a465-c4fd1a649cb0" tvg-name="Viking FK vs. Feyenoord" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.7a42712c-9c70-4c77-a465-c4fd1a649cb0/2/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png" group-title="Sports Live",Viking FK vs. Feyenoord
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=994fcf89b900b452681dc5dc5bce9e44:39f0c5c04bfae7ab7d42bdb62ee067c2
-https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/ifcy9mgeck/out/v1/848f64a01c974b88921aa01bed53d2a3/cenc.mpd
 
 #EXTINF:-1 tvg-id="amzn1.dv.gti.1a3df489-096e-4e36-8f4a-624fb663cac2" tvg-name="Bayern München vs. Slavia Praha" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.1a3df489-096e-4e36-8f4a-624fb663cac2/3/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png" group-title="Sports Live",Bayern München vs. Slavia Praha
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=166bae0ddb1cf5f666595af3aa7513b1:02a006b7a4976e518b4dc349eb1bcea2
-https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/ffo6ac62fy/out/v1/049f7ddcff27413b9cf22cbb79b7d8af/cenc.mpd
+https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/ffo6ac62fy/out/v1/049f7ddcff27413b9cf22cbb79b7d8af/cenc.mpd
 
 #EXTINF:-1 tvg-id="amzn1.dv.gti.1d41f8c3-b1e6-441d-ae67-53fa7820bd84" tvg-name="Manchester United vs. RB Leipzig" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.1d41f8c3-b1e6-441d-ae67-53fa7820bd84/3/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png" group-title="Sports Live",Manchester United vs. RB Leipzig
 #KODIPROP:inputstream=inputstream.adaptive
@@ -52,35 +50,35 @@ https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/ccqyzjzfc2/out/v1
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=ca3a121090d4b004d2494c9ad87ea4e3:eb4741a956587355b82e16d0868a7ce3
-https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/foxr32lgj5/out/v1/a6570d7c4151498d8f10e59b32f43044/cenc.mpd
+https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/foxr32lgj5/out/v1/a6570d7c4151498d8f10e59b32f43044/cenc.mpd
 
 #EXTINF:-1 tvg-id="amzn1.dv.gti.7b135120-832c-42b6-98cc-46e35d56e053" tvg-name="Roma vs. Sporting CP" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.7b135120-832c-42b6-98cc-46e35d56e053/3/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png" group-title="Sports Live",Roma vs. Sporting CP
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=955228ba575326f714df65b8c2c5a4b9:48e86bfa130c81e924272fc7e33395bd
-https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/uhgqrzuagc/out/v1/5af2a12cd9d14834a4a230674d4df84b/cenc.mpd
+https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/uhgqrzuagc/out/v1/5af2a12cd9d14834a4a230674d4df84b/cenc.mpd
 
 #EXTINF:-1 tvg-id="amzn1.dv.gti.9a128ffe-e404-4727-8f38-583cd249dac3" tvg-name="Aston Villa vs. PSG" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.9a128ffe-e404-4727-8f38-583cd249dac3/3/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png" group-title="Sports Live",Aston Villa vs. PSG
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=e0e3390a87c6a3979e00a7135e9a4dc7:1734ecbd1ebd6c8a722b14b3150ae098
-https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/iltz4gxm1c/out/v1/dd19d5ee281b4b19b32b17e803ddfd0e/cenc.mpd
+https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/iltz4gxm1c/out/v1/dd19d5ee281b4b19b32b17e803ddfd0e/cenc.mpd
 
 #EXTINF:-1 tvg-id="amzn1.dv.gti.d1c5422e-3fa5-4122-bee1-f33355916be5" tvg-name="Napoli vs. Club Brugge" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.d1c5422e-3fa5-4122-bee1-f33355916be5/3/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png" group-title="Sports Live",Napoli vs. Club Brugge
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=14ced10bc5d35ecb395468c42c5cf63b:c3860eaf1e9a9d0bb669aaa2d6ea6d05
-https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/adv4vaywq5/out/v1/314b0cc5fc6643ae95c7e47b5c40c167/cenc.mpd
+https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/adv4vaywq5/out/v1/314b0cc5fc6643ae95c7e47b5c40c167/cenc.mpd
 
 #EXTINF:-1 tvg-id="amzn1.dv.gti.e9d7a5d7-127f-4d95-8083-f48acd6301a8" tvg-name="AEK Athens vs. Galatasaray" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.e9d7a5d7-127f-4d95-8083-f48acd6301a8/3/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png" group-title="Sports Live",AEK Athens vs. Galatasaray
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=516a3fbff87c160195aefa6bd93ca824:2c3757b97b1a2321cf4a2b4e48b083d9
-https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/inmyyn6tds/out/v1/177454a1fb2e40a4b8eb0aa355777669/cenc.mpd
+https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/inmyyn6tds/out/v1/177454a1fb2e40a4b8eb0aa355777669/cenc.mpd
 
 
 
