@@ -4,25 +4,9 @@
 # ==========================================
 
 
-#EXTINF:-1 tvg-id="B0HSBJ87Y6" tvg-name="International League T20 2026 - 23rd Match - Dubai Capitals vs Sharjah Warriorz" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.aa576f1e-7adf-4eef-8792-cdcd8bbae1f3/2/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Sports Live",International League T20 2026 - 23rd Match - Dubai Capitals vs Sharjah Warriorz
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=62cb6a1bc971fe6c6e43131b02419d74:af197f9c7615276d0f69e3feda103657
-https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/wxvwm40cus/out/v1/bf7c657addef43d0886e03363b4d6db7/cenc.mpd
 
 
-
-# Auto-Updated via Actions at: 2026-12-08 19:00:33 UTC
-
-#EXTINF:-1 tvg-id="tapmad-20592" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17962830121020x576.jpg" group-title="Sports Live", Al Shorta (IRQ) vs East Bengal FC (IND) - MATCHDAY 6 - AFC Champions League Two 2026/27
-https://multiregion-asia-cdn.tapmad.com/v1/01a154de56151ea540a81c2b41b77a/01a154de85c41567ee931e109fa5a5/main.m3u8
-
-#EXTINF:-1 tvg-id="tapmad-20587" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17962827171020x576.jpg" group-title="Sports Live", Al Hussein (JOR) vs Al Seeb Club (OMA) - MATCHDAY 6 - AFC Champions League Two 2026/27
-https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8
-
-#EXTINF:-1 tvg-id="tapmad-20504" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17962837451020x576.jpg" group-title="Sports Live", Al Gharafa SC (QAT) vs Al Nassr Club (KSA) - MATCHDAY 6 - AFC Champions League Elite 2026/27
-https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8
+# Auto-Updated via Actions at: 2026-12-08 19:05:28 UTC
 
 #EXTINF:-1 tvg-id="tapmad-21070" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17966299641020x576.jpg" group-title="Sports Live", Viking vs Feyenoord - MATCHDAY 6 - UEFA Champions League 2026/27
 https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8
@@ -40,14 +24,14 @@ https://multiregion-asia-cdn.tapmad.com/v1/01a154e351d61ea557841e1612cf79/01a154
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=7a89a8222d5f825c3fdf9855bfddc5ba:3befc0ea675414fcd748b03cb64e197a
-https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/zxxkb6qjeq/out/v1/7c45691425574188a13a1ea35a0f1d08/cenc.mpd
+https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/zxxkb6qjeq/out/v1/7c45691425574188a13a1ea35a0f1d08/cenc.mpd
 
 #EXTINF:-1 tvg-id="amzn1.dv.gti.7a42712c-9c70-4c77-a465-c4fd1a649cb0" tvg-name="Viking FK vs. Feyenoord" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.7a42712c-9c70-4c77-a465-c4fd1a649cb0/2/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png" group-title="Sports Live",Viking FK vs. Feyenoord
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=994fcf89b900b452681dc5dc5bce9e44:39f0c5c04bfae7ab7d42bdb62ee067c2
-https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/ifcy9mgeck/out/v1/848f64a01c974b88921aa01bed53d2a3/cenc.mpd
+https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/ifcy9mgeck/out/v1/848f64a01c974b88921aa01bed53d2a3/cenc.mpd
 
 
 
