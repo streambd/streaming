@@ -9,11 +9,11 @@
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=62cb6a1bc971fe6c6e43131b02419d74:af197f9c7615276d0f69e3feda103657
-https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/wxvwm40cus/out/v1/bf7c657addef43d0886e03363b4d6db7/cenc.mpd
+https://a96aivottlinear-a.akamaihd.net/OTTB/pdx-nitro/live/clients/dash/enc/wxvwm40cus/out/v1/bf7c657addef43d0886e03363b4d6db7/cenc.mpd
 
 
 
-# Auto-Updated via Actions at: 2026-12-08 17:30:28 UTC
+# Auto-Updated via Actions at: 2026-12-08 17:35:21 UTC
 
 #EXTINF:-1 tvg-id="tapmad-20592" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17962830121020x576.jpg" group-title="Sports Live", Al Shorta (IRQ) vs East Bengal FC (IND) - MATCHDAY 6 - AFC Champions League Two 2026/27
 https://multiregion-asia-cdn.tapmad.com/v1/01a154de56151ea540a81c2b41b77a/01a154de85c41567ee931e109fa5a5/main.m3u8
@@ -37,14 +37,28 @@ https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15f
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=77ba30115527d0d33a4ca5962b31babc:3bb4ab2f80562685f49719cc699fdb6b
-https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/720gutu3gg/out/v1/c72baa29a2b2401996d342a164c5aa9e/cenc.mpd
+https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/720gutu3gg/out/v1/c72baa29a2b2401996d342a164c5aa9e/cenc.mpd
 
 #EXTINF:-1 tvg-id="amzn1.dv.gti.d1590d06-b4d6-4f0c-8346-c1b895c2dfd0" tvg-name="Kon Honaar Crorepati" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.d1590d06-b4d6-4f0c-8346-c1b895c2dfd0/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Sports Live",Kon Honaar Crorepati
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=7171825e66062fa94fa887c2edb38fa6:b34b6e748b0a4a6c01a1051499b22f41
-https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/rfzsdyhk4t/out/v1/16b072c6f7144cc5b727edb298cd0c7b/cenc.mpd
+https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/rfzsdyhk4t/out/v1/16b072c6f7144cc5b727edb298cd0c7b/cenc.mpd
+
+#EXTINF:-1 tvg-id="amzn1.dv.gti.76cc0953-c436-4a20-864a-a1961d01a549" tvg-name="Villarreal vs. Sabah" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.76cc0953-c436-4a20-864a-a1961d01a549/2/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png" group-title="Sports Live",Villarreal vs. Sabah
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=7a89a8222d5f825c3fdf9855bfddc5ba:3befc0ea675414fcd748b03cb64e197a
+https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/zxxkb6qjeq/out/v1/7c45691425574188a13a1ea35a0f1d08/cenc.mpd
+
+#EXTINF:-1 tvg-id="amzn1.dv.gti.7a42712c-9c70-4c77-a465-c4fd1a649cb0" tvg-name="Viking FK vs. Feyenoord" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.7a42712c-9c70-4c77-a465-c4fd1a649cb0/2/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png" group-title="Sports Live",Viking FK vs. Feyenoord
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=994fcf89b900b452681dc5dc5bce9e44:39f0c5c04bfae7ab7d42bdb62ee067c2
+https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/ifcy9mgeck/out/v1/848f64a01c974b88921aa01bed53d2a3/cenc.mpd
 
 
 
