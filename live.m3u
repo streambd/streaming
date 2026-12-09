@@ -20,7 +20,7 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcjcrftwjt/
 
 
 
-# Auto-Updated via Actions at: 2026-12-09 15:05:17 UTC
+# Auto-Updated via Actions at: 2026-12-09 15:10:25 UTC
 
 #EXTINF:-1 tvg-id="tapmad-20602" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963797071020x576.jpg" group-title="Sports Live", FC Arkadag (TKM) vs Al Jazira Club (UAE) - MATCHDAY 6 - AFC Champions League Two 2026/27
 https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8
@@ -30,26 +30,33 @@ https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a154
 
 
 
-#EXTINF:-1 tvg-id="amzn1.dv.gti.2e6a792a-1029-4066-96f7-34b8f6b9aa74" tvg-name="Arsenal vs Real Madrid - 9 Dec 2026" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.2e6a792a-1029-4066-96f7-34b8f6b9aa74/2/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Sports Live",Arsenal vs Real Madrid - 9 Dec 2026
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=ebebabcf72495d8f5b0efded492dbf01:bdf461662a90ff9e62616bd22bb3f886
-https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/82so89kkuj/out/v1/81a9cd2eb10e4c37bbee64c7ca7d8d2f/cenc.mpd
-
 #EXTINF:-1 tvg-id="amzn1.dv.gti.cc628e04-f7f1-484c-8532-ffdb9b5c1608" tvg-name="Mohun Bagan Super Giant vs Bengaluru FC - 9 Dec 2026" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.cc628e04-f7f1-484c-8532-ffdb9b5c1608/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Sports Live",Mohun Bagan Super Giant vs Bengaluru FC - 9 Dec 2026
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=8712e10838a0d92a1d634ab923396a4f:338bc5ced3de5431ebd2812420ff4142
-https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/hmswjxwa8q/out/v1/ec6a97f9b883421394a5a4689ec86422/cenc.mpd
+https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/hmswjxwa8q/out/v1/ec6a97f9b883421394a5a4689ec86422/cenc.mpd
 
 #EXTINF:-1 tvg-id="amzn1.dv.gti.1f01a4ae-8d40-432b-b7a3-4408ed221949" tvg-name="PSV Eindhoven vs Atletico de Madrid - 9 Dec 2026" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.1f01a4ae-8d40-432b-b7a3-4408ed221949/2/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Sports Live",PSV Eindhoven vs Atletico de Madrid - 9 Dec 2026
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=e7623e82f32aa05ce4b7c43c0b62e86b:769d345be510ecad1f9a2d719373fbce
-https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/udtud46wrp/out/v1/c65e4e7fbbe6460cb023d76eefefd5dc/cenc.mpd
+https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/udtud46wrp/out/v1/c65e4e7fbbe6460cb023d76eefefd5dc/cenc.mpd
+
+#EXTINF:-1 tvg-id="amzn1.dv.gti.25cbc5d2-108f-46c3-a6d8-b4e3dc519e09" tvg-name="Kaun Banega Crorepati" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.25cbc5d2-108f-46c3-a6d8-b4e3dc519e09/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Sports Live",Kaun Banega Crorepati
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1790768fcc6b5f52bed2bd21add6d7a2:50bd138a52a33c8fdcaec43beec11315
+https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/mnsiia1prx/out/v1/7391675404554289b80820f7166a225a/cenc.mpd
+
+#EXTINF:-1 tvg-id="amzn1.dv.gti.2e83cf7d-bed0-453c-8232-81355176d052" tvg-name="Kon Honaar Crorepati" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.2e83cf7d-bed0-453c-8232-81355176d052/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Sports Live",Kon Honaar Crorepati
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=05e89814d8e9290fa8d7fef9dff8fc0a:b9a7294a03647b6e752b83b1a059e049
+https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/ml62mc1vxt/out/v1/50bac0121639415697eefb70cdaaa078/cenc.mpd
 
 
 
