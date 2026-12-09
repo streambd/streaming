@@ -20,13 +20,19 @@ https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/bcjc
 
 
 
-# Auto-Updated via Actions at: 2026-12-09 16:15:31 UTC
+# Auto-Updated via Actions at: 2026-12-09 16:20:21 UTC
 
-#EXTINF:-1 tvg-id="tapmad-20602" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963797071020x576.jpg" group-title="Sports Live", FC Arkadag (TKM) vs Al Jazira Club (UAE) - MATCHDAY 6 - AFC Champions League Two 2026/27
-https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8
+#EXTINF:-1 tvg-id="tapmad-20622" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963837191020x576.jpg" group-title="Sports Live", Al Rayyan SC (QAT) vs Al Taawoun FC (KSA) - MATCHDAY 6 - AFC Champions League Two 2026/27
+https://multiregion-asia-cdn.tapmad.com/v1/01a154de56151ea540a81c2b41b77a/01a154de85c41567ee931e109fa5a5/main.m3u8
 
-#EXTINF:-1 tvg-id="tapmad-20597" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963793331020x576.jpg" group-title="Sports Live", Golgohar Sirjan SC (IRN) vs Al Muharraq SC (BHR) - MATCHDAY 6 - AFC Champions League Two 2026/27
-https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8
+#EXTINF:-1 tvg-id="tapmad-20617" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963812701020x576.jpg" group-title="Sports Live", Al Nahda Club (OMA) vs Al Faisaly (JOR) - MATCHDAY 6 - AFC Champions League Two 2026/27
+https://multiregion-asia-cdn.tapmad.com/v1/01a154e351d61ea557841e1612cf79/01a154e3809215fc60e91e1786b098/main.m3u8
+
+#EXTINF:-1 tvg-id="tapmad-20612" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963807971020x576.jpg" group-title="Sports Live", Al Wahda FC (UAE) vs PFC Nasaf (UZB) - MATCHDAY 6 - AFC Champions League Two 2026/27
+https://multiregion-asia-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8
+
+#EXTINF:-1 tvg-id="tapmad-20607" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963804531020x576.jpg" group-title="Sports Live", Al Khaldiya SC (BHR) vs Kuwait SC (KUW) - MATCHDAY 6 - AFC Champions League Two 2026/27
+https://multiregion-asia-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8
 
 
 
@@ -71,7 +77,7 @@ http://103.114.11.37:8081/T-Sports-FHD/index.m3u8?token=sbox
 https://tvsen7.aynaott.com/rEBp38Ax/index.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://i.ibb.co.com/Z6Y14TZ9/images-3.jpg",PTV Sports
-http://103.114.11.37:8081/PTV/index.m3u8?token=sbox
+http://103.114.11.37:8081/PTV/tracks-v1a1/mono.m3u8?token=sbox
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://dtil.tmsimg.com/assets/s143807_ld_h15_ac.png?lock=720x540",Star Sports 2
 http://103.114.11.37:8081/Star-sports-2/index.m3u8?token=sbox
@@ -88,8 +94,8 @@ https://tvsen5.aynaott.com/asdfadsf/index.m3u8
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://i.ibb.co.com/fhfW0rk/download-4.png", Fifa+
 https://d2w9q46ikgrcwx.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-of5cbk3sav3w5/v1/sysdata_s_p_a_fifa_7/samsungheadend_us/latest/main/hls/playlist.m3u8
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://i.ibb.co.com/2Yq7tQ3J/images-2.png", Bein Sports
-https://tvsen6.aynaott.com/beinsports/index.m3u8
+# #EXTINF:-1 group-title="Sports Live" tvg-logo="https://i.ibb.co.com/2Yq7tQ3J/images-2.png", Bein Sports
+#https://tvsen6.aynaott.com/beinsports/index.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://i.ibb.co.com/ym83QZvd/download.png", Bein Sports Extra
 https://bein-esp-xumo.amagi.tv/playlistR720P.m3u8
@@ -106,18 +112,15 @@ http://103.114.11.37:8081/Sony-sports-2/tracks-v1a1/mono.m3u8?token=sbox
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SONY_SPORTS_TEN_5/images/LOGO_HD/image.png", Sony Sports 3
 http://103.114.11.37:8081/Sony-sports-3/tracks-v1a1/mono.m3u8?token=sbox
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://abusaeeidx.github.io/Tv-Channel-Logo/CricHD/runded/12-by-xfireflix.png" tvg-name="A Sports",A Sports
-https://playztv-apps.pages.dev/a-sports/index.m3u8
+# #EXTINF:-1 group-title="Sports Live" tvg-logo="https://abusaeeidx.github.io/Tv-Channel-Logo/CricHD/runded/12-by-xfireflix.png" tvg-name="A Sports",A Sports
+#https://playztv-apps.pages.dev/a-sports/index.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-id="DDSports.in@HD" tvg-logo="https://dtil.tmsimg.com/assets/s158255_ld_h15_aa.png?lock=720x540",DD Sports (720p)
 https://mumbai-edge.smartplaytv.in/DDSportsHD/index.m3u8
 
-#EXTINF:-1 group-title="Sports Live" tvg-id="FightBox.nl@HD" tvg-logo="https://i.imgur.com/mRsnztA.png",FightBox HD
-https://nosignal1.antenaplay.ro/hls/fightbox-hd/index.m3u8
 
-#EXTINF:-1 group-title="Sports Live" tvg-id="FightNetwork.ca" tvg-name="Fight Network" tvg-logo="https://i.imgur.com/vlKPZHR.png" tvg-chno="552",Fight Network
-https://amg00966-amg00966c10-amgplt0201.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg00966-amg00966c10-amgplt0201/playlist.m3u8
-
+#EXTINF:-1 group-title="Sports Live" tvg-id="FightNetwork.ca" tvg-name="Fight Network" tvg-logo="https://i.ibb.co.com/fYhVP12T/images.png",WWE
+http://103.114.11.37:8081/WWE-24/7/index.m3u8?token=sbox
 
 # ==========================================
 # 📺 BD TV
