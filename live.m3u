@@ -4,23 +4,16 @@
 # ==========================================
 
 
-#EXTINF:-1 tvg-id="B0HN2TPV9V" tvg-name="India Women tour of South Africa 2026 - One-off Test - South Africa Women vs India Women" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.74a03738-0997-4434-9a04-be71f497f16c/4/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Sports Live",India Women tour of South Africa 2026 - One-off Test - South Africa Women vs India Women
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=ce23a58530bdaf5e6c2b4a48146d6368:32fbe2b1f2611062eb87f666b2b20a46
-https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ecz7gw4ddx/out/v1/d391280cd3e9479e9f28b893b82ceb69/cenc.mpd
-
 #EXTINF:-1 tvg-id="B0HRS7BRWY" tvg-name="International League T20 2026 - 24th Match - Sharjah Warriorz vs Abu Dhabi Knight Riders" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.5e12835a-b193-4fd7-9e14-4e32512cc14b/2/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Sports Live",International League T20 2026 - 24th Match - Sharjah Warriorz vs Abu Dhabi Knight Riders
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=6021da0b9971189f34482f841e4043df:fb326e37e54a922b6a7515f1b25fb639
-https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/bcjcrftwjt/out/v1/43529684cb174fabba4830edfe7d279e/cenc.mpd
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcjcrftwjt/out/v1/43529684cb174fabba4830edfe7d279e/cenc.mpd
 
 
 
-# Auto-Updated via Actions at: 2026-12-09 16:30:30 UTC
+# Auto-Updated via Actions at: 2026-12-09 16:35:25 UTC
 
 #EXTINF:-1 tvg-id="tapmad-20622" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963837191020x576.jpg" group-title="Sports Live", Al Rayyan SC (QAT) vs Al Taawoun FC (KSA) - MATCHDAY 6 - AFC Champions League Two 2026/27
 https://multiregion-asia-cdn.tapmad.com/v1/01a154de56151ea540a81c2b41b77a/01a154de85c41567ee931e109fa5a5/main.m3u8
@@ -41,21 +34,21 @@ https://multiregion-asia-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=8712e10838a0d92a1d634ab923396a4f:338bc5ced3de5431ebd2812420ff4142
-https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/hmswjxwa8q/out/v1/ec6a97f9b883421394a5a4689ec86422/cenc.mpd
+https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/hmswjxwa8q/out/v1/ec6a97f9b883421394a5a4689ec86422/cenc.mpd
 
 #EXTINF:-1 tvg-id="amzn1.dv.gti.1f01a4ae-8d40-432b-b7a3-4408ed221949" tvg-name="PSV Eindhoven vs Atletico de Madrid - 9 Dec 2026" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.1f01a4ae-8d40-432b-b7a3-4408ed221949/2/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Sports Live",PSV Eindhoven vs Atletico de Madrid - 9 Dec 2026
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=e7623e82f32aa05ce4b7c43c0b62e86b:769d345be510ecad1f9a2d719373fbce
-https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/udtud46wrp/out/v1/c65e4e7fbbe6460cb023d76eefefd5dc/cenc.mpd
+https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/udtud46wrp/out/v1/c65e4e7fbbe6460cb023d76eefefd5dc/cenc.mpd
 
 #EXTINF:-1 tvg-id="amzn1.dv.gti.25cbc5d2-108f-46c3-a6d8-b4e3dc519e09" tvg-name="Kaun Banega Crorepati" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.25cbc5d2-108f-46c3-a6d8-b4e3dc519e09/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Sports Live",Kaun Banega Crorepati
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=1790768fcc6b5f52bed2bd21add6d7a2:50bd138a52a33c8fdcaec43beec11315
-https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/mnsiia1prx/out/v1/7391675404554289b80820f7166a225a/cenc.mpd
+https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/mnsiia1prx/out/v1/7391675404554289b80820f7166a225a/cenc.mpd
 
 #EXTINF:-1 tvg-id="amzn1.dv.gti.2e83cf7d-bed0-453c-8232-81355176d052" tvg-name="Kon Honaar Crorepati" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.2e83cf7d-bed0-453c-8232-81355176d052/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Sports Live",Kon Honaar Crorepati
 #KODIPROP:inputstream=inputstream.adaptive
