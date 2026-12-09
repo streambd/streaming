@@ -6,7 +6,7 @@
 
 
 
-# Auto-Updated via Actions at: 2026-12-09 21:05:19 UTC
+# Auto-Updated via Actions at: 2026-12-09 21:10:22 UTC
 
 #EXTINF:-1 tvg-id="tapmad-21085" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17966347781020x576.jpg" group-title="Sports Live", Liverpool vs Porto - MATCHDAY 6 - UEFA Champions League 2026/27
 https://tencent-cdn.tapmad.com/v1/01a14a4cd93615fc600b1e3e9683e8/01a14a5761541567ee931e109fa576/main.m3u8
@@ -39,42 +39,42 @@ https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=1e9e5cbb2ec94b0583c9a9a93c0f1386:b6ebb4ba6439050dd1667164f5f048b8
-https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/i2ptry8tcq/out/v1/bddb5abfbbb04b3c846d48c206dfb242/cenc.mpd
+https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/i2ptry8tcq/out/v1/bddb5abfbbb04b3c846d48c206dfb242/cenc.mpd
 
 #EXTINF:-1 tvg-id="amzn1.dv.gti.16cda98a-33ad-44c1-a924-ed06dcf9bc95" tvg-name="Stuttgart vs. Lille" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.16cda98a-33ad-44c1-a924-ed06dcf9bc95/2/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png" group-title="Sports Live",Stuttgart vs. Lille
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=4b2057e50fd685a348b2a0a599fbf52f:8a4946e3ddb13502a2ef0c1b5bb9f111
-https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/f37cjfvv1h/out/v1/079526defe9848508d547c11a7bd0141/cenc.mpd
+https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/f37cjfvv1h/out/v1/079526defe9848508d547c11a7bd0141/cenc.mpd
 
 #EXTINF:-1 tvg-id="amzn1.dv.gti.1d387e1e-4d0f-44f3-91e8-c009d8c05f24" tvg-name="Arsenal vs. Real Madrid" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.1d387e1e-4d0f-44f3-91e8-c009d8c05f24/2/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png" group-title="Sports Live",Arsenal vs. Real Madrid
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=2845dee7930217818725f619b062e097:2683acd746a2e36108f0512f99e10073
-https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/lvkzckmsr0/out/v1/7a034f7fd6fb493f9610afe705d45ebf/cenc.mpd
+https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/lvkzckmsr0/out/v1/7a034f7fd6fb493f9610afe705d45ebf/cenc.mpd
 
 #EXTINF:-1 tvg-id="amzn1.dv.gti.cf5f71e3-2d89-4442-a9fc-3232a78f9363" tvg-name="PSV vs. Atlético Madrid" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.cf5f71e3-2d89-4442-a9fc-3232a78f9363/2/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png" group-title="Sports Live",PSV vs. Atlético Madrid
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=905acb0184b8a648f19cab59bfee26f7:5e48fe14a08f71b2da9e262097be3d32
-https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/tnle6ybwcr/out/v1/83babec7f5b048328cad335722e38584/cenc.mpd
+https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/tnle6ybwcr/out/v1/83babec7f5b048328cad335722e38584/cenc.mpd
 
 #EXTINF:-1 tvg-id="amzn1.dv.gti.d2058fa6-1b80-453f-997f-988334f7eb94" tvg-name="Racing Club de Lens vs. Bodø/Glimt" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.d2058fa6-1b80-453f-997f-988334f7eb94/2/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png" group-title="Sports Live",Racing Club de Lens vs. Bodø/Glimt
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=4a9a512d01e43a600b987f7dc589ee65:56948107ffeb2f5e83911fab300a1309
-https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/cjmhfsq313/out/v1/5cf1d1ba712c4d15a6b7caf2cc7c3edd/cenc.mpd
+https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/cjmhfsq313/out/v1/5cf1d1ba712c4d15a6b7caf2cc7c3edd/cenc.mpd
 
 #EXTINF:-1 tvg-id="amzn1.dv.gti.ee5ed087-ef8f-4fea-8575-7602b2347513" tvg-name="Liverpool vs. Porto" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.ee5ed087-ef8f-4fea-8575-7602b2347513/2/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png" group-title="Sports Live",Liverpool vs. Porto
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=1de5e5852be6f4d1b6ee99fb1c45d424:25ff5c234e054f38de004913a4795c06
-https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/wtqsdgaio0/out/v1/613d47614b4f45e69d95f86bf079d93d/cenc.mpd
+https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/wtqsdgaio0/out/v1/613d47614b4f45e69d95f86bf079d93d/cenc.mpd
 
 #EXTINF:-1 tvg-id="amzn1.dv.gti.f82432c3-92af-410f-970b-abe885a110dc" tvg-name="LASK vs. Fenerbahçe" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.f82432c3-92af-410f-970b-abe885a110dc/2/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png" group-title="Sports Live",LASK vs. Fenerbahçe
 #KODIPROP:inputstream=inputstream.adaptive
