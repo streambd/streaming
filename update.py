@@ -34,13 +34,13 @@ http://103.114.11.37:8081/T-Sports-FHD/index.m3u8?token=sbox
 # http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/22.m3u8
 
 #EXTINF:-1 tvg-name="Willow TV" tvg-logo="https://i.ibb.co.com/9HNtwDKJ/images-2.jpg" group-title="Sports Live",Willow TV
-http://103.114.11.37:8081/Willow-TV/index.m3u8?token=sbox
+https://tvsen7.aynaott.com/rEBp38Ax/index.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://i.ibb.co.com/Z6Y14TZ9/images-3.jpg",PTV Sports
 http://103.114.11.37:8081/PTV/index.m3u8?token=sbox
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://dtil.tmsimg.com/assets/s143807_ld_h15_ac.png?lock=720x540",Star Sports 2
-https://tvsen7.aynaott.com/ssport2hd/index.m3u8
+http://103.114.11.37:8081/Star-sports-2/index.m3u8?token=sbox
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://i.ibb.co.com/YJtbyFB/images-18.jpg", Star Sports Select 1
 http://103.114.11.37:8081/Star-select-1/index.m3u8?token=sbox
