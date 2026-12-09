@@ -20,7 +20,7 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcjcrftwjt/
 
 
 
-# Auto-Updated via Actions at: 2026-12-09 14:35:30 UTC
+# Auto-Updated via Actions at: 2026-12-09 14:40:26 UTC
 
 #EXTINF:-1 tvg-id="tapmad-20602" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17963797071020x576.jpg" group-title="Sports Live", FC Arkadag (TKM) vs Al Jazira Club (UAE) - MATCHDAY 6 - AFC Champions League Two 2026/27
 https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8
@@ -42,7 +42,14 @@ https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/82so89kkuj
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=8712e10838a0d92a1d634ab923396a4f:338bc5ced3de5431ebd2812420ff4142
-https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/hmswjxwa8q/out/v1/ec6a97f9b883421394a5a4689ec86422/cenc.mpd
+https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/hmswjxwa8q/out/v1/ec6a97f9b883421394a5a4689ec86422/cenc.mpd
+
+#EXTINF:-1 tvg-id="amzn1.dv.gti.1f01a4ae-8d40-432b-b7a3-4408ed221949" tvg-name="PSV Eindhoven vs Atletico de Madrid - 9 Dec 2026" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.1f01a4ae-8d40-432b-b7a3-4408ed221949/2/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Sports Live",PSV Eindhoven vs Atletico de Madrid - 9 Dec 2026
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=e7623e82f32aa05ce4b7c43c0b62e86b:769d345be510ecad1f9a2d719373fbce
+https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/udtud46wrp/out/v1/c65e4e7fbbe6460cb023d76eefefd5dc/cenc.mpd
 
 
 
