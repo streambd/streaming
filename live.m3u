@@ -13,7 +13,7 @@ https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ulr08eln
 
 
 
-# Auto-Updated via Actions at: 2026-12-10 20:05:20 UTC
+# Auto-Updated via Actions at: 2026-12-10 20:10:24 UTC
 
 #EXTINF:-1 tvg-id="tapmad-21005" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17968412411020x576.jpg" group-title="Sports Live", AZ Alkmaar vs Sturm Graz - MATCHDAY 5 - UEFA Europa League 2026/27
 https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8
@@ -54,133 +54,132 @@ https://multiregion-asia-cdn.tapmad.com/v1/01a154de56151ea540a81c2b41b77a/01a154
 #EXTINF:-1 tvg-id="tapmad-21011" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17968436451020x576.jpg" group-title="Sports Live", Levski Sofia vs Lillestrom - MATCHDAY 5 - UEFA Europa League 2026/27
 https://multiregion-asia-cdn.tapmad.com/v1/01a154e351d61ea557841e1612cf79/01a154e3809215fc60e91e1786b098/main.m3u8
 
+#EXTINF:-1 tvg-id="tapmad-21010" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17968431601020x576.jpg" group-title="Sports Live", Benfica vs OFI - MATCHDAY 5 - UEFA Europa League 2026/27
+https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8
+
+#EXTINF:-1 tvg-id="tapmad-21009" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17968428251020x576.jpg" group-title="Sports Live", Leverkusen vs Besiktas - MATCHDAY 5 - UEFA Europa League 2026/27
+https://tencent-cdn.tapmad.com/v1/01a14a80166b1ea557841e1612cf55/01a14a8047211ea557841e1612cf58/main.m3u8
 
 
-#EXTINF:-1 tvg-id="amzn1.dv.gti.13cbe5a9-89db-4c4e-a82b-4e05f7da078a" tvg-name="Alkmaar vs. Sturm Graz" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.13cbe5a9-89db-4c4e-a82b-4e05f7da078a/3/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png" group-title="Sports Live",Alkmaar vs. Sturm Graz
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=b87044a916b8c6a58903b2204beaf2cd:268a42f9cdecde256465f919044c66b9
-https://a40live-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WHamAWpwcmltZXZpZGVvBBprLqh7BhprGuH7A2Zha2FtYWkCeChmaWQ6MDFhMjYxMDItYmY1Ni03NjQxLWJiOTYtZjM1YTBiODI5OGViGQE4oQWhAnghL3BsYXliYWNrL20va2hvOXVoa3JhMy9raG85dWhrcmEzWCA_CYDevBo9MwWJRrCngJg4ovmSuJZB-mzRBABvT5hz5A/lhr-nitro/playback/m/kho9uhkra3/kho9uhkra3/cenc.mpd
 
-#EXTINF:-1 tvg-id="amzn1.dv.gti.216ed9dc-e00c-4a42-b108-2f654535c77f" tvg-name="Jagiellonia vs. Crystal Palace" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.216ed9dc-e00c-4a42-b108-2f654535c77f/3/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png" group-title="Sports Live",Jagiellonia vs. Crystal Palace
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=12418be9de0ac666be488f79a7de55c2:628c1abea25b265ac4ae6af7cd422d9a
-https://a37live-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WHamAWpwcmltZXZpZGVvBBprLqh_BhprGuH_A2Zha2FtYWkCeChmaWQ6MDFhMjYxMDItY2YwOS03Nzk3LWJmMDItMDhkYmZjNTBiYzRkGQE4oQWhAnghL3BsYXliYWNrL20venZjanZjeGV3ci96dmNqdmN4ZXdyWCA-8k7VcklCCjkObH8XJQQVX31RowUjZDMKy6YsiKY_nw/fra-nitro/playback/m/zvcjvcxewr/zvcjvcxewr/cenc.mpd
-
-#EXTINF:-1 tvg-id="amzn1.dv.gti.312fcee7-29f7-4553-abfc-253d657cc50d" tvg-name="Riga FC vs. Atalanta" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.312fcee7-29f7-4553-abfc-253d657cc50d/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Sports Live",Riga FC vs. Atalanta
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=8997a93cd1c788a5f83a46f18560aa2d:c0aece9e1ccffaf80226a9a5a315dde6
-https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/w2mczsnhnb/out/v1/ae3a6dff62f14fe280ba4dfed932173b/cenc.mpd
-
-#EXTINF:-1 tvg-id="amzn1.dv.gti.50cc880a-7ec7-4150-b845-25ec2d8ce748" tvg-name="Ararat vs. NEC" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.50cc880a-7ec7-4150-b845-25ec2d8ce748/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Sports Live",Ararat vs. NEC
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=dff466eb42519120a87f5ca1d8a2b2d1:c786648cf05e9506f4ec5ced5049a926
-https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWHamAWpwcmltZXZpZGVvBBprLqiLBhprGuILA2ZmYXN0bHkCeChmaWQ6MDFhMjYxMDItZmE5Yy03MGQ1LThjNTUtNzJmODUxMTM1NjE1GQE4oQWhAnghL3BsYXliYWNrL20vbHl1eTZldG12dy9seXV5NmV0bXZ3WCD97BfuRkmpzAGNOP1k-qD7MMN3Se_xL8sxdgGhl0LrwA/lhr-nitro/playback/m/lyuy6etmvw/lyuy6etmvw/cenc.mpd
-
-#EXTINF:-1 tvg-id="amzn1.dv.gti.6ba362bb-7a56-40a8-b909-f039ddadc9ab" tvg-name="FC København vs. Lugano" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.6ba362bb-7a56-40a8-b909-f039ddadc9ab/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Sports Live",FC København vs. Lugano
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=410717b52f6d5382dc2359f8c2d2c401:7fce534dbe5eadce7fb47c47b4b6835c
-https://a186live-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WHamAWpwcmltZXZpZGVvBBprLqiPBhprGuIPA2Zha2FtYWkCeChmaWQ6MDFhMjYxMDMtMGE3YS03MTAyLWEzOGQtZmVhNmNkOWVhZTUxGQE4oQWhAnghL3BsYXliYWNrL20vYzRhenk3ejhudC9jNGF6eTd6OG50WCBfdKlM7g080ScXFr30szijjcfDRaSu9hSrF_Nx6FejvA/lhr-nitro/playback/m/c4azy7z8nt/c4azy7z8nt/cenc.mpd
-
-#EXTINF:-1 tvg-id="amzn1.dv.gti.823a1e06-91e6-4acf-9e55-8b83d652e15d" tvg-name="Hapoel Be'er Sheva vs. Juventus" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.823a1e06-91e6-4acf-9e55-8b83d652e15d/3/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png" group-title="Sports Live",Hapoel Be'er Sheva vs. Juventus
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=4924a1a8892a29647e2e2fe70711fed0:0795b98b83683a9e329f7ff695bf39f1
-https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWHamAWpwcmltZXZpZGVvBBprLqiTBhprGuITA2ZmYXN0bHkCeChmaWQ6MDFhMjYxMDMtMWIxYS03MmRiLTgxMzUtNDZiOTE5YzVhNDdmGQE4oQWhAnghL3BsYXliYWNrL20vdDc0cDBxZGZpeC90NzRwMHFkZml4WCAHDS2jyhQFV0kXyif9xuZmU_J4asMqqIIv7HdlDd6spw/fra-nitro/playback/m/t74p0qdfix/t74p0qdfix/cenc.mpd
-
-#EXTINF:-1 tvg-id="amzn1.dv.gti.8d4b53c2-a776-4f4e-bd15-400d74526bda" tvg-name="Iberia vs. Crvena Zvezda" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.8d4b53c2-a776-4f4e-bd15-400d74526bda/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Sports Live",Iberia vs. Crvena Zvezda
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=aa8474f7544ec917f2e2186102c7ca3b:2e2b751509f0d099c8e6cd5dbe68bb87
-https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/j5uhev8xnc/out/v1/478fd622f1ce42d3a6abd5e2c3af287a/cenc.mpd
-
-#EXTINF:-1 tvg-id="amzn1.dv.gti.8f9df97f-ce3c-4697-9790-f1e012ba63f8" tvg-name="Marseille vs. Celta Vigo" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.8f9df97f-ce3c-4697-9790-f1e012ba63f8/3/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png" group-title="Sports Live",Marseille vs. Celta Vigo
+#EXTINF:-1 tvg-id="amzn1.dv.gti.1ef49e48-81bd-47d5-a32d-bae25a70cb49" tvg-name="Poznań vs. Ferencváros" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.1ef49e48-81bd-47d5-a32d-bae25a70cb49/3/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png" group-title="Sports Live",Poznań vs. Ferencváros
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=8f85c25933fe21ca96bd0ca464322b55:4b34c13424fbb67d5d555a3a3aaaa623
-https://ABKWPI7AAAAAAAAMEPXWLN7KS2EHI.ta-enf.bia-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WHqmAWpwcmltZXZpZGVvBBprLqidBhprGuIdA2pjbG91ZGZyb250AngoZmlkOjAxYTI2MTAzLTQzNTAtNzNkNy04MjViLWQ1NzE2ZDMxNmIwNRkBOKEFoQJ4IS9wbGF5YmFjay9tL3R1cmF3b3l1Y3AvdHVyYXdveXVjcFggcrB7BqVKTvsS3qz7H0PSZsmJdld5N0iaTglQR_w6BTI/lhr-nitro/playback/m/turawoyucp/turawoyucp/cenc.mpd
+https://a170live-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WHamAWpwcmltZXZpZGVvBBprLsunBhprGwUnA2Zha2FtYWkCeChmaWQ6MDFhMjYxOGMtMjJhOS03NWQ5LWI1MzUtMWU0N2ZkOTRjMWRmGQE4oQWhAnghL3BsYXliYWNrL20vM2RpcDBhcHhpdC8zZGlwMGFweGl0WCBTschcm9dzz3A2Tj_YIBJfMUA6bjXvqVCZi9rjdb2o3w/fra-nitro/playback/m/3dip0apxit/3dip0apxit/cenc.mpd
 
-#EXTINF:-1 tvg-id="amzn1.dv.gti.94735180-a7f4-49f7-bdb9-8a5954c7769e" tvg-name="Omonia vs. Celtic" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.94735180-a7f4-49f7-bdb9-8a5954c7769e/4/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png" group-title="Sports Live",Omonia vs. Celtic
+#EXTINF:-1 tvg-id="amzn1.dv.gti.273f87ba-ecd4-4fc2-9c1d-c5c4621783d4" tvg-name="Benfica vs. OFI FC" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.273f87ba-ecd4-4fc2-9c1d-c5c4621783d4/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Sports Live",Benfica vs. OFI FC
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=44573708c8598009365ee8b1efa82a8f:b2115cadbfde7241a623bd18bb61fab4
-https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/qilln6cuh8/out/v1/d6755abb350f48c58c97547fcbe04484/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=ddcf37e167bbe57984e610bbc2be13b8:9accfe2414a0eca85e40d79d30fe4e25
+https://otte.cache.aiv-cdn.net/fra-nitro/live/clients/dash/enc/jfgray7cak/out/v1/6c6534c9140f4f9a9cd3c36fac970782/cenc.mpd
 
-#EXTINF:-1 tvg-id="amzn1.dv.gti.95b6d69b-6514-4926-8c7b-c5745b31efab" tvg-name="Lincoln Red Imps vs. Midtjylland" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.95b6d69b-6514-4926-8c7b-c5745b31efab/3/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png" group-title="Sports Live",Lincoln Red Imps vs. Midtjylland
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=5775bb43da2fba3abd0881c51c87e719:94f932b6b7a1401aff51558e6e6e4fe5
-https://ABKWPI7AAAAAAAAMBYYXDM3OK4QKW.ta-enf.bia-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WHqmAWpwcmltZXZpZGVvBBprLqioBhprGuIoA2pjbG91ZGZyb250AngoZmlkOjAxYTI2MTAzLTZlZjEtNzA2Yy05ZWYwLWM3MzVhZjNjMWEyORkBOKEFoQJ4IS9wbGF5YmFjay9tL2ZhYnNhMGNubmYvZmFic2EwY25uZlggIi7RVR3py4M4PCSFfpXlUQVpFb6VJTmmo9sB6zvCDPc/fra-nitro/playback/m/fabsa0cnnf/fabsa0cnnf/cenc.mpd
-
-#EXTINF:-1 tvg-id="amzn1.dv.gti.9f3e6671-6a63-4f8e-864c-e8da6aa3900f" tvg-name="Anderlecht vs. TSG 1899 Hoffenheim" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.9f3e6671-6a63-4f8e-864c-e8da6aa3900f/3/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png" group-title="Sports Live",Anderlecht vs. TSG 1899 Hoffenheim
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=996d62f9fb35ef35021ae4eaa5043e5e:b7eca71e6c459618367452d5192d6fd7
-https://ABKWPI7AAAAAAAAMHFDYG5PZLIZI4.ta-enf.bia-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WHqmAWpwcmltZXZpZGVvBBprLqitBhprGuItA2pjbG91ZGZyb250AngoZmlkOjAxYTI2MTAzLTgwMTAtNzU4YS05N2I5LWRlMTA2MGJiNGQxOBkBOKEFoQJ4IS9wbGF5YmFjay9tLzJucmp0a3Job2IvMm5yanRrcmhvYlggEtmaDSbHCwxQMdzMXmrutSJ0QG0Fx_xg_eUy9XRMI7E/fra-nitro/playback/m/2nrjtkrhob/2nrjtkrhob/cenc.mpd
-
-#EXTINF:-1 tvg-id="amzn1.dv.gti.a60ebede-cad2-40e2-aef2-491c5eb65310" tvg-name="KuPS vs. PFK CSKA Sofia" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.a60ebede-cad2-40e2-aef2-491c5eb65310/3/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png" group-title="Sports Live",KuPS vs. PFK CSKA Sofia
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=ead5322566bde33d66a849c7fcba0c87:fbdfced63fd3e7a156152b2d913044ad
-https://ABKWPI7AAAAAAAAMBKI6E6WKLSGAG.ta-enf.bia-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WHqmAWpwcmltZXZpZGVvBBprLqixBhprGuIxA2pjbG91ZGZyb250AngoZmlkOjAxYTI2MTAzLTkyZGItNzUzZS05NmYzLWMwMjAyZGU3OWMzZBkBOKEFoQJ4IS9wbGF5YmFjay9tL2w1Y3BwdWl3bWMvbDVjcHB1aXdtY1ggh8CjdGc1JZ5BaktKE_dzcBleaciPdZgKEko9dja3COk/fra-nitro/playback/m/l5cppuiwmc/l5cppuiwmc/cenc.mpd
-
-#EXTINF:-1 tvg-id="amzn1.dv.gti.a8e08081-1aac-4f72-9fe4-e975c6a3e6f4" tvg-name="Trabzonspor Kulübü vs. FK Jablonec" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.a8e08081-1aac-4f72-9fe4-e975c6a3e6f4/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Sports Live",Trabzonspor Kulübü vs. FK Jablonec
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=6973ea088471f4ed91c71eaf2ce95d30:f68b76301ad6a4a619d45d1bfdf6f2ea
-https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/dho2p8p01p/out/v1/9e44d5f4d5a84e7481febfe247c5a43f/cenc.mpd
-
-#EXTINF:-1 tvg-id="amzn1.dv.gti.ab8f34b1-f86f-42cb-a12b-f357fcf49750" tvg-name="Stade Rennais FC vs. Dinamo Zagreb" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.ab8f34b1-f86f-42cb-a12b-f357fcf49750/3/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png" group-title="Sports Live",Stade Rennais FC vs. Dinamo Zagreb
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=69a6a871717c5f65e2d3cddd415d3ef9:6c305e7daf3c67c0da3c681d1ccc6f60
-https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWHamAWpwcmltZXZpZGVvBBprLqi8BhprGuI8A2ZmYXN0bHkCeChmaWQ6MDFhMjYxMDMtYmI1Ni03MzcxLTg3MWMtYTdlNTAzMTRhOTdhGQE4oQWhAnghL3BsYXliYWNrL20vc2JjdHdkZ2dxZC9zYmN0d2RnZ3FkWCAl9g1YsqiKJwKtmD-DH0sF3uxHcilNAod8DlUFoQjY_w/fra-nitro/playback/m/sbctwdggqd/sbctwdggqd/cenc.mpd
-
-#EXTINF:-1 tvg-id="amzn1.dv.gti.aebd4189-335c-42ae-9903-c084e7eaac42" tvg-name="Freiburg vs. Panathinaikos" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.aebd4189-335c-42ae-9903-c084e7eaac42/4/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png" group-title="Sports Live",Freiburg vs. Panathinaikos
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=78ef6eab9eae24b9e3c13975670788f5:21fe2f868bdd4d3752c8620d0b28fe65
-https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWHamAWpwcmltZXZpZGVvBBprLqjABhprGuJAA2ZmYXN0bHkCeChmaWQ6MDFhMjYxMDMtY2I2ZC03MTNhLWI3YjktMmU4MGJhZjAwMTAyGQE4oQWhAnghL3BsYXliYWNrL20vcGg4Y2ZibnhpYy9waDhjZmJueGljWCA83vX1zaimEdmYAwETfLkKHUCfrRa6T8AxTGAhYWNM8g/lhr-nitro/playback/m/ph8cfbnxic/ph8cfbnxic/cenc.mpd
-
-#EXTINF:-1 tvg-id="amzn1.dv.gti.b13c20b6-de36-4e26-a8a6-fbb8da2b2c69" tvg-name="Getafe CF vs. Inter Club" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.b13c20b6-de36-4e26-a8a6-fbb8da2b2c69/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Sports Live",Getafe CF vs. Inter Club
+#EXTINF:-1 tvg-id="amzn1.dv.gti.381f42e0-233c-4e78-8bb3-9e1eb119551a" tvg-name="Heart of Midlothian FC vs. Borac Banja Luka" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.381f42e0-233c-4e78-8bb3-9e1eb119551a/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Sports Live",Heart of Midlothian FC vs. Borac Banja Luka
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=20fd7254c1081959b87419998343f5b6:27e05685757ecc63d3d351a89aba009e
-https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWHamAWpwcmltZXZpZGVvBBprLqjEBhprGuJEA2ZmYXN0bHkCeChmaWQ6MDFhMjYxMDMtZGMxZC03NGQ3LTlkZDAtMTkxNDk2N2UwMTNkGQE4oQWhAnghL3BsYXliYWNrL20vcjRiaWFmdmJxYS9yNGJpYWZ2YnFhWCBLo1vBFewlobyBKaMNoinBQXP80zGrv-pj2sH-IsEsIA/lhr-nitro/playback/m/r4biafvbqa/r4biafvbqa/cenc.mpd
+https://ABGOGXCAAAAAAAAMEBY4LX6LKIKA6.ta-enf.bia-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WHqmAWpwcmltZXZpZGVvBBprLsu0BhprGwU0A2pjbG91ZGZyb250AngoZmlkOjAxYTI2MThjLTU0MTktNzczZi1hYzJjLWFlZWZiNGU3ZDkzYRkBOKEFoQJ4IS9wbGF5YmFjay9tL3I0YmlhZnZicWEvcjRiaWFmdmJxYVggoR1TYbwIiUMyqJxGtbQxPF5h0kekTf6y6Itt2uqmtH4/lhr-nitro/playback/m/r4biafvbqa/r4biafvbqa/cenc.mpd
 
-#EXTINF:-1 tvg-id="amzn1.dv.gti.c5ab3b8c-f4ee-464c-801d-cc4b1f049910" tvg-name="Celje vs. Olympiakos" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.c5ab3b8c-f4ee-464c-801d-cc4b1f049910/2/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png" group-title="Sports Live",Celje vs. Olympiakos
+#EXTINF:-1 tvg-id="amzn1.dv.gti.4f9c5385-9f7d-4372-b303-e9754db20cae" tvg-name="Hajduk Split vs. FC Nordsjælland" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.4f9c5385-9f7d-4372-b303-e9754db20cae/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Sports Live",Hajduk Split vs. FC Nordsjælland
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=af4cf3a752983486c50cbb8511ecb84e:1d89b67077e3739d178f481c84574762
-https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/ha2rn10eug/out/v1/99d59d482c9d469cab326c45d1099a2c/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=ead5322566bde33d66a849c7fcba0c87:fbdfced63fd3e7a156152b2d913044ad
+https://ABGOGXCAAAAAAAAMMU5KSDH55O3JL.ta-enf.bia-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WHqmAWpwcmltZXZpZGVvBBprLsu4BhprGwU4A2pjbG91ZGZyb250AngoZmlkOjAxYTI2MThjLTYzMmQtNzE0OC04MTQ2LTc3MDJjZDg2YmZjMBkBOKEFoQJ4IS9wbGF5YmFjay9tL21pMXRxM2doeGUvbWkxdHEzZ2h4ZVggagTpn6fdJMh5qnjygQQFrchWy9jr12Nyf2W6Pg6UMpI/lhr-nitro/playback/m/mi1tq3ghxe/mi1tq3ghxe/cenc.mpd
 
-#EXTINF:-1 tvg-id="amzn1.dv.gti.fd7b05e0-ed90-40ae-89e2-be650fcb0488" tvg-name="Brann vs. Braga" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.fd7b05e0-ed90-40ae-89e2-be650fcb0488/3/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png" group-title="Sports Live",Brann vs. Braga
+#EXTINF:-1 tvg-id="amzn1.dv.gti.552f6b30-8831-406b-a14e-b1039a83df95" tvg-name="FC Thun vs. KAA Gent" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.552f6b30-8831-406b-a14e-b1039a83df95/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Sports Live",FC Thun vs. KAA Gent
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=f92bf531d38c42591dd68aadc66d6b21:a4e90b291f4d28e5c04e2f244f49325e
-https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/8gqs5uabn6/out/v1/87aeca8a46524902ba6b2e762bc65ebc/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=2e9158a7b948e41f672ee627bc414175:648ba12a3cbc420208b8f4a4554a191c
+https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/zlesalfme5/out/v1/d80ed87a95d6458a8862767311e43161/cenc.mpd
+
+#EXTINF:-1 tvg-id="amzn1.dv.gti.65181a2f-9b34-4968-99f6-f72ec0899d83" tvg-name="Lyon vs. Union SG" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.65181a2f-9b34-4968-99f6-f72ec0899d83/3/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png" group-title="Sports Live",Lyon vs. Union SG
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=996d62f9fb35ef35021ae4eaa5043e5e:b7eca71e6c459618367452d5192d6fd7
+https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWHamAWpwcmltZXZpZGVvBBprLsvEBhprGwVEA2ZmYXN0bHkCeChmaWQ6MDFhMjYxOGMtOTFlZi03MTUxLTkzMTMtNDU1MmQ2ZTgyNjFlGQE4oQWhAnghL3BsYXliYWNrL20vdXpwOHZ4ZWxiOS91enA4dnhlbGI5WCA4-7zCGaMwRSsHS-Ed03UxjuQBl4MJPbzPMteJV9fOHg/lhr-nitro/playback/m/uzp8vxelb9/uzp8vxelb9/cenc.mpd
+
+#EXTINF:-1 tvg-id="amzn1.dv.gti.6ff17154-48f5-464d-bb3d-a3a96bafa074" tvg-name="Bournemouth vs. Plzeň" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.6ff17154-48f5-464d-bb3d-a3a96bafa074/3/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png" group-title="Sports Live",Bournemouth vs. Plzeň
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=dff466eb42519120a87f5ca1d8a2b2d1:c786648cf05e9506f4ec5ced5049a926
+https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWHamAWpwcmltZXZpZGVvBBprLsvHBhprGwVHA2ZmYXN0bHkCeChmaWQ6MDFhMjYxOGMtYTA5Yi03MTc1LWI3NTMtZjI3NjFjYjE0YjM5GQE4oQWhAnghL3BsYXliYWNrL20vbHl1eTZldG12dy9seXV5NmV0bXZ3WCCIg7mkK03LeStOf-wdL-GAUDHY9xPYdyNNiiEACwsCWA/lhr-nitro/playback/m/lyuy6etmvw/lyuy6etmvw/cenc.mpd
+
+#EXTINF:-1 tvg-id="amzn1.dv.gti.775c4683-76f6-46f1-bfcb-fb1900378060" tvg-name="Sint-Truidense VV vs. Ajax" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.775c4683-76f6-46f1-bfcb-fb1900378060/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Sports Live",Sint-Truidense VV vs. Ajax
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=410717b52f6d5382dc2359f8c2d2c401:7fce534dbe5eadce7fb47c47b4b6835c
+https://a186live-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WHamAWpwcmltZXZpZGVvBBprLsvLBhprGwVLA2Zha2FtYWkCeChmaWQ6MDFhMjYxOGMtYjAwMy03MGQ4LTkyOGEtMDQzYjRlYTc4N2VkGQE4oQWhAnghL3BsYXliYWNrL20vYzRhenk3ejhudC9jNGF6eTd6OG50WCCBTRJ5nNQxHZmWWUfcAkbxN23z1y2NepYbG17786Zmrg/lhr-nitro/playback/m/c4azy7z8nt/c4azy7z8nt/cenc.mpd
+
+#EXTINF:-1 tvg-id="amzn1.dv.gti.77a8d590-baf5-4b1d-b6e0-2c812c153604" tvg-name="Salzburg vs. AC Sparta Praha" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.77a8d590-baf5-4b1d-b6e0-2c812c153604/3/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png" group-title="Sports Live",Salzburg vs. AC Sparta Praha
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=12418be9de0ac666be488f79a7de55c2:628c1abea25b265ac4ae6af7cd422d9a
+https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWHamAWpwcmltZXZpZGVvBBprLsvQBhprGwVQA2ZmYXN0bHkCeChmaWQ6MDFhMjYxOGMtYzA1NS03NmVlLWFkNWItMmU2NWRmYzA3ZTk0GQE4oQWhAnghL3BsYXliYWNrL20venZjanZjeGV3ci96dmNqdmN4ZXdyWCCw09XnI-l_MN5rK5L2xA3ANE0Ln_Gv9MjIgUC4BmASMw/fra-nitro/playback/m/zvcjvcxewr/zvcjvcxewr/cenc.mpd
+
+#EXTINF:-1 tvg-id="amzn1.dv.gti.9c2a202a-4437-4213-b82b-27cfa97b6290" tvg-name="Brighton vs. Monaco" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.9c2a202a-4437-4213-b82b-27cfa97b6290/3/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png" group-title="Sports Live",Brighton vs. Monaco
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=78ef6eab9eae24b9e3c13975670788f5:21fe2f868bdd4d3752c8620d0b28fe65
+https://a191live-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WHamAWpwcmltZXZpZGVvBBprLsvUBhprGwVUA2Zha2FtYWkCeChmaWQ6MDFhMjYxOGMtY2ZjYi03NTZiLWIxMTktOWEzZjU3YTFlOTExGQE4oQWhAnghL3BsYXliYWNrL20vcXppbnQ5YXFyZi9xemludDlhcXJmWCDbJmZxJwiNz8QRr28ECQqD1lC8WPjD4Dzb_8vGA8Y78w/fra-nitro/playback/m/qzint9aqrf/qzint9aqrf/cenc.mpd
+
+#EXTINF:-1 tvg-id="amzn1.dv.gti.9eb1c952-22c7-47ff-9e38-7ab978826f10" tvg-name="Real Sociedad de Fútbol vs. SC União Torreense" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.9eb1c952-22c7-47ff-9e38-7ab978826f10/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Sports Live",Real Sociedad de Fútbol vs. SC União Torreense
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=5d075a3a02b3f877501e14e91c2c7732:956463e9430c40c3a2e5474f32a0f606
+https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/hzzqrytavw/out/v1/01feedcf3c6c4067aa921ca3f893f058/cenc.mpd
+
+#EXTINF:-1 tvg-id="amzn1.dv.gti.a30b6a99-bad9-4dd4-af4c-c61d65ad4b1c" tvg-name="Leverkusen vs. Beşiktaş" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.a30b6a99-bad9-4dd4-af4c-c61d65ad4b1c/3/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png" group-title="Sports Live",Leverkusen vs. Beşiktaş
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=4924a1a8892a29647e2e2fe70711fed0:0795b98b83683a9e329f7ff695bf39f1
+https://a114live-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WHamAWpwcmltZXZpZGVvBBprLsvfBhprGwVfA2Zha2FtYWkCeChmaWQ6MDFhMjYxOGMtZmU1Mi03NjcxLTg5YzMtNzY5Njc5ODFlZTlmGQE4oQWhAnghL3BsYXliYWNrL20vdDc0cDBxZGZpeC90NzRwMHFkZml4WCCODQI3xLtVuiRUx4X-I1zTLZ5M9EVFYSKdxBxN0iKD2A/fra-nitro/playback/m/t74p0qdfix/t74p0qdfix/cenc.mpd
+
+#EXTINF:-1 tvg-id="amzn1.dv.gti.b7aaecb4-f40e-4c16-8162-00183540c424" tvg-name="AGF vs. FC Twente" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.b7aaecb4-f40e-4c16-8162-00183540c424/3/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png" group-title="Sports Live",AGF vs. FC Twente
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=5775bb43da2fba3abd0881c51c87e719:94f932b6b7a1401aff51558e6e6e4fe5
+https://a179live-pv-ta-enf-amazon.akamaized.net/$T$2D3RhEOhAQWhBFgkYWY3NDZlZjAtYzM0OC00MGM1LWFjN2UtYTVhZWIzNjhiNjA0WHamAWpwcmltZXZpZGVvBBprLsvkBhprGwVkA2Zha2FtYWkCeChmaWQ6MDFhMjYxOGQtMGYzOC03NWNhLWJjZDUtYzgyZDU1NGQ2MWM0GQE4oQWhAnghL3BsYXliYWNrL20vZmFic2EwY25uZi9mYWJzYTBjbm5mWCB5EisZvc9zAO8MUUwYNoGKtd6o9Aa-GCa4ZR92lbq85A/fra-nitro/playback/m/fabsa0cnnf/fabsa0cnnf/cenc.mpd
+
+#EXTINF:-1 tvg-id="amzn1.dv.gti.c7a07488-73d7-4e6f-9ecc-1daf7e812d92" tvg-name="Mjällby AIF vs. Pafos" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.c7a07488-73d7-4e6f-9ecc-1daf7e812d92/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Sports Live",Mjällby AIF vs. Pafos
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0dffab55205c1de7188713a698b3c4ee:d6ea31405293cf15340bc186a3e00666
+https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/nofvwbwcpc/out/v1/2ac41f21d75b44cd9ebd05fc21070499/cenc.mpd
+
+#EXTINF:-1 tvg-id="amzn1.dv.gti.d0852dd0-e6b3-465c-a1fd-85226ccb6dd5" tvg-name="Levski Sofia vs. Lillestrøm SK" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.d0852dd0-e6b3-465c-a1fd-85226ccb6dd5/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Sports Live",Levski Sofia vs. Lillestrøm SK
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=69a6a871717c5f65e2d3cddd415d3ef9:6c305e7daf3c67c0da3c681d1ccc6f60
+https://live-pv-ta-enf.amazon.fastly-edge.com/$T$2D3RhEOhAQWhBFgkOWE2NWFkMDQtYzk4NS00OTZhLWE4NzQtYTkwMzY2M2FiNzFlWHamAWpwcmltZXZpZGVvBBprLsvwBhprGwVwA2ZmYXN0bHkCeChmaWQ6MDFhMjYxOGQtM2VjNS03M2I2LTgxMzQtMDAzNGEwM2IyZDQ3GQE4oQWhAnghL3BsYXliYWNrL20vc2JjdHdkZ2dxZC9zYmN0d2RnZ3FkWCBebd-i2iP7uDSXqqQO6LbCefCZ1P5NNjeikZJs_vWhiQ/fra-nitro/playback/m/sbctwdggqd/sbctwdggqd/cenc.mpd
+
+#EXTINF:-1 tvg-id="amzn1.dv.gti.dbc0f6be-349b-43f6-8cbe-74cb886c19e7" tvg-name="AC Milan vs. Sunderland" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.dbc0f6be-349b-43f6-8cbe-74cb886c19e7/3/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png" group-title="Sports Live",AC Milan vs. Sunderland
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=b87044a916b8c6a58903b2204beaf2cd:268a42f9cdecde256465f919044c66b9
+https://ABGOGXCAAAAAAAAME4WDM4GO2XOU3.ta-enf.bia-cf.live.pv-cdn.net/$T$2D3RhEOhAQWhBFgkYzQ1OWU1YmItZDgxMS00NGM2LTgwYzQtNTNkZDc3NTIwODk5WHqmAWpwcmltZXZpZGVvBBprLsv0BhprGwV0A2pjbG91ZGZyb250AngoZmlkOjAxYTI2MThkLTRlMTUtNzc1Zi05NDY1LTJiMThmNGU2ZGM5NBkBOKEFoQJ4IS9wbGF5YmFjay9tL2tobzl1aGtyYTMva2hvOXVoa3JhM1ggoprE-MTSaPTk79XyElJInNuDlqFTQQoEPOx_KMpZbqc/lhr-nitro/playback/m/kho9uhkra3/kho9uhkra3/cenc.mpd
+
+#EXTINF:-1 tvg-id="amzn1.dv.gti.f0d1131e-3ffd-4822-b995-59b65b498ca6" tvg-name="Egnatia vs. Kauno Žalgiris" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.f0d1131e-3ffd-4822-b995-59b65b498ca6/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Sports Live",Egnatia vs. Kauno Žalgiris
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=7e3294c5921139ec30ac63dcd4b1cd8a:1a89b51586942c21c2fb32e6402c370c
+https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/yb1bctcwiy/out/v1/adeedd12ab04439dbf7b4ecf6cd01b8e/cenc.mpd
 
 
 
