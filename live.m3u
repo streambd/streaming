@@ -23,7 +23,7 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4wfzb2hia8/out/v1
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=75618c52b15ad78906145f950e5bc90c:dbbdd2ad2479bc2e942835c0ab833c49
-https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/ulr08elnvl/out/v1/04205bb252a34a199b0c31f8ea587b5c/cenc.mpd
+https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ulr08elnvl/out/v1/04205bb252a34a199b0c31f8ea587b5c/cenc.mpd
 
 
 
@@ -34,7 +34,7 @@ https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/ulr0
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=60cc7f1411965ea768d5739097fe2aca:3b0550f23da23039d974f249e205a0d2
-https://ss-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/gmwbep1ho6/out/v1/a1fd6df5a62e4321940ad56516a2e524/cenc.mpd
+https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/gmwbep1ho6/out/v1/a1fd6df5a62e4321940ad56516a2e524/cenc.mpd
 
 #EXTINF:-1 tvg-id="amzn1.dv.gti.9ffd6322-958d-4da3-ad30-66a0fa77614c" tvg-name="Kon Honaar Crorepati" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.9ffd6322-958d-4da3-ad30-66a0fa77614c/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Sports Live",Kon Honaar Crorepati
 #KODIPROP:inputstream=inputstream.adaptive
@@ -48,7 +48,7 @@ https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/tgi4
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=114c222a5a71201c3cfa289460798e60:a1333eaff3f68c87558af71ee0828b10
-https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/wldze0inls/out/v1/d3091ca0146d49879f259690977a7abc/cenc.mpd
+https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/wldze0inls/out/v1/d3091ca0146d49879f259690977a7abc/cenc.mpd
 
 #EXTINF:-1 tvg-id="amzn1.dv.gti.f6aa86b0-c7ac-439a-8873-e944e7eda5b8" tvg-name="Kairat vs. Universitatea Craiova" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.f6aa86b0-c7ac-439a-8873-e944e7eda5b8/2/BOXART-16X9/en-GB/1920x1080._UR1920,1080_.png" group-title="Sports Live",Kairat vs. Universitatea Craiova
 #KODIPROP:inputstream=inputstream.adaptive
