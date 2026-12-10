@@ -16,16 +16,23 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/preumiuess/out/v1
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=3ffc72e61f4c8961018aba9dda495289:d5184645bbd9fa0ea8fa1783ab86166c
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/eirfgzzvrg/out/v1/195f13f4c4f24176be7ba66fbb3777eb/cenc.mpd
+https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/eirfgzzvrg/out/v1/195f13f4c4f24176be7ba66fbb3777eb/cenc.mpd
 
 
 
-# Auto-Updated via Actions at: 2026-12-10 08:00:31 UTC
+# Auto-Updated via Actions at: 2026-12-10 08:05:19 UTC
 
 #EXTINF:-1 tvg-id="tapmad-20711" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17960286451020x576.jpg" group-title="Sports Live", Australia vs New Zealand - 1st Test - New Zealand Tour of Australia 2026/27
 https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
 
 
+
+#EXTINF:-1 tvg-id="amzn1.dv.gti.ad59b7d5-1c12-48a1-b2c0-821eff71eb25" tvg-name="AfrAsia Bank Mauritius Open - Day 1 - 10 Dec 2026" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.ad59b7d5-1c12-48a1-b2c0-821eff71eb25/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Sports Live",AfrAsia Bank Mauritius Open - Day 1 - 10 Dec 2026
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=7b035e10cb9acfd69d130dff66fdb3a0:9303e767283ca956acde1a31808e56fd
+https://a96aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/c2nuy7uv1c/out/v1/ad4cf1fa04794c898760cea88534048e/cenc.mpd
 
 
 
