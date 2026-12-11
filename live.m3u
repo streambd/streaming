@@ -12,7 +12,7 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xggmfctqgb/out/v1
 
 
 
-# Auto-Updated via Actions at: 2026-12-11 17:25:18 UTC
+# Auto-Updated via Actions at: 2026-12-11 17:30:27 UTC
 
 #EXTINF:-1 tvg-id="tapmad-21091" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17966419221020x576.jpg" group-title="Sports Live", Zouad vs Diani - PFL MENA - PFL 2026
 https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8
@@ -379,6 +379,9 @@ https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00426-littledotstudio-realwild-tcl/
 
 #EXTINF:-1 group-title="Science Fiction" tvg-logo="https://assets-prod.services.toffeelive.com/AS6s-JQBv9knK3AHDTZb/posters/eab8fd0f-9351-464c-b45e-332f38b49f4b.webp",Discovery Science
 https://drk6xq0vhn.gpcdn.net/hls/discovery_science_720/index.m3u8
+
+#EXTINF:-1 xui-id="142365" tvg-id="" tvg-name="NAT GEO WILD HD" tvg-logo="https://i.postimg.cc/qvhngJ1Z/National-Geography.jpg" group-title="Documentary & Wildlife" ,NAT GEO WILD HD
+http://dvltv.cc:80/play/JvsXz_cArojddiYVPA_CZU5hEmrO2wJbeGXGNSnXx78/ts
 
 #EXTINF:-1 tvg-id="BBCEarth.ca" tvg-name="BBC Earth" tvg-logo="https://bbcearth.ca/wp-content/uploads/2024/02/BBCEarth_Logo-1.png" tvg-chno="431" group-title="Documentary & Wildlife",BBC Earth [Backup 1]
 https://amg00793-amg00793c6-xumo-us-2669.playouts.now.amagi.tv/BBCStudios-BBCEarthA-hls/playlist.m3u8
