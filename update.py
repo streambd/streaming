@@ -164,7 +164,7 @@ https://tvsen6.aynaott.com/y4mEVZNAbxfgjfj/index.m3u8
 https://nkafmbewiff.gpcdn.net/tile_1/1080p.m3u8
 
 #EXTINF:-1 group-title="BD TV" tvg-logo="https://iili.io/C74OoNa.th.png", Jamuna TV
-https://playztv-apps.pages.dev/jamuna-tv/index.m3u8
+http://dvltv.cc:80/play/JvsXz_cArojddiYVPA_CZdWA3445JbC6AnIPX77j6BU/ts
 
 # #EXTINF:-1 group-title="BD TV" tvg-logo="https://i.ibb.co.com/zD6f8mT/images-3.png",Channel 9
 # https://nkafmbewiff.gpcdn.net/tile_7/master.m3u8
