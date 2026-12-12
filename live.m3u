@@ -19,7 +19,7 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ednjgeihx4/
 
 
 
-# Auto-Updated via Actions at: 2026-12-12 15:25:16 UTC
+# Auto-Updated via Actions at: 2026-12-12 15:30:23 UTC
 
 #EXTINF:-1 tvg-id="tapmad-20758" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/1796982331540x302.jpg" group-title="Sports Live", Levante vs Alaves - MATCHDAY 16 - LaLiga 2026/27
 https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
@@ -38,8 +38,8 @@ http://103.114.11.37:8081/T-Sports-FHD/index.m3u8?token=sbox
 # #EXTINF:-1 tvg-name="Willow TV" tvg-logo="https://i.ibb.co.com/KpXz60d6/images-17.jpg" group-title="Sports", Cricbuzz Live
 # http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/22.m3u8
 
-#EXTINF:-1 tvg-name="Willow TV" tvg-logo="https://i.ibb.co.com/9HNtwDKJ/images-2.jpg" group-title="Sports Live",Willow TV
-https://tvsen7.aynaott.com/rEBp38Ax/index.m3u8
+# #EXTINF:-1 tvg-name="Willow TV" tvg-logo="https://i.ibb.co.com/9HNtwDKJ/images-2.jpg" group-title="Sports Live",Willow TV
+#https://tvsen7.aynaott.com/rEBp38Ax/index.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://i.ibb.co.com/Z6Y14TZ9/images-3.jpg",PTV Sports
 http://103.114.11.37:8081/PTV/tracks-v1a1/mono.m3u8?token=sbox
