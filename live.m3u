@@ -3,6 +3,11 @@
 # 🏆 Sports LIVE
 # ==========================================
 
+#EXTVLCOPT:http-origin=http://www.fawanews.sc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTINF:-1 group-title="English Premier League" tvg-name="Manchester City vs Chelsea --- CH 2" tvg-logo="https://pbs.twimg.com/profile_images/1605140132847403008/29zfnVM0_400x400.jpg",Manchester City vs Chelsea --- CH 2
+https://hlsdemo2.furcaloid.com/live/00584134.m3u8
+
 #EXTINF:-1 tvg-id="B0HRL1YW4J" tvg-name="Bangladesh tour of South Africa 2026 - 2nd T20I - South Africa vs Bangladesh" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.f85f338d-ba00-4772-aadb-69ac6ed4fcbd/4/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Sports Live",Bangladesh tour of South Africa 2026 - 2nd T20I - South Africa vs Bangladesh
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -33,7 +38,7 @@ https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/r85fdkkb
 
 
 
-# Auto-Updated via Actions at: 2026-12-12 17:30:22 UTC
+# Auto-Updated via Actions at: 2026-12-12 17:31:27 UTC
 
 #EXTINF:-1 tvg-id="tapmad-20756" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17969849511020x576.jpg" group-title="Sports Live", Villarreal vs Rayo Vallecano - MATCHDAY 16 - LaLiga 2026/27
 https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8
