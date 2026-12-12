@@ -3,6 +3,15 @@
 # 🏆 Sports LIVE
 # ==========================================
 
+#EXTINF:-1 tvg-id="B0HRL1YW4J" tvg-name="Bangladesh tour of South Africa 2026 - 2nd T20I - South Africa vs Bangladesh" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.f85f338d-ba00-4772-aadb-69ac6ed4fcbd/4/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Sports Live",Bangladesh tour of South Africa 2026 - 2nd T20I - South Africa vs Bangladesh
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=b13fa2de09feece6c415c454d5b44f89:efebca9091f605782b453527208599b2
+https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/r85fdkkbkh/out/v1/7292668717dd48b3ac6b5520d0cb5600/cenc.mpd
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/g5cheigvoa/out/v1/33bded7cb93c4c7f89271dd6102c8797/cenc.mpd
+
+
 #EXTINF:-1 tvg-id="B0HN2TPV9V" tvg-name="India Women tour of South Africa 2026 - One-off Test - South Africa Women vs India Women" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.74a03738-0997-4434-9a04-be71f497f16c/10/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Sports Live",India Women tour of South Africa 2026 - One-off Test - South Africa Women vs India Women
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -26,7 +35,7 @@ https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/r85fdkkb
 
 
 
-# Auto-Updated via Actions at: 2026-12-12 15:45:17 UTC
+# Auto-Updated via Actions at: 2026-12-12 15:48:20 UTC
 
 #EXTINF:-1 tvg-id="tapmad-20758" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/1796982331540x302.jpg" group-title="Sports Live", Levante vs Alaves - MATCHDAY 16 - LaLiga 2026/27
 https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
@@ -534,8 +543,11 @@ https://flixhub.net/stream/movie/animal
 # 🎬 Bengali Movies
 # ==========================================
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co.com/9mB474Dd/download-4.jpg" group-title="Bengali Movies",Bomkesh Baksi 2026
-https://pub-fd72f01b06fe43029ee6b13b5a05ef22.r2.dev/%5BMovieBaaz.com%5D%20-Byomkesh%20Bakshi%20(2026)%20S01%20Complete%20Bengali%20AT%20WEB-DL%20720p-%20%5BCineBari.com%5D.mkv
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/Rpgq3rtp/images-22.jpg" group-title="Bengali Movies",Hubba
+https://cutt.ly/FyJS9GC4
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/7xGLZRvk/images-21.jpg" group-title="Bengali Movies",Cha Gorom
+https://cutt.ly/0yJS1x5T
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co.com/d0VWrPBX/921130404-3515598678602251-1458064149089497174-n.png" group-title="Bengali Movies",Kunsuti
 https://pub-fd72f01b06fe43029ee6b13b5a05ef22.r2.dev/%5BMovieBaaz.com%5D%20-%20Khunsuti%20(2026)%20Bangla%20BongoBD%20WEB%20DL%20720p%20-%20%5BCineBari.com%5D.mkv
