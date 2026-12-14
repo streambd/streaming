@@ -85,9 +85,7 @@ https://boishakhi.sonarbanglatv.com/boishakhi/boishakhitv/index.m3u8
 #EXTINF:-1 group-title="BD TV" tvg-logo="https://i.postimg.cc/Zqgx8hm1/20260430-184013.png?ref=skym3u.dev", Channel 1
 https://drk6xq0vhn.gpcdn.net/hls/channel_1_hd_720/index.m3u8
 
-#EXTINF:-1 tvg-id="NagorikTV.bd" tvg-logo="https://i.postimg.cc/Z54fVGww/20240822_230947.png" tvg-chno="90" group-title="BD TV",Nagorik TV
-http://dvltv.cc:80/play/JvsXz_cArojddiYVPA_CZRWZtXjcSkWLi2KUcnM8QuY/ts
-https://box.bbaria.net/Nagorik_TV/tracks-v1a1/mono.m3u8
+# #EXTINF:-1 tvg-id="NagorikTV.bd" tvg-logo="https://i.postimg.cc/Z54fVGww/20240822_230947.png" tvg-chno="90" group-title="BD TV",Nagorik TV
 
 #EXTINF:-1 tvg-id="local.264717e2eb106e90" tvg-name="SRK" tvg-logo="https://asset.bioscopelive.com/uploads/images/2025/08/11/thumbnails_58ebcef1efcc65837557de15952d2643_goplay_srk_tv_landscape.jpg" tvg-chno="108" group-title="BD TV",SRK
 https://srknowapp.ncare.live/srktvhlswodrm/srktv.stream/playlist.m3u8
@@ -516,7 +514,7 @@ https://flixhub.net/stream/movie/animal
 https://cutt.ly/FyJS9GC4
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co.com/7xGLZRvk/images-21.jpg" group-title="Bengali Movies",Cha Gorom
-https://cutt.ly/0yJS1x5T
+http://103.203.93.4/Dhallywood%20(Bangladeshi)/2026/Cha%20Garam%20(2026)%20Bengali%20Chorki%20WEB-DL%20H264%20AAC%20720p/Cha%20Garam%20(2026)%20Bengali%20Chorki%20WEB-DL%20H264%20AAC%20720p.mkv
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co.com/d0VWrPBX/921130404-3515598678602251-1458064149089497174-n.png" group-title="Bengali Movies",Kunsuti
 https://pub-fd72f01b06fe43029ee6b13b5a05ef22.r2.dev/%5BMovieBaaz.com%5D%20-%20Khunsuti%20(2026)%20Bangla%20BongoBD%20WEB%20DL%20720p%20-%20%5BCineBari.com%5D.mkv
