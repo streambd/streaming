@@ -5,7 +5,7 @@
 
 
 
-# Auto-Updated via Actions at: 2026-12-15 18:35:25 UTC
+# Auto-Updated via Actions at: 2026-12-15 18:40:21 UTC
 
 #EXTINF:-1 tvg-id="tapmad-20679" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17972274441020x576.jpg" group-title="Sports Live", Al-Ahli vs Al-Ettifaq - MATCHDAY 16 - Saudi Pro League 2026/27
 https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8
@@ -77,11 +77,20 @@ http://103.114.11.37:8081/WWE-24/7/index.m3u8?token=sbox
 #EXTINF:-1 group-title="BD TV" tvg-logo="https://iili.io/CjUVOHG.th.jpg", Bangla Vision
 https://tvsen5.aynaott.com/tgUzrtunsdrhnsn/index.m3u8
 
+#EXTINF:-1 group-title="BD TV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpLHadezgXahsoVDya0qDQXw81vBZjEgKwQSnyc_m_YQ&s=10", Jalsha Bangla 
+https://dish.porosh.com.bd/hls/jalshabangla.m3u8
+
 #EXTINF:-1 tvg-id="019de785-3978-7f99-9708-4a0d34e53511" tvg-name="Boishakhi TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_8a69251df11b66c4e85e7a2fe6d89286_playmist_boishakhi_tv_400x400.jpg" group-title="BD TV",Boishakhi TV
 https://boishakhi.sonarbanglatv.com/boishakhi/boishakhitv/index.m3u8
 
 #EXTINF:-1 group-title="BD TV" tvg-logo="https://i.postimg.cc/Zqgx8hm1/20260430-184013.png?ref=skym3u.dev", Channel 1
 https://drk6xq0vhn.gpcdn.net/hls/channel_1_hd_720/index.m3u8
+
+#EXTINF:-1 group-title="BD TV" tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1735556516924.png", Channel 24
+http://premiumtvs.space/live/YqXTywueEV/damp2purchase/391.ts
+
+#EXTINF:-1 group-title="BD TV" tvg-logo="https://www.jagobd.com/wp-content/uploads/2024/11/news21.jpg", News 21
+http://103.190.133.68:1935/news21live/live/playlist.m3u8
 
 # #EXTINF:-1 tvg-id="NagorikTV.bd" tvg-logo="https://i.postimg.cc/Z54fVGww/20240822_230947.png" tvg-chno="90" group-title="BD TV",Nagorik TV
 
@@ -268,9 +277,10 @@ https://mumt05.tangotv.in/87NeALx2SANGEETBANGLA/index.m3u8
 # ==========================================
 
 #EXTINF:-1 tvg-name="Sony Max" tvg-logo="https://iili.io/CeW7rwG.th.jpg" group-title="Hindi",Sony Max
-https://rangdhonulive.samiulislamabhi.workers.dev/sonyMAXhd/tracks-v1a1/mono.ts.m3u8
+http://live.balajibroadband.com:3500/live/476.m3u8
 
 #EXTINF:-1 tvg-name="Colors Cineplex" tvg-logo="https://i.ibb.co.com/CKdjfpRG/download-2.png" group-title="Hindi",Colors Cineplex
+http://live.balajibroadband.com:3500/live/1763.m3u8
 https://d1rc86nwwc9fag.cloudfront.net/260723/smil:rishteycineplexukdev.smil/chunklist_b1928000.m3u8
 
 # #EXTINF:-1 tvg-name="Sony Max 2" tvg-logo="https://i.ibb.co.com/23pJ9NM8/download-1.jpg" group-title="Hindi",Sony Max 2
@@ -287,6 +297,7 @@ https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/playli
 
 #EXTINF:-1 tvg-name="Sony SAB" tvg-logo="https://img.favpng.com/14/9/13/sony-sab-logo-sony-sab-logo-in-orange-and-black-Fhr0xfHf_t.jpg" group-title="Hindi",Sony SAB
 https://drk6xq0vhn.gpcdn.net/hls/sony_sab_b3rt8lp1kx9fm6y.m3u8
+http://live.balajibroadband.com:3500/live/471.m3u8
 
 #EXTINF:-1 group-title="Hindi" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/sony-pix-hd.png",Sony Pix HD
 https://drk6xq0vhn.gpcdn.net/hls/sony_pix_t8pz2vb6gd4ry1m.m3u8
@@ -325,8 +336,11 @@ https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00864-shemarooenterta-shemabollywoo
 https://tvplus.unosottor.workers.dev/arydigital.m3u8|Referer=https://aryplus.tv/
 
 
-#EXTINF:-1 tvg-id="HumTV.pk" tvg-name="HUM TV" tvg-logo="https://i.postimg.cc/vT4DKmf3/20240925_075103.png" tvg-chno="298" group-title="Entertainment",HUM TV
+#EXTINF:-1 tvg-id="HumTV.pk" tvg-name="HUM TV" tvg-logo="https://i.postimg.cc/vT4DKmf3/20240925_075103.png" group-title="Entertainment",HUM TV
 https://cdn4.mjunoon.tv:8087/streamtest/82M/chunks.m3u8
+
+#EXTINF:-1 tvg-id="HumTV.pk" tvg-name="HUM TV" tvg-logo="https://yt3.ggpht.com/a/AATXAJxoVpGct1foR5mXifBQfUwKDEOfGFQESSBYEHg5=s900-c-k-c0xffffffff-no-rj-mo"  group-title="Entertainment",HUM Masala
+http://38.101.217.46/HumMasala/index.m3u8
 
 
 # ==========================================
@@ -657,6 +671,9 @@ https://github.com/Mrbotrx/Mrbotrx/raw/refs/heads/main/IPTV_LINKS_VIDEO.mp4
 
 #EXTINF:-1 tvg-id="Pogo.in" tvg-name="Pogo" tvg-logo="https://i.postimg.cc/C1s5Hf5P/20240823_021444.png" tvg-chno="479" group-title="Kids",Pogo
 https://stream.ottplus.live/live/pogo_sd_abr/index.m3u8
+
+#EXTINF:-1 tvg-id="Pogo.in" tvg-name="Pogo" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Disney_Channel.png" group-title="Kids",Disney
+http://181.119.215.61:8000/play/a0g1/index.m3u8
 
 #EXTINF:-1 tvg-id="DiscoveryKids.in" tvg-name="Discovery Kids" tvg-logo="https://i.postimg.cc/C1s5Hf5P/20240823_021444.png" tvg-chno="480" group-title="Kids",Discovery Kids
 https://stream.ottplus.live/live/discovery_kids_abr/index.m3u8
