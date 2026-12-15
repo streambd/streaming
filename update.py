@@ -138,6 +138,9 @@ https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF9
 #EXTINF:-1 tvg-logo="https://iili.io/CeM6ooG.th.jpg" group-title="BD TV",RTV
 https://tvsen6.aynaott.com/rtv/tracks-v1a1/mono.ts.m3u8
 
+#EXTINF:-1 tvg-logo="https://pub-dbd59bcc344f405ab5a1f9697b81831f.r2.dev/channel-73.webp" group-title="BD TV",Bangla Dubbed Movies
+https://183.giatvcdn.com/giatvplayout7/giatv-210419/tracks-v1a1/mono.ts.m3u8
+
 #EXTINF:-1 group-title="BD TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-01/images_99c9ba1977777337bdc037f79ed921ea_playmist_channel_i_500x296.jpg", Channel I
 https://tvsen6.aynaott.com/FNHpYdrthsdrthshhh/index.m3u8
 
@@ -195,9 +198,11 @@ https://m.mxonlive.xyz/proxy-5441/auto_proxy.php?url=http://alvetv.com/moviebang
 
 #EXTINF:-1 group-title="Indian Bangla" tvg-logo="https://iili.io/CEtU2af.th.jpg", ZEE Bangla
 https://d1rc86nwwc9fag.cloudfront.net/260723/smil:zeebangla.smil/chunklist_b896000.m3u8
+https://raw.githubusercontent.com/ahan443/vibe-tv/refs/heads/main/ZeeBanglaHD.m3u8#tawfique-iptv
 
 #EXTINF:-1 group-title="Indian Bangla" tvg-logo="https://i.imgur.com/lLhY3yS.jpeg", Jalsha Movies
 http://live.balajibroadband.com:3500/live/457.m3u8
+http://103.114.11.37:8081/Jalsha-Movies/index.m3u8?token=sbox
 
 #EXTINF:-1 group-title="Indian Bangla" tvg-logo="https://iili.io/CEtU2af.th.jpg", Colors Bangla Cinema
 http://live.balajibroadband.com:3500/live/756.m3u8
@@ -233,6 +238,7 @@ http://27.124.71.27/Sun_Bangla/index.m3u8
 https://tvsen6.aynaott.com/kolkatatv/index.m3u8
 
 #EXTINF:-1 group-title="Indian Bangla" tvg-logo="https://iili.io/CwOJwUx.th.jpg", Sony Ath
+http://27.124.71.27/Sony_Aath/index.m3u8
 http://103.114.11.37:8081/Sony-8/tracks-v1a1/mono.m3u8?token=sbox
 
 #EXTINF:-1 group-title="Indian Bangla" tvg-logo="https://iili.io/CwN0v0g.th.jpg", Bangla Plus
@@ -259,15 +265,17 @@ https://d3kdywbtdfbp9z.cloudfront.net/v1/manifest/93ce20f0f52760bf38be911ff4c91e
 https://wiselp.wiseplayout.com/9X_Jhakaas/master.m3u8
 
 #EXTINF:-1 tvg-id="9XM.in" tvg-name="9XM" tvg-logo="https://dtil.tmsimg.com/assets/s77447_ld_h15_aa.png?lock=720x540" tvg-chno="241" group-title="Indian Music",9XM
+https://streams.tangotv.in/9XM/ORIGIN/tracks-v1a1/mono.m3u8
 https://cc-706183qeo55ez.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-706183qeo55ez/DIYC/PMSL/9X/9XMusic_IN/9XMusic_IN.m3u8
 
 #EXTINF:-1 tvg-name="Hindi Hits HD" group-title="Indian Music",Hindi Hits HD
-https://m.mxonlive.xyz/proxy-5441/auto_proxy.php?url=http://146.59.253.52:8080/hindihitshd/index.m3u8
+http://146.59.253.52:8080/hindihitshd/index.m3u8
 
 #EXTINF:-1 group-title="Indian Music" tvg-name="Joo Music",Joo Music
 https://livecdn.live247stream.com/joomusic/tv/playlist.m3u8
 
 #EXTINF:-1 group-title="Indian Music" tvg-name="Music India",Music India
+https://cdn.pishow.tv/ott/live/226/master.m3u8
 https://streams.tangotv.in/MUSICINDIA/ORIGIN/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 group-title="Indian Music" tvg-logo="https://imgur.com/79g2kMA.png",Music Masti
@@ -294,11 +302,17 @@ http://live.balajibroadband.com:3500/live/476.m3u8
 http://live.balajibroadband.com:3500/live/1763.m3u8
 https://d1rc86nwwc9fag.cloudfront.net/260723/smil:rishteycineplexukdev.smil/chunklist_b1928000.m3u8
 
+# #EXTINF:-1 tvg-name="Sony Max 2" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/SonyWAH.png" group-title="Hindi",Sony Wah
+http://live.balajibroadband.com:3500/live/1393.m3u8
+
 # #EXTINF:-1 tvg-name="Sony Max 2" tvg-logo="https://i.ibb.co.com/23pJ9NM8/download-1.jpg" group-title="Hindi",Sony Max 2
 # https://drk6xq0vhn.gpcdn.net/live/max_2_abr/index.m3u8
 
 #EXTINF:-1 tvg-name="Sony Movies" tvg-logo="https://i.ibb.co.com/zkFHw9d/download-2.jpg" group-title="Hindi",Sony Movies
 https://a-cdn.klowdtv.com/live1/smc_720p/chunks.m3u8
+
+#EXTINF:-1 tvg-name="Sony Movies" tvg-logo="https://thumbs.dreamstime.com/b/bollywood-cinema-vintage-indian-movie-cinematography-theater-poster-welcome-neon-retro-d-classic-film-posters-board-gold-logo-118624129.jpg?w=768" group-title="Hindi",Bollywood Old
+https://vods2.aynaott.com/hindimovies/tracks-v1a1/mono.ts.m3u8
 
 #EXTINF:-1 tvg-name="Movies Now" tvg-logo="https://i.ibb.co.com/QvKnybgx/images-5.jpg" group-title="Hindi",Movies Now
 http://27.124.71.27/Movies_Now/index.m3u8
@@ -332,7 +346,7 @@ https://stream.ottplus.live/live/zee_tv_hd_abr/index.m3u8
 https://cdn.pishow.tv/ott/live/419/master.m3u8
 
 #EXTINF:-1 tvg-id="AndTV.in" tvg-name="&TV [Backup 1]" tvg-logo="https://dvdh7g0f0hwck.cloudfront.net/assets/images/channel/%26TV_Transparent_c5cc189b-8493-48d2-b07c-3fa4f92d754a.png" tvg-chno="287" group-title="Indian Entertainment",&TV
-https://drk6xq0vhn.gpcdn.net/live/and_tv_hd_abr/index.m3u8
+https://3f56f997.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9BbmRUVl9ITFM/playlist.m3u8
 
 #EXTINF:-1 tvg-id="ColorsRishteyAmericas.in" tvg-name="Colors Rishtey Americas" tvg-logo="https://i.imgur.com/xkOunuW.png" tvg-chno="291" tvg-language="hin" tvg-country="IN" group-title="Indian Entertainment" nexus-score="100",Colors Rishtey Americas
 https://manatv.akamaized.net/090823/smil:ristheyamerica.smil/playlist.m3u8
@@ -344,11 +358,11 @@ https://live-dangal.akamaized.net/liveabr/playlist.m3u8
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00864-shemarooenterta-shemabollywood-ono/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://ev-img-cdn-lb.shoq.com.pk/prd-peg-data/default/images/logos/live/ary-digital.png" group-title="Entertainment", Ary Digital
-https://tvplus.unosottor.workers.dev/arydigital.m3u8|Referer=https://aryplus.tv/
-
+https://cdn4.mjunoon.tv:8087/streamtest/84M/chunks.m3u8
 
 #EXTINF:-1 tvg-id="HumTV.pk" tvg-name="HUM TV" tvg-logo="https://i.postimg.cc/vT4DKmf3/20240925_075103.png" group-title="Entertainment",HUM TV
 https://cdn4.mjunoon.tv:8087/streamtest/82M/chunks.m3u8
+https://g4wlkwx8l23a-hls-live.5centscdn.com/HUM/271ddf829afeece44d8732757fba1a66.sdp/HUM/TV1/chunks_dvr.m3u8
 
 #EXTINF:-1 tvg-id="HumTV.pk" tvg-name="HUM TV" tvg-logo="https://yt3.ggpht.com/a/AATXAJxoVpGct1foR5mXifBQfUwKDEOfGFQESSBYEHg5=s900-c-k-c0xffffffff-no-rj-mo"  group-title="Entertainment",HUM Masala
 http://38.101.217.46/HumMasala/index.m3u8
