@@ -1,9 +1,40 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-16 18:30:48 UTC
+# Auto-Updated via Actions at: 2026-12-16 18:33:46 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",Girona FC vs Deportivo Alavés - DAZN SPORTS - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=4765f4b9e26188d8ada71324fd98f9b2:a5dda50c9ecb7e3489f030f9199922e8
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pnlqageszq/out/v1/ed01036b32ae4e92ac85b6f9ba3e6230/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",CD Castellón vs Albacete Balompié - HD stream
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=ioI1dEZ1U3XMqnnnnrJnIbHoW0YgzgD3A7C7q0hgy8XqkmL13zff6ijjTltA3sIG6bOPvdfFfTle7OowFZbBEDO3qdL3VbHuJQ8FnXMX_zwmIetJ3t6nrj9iR6oSpdhZ-wmaK9nQfwQAkiMbNLnvNkxUudQ4nORRseuUUDAsUCNG6QZlzxjkyJ1ODKJLFyj4XGr40h4f8qbCTRyZvTPTD2gUhB3OSxLgZM4qm2YoP3hQx9zT4AsEgKrxNIi9tPCo9zA3QFqhsscKMRnZ2trYFSqdnij3O_YflNvJYnd3PlWyBVWtew0ASChmPjQKxT_x3My4V3lEkDqd8oLtLoKm0cnCe2mYeLCeZO-3348NEFwuO5OL0oEOkYehjSCVMVIcpiA1BMmIhH8Ncfx6fC16Wg.SvvvLDJCZSWUpfi1hzPCT502VcqM7tpXi27mCiLyZu0
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",Reus FC Reddis vs Real Sociedad - DAZN SPORTS - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d388e8aad5463d5b73b61bffc8d7a5d7:869436e452c09b73b98f328c98540066
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/crhl4o4raj/out/v1/98a7523f64984f9f980ada00be762e8f/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/336/image/dark",CS Marítimo vs Lusitânia Lourosa - Live TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://la18tv.su/vivo/canales.php?stream=foxsports2
+#EXTHTTP:{"Origin": "https://ppv.ppprb.workers.dev"}
+https://bgvnzw5k.fubo18.com/foxsports2/mono.m3u8?token=79966bb935f74d4ff8ffd4f6aacf4641ec8f7ea5-8a-1797461116-1797443116
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/330/image/dark",GVVV vs Feyenoord - D SPORTS AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=03f12d6a3dbfd3a6fa7dd7f6417e0c11:ea07b87acdf2e45be824cde4a1cf3504
+https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/rgilyeubta/out/v1/09a67027b18f4fd78aaa3794a2aacfe8/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/330/image/dark",GVVV vs Feyenoord - HD STREAM
+#EXTVLCOPT:http-referrer=https://soco.domainkqt.cc/
+https://live1.quickscoreboardz.com/live/channel2.flv?wsSecret=af65dbe43a026d65fe68b38a1923dd03&wsABSTime=1797486086
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/330/image/dark",GVVV vs Feyenoord - SD STREAM
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=8LA4nqHKG5bMtohLtyochRV0xuhxkSk6u1A-pDSXuS1pwqGsAn5vLDO1KQOEwvE7XxB4f4tUOpVVGYX-K6jooTqbsAs4zz60iQ0U4BBSH4U0G3Gpy3U9fN6nqafo5yelXMHxmF2oszY5uXkDmjQr0mGZxKmDRBdRLx-3H1pE9chonW8g6nehp81VN72dbhkP6SaD-kWdms94IYq6ZYNX7e3J6cvMIDauk8_2XIYhgERO9cnmqLnOQn-VS1PBqBHtpEv-TMDCQHGEa78foC-wgA7AlHBg6oHSTgdHWFUJuGEnAiT5m0mAUiGl51SZn2z9n8Xhzm42NnrFSVe6aXGzLf9SIRK_qzDtuzkgYsrqbfQ-ZnVzG0CBo2oMZBzySlETa_lYqJcH6FtKRiyYBaAN4w.CS8oyvAN4ULeFV1cLGQ11KVgqq7mzIyMUGisFSXJ6uQ
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ILT20%20vs%20ILT20.jpg" group-title="Sports Live", ILT20 vs ILT20 - WILLOW FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
