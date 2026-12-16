@@ -1,34 +1,9 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-16 23:00:34 UTC
+# Auto-Updated via Actions at: 2026-12-16 23:05:25 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/336/image/dark",Sporting CP vs Atletico CP - beIN SPORTS EN
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/336/image/dark",Sporting CP vs Atletico CP - beIN SPORTS
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=4fce30c060b7b0464ab765e24fee5ecc:65d612238736eec3794c7e75a6fd362c
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n7hbpksb18/out/v1/be5403be4a674a7da8b3c81b1fe79692/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/336/image/dark",Sporting CP vs Atletico CP - FAST HD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel20/off-tvc?is_off_add=false
-https://live3979.zundrixmediapipeline.com/live/channel20.flv
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/336/image/dark",Sporting CP vs Atletico CP - SD STREAM
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=CUw1KaObj7SRQyrXiViJTdEcXuotcmsNBUDdmI7ncGfOycZc_UzQjoBbEu-k1eaiC5DrVq_7sSu7xCz1WhhbmJPkOklOjBvPQEtcatatgZRzvaeQzLPIAYfKrD2srIdvms-BbrHycLsY2YQtv67OviNETvUPf9iWrLbh05EoEoKrgXFw0NfYKTVEu8CijZsuzvkzx82HGfco0naSJu4GiCVrpLmTGMJWYOSrsHFOgx7xVNZ81ms4Lws8ylmO2DORYide3slJUePe8L0dmVN0YHha1F6fEfeR6PH5k89FsCQOgEPsHU0ehzH1kM7cvMJPb-gcR-Mwjecgv91xvQuUaffq2zpVI4Lb0n9XoFVxyb9xUhzE4vDhpWZOMEULT0n9yEABjjE8VdXupHlDnmqgrA.kA-k87PRglO_xImiZNfLPNjRXZn4TEQR8eI3dn_Vtbs
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/336/image/dark",Sporting CP vs Atletico CP - Arabic HD
-#EXTVLCOPT:http-referrer=https://111superkpra.blogspot.com/
-#EXTHTTP:{"Origin": "https://111superkpra.blogspot.com"}
-https://superkpra.publicvm.com/my/1/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Arosa%20vs%20Atl%C3%A9tico%20Madrid.jpg" group-title="Sports Live", Arosa vs Atlético Madrid - PREMIER SPORTS FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -262,6 +237,11 @@ https://bl.rutube.ru/livestream/05550e441b09aeec53e60de66b6c47bf/index.m3u8
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe
 https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Sporting%20vs%20Atletico.jpg" group-title="Sports Live", Sporting vs Atletico - beIN Español FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c
+https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/GOLF%20EVENTOS%20vs%20GOLF%20EVENTOS.jpg" group-title="Sports Live", GOLF EVENTOS vs GOLF EVENTOS - SKY GOLF FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
