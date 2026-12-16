@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-16 19:50:22 UTC
+# Auto-Updated via Actions at: 2026-12-16 19:55:31 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -26,11 +26,6 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1
 #KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/21/image/dark",Crystal Palace vs Sunderland - FANCODE - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd
-
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/21/image/dark",Crystal Palace vs Sunderland - Live TV LIVE
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net
 https://chatgpt.hereisman.net/playlist/62735/load-playlist-multi
@@ -41,7 +36,7 @@ https://chatgpt.hereisman.net/playlist/62735/load-playlist-multi
 https://superkpra.publicvm.com/my/3/index.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/21/image/dark",Crystal Palace vs Sunderland - LOW SERVER
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=PKW5GD7JetXZvk-ejfzqv98B-EvP3MQGZ0va5ugFAXBB3SeHBgicXbK60sSno3L8oRMF2QEE1Ksyov3m2mScYg-NhqLE-zDJv66Zy4C71P_k7tkzU0x8ABc4-Naj4Rt_o2EruGUo0hVOx8s09b3rk_6JF_kRRuu6jq2BcIwfv_ZHS4qEVkxsEQQFzMGXISqPV1ZR2oVDXgU8PnmISc-qnz07ZVTLKwruYGX9rU8qY25VHJmBNkUdjoNfVVycyMXf6Ay7aPcm8Yg91MTk3NCtLyywBeMN8YwhDHopKUec7R9ehriaW3r3yRk1ipcd2Kx2ITqHDgMJG69Tzi3VJOUTVoOHPgaUDj8rJdX6XodPJ3swMw5IoujgFfaHBfkoSBaHb3VTcCC3Jus1PSIiYJhQtw.4MQzAs-Hjt2BRcPXwZ8rL7keIbqIcyv-ptZ7NdOKkY4
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=b1TczbY8c9-3emRrBp0x5KaWkhPdWrl8cvJCF-RHPKnl8SkAxmPhJ_UGXn_xA1pwmHC-ODUeVmJxk1KuRJdzApym8KdeSNE8YJG1W0Y7IjZh1Mli9l_ds8PoZyvJRcXF64bGqU5qTa7E-lrZEazTLQOpGpM8inZwH7mYyNf6Q6Jlh5d6Mf98sWTtV0NejPHuouAACfw0oOGXOjqflvPq0DqwM-lWfpPxB7pwMzOsPH6_apk_rZjPOBG98Gjoge4CiQ3ybMsmpvXVZee4HbxKtifxu5TfU27bo13hCz9puCaLqtcd09PvYz0BdNu7T7eyu_STyOGHoSp7-kkR6mG7RG_rjCPeOi-H0DoMNdyqPOTdluRCWLorvdcepo0Cw-VpZt-0Qi8ptmrJJXc1Cwl8ZA.u-FRjPmAK0nvWXzWK6rVFcaTF3gzDAgwtDto6FEVLW8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",Scottish Open 2026 - TNT SPORTS 1 - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -88,31 +83,12 @@ https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
 https://admin2.formaturamaxi.com.br/darts.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",Darts Live - WM - SD STREAM
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=gYm7n9hY-eSJfbREFJ6_qNRQcUlcmvueFXjDjDSfBtx0BPhLni7Vbsqe7PQFhPcmxhEshLvISn8__aWvVv8BpuMMe9KSvQ1ipalfWi0SDz830mJH6i-CPnbTUUPfp9W49mBIUgpvwIPhdX1OOou23WzxLcbKsUo9x1CI3bVxbf9URja1_WVF3xVvsgzSCyefy5wCovtHN_e4MErAcMLNph6RFa8bLvKzQ5dXno6ibQDyQn67L-RbHf249w_pOjVYAOntQkNSqEXJrj5pwkLKJMA9NiZFYDNs8R9aSuBc5psvl3XtmhtBA34cjGZlUfRG6vHV_7F8w7fNI7SP60jz5Pt8Dg7lDZWmkLB9C0Au0edVShbk_A0oO6OrX-e6XC6ubLXBG3n9SaUpUzRFwHDMcA.Hzad68MKFPE2mDfigmf2coTZRtgK3UqndiXg3wnlnfo
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=bnijog3IUdXptS0kQp2YoRLI4cNt1-JU8KPoZuIPp1Fwfpbduf77U7072aPWne-ScsHG_YPSzbEIUNb2accPjlsBg3LP6xP8W4rSJWLQuPdU_A1DYewK6_YwrYlqbhpsNMXvz478IHV9_r0pDVPimiFoOOBrThXtJ1q0XQZ1SXCDICjj07tZcK9qtRhRbkV_Qa2_JVRYA99Ojz3Q6jmHaMUf3TDEwQdVsKIxMByuDzfetEzG7XfRnKpZ7FypbDwKgPvC-f-o6L0NWOqICnqETpsp1efSqoHdK5GVnP5Oi__RJUk_n_m7aJRQO6U91gvHdEuF8INIQ3TfHTzSe5Ogoqx1oOZ1mHCYUIXBBlD11VWkZ1pjqdqC1_g-51VpdH2OysqwsWkZvKEU73LLyCZkNw.KB1wv79F4_cjADr2z8R8plxIa-uiVBlP35sC7COyX74
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",Girona FC vs Deportivo Alavés - DAZN SPORTS - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=4765f4b9e26188d8ada71324fd98f9b2:a5dda50c9ecb7e3489f030f9199922e8
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pnlqageszq/out/v1/ed01036b32ae4e92ac85b6f9ba3e6230/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",CD Castellón vs Albacete Balompié - HD stream
-https://live1.quickscoreboardz.com/live/channel6/playlist.m3u8?wsSecret=da245fb7527e38a68f09bc3a65afcc6e&wsABSTime=1797487948
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",CD Castellón vs Albacete Balompié - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-#EXTVLCOPT:http-referrer=https://gavang33.live
-https://live2.zktsva.app/live/300523.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",Reus FC Reddis vs Real Sociedad - DAZN SPORTS - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d388e8aad5463d5b73b61bffc8d7a5d7:869436e452c09b73b98f328c98540066
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/crhl4o4raj/out/v1/98a7523f64984f9f980ada00be762e8f/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",Reus FC Reddis vs Real Sociedad - FANCODE - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/330/image/dark",HSV Hoek vs AZ Alkmaar - FAST HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -120,10 +96,10 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1
 https://live3979.zundrixmediapipeline.com/live/channel20.flv
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/330/image/dark",HSV Hoek vs AZ Alkmaar - SD STREAM
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=6h3KZDOqJZE4WfjSr-4bz96uxzhTsnuqExw4RLP7VE6rNjnzHOuHpph5GddygFU5uqDEkjP-TuCUyRSta8Wz4v944SB4ybSxhgyYo1KwYSOaEiHOnjvSx1whDnui4ZAiAIruHpt8JiX7ThWtWAVPYpRffjpew0mveBqzdhI6hhjNJQSBi3sEcszNdz2v4vdyQYllkrzAI-rrXjdofdk1A0JLpnSoJs3PazRZodWVdZzCRylupKtSdO8N3tT-51rcaUdHJGUiTEl3L48wrCDNal4nt9oT4ahzHIaAralG7cL7ke1whlga65oRsF74o3_G6e7UvbBlzthZLvwjsv6LvHyDHW6JJxBdYRXZ7p5BX34TREwzf8B1pHgJ__Dwy2dj-SRxppkoF-1jWdaRfM2XPw.qHb7OEPgOM8kAkHhTD6wJbNhLKfZZw6fUjZTlSbHsts
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=J0vYUDkgNGPmMd_ct_PNhHnY1SjgsWQufsWg1R0ynKcow8bysvASN7at3tN5BDnP2qWtPjHhmLGOxEnvAeQHeryNjvFrSKSQcKENZaqHh2oDUQkLxuHXybjV78KdeyPyd9jPpqp5tf6-z_U5k-qytRpyWC9wGCtXncrVMHEM8kvzlQqvs6bPYK50COa-3o2MPAcUntADc-6UB84orP4RgPp_jWIUfGOy_zn53fYIl1dMXVjrPru39THPOktHWqYVHVKe9RIZ4b83hHbLofom_0cxr1MNAx6nqnN_AW4_SErT4shYellsKhGtUddWXlueXHbkVl0ZhaBxUhewGj96CT9iKKKztHI1vpwTmEBFgnMeh2yHTCxD77OZiqiw72UOF6arZZdFInqSQuKAHVg0yA.z6ZByst9OPCzKxHwLc79OZXRCoLHRhcXLE8I2QGXgE0
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",Kosner Baskonia vs Barça Basket - SD STREAM
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=lr351htGNcRbkwiwiSZQA-6pVMRU5JlG_Pat5UVWiHfZmbkMQgTDuG3aOwrXJGwQqasmbVSF8dm2o1hjj0VjzZ6zNpNqJJrAA7wqhhFmtsKUn9oE0FpvvuaZ3q84RImLiFmQ9hlm-NZl0_UmxTjVr3RmT5udnCuweI3rQWAJtE3Q3VT2YR9Vh5FxAKvk8eLEEEf1v12bfCkEszGKUppLGTcP2SnLRmKGjJwBah0GOMdriJeC6xKayVElAxlz5lyFhKAlC0tK9Y2Qwu8Voy8jImmDkyhXlmFy9mVILnreLSGb5DTn-HlVPETTy0F8gEezx7zoHV52VuJqC2S28WnsKoJxo1tj4TDp-tIcbWJdxiY_JykXof0D9b_YzTiHTmaVYeQcrWubomGwDT3qsgcSug.fmZ2isbQN0D1scaPBIyzvsemZInossfXaAKcAssVf-A
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=BhecuDz1nH0SNGhW1-I2VPeKueuT8I-dUh85aOD8SF5PdVnnNw0FfwId-W6maRLmGjsYu7orKLFvoONRFOss6ooUkAAwv1rxZv9tlM_-ek5pgMu7aRexkMhnzxnguPx4je6ubT1RkSl0Z0pFpkSP5FLruhVbA_X3oEcfldQtnFXkh6L_fwu3ECqj4BNA867eimiDObjyD1lNj9-e_ImT3jSd3PGiveL-sVt0Gi-anW8i8sDdMxMb3sKQxKUPiPtm9Q_NCwwVNAImm3Yp5bJGB6sSRtdXzK2p8zhgx5LXKCu7ugwZo2Nk5sy3gU86fapzXvUdHApug0LF3LeOS4e1oOpnq501TauL2gwZQNcztryeKJsM3lnUEVigbrNxZM3NWngmZacH5muUA46a0MMHtw.cApaMwSjbhACrE5xA1gOm28toRfEie3dvae2zlmjqw8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",Panathinaikos BC vs KK Crvena zvezda - Live TV LIVE -AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -131,7 +107,7 @@ https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=lr351htGNcRbkwiwiSZQA-6pVM
 https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/jblnx1yys1/out/v1/bf6e46b82bb244049b044d9a9edc7110/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",Panathinaikos BC vs KK Crvena zvezda - SD STREAM
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=xTaqWixOskW1O53Bp02B2SzhEkthvlbGFWL2UKng3gP5MLd-wH00wo1-cWIpOPL98ynvAJDQiojgEPYRXTzpTs0fSmmR8avH8gMLQ9z4dSEmA_gziZ1anOm84XOC0271oZPgIMHdAf6y-pAc2b93RlVAjJs-N6pv7uHA3H4lQebMUQahLERdGy2e6nyswaQ26zm7ov3SAUShnDRTW8G51vW6dI42PVQgyDjCeN1kwB6rN8g6QrBcWDeSOLWGkSxk5MbY5jI1-MegVvXA2MYwgijeJp6_p3z4RO1gRE1RqiSWiJaT-Eh30ln2l4WO-A3P6o4xoDbos8lExuhU2H8t0s35MvkJRba86uF0fcvxoU2UhZO3FTqFASRPpNe7uaHW3QST8HiQvBiV6Yd7TpAxgQ.Q1dgzef4C_Kc2BSdLcgja---JX3hxykskWx_jiMHJNQ
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=HA0qMn8wZqOFGdrgefzmgYi-jjpsU3IL6muBpD7ueN9ABEXip4MbEtlp5WN-NK4WZsfSnBqKuZAThDvtVE-HeitLmRgnYtTLxeyrz25YRDwN1djkaavFdhKxIdR4kHWKU1OKbMxj2e5jH0tqbYVCOUh38LtJLJ8oBCxmNyNS_kGcp0n28PNoyUW5kUznhjsgQFLU6JPggOD9_zNxyZmwioQs8q-syGzKEt96_aNgzgblrczOaqfxDCE_morBQNwWFDept2AJB0fqoZ7ZuJszYsYVcW6labQ2AT2XyYEYELv_sZCqFVGqDD1fPG_p35C6H5ck3brA_2yhR4nxcRaF2e-yVN_rvVerTyMGYXHuaI30i_jP529OvQx3w8MOE9FkHyYoAPwPAvIqwAHq_GNsQg.7p2BrhzrMaBSFIi53SiLmIlv1SUUGJLei9MOLoboJYQ
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Arosa%20vs%20Atl%C3%A9tico%20Madrid.jpg" group-title="Sports Live", Arosa vs Atlético Madrid - Link 1
 https://no_link.m3u8
@@ -208,6 +184,11 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1
 #KODIPROP:inputstream.adaptive.license_key=d388e8aad5463d5b73b61bffc8d7a5d7:869436e452c09b73b98f328c98540066
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/crhl4o4raj/out/v1/98a7523f64984f9f980ada00be762e8f/cenc.mpd
 
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Reus%20vs%20Real%20Sociedad.jpg" group-title="Sports Live", Reus vs Real Sociedad - FANCODE FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd
+
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Reus%20vs%20Real%20Sociedad.jpg" group-title="Sports Live", Reus vs Real Sociedad - SD SERVER
 http://193.47.62.43/hls/HYHYHYAAQQQ.m3u8
 
@@ -226,6 +207,14 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3eyutz3sbr/
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/GOLF%20EVENTOS%20vs%20GOLF%20EVENTOS.jpg" group-title="Sports Live", GOLF EVENTOS vs GOLF EVENTOS - SD SERVER
 http://193.47.62.59/hls/UUUU.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/CD%20Castell%C3%B3n%20Vs%20Albacete%20Balompi%C3%A9.jpg" group-title="Sports Live", CD Castellón Vs Albacete Balompié - HD
+https://live1.quickscoreboardz.com/live/channel6/playlist.m3u8?wsSecret=da245fb7527e38a68f09bc3a65afcc6e&wsABSTime=1797487948
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Reus%20FC%20Reddis%20Vs%20Real%20Sociedad.jpg" group-title="Sports Live", Reus FC Reddis Vs Real Sociedad - DAZN SPORTS - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d388e8aad5463d5b73b61bffc8d7a5d7:869436e452c09b73b98f328c98540066
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/crhl4o4raj/out/v1/98a7523f64984f9f980ada00be762e8f/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://iili.io/CjUgT6G.th.jpg",T Sports
 http://103.114.11.37:8081/T-Sports-FHD/index.m3u8?token=sbox
