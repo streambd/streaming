@@ -1,35 +1,9 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-16 22:55:19 UTC
+# Auto-Updated via Actions at: 2026-12-16 23:00:34 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",Darts Live - WM - DAZN EN AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=89983c6b8103711eacae69c82462a1b7:9c9bf150794b383337e7d0daa5d8f890
-https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/maynia4ekv/out/v1/95ce0e589dbb462da07e60a43023133b/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",Darts Live - WM - DAZN DE AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=e7caa50edf900b0445b83f01aac5c240:7587dc4cdbcfc1403665120b04b91b8e
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/jmr6pnjzpg/out/v1/f7a81000195542cb97ceaedd076ebba2/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",Darts Live - WM - SPORT 1 DE AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=98f2ab49605f0469a4b97de40277fca0:7ed06b6908edc372f2cb8ef2df2615d0
-https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",Darts Live - WM - NOVA SPORT CZ AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
-https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",Darts Live - WM - SKY DARTS FHD
-https://admin2.formaturamaxi.com.br/darts.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",Darts Live - WM - SD STREAM
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=xVNJljhGgKzs9laFJ2Mp9EMrvXK3Zew8cM7lI21QlijDIEieE-Jx5p9yU32FGGqbm7pSweYoW0_Qh8cY1hf47R7gcxckX6b83L7nI1jdUYPS_ExE0ydiY5hJ_3466c1-oufk74lh6Fxmoa8JQTml4PqRiQ3mpE5L9Gpo-f-DUkUQQ-1ZsC0jwlitXsdsr4bDdPlGnnuA5PrdaNwL49WMiSPflEL5v_gX3tDOAcNPaUZ4m3ZlTAp-_-xsFKWs-VBIyA6gpOpHFkzC_7C6AJcNniemuZ0GV-zlHY2D5EImh2HG_ZljjI6fjEfneDYec1kc2ssmPxLWp35AhTZMFk8U3vXFzsCdTtZCncJtWFw8EDtwmztfuylOX_0-4P6cmCBmU5QFmMc7Oarc20WqNmxKIw.oSVAaPT1RdvkX7UE7XGOnvIO9Yt7vrVdfT5cb_dvcrs
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/336/image/dark",Sporting CP vs Atletico CP - beIN SPORTS EN
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -49,7 +23,7 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n7hbpksb18/
 https://live3979.zundrixmediapipeline.com/live/channel20.flv
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/336/image/dark",Sporting CP vs Atletico CP - SD STREAM
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=gxMQ35IIby2WkPgTXVKbLcVlDccz4YJ-49Y6SfsOp0Oy_QbMc6C2MoiZrTCh7-e_0kY7l0WupVWAP3qgFvCzS2S9yMKugBSF766K72gbwwVxC7lSy4zXnAyoSfyjduKQab-mYhhbdiApzjt9qZVnfKrklr98fq6Q-aovx8Zefy8DqcfcbxURdnsue8PeYz-kIsoo3fwad3L5GKnoxB4Bb9eaIuWb7Bvm-TkF81y8f-5b0pUo6EyqkhW9DtBRD6NP-ipkM8J2ttUqpepYpzKYzyuGQWyu1WqMbQQ_onY06XwEsm5lEC-RR_T3vTsFHJ7VPp3KtHMmWfGpXAvUPSAxIVAn4J_QzEEDwvjJOYqLRXReEDmcdxypL6s4LBAFS2Ps4Civk9TU6owKEtsFqguZwQ.-aJalKg3-z3YB1su8vVNjlOAPankzbSVNERPGBgEOpI
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=CUw1KaObj7SRQyrXiViJTdEcXuotcmsNBUDdmI7ncGfOycZc_UzQjoBbEu-k1eaiC5DrVq_7sSu7xCz1WhhbmJPkOklOjBvPQEtcatatgZRzvaeQzLPIAYfKrD2srIdvms-BbrHycLsY2YQtv67OviNETvUPf9iWrLbh05EoEoKrgXFw0NfYKTVEu8CijZsuzvkzx82HGfco0naSJu4GiCVrpLmTGMJWYOSrsHFOgx7xVNZ81ms4Lws8ylmO2DORYide3slJUePe8L0dmVN0YHha1F6fEfeR6PH5k89FsCQOgEPsHU0ehzH1kM7cvMJPb-gcR-Mwjecgv91xvQuUaffq2zpVI4Lb0n9XoFVxyb9xUhzE4vDhpWZOMEULT0n9yEABjjE8VdXupHlDnmqgrA.kA-k87PRglO_xImiZNfLPNjRXZn4TEQR8eI3dn_Vtbs
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/336/image/dark",Sporting CP vs Atletico CP - Arabic HD
 #EXTVLCOPT:http-referrer=https://111superkpra.blogspot.com/
