@@ -1,9 +1,14 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-16 20:00:31 UTC
+# Auto-Updated via Actions at: 2026-12-16 20:05:47 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/21/image/dark",Liverpool FC vs Bournemouth - DAZN SPORTS - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=c3dc2a70abe1eadd9464a599a7588e4b:fd8049249d552ba9f92a5d512313de80
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/niindptdai/out/v1/1b75b89639d94b01ad1bfdbe4c7e8676/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/21/image/dark",Liverpool FC vs Bournemouth - PARAMOUNT+ - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -27,13 +32,6 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/21/image/dark",Liverpool FC vs Bournemouth - CBS SPORTS - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
-#EXTHTTP:{"Origin": "https://amazon.com"}
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd
-
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/21/image/dark",Liverpool FC vs Bournemouth - NOVA SPORTS - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
@@ -41,8 +39,8 @@ https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/21/image/dark",Liverpool FC vs Bournemouth - FANCODE! - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/21/image/dark",Liverpool FC vs Bournemouth - SKY FOOTBALL HD
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net
@@ -58,12 +56,17 @@ https://chatgpt.hereisman.net/playlist/62736/load-playlist-multi
 https://superkpra.publicvm.com/my/2/index.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/21/image/dark",Liverpool FC vs Bournemouth - LOW SERVER
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=dhRDo4q7d7Y-q6SFBPyT1I7XHbyTyYyFcFZmVnixlOdIMpADX0-ETZ4pA4QjSCbZg1NxydSanfjIJSEabcBheyujMS_xXm5hVaK1v77UV-LF8-JK0-vmieQY41vjaTvLgg8-0-AfFxvzveM_VCDf166I4GYX0GBhb7i7KcGquZeV29FBsWfiZiQVyGUR5wAYBPGCMH8n8_u-7lmfXoiHgntQp9voSRFMacdwus4Tz-_8xjuwczHRpJs7iHcbxtLB313mBstjnCdKdVibPMat1TNBHB2sRQq2BB1KpeVZknpyeQyVUsOlO4FRVWKtjK8GraFdKbdXy5710Kx5BozX_kmAqI8j6EkUIY62cwA_gkIlqtgMcBvuoMWaxe0koTTQ9VBFnCME6oiGrz8EMW9ivQ.prZfTZim8EPWLRNJVjGGyjPlQW-TA1gNZYQR_CxDEto
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=6NPFznVZj0-0esBZ6OSpPTR-D8YQhlr94PUgdtJhN5n86x7opZHfTTC-3rLvvzZHE1H19FRZsUJ46n8XgwakjYibVIDDfuM-DdqtBixzRq1-yPg5vxBEI7dUvOXDbRtV4qqZ7m59VJgHhoBaTQt-INRYAoSDXg6fHSENMJIlSjZv3djS-eEJ5Rsykc5iF9aSiTbvgyXATl3gBaLEyG5uNAzqKfvu0sGqXK2twLXNHeAaMsB0zmI8pQKcXlzOuDeQ6gjtjROsEW9VrIwOApMUbVHdVDInuDfVADO2fXC0iwrRZUiZkHKjDgEcYkKT6ZAALyfDR5sFLNh85BGoJrYUW4UmFDlrpRJaJaRuEGrdT918HXA2l0kR8N9PA9wliqMtz0gwVcSbHcKcVxUMgRdj-w.rPP6agArAPkS3DO8uC-uvOGjZCDeOKtH9GGYgf6Ry-Y
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/21/image/dark",Crystal Palace vs Sunderland - PARAMOUNT+ - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=e86f6163bf1362b33411fa5c8fa18a76:ba33ce0d5b3162e780c299167c977fd5
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/jeao2myqv9/out/v1/1d8af3b0c51c4ad5a31a1103d83b1115/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/21/image/dark",Crystal Palace vs Sunderland - DAZN SPORTS - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=a45f4cc1c445941401f6b6700739a378:9f6b4344f18cc9c9f3cdc5eddbf98706
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash-sd/enc/frrwv8zzai/out/v1/7bb3f873643a453aa87f2e232a48949d/cenc-sd.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/21/image/dark",Crystal Palace vs Sunderland - beIN SPORTS - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -81,6 +84,11 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1
 #KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd
 
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/21/image/dark",Crystal Palace vs Sunderland - FANCODE - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd
+
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/21/image/dark",Crystal Palace vs Sunderland - Live TV LIVE
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net
 https://chatgpt.hereisman.net/playlist/62735/load-playlist-multi
@@ -91,7 +99,7 @@ https://chatgpt.hereisman.net/playlist/62735/load-playlist-multi
 https://superkpra.publicvm.com/my/3/index.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/21/image/dark",Crystal Palace vs Sunderland - LOW SERVER
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=bL7rMAsXgFyuXl1ciHlCU8jlv7FpTSuK_-NXLbjLFvFOoMzlnFvQyVSTwHL_tQS2xJav6qVr_-jfemf75lNUEmXlSPiBgIhnymtoxBCwnxfiowVkGwPdVQhn-y9thxkEtfo5vACHucAEeBs4xpxey9_FPbNS3g_YL0x4qneRsndTs57SIrqCQIJYWHOYdPVWf2t8fx-_dVNNw8fXtXaf22Bq0T7HR2tuaaBh-eW6pxb3qDUitWvqHi7sorJhInFdvnJtWwEBboBHnDFj99j6O-OvoKhjOBFjH4-1rqIJIS34vhJeQWu5TSQADV_K0_SZw4ic5PK1ko_4wh4aYUDQMkp6wAnL4vX9yzksXaA0vvf-IOmoJ9vEqVMxGaOAqQ3MeRgbu6yiUAQz0N43WZab0A.eARgdvXtmPshSFyrvCVc-_OTjppeDTbi9GE_RM4zvag
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=gyBOMe2aiAcvDgthYXuzvqYavJo31SbarfS2qZfdPQ1_Js-3Pdrz_wU0GE6Rbd19RVe6vumVdTbrW6Tz6kefIvgJlUUZbRDBApFdHymZJhFPkT0fp_-I_E7oNixSTzmCLOj-FARNV58x4fTBclVj1Mm_YE0NshxFe9rJaPgiorOBsn4nSItVoZ-37dNxWIXxvklfZqhMFqyyofvp7UNLA198euXGqhG9EkBExEgRBR5aPe4yI6UbcBsFsW19cu3H-iNd_x-GjAQXVB4mQjVl2Xq1tiUK7sREZmqrl8Jjh7vtCFB2Xi8mSouzWwgQpeDlvHD5a9VTGKpCf5N9XxIFV0fj_FY3KgWSqS09hPuMXSqDuzuN7eL8Z_kS45hs0uW5KZuMNCw7RjPXYn_hcOuJzA.OYCh9pzQosActxJ4HHEHK1Bnqz_BGyF2Rf6h6nj9HYA
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",Scottish Open 2026 - TNT SPORTS 1 - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -138,7 +146,7 @@ https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
 https://admin2.formaturamaxi.com.br/darts.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",Darts Live - WM - SD STREAM
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=Bt820zGZLOM95C4Qeb5DH0d0o9MPMgkeQi3ZPKppJMU5KOTLfHC-28Lw5R8DJDUEwO_GSu29cj5BtszZivf_Ci1F5hRG-aWBH0yOtvnGHAEMqe7CoNVilo-1JM7FGckUaRRZKEcFWpVYDP6o20xFDknG9z45BpUwzNr-mf0WKYiXdA1UK3r0utdrp-CSytUbr2Nt8LqW7TRgvgff5zPecGDFCEAXJRJBITSz1beOHNdtC1ZM6pShkF4-SM5haNWk9XF_BuQuh89oxDtLV5nQs8PMrD5936S-cnHkozyb7Y4sJMuj9YbLj-H-ke8sORZoLdAhleqd-kwVaFYTgEzun_hKzb4cn_yB8xD8hJxXZJBlY-YQm6Eqcgsx_PdBEduDG-ciQE4GTgOWYZv6sp8gNA.bNOflZOgTheOVZRU52RB5npC8C1QUy84qq13wqmZOPE
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=DmLk27yBh23T8W4RfPjKW6Mrp_Ur4im6C52axssjom9LdbQA7tcsqLZJFgmFl6K6uHer0EgsQT4jgpzV9bzi98nL0yObNkDjqdCf2pbnylz2XIot3C2hgobGjb00oMCYSpYMGAc09BQW2JKdvfCJ_yYJ_bU3fU05QMpSj6Jip2iN1dHTGUqqSzUVP7FMAaPchmCXREd9KiUWzEM_bDueRIGHWeSleTx18E8RD8Ss8ItSydOzGMdBawbg4yo83zklmGnOtiNRK2uxXWF55sfggukiHyQqIKFYFn0WyrJI16dJR3GkMvDz2Xp0yVPCWc1bZ9T-Vd_oTdUZEv2_0lzvpNfkuUtp7cDoRPFuGnVb9s9_X3i9Oe11p70aCnPJEMMUPN6yDBPoc4i9Bf6t4z2LSQ.PDRiPTMxqVUJrA0iIddt4NeuACV3dufDE1mg973RveQ
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/328/image/dark",SSC Napoli vs Fiorentina - PARAMOUNT+ - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -182,24 +190,39 @@ https://live03p-seg.msf.cdn.mediaset.net/live/ch-i1/i1-dash-widevine.isml/manife
 https://superkpra.publicvm.com/my/7/index.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/328/image/dark",SSC Napoli vs Fiorentina - SD STREAM
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=e2-X8pU04_4sasXa7DTYwPra8-OwmwEhh2Eei8dGvYcCT4Ar44YO4rARERId5jd3TqxJdJ53yrs6-zQkLkQ20rmAgavobKA1T2x1eQdmNgDDeKMd06OdKGt9673BVQxnewnR47D8f5htvpB9FMtE6cERF5WhB1RuOzWwzxX0cZSMbyip3MuCCCoJbttFP_d2TZjD6EFp9nFTZO-txC0eQ52tuJVw3DMi6alzU9MouOOaBePo-EONNthaIj8aGGVoQCcjRU4eG9vWoY5XbG1LQrE3SZWcy-cmUrbEZj0RMTJA0yj1akRrrniMJSCTxkUvVDeE394snnpkmNISNAZQJoYZG3N5WFeBxwcFPA37WrQ2mAG6BKo6HQ26IZu9esKk81nRxJnsxj7OFsLIoMMieQ.KidV_2-xcHczZ4MMNKy3dbz3kRX6wtuxuQu2MIdxzWA
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=6QdNxCSN5GtOsRzpJfQIXTV8_YoCS4_Ua8wRiMwUaALLk6S07Duy7qd1N8xJVRoBUItBhB8bqI6V-FdlCQ7Neq7nrulNwgeI6FEB7B5J-YSgq-6Pdpag-ufalZ1AGSV0s-GBjBoTMBBh8JhWX0TDHv0h0ALRE2L9-R6uffV21B5XxNCyi-uhGo7PKVBWvifgEBscMfmh6NgzuN_2BIHKp5iYt3YXLENTwCZ5sYU3wfMorhbobSp3JcVXKC6eHu9iYinQxst4Gze39oi87J7QqcOZXTUOErPI31y6a5k46nOv5n6ybZ8NCXTBnmNMs2jMVrY4blYS6fsQaHQpnGkEXf5mDR7xiluZVUz0F06tm2QWjhnG_DLdHATGUJ_LTo5_FZuzeK7_WfvY4RdneMDxPg.xRUcmtsCtUhF8GIIa6Q8KYsxfRMZ_pwDsh6TiIltMc8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",Arosa SC vs Atlético Madrid - PREMIER SPORTS - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
 https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
 
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",Arosa SC vs Atlético Madrid - DAZN DE - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=548b082b4354418081fe643c93e26900:f74142558bac24093158229aeeea86b4
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/p5rnundgr3/out/v1/fb07cc593c2345dcabbbd72fa248075d/cenc.mpd
+
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",Arosa SC vs Atlético Madrid - HD STREAM
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net
 https://chatgpt.hereisman.net/playlist/62739/load-playlist-multi
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",Arosa SC vs Atlético Madrid - SD STREAM
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=KmSDTu5fEHu18fwZwUiE12BigmfQ8wKN9VyeWJ2982zhQtqObhacyQRe3umK7JZaRdwDBYPXYbAcXSARbCPPbZoLrlYZcN6wKht0WKGl-ZXi7JYIAeNU6MoSGEpw0iLUeLNlbcB9ceHElCH7ORIURhLmjdTo2eCtWJO_Olbsqx2xSyX4fzXl2uo0rCyzwNf0vPcTUwqGdJWysMNpg2hNErYZ00DIc0dIJmpG8Asa0_OjgHW5qtRkrPVFXzhr4V72J7x-cRO7B92MEmSqU2GfYH61YRMTlzZbRaal78gP7K0pUmwMYP4fNTT5Lvfov_qpR4xNZTW1QISb6gtBu9q_9_IN-KGx1AjaYloXZIYehVO7ccWr8Dhq6nDcG_fE60VOFIcCigOxZOWOTqSSFdLF7A.T7cvha4tU89lmZfJO2ZYBvr_J0hw8qfRwLHCXRkZ1Fk
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=JUDeIc6Bbs_B4JFftSYtKTva39dgS5Uy5oxzBmX9yNRqMPlgk9sduqzDk024i969C7Wg4ZU7scSH-9R0RBtn8jKbwSqNR7t-7RHXcM0vBLXP91LoEb73pYIWhkiAy2KLGS5Obde6kqAIoKD5uFEafbsmljm5POzRSyI6TTnUMAKwKIbIIYbMbp1PcogaeG_0ct9bc_CYodYyfIWFcMw6j4eQzoRn0OdEXQwQmqMujKTGP84UAWDcHV19qU67XbVbLAU051ALeVFqpCU5rGGPfPsUlet212Tc0eFMpC-wv7cxQyXt8plqVAgrGXe3fIrb8EoLTjQyt3HM1OprzTHVjNYCr5puZRBldjVJeK6lz1tg3ec7H7S86OSAa6yDx6taO5TKrRFAD9pN3apdZ-5kWw.bSY3JX-qb_STXtqmX1pvEQ7TEPSDMdVvL92c2kwM8Mg
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",Arosa SC vs Atlético Madrid - FANCODE [IND]
+#EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
+#EXTVLCOPT:http-referrer=https://fancode.com/
+https://in-mc-vod.fancode.com/mumbai/4251501_english_hls_db3544ac9493157_1ta-di_h264/index.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",Girona FC vs Deportivo Alavés - DAZN SPORTS - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=4765f4b9e26188d8ada71324fd98f9b2:a5dda50c9ecb7e3489f030f9199922e8
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pnlqageszq/out/v1/ed01036b32ae4e92ac85b6f9ba3e6230/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",UE Sant Andreu vs Valencia - DAZN SPORTS - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=350d3a07d75dd9ed592dbeb2a7129d5b:e6eef009991077d984cf6556080c4fe5
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3sybiev5rk/out/v1/2bb042bcfa6e453497c5c006b064c600/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",UE Sant Andreu vs Valencia - Arabic HD
 #EXTVLCOPT:http-referrer=https://1000superkpra.blogspot.com/
@@ -207,7 +230,11 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pnlqageszq/out/v1
 https://superkpra.publicvm.com/my/10/index.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",UE Sant Andreu vs Valencia - SD STREAM
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=hHzpwSc_aIVwYTRHvCJ7FjvpMPpPGeyartXqKUfWUukL5Rr7y_dpBXqF1kRft-nRxEZBea0EoVx90Fv6dO4lXjueKAgsG1jTwkqzgkqsAb_Pny7vZaJXDAJUqMwP8HDlpEKvkAYOUs0KVJHBMY-rAzMymeRBexOTGgGKD1SIX4jsi0jCfXI2c5tq6vnVaRo7gUXJv3Girpy-GVPaV7FetgyXCWUIZQeYOJ-gLkm5GJCsgCJqxtM2PXQU4QgZ6RW5ss8bScgCj8lh5jE-qQ6Wb2FMHFJt4xs09CFLwq04Xdf9WqXpvCSeIr3ACNnjq_UYyqwCbbqIy0FUHU2mvoaiIe7tvOjWBMjuZm-4F_XO3cL4o5hh8m-Mwxct-QHD6hjXas1cnTGbz5Zv0K9-1TcceA.126EZx5gdbx9byZE7akY1es9alRWzdNMixgPhWPVigs
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=I0S8m4eatHTtji59UscYHeMSpdS-9RdwWwIxlIju0A_vbZlgWLppYiiKioBE6V5tDjH2YRU9fwqW59NYDIzRR7dFjy7i90yF7Bj3Ew_CF5p_bKV9Zwl6KHft_Bg1-of9u4cynbmsa8lOS2ha31SU75KEITrNUtxRge-D71OlQL2Cn0zowXdx2iHC4-ptF5h6zhuUfklPq8aZ1F7ykTsBCfZkSAo530knwbYmhQu2NDZGAX737xODXsSWqbHExYdB8RCNn5bgCy8ft6_mr9NT-t5eOdcLl6Tfl_p_yIK48bpjhyi5hmd2ZKbsb92-q8p7WGJSAI8yrkf27PuPANYWsgAZYbhmABHSlUDiLS-X9WwC73f_eZ3BPoM-UP_QO1h-Qjcae0JlzTN15w1fPR5UPg.pZ4rKRDHAXDKZMPntmIWnfcHSwESmdlLGbrWK1KslUw
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",Mirandés vs Deportivo de A Coruña - Live TV HD
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+https://live3979.zundrixmediapipeline.com/live/channel11.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",Mirandés vs Deportivo de A Coruña - Arabic HD
 #EXTVLCOPT:http-referrer=https://999superkpra.blogspot.com/
@@ -215,9 +242,8 @@ https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=hHzpwSc_aIVwYTRHvCJ7FjvpMP
 https://superkpra.publicvm.com/my/9/index.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",Rayo Majadahonda vs Osasuna - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel17/off-tvc?is_off_add=false
-https://live3979.zundrixmediapipeline.com/live/channel17.flv
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+https://live3979.zundrixmediapipeline.com/live/channel17.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",Rayo Majadahonda vs Osasuna - Arabic HD
 #EXTVLCOPT:http-referrer=https://888superkpra.blogspot.com/
@@ -225,7 +251,7 @@ https://live3979.zundrixmediapipeline.com/live/channel17.flv
 https://superkpra.publicvm.com/my/8/index.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",Rayo Majadahonda vs Osasuna - SD STREAM
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=svf-g8B68gxdriT3FrJWbR6uAybRxGKYZcYmUNm1ELwqnCiuwusDAjD_JZOngvE2xEQ51q5gWVSZ2eUquZDbxjur_XkjEUaWl6GseWe4bK8_9b9vaTjZVeT5LD2eyHwmx6U4ts6PbokuVeqnLXHPI0z9H6-yTlr2DPFFzrBCZyxMY4mUMGnQ5STGnnjyBsSVMoqtsKdfdTV_vhhnjFgzbVODB4t-0YzdFdXrdILY8Dc-YkB1Z_YVJ-MGYdT3oNwmI3mm6_LRdEkDEsZzxpWAWb59KHnHs0a1DujU4xuw_bfXqcGCj5cqtsPuP0UAa8fX6Ytm2pYVKVRJeZPrMzdymMaKotU_jmM8O2-nMObqU-WE7Pv54XPZa5Wt2zOo1K6qiYEzZJlFxNrL03KkX-9Vnw.QlBjHbJVR1x185YoAYLxGws9FYSktqzBUsKwZyNZqXQ
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=2ToPhJNCdSXzyOuFJkAEsBTf5Cfq-4AMoEd9ST_3g_piqLs0Zhu2kYZsJKSKyJshn8kNX1t8-1lDJJW3Q12TffQEjY-XSAlFxHHJh3TG624yTKXGKaW0oYBzqJKK7LjHiRsgjVd2EhC1MT3r1m5fZ87cGVER1UdPJ8HFh7q8vVkqxDQa9MDqOy_yLKgVkGfMEmNC-Sxvf0qvEjqMyj5KbFpbjksWRGVbNqq2lLv-I1E2DQzEEOGxcbfzEsXWEFEuHq9MyCG2G5nojQwuHYy24i6ARAusVU2w1hBTxS7XNGDFhWBxDqj1QviMKcCEOumecdE9IeOlCtfcK9vyCp67tEhy7SboqAJYYDs2I4NuqXmVNePxdB2l6F-gNYkVu5uN8myGwdhQ9ZKJjw-6-GJLew.ONjS_qznzZ5FU1hOKFCa1Wbokkrw9yLePkSO2WfAwEc
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/330/image/dark",HSV Hoek vs AZ Alkmaar - FAST HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -233,7 +259,7 @@ https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=svf-g8B68gxdriT3FrJWbR6uAy
 https://live3979.zundrixmediapipeline.com/live/channel20.flv
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/330/image/dark",HSV Hoek vs AZ Alkmaar - SD STREAM
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=RlUCOhdTkOd8cLbZt89byahPmzL5bwk_7rRNoc--dcwDc1KIiPtpIcIaa7FqsemZP1cUdPdowRRfAHQl4LiSLBxWAT1FR49IBWk2GvMCtTj14cN0hSEvqP8IW7bnc3zOxz-pZGePOQhhhmB_xy7OLW7yme_a52qD5Kx2pEpWe17F6fHxBWB5U-m1k_AROjMq48BHwBRa9aMArAmz3BoOHllSfmH2-2kXmXs5XiEPEGL2VTKVN8LNsAI22B1En8o40kZQy6zjlmhVMXFmlqzittKwrQgvVJJwRUgfchNNpwLAc8n1xic4NS2HxH6xUyZiBRIBUFO_sgqf-bPJvPfVWi2yY3D1RRbbMasR61GWHU_WC2R00KdZUdFT6BQnueUZYUGpW1iYwmZbThDS2pY8rw.apEQkWoTnOqPQNSa59K_9cY4QrHO6HCRu9RkEdP3ttI
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=0C53ofamUjdp0xCtVwbjYTMCNYfGh7Mi8E2vJ5jf6Y7OqGy8dtIG0qrU18rraPCXUxvxi48suD2a1BID78cuiKP_1dTe2BwbwIn35s7Zw5_hvyrc4z-rVqMXyxRHofbeU6615NO2yC80bBuZrVMoF_ERfT3SNXAnX9eUNsRRI5ydL-YuUs12xivG8ZeuwpKq10yiqcXr4y4oF900VKNtsR5PBybcK-i8H-S2XdDxS55w3cprxLwNcRshg0KWigUeIENW9NoGt1dQJFhJokGoYNQPOjDIfYubtpzgCU-8jcq78uT278JWZbxUyJkMGdvY8BwKoVZtfx1RJaWka01cjd5Dal6z7M1IvKXCpLhHKNUJZMl13w55UPS7X3NLmlfRHILFM5gHFmmOTHV-aDR37g.w5qzZRbqycuUJNYyXpkXpH6eRrU6MrL4zurvtq2oPik
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/696/image/dark",FC Bayern München vs Fútbol Club Barcelona - PARAMOUNT+ - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -268,6 +294,11 @@ http://193.47.62.43/hls/HYHYHYAAQ.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Castell%C3%B3n%20vs%20Albacete.jpg" group-title="Sports Live", Castellón vs Albacete - HD SERVER
 https://tg1v0gr3uomttgr31hct1gczdgp3pptwzc3jt.100ycdn.com/live1.quickscoreboardz.com/live/channel6/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Crystal%20Palace%20vs%20Sunderland.jpg" group-title="Sports Live", Crystal Palace vs Sunderland - CBS SPORTS FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Girona%20vs%20Alav%C3%A9.jpg" group-title="Sports Live", Girona vs Alavé - DAZN SPORTS FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
