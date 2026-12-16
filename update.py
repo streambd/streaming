@@ -14,6 +14,10 @@ API_ALT_URL = "https://masfi-tanha.adriyanmimu.workers.dev/api/v1/user?username=
 API_KEY = os.environ.get("STREAM_API_KEY", "").strip()
 API_AUTH_TOKEN = os.environ.get("STREAM_API_TOKEN", "").strip()
 
+# Category IDs from the API's "channels" list to also fetch (e.g. 66906 = Live Sports, 43635 = Live TV)
+# Leave empty [] if you ONLY want live match events from "events"
+API_CATEGORY_IDS = [66906, 43635]
+
 # External Movie Playlist URLs
 HINDI_MOVIES_URL = "https://raw.githubusercontent.com/streambd/streaming/refs/heads/main/hindimovies.m3u"
 BENGALI_MOVIES_URL = "https://raw.githubusercontent.com/streambd/streaming/refs/heads/main/banglamovies.m3u"
@@ -491,10 +495,6 @@ def build_auth_headers():
     headers = {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
         "Accept": "application/json, text/plain, */*",
-        "Accept-Language": "en-US,en;q=0.9",
-        "Sec-Fetch-Dest": "empty",
-        "Sec-Fetch-Mode": "cors",
-        "Sec-Fetch-Site": "cross-site",
     }
     if API_KEY:
         headers["X-API-Key"] = API_KEY
@@ -504,172 +504,148 @@ def build_auth_headers():
     return headers
 
 
-def find_all_item_lists(payload, path="root"):
-    """Finds every list of dicts (and ID-mapped dicts) in the JSON regardless of key casing."""
-    found = []
-    if isinstance(payload, list):
-        dict_items = [x for x in payload if isinstance(x, dict)]
-        if dict_items:
-            found.append((path, dict_items))
-    elif isinstance(payload, dict):
-        # Check if this dict itself is a map of IDs -> channel dicts
-        dict_values = [v for v in payload.values() if isinstance(v, dict)]
-        if len(dict_values) > 1 and any(
-            any(k in str(sub_k).lower() for k in ("url", "link", "stream", "m3u8", "name", "title"))
-            for sub_k in dict_values[0].keys()
-        ):
-            found.append((path, dict_values))
+def format_channel_block(ch, event_title="", fallback_logo="", default_group="Sports Live"):
+    """Converts a single channel object from channels_data or a category endpoint into an M3U block."""
+    if not isinstance(ch, dict):
+        return None
 
-        for k, v in payload.items():
-            found.extend(find_all_item_lists(v, f"{path}.{k}"))
-    return found
+    stream_url = str(ch.get("link") or ch.get("url") or ch.get("stream_url") or "").strip()
+    # Strip pipe-delimited headers if already present in stream_url when link is clean
+    if "|" in stream_url and ch.get("link"):
+        stream_url = str(ch["link"]).strip()
+
+    if not stream_url.startswith("http"):
+        return None
+
+    ch_title = str(ch.get("title") or ch.get("name") or "Live Stream").strip()
+    display_name = f"{event_title} - {ch_title}" if event_title else ch_title
+    logo = str(ch.get("logo") or fallback_logo or "").strip()
+    group = str(ch.get("group") or ch.get("category") or default_group).strip()
+
+    block = [f'#EXTINF:-1 group-title="{group}" tvg-logo="{logo}",{display_name}']
+
+    # Add ClearKey DRM tags for ExoPlayer / Media3 (.mpd streams)
+    drm_key = str(ch.get("api") or "").strip()
+    if drm_key and ":" in drm_key and ".mpd" in stream_url.lower():
+        block.append("#KODIPROP:inputstream.adaptive.license_type=clearkey")
+        block.append(f"#KODIPROP:inputstream.adaptive.license_key={drm_key}")
+
+    # Extract HTTP headers (User-Agent, Referer, Origin, Cookie)
+    hdrs = ch.get("headers") if isinstance(ch.get("headers"), dict) else {}
+    user_agent = ch.get("userAgent") or ch.get("user_agent") or hdrs.get("User-Agent") or hdrs.get("user-agent")
+    referer = ch.get("referer") or ch.get("referrer") or hdrs.get("Referer") or hdrs.get("referer")
+    origin = ch.get("origin") or hdrs.get("Origin") or hdrs.get("origin")
+    cookie = ch.get("cookie") or hdrs.get("Cookie") or hdrs.get("cookie")
+
+    if user_agent:
+        block.append(f"#EXTVLCOPT:http-user-agent={user_agent}")
+    if referer:
+        block.append(f"#EXTVLCOPT:http-referrer={referer}")
+
+    http_parts = []
+    if origin:
+        http_parts.append(f"Origin={origin}")
+    if cookie:
+        http_parts.append(f"Cookie={cookie}")
+    if http_parts:
+        block.append(f"#EXTHTTP:{json.dumps(dict(p.split('=', 1) for p in http_parts))}")
+
+    block.append(stream_url)
+    return "\n".join(block)
+
+
+def fetch_json(url, headers):
+    req = urllib.request.Request(url, headers=headers)
+    with urllib.request.urlopen(req, timeout=20) as response:
+        return json.loads(response.read().decode("utf-8", errors="ignore"))
 
 
 def fetch_api_live_streams(default_group="Sports Live"):
     headers = build_auth_headers()
-    raw_text = ""
+    data = None
 
     for base_url in (API_PRIMARY_URL, API_ALT_URL):
-        url = base_url
-        if API_KEY and "apikey=" not in url.lower() and "api_key=" not in url.lower():
-            sep = "&" if "?" in url else "?"
-            url = f"{url}{sep}apikey={API_KEY}"
-
         try:
-            req = urllib.request.Request(url, headers=headers)
-            with urllib.request.urlopen(req, timeout=20) as response:
-                raw_text = response.read().decode("utf-8", errors="ignore").strip()
-                print(f"[{response.getcode()}] API fetched ({len(raw_text)} bytes)")
-                if raw_text:
-                    break
-        except urllib.error.HTTPError as e:
-            err_body = e.read().decode("utf-8", errors="ignore")[:200]
-            print(f"HTTP Error {e.code} on {base_url}: {err_body}")
+            data = fetch_json(base_url, headers)
+            if isinstance(data, dict):
+                print(f"Fetched API payload from {base_url} (Live events reported: {data.get('Live', 'N/A')})")
+                break
         except Exception as e:
             print(f"Error fetching API ({base_url}): {e}")
 
-    if not raw_text:
+    if not isinstance(data, dict):
         return ""
-
-    if raw_text.startswith("#EXTM3U"):
-        return parse_m3u_lines(raw_text.splitlines(), default_group)
-
-    try:
-        data = json.loads(raw_text)
-    except json.JSONDecodeError as e:
-        print(f"Failed to parse API response as JSON: {e}")
-        return ""
-
-    if isinstance(data, dict):
-        print("Top-level JSON keys:", list(data.keys()))
-
-    all_lists = find_all_item_lists(data)
-    for path, items in all_lists:
-        print(f"Found list at '{path}' ({len(items)} items) -> sample keys: {list(items[0].keys())}")
 
     dynamic_m3u = []
-    seen_urls = set()
+    seen_entries = set()
 
-    for path, items in all_lists:
-        # Skip highlights, VOD, or finished match lists
-        if any(word in path.lower() for word in ("highlight", "vod", "movie", "series", "completed", "finished")):
+    # 1. Extract LIVE match events (eventInfo.Status == "Live")
+    events = data.get("events", [])
+    live_event_count = 0
+    for event in events:
+        if not isinstance(event, dict):
+            continue
+        info = event.get("eventInfo") if isinstance(event.get("eventInfo"), dict) else {}
+        status = str(info.get("Status") or "").strip().lower()
+        if status != "live":
             continue
 
-        for item in items:
-            item_lower = {str(k).lower(): v for k, v in item.items()}
+        live_event_count += 1
+        event_title = str(event.get("title") or "").strip()
+        event_logo = str(event.get("image") or "").strip()
+        channels_data = event.get("channels_data", [])
 
-            stream_type = str(
-                item_lower.get("type")
-                or item_lower.get("stream_type")
-                or item_lower.get("content_type")
-                or item_lower.get("category_type")
-                or ""
-            ).lower()
-            if stream_type in ("highlight", "highlights", "movie", "movies", "vod", "series", "episode"):
+        if isinstance(channels_data, list):
+            for ch in channels_data:
+                formatted = format_channel_block(ch, event_title=event_title, fallback_logo=event_logo, default_group=default_group)
+                if formatted and formatted not in seen_entries:
+                    seen_entries.add(formatted)
+                    dynamic_m3u.append(formatted)
+
+    print(f"Found {live_event_count} live events -> {len(dynamic_m3u)} live event streams.")
+
+    # 2. Fetch selected category endpoints from "channels" (e.g. Live Sports, Live TV)
+    if API_CATEGORY_IDS:
+        categories = data.get("channels", [])
+        for cat in categories:
+            if not isinstance(cat, dict):
+                continue
+            cat_id = cat.get("id")
+            if cat_id not in API_CATEGORY_IDS:
                 continue
 
-            status = str(
-                item_lower.get("status")
-                or item_lower.get("match_status")
-                or item_lower.get("is_live")
-                or ""
-            ).lower()
-            if status in ("false", "0", "offline", "inactive", "ended", "completed", "finished", "upcoming"):
+            cat_name = str(cat.get("name") or default_group).strip()
+            cat_logo = str(cat.get("logo") or "").strip()
+            cat_url = str(cat.get("channels_url") or "").strip()
+            if not cat_url:
                 continue
 
-            # Extract flat stream URL
-            stream_url = None
-            for url_key in ("url", "stream_url", "streamurl", "play_url", "playurl", "link", "src", "m3u8", "hls", "stream"):
-                val = item_lower.get(url_key)
-                if isinstance(val, str) and val.startswith("http"):
-                    stream_url = val.strip()
-                    break
+            try:
+                req = urllib.request.Request(cat_url, headers=headers)
+                with urllib.request.urlopen(req, timeout=20) as resp:
+                    cat_raw = resp.read().decode("utf-8", errors="ignore").strip()
 
-            # Extract nested stream URL if links/streams are stored inside a sub-array
-            user_agent = item_lower.get("user_agent") or item_lower.get("useragent")
-            referer = item_lower.get("referer") or item_lower.get("referrer")
+                if cat_raw.startswith("#EXTM3U"):
+                    parsed_cat = parse_m3u_lines(cat_raw.splitlines(), default_group)
+                    if parsed_cat:
+                        dynamic_m3u.append(parsed_cat.strip())
+                        print(f"Added M3U category '{cat_name}' ({cat_id})")
+                else:
+                    cat_json = json.loads(cat_raw)
+                    cat_items = cat_json if isinstance(cat_json, list) else (
+                        cat_json.get("channels") or cat_json.get("data") or cat_json.get("streams") or []
+                    )
+                    added = 0
+                    for ch in cat_items:
+                        formatted = format_channel_block(ch, fallback_logo=cat_logo, default_group=default_group)
+                        if formatted and formatted not in seen_entries:
+                            seen_entries.add(formatted)
+                            dynamic_m3u.append(formatted)
+                            added += 1
+                    print(f"Added {added} streams from category '{cat_name}' ({cat_id})")
+            except Exception as e:
+                print(f"Error fetching category '{cat_name}' ({cat_id}): {e}")
 
-            if not stream_url:
-                for nested_key in ("links", "streams", "sources", "servers", "urls"):
-                    nested_val = item_lower.get(nested_key)
-                    if isinstance(nested_val, list):
-                        for sub in nested_val:
-                            if isinstance(sub, dict):
-                                sub_lower = {str(k).lower(): v for k, v in sub.items()}
-                                candidate = (
-                                    sub_lower.get("url")
-                                    or sub_lower.get("link")
-                                    or sub_lower.get("stream_url")
-                                    or sub_lower.get("src")
-                                    or sub_lower.get("m3u8")
-                                )
-                                if isinstance(candidate, str) and candidate.startswith("http"):
-                                    stream_url = candidate.strip()
-                                    user_agent = user_agent or sub_lower.get("user_agent") or sub_lower.get("useragent")
-                                    referer = referer or sub_lower.get("referer") or sub_lower.get("referrer")
-                                    break
-                            elif isinstance(sub, str) and sub.startswith("http"):
-                                stream_url = sub.strip()
-                                break
-                    if stream_url:
-                        break
-
-            if not stream_url or stream_url in seen_urls:
-                continue
-            seen_urls.add(stream_url)
-
-            name = str(
-                item_lower.get("name")
-                or item_lower.get("title")
-                or item_lower.get("match_title")
-                or item_lower.get("channel_name")
-                or "Live Stream"
-            ).strip()
-            logo = str(
-                item_lower.get("logo")
-                or item_lower.get("tvg_logo")
-                or item_lower.get("icon")
-                or item_lower.get("image")
-                or item_lower.get("thumbnail")
-                or ""
-            ).strip()
-            group = str(
-                item_lower.get("group")
-                or item_lower.get("group_title")
-                or item_lower.get("category")
-                or default_group
-            ).strip()
-
-            block = [f'#EXTINF:-1 group-title="{group}" tvg-logo="{logo}",{name}']
-            if user_agent:
-                block.append(f"#EXTVLCOPT:http-user-agent={user_agent}")
-            if referer:
-                block.append(f"#EXTVLCOPT:http-referrer={referer}")
-            block.append(stream_url)
-
-            dynamic_m3u.append("\n".join(block))
-
-    print(f"Extracted {len(dynamic_m3u)} live channels from API.")
     return "\n\n".join(dynamic_m3u) + ("\n\n" if dynamic_m3u else "")
 
 
