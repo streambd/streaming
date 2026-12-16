@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-16 18:50:29 UTC
+# Auto-Updated via Actions at: 2026-12-16 18:55:18 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -11,7 +11,12 @@
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pnlqageszq/out/v1/ed01036b32ae4e92ac85b6f9ba3e6230/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",CD Castellón vs Albacete Balompié - HD stream
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=gV9hGkC37Xesz3ot2oR6U4wF_7bxzgceto7Rk2gko_QZ3mfLQ0x45s4Y9Uj6TkHZWgUt1o-QMG3eB6uyA6v5-VYGqpr4wJmyusL6sSzR56aXStbJSw-0oFYE6JWhuTNSXV7E8OeTAnWUMyLf1lPZ9ckpNdk0rbkOJm4LNRgKX0YWVMiLaTs9Co2zQ_yAFrUgaiU9DljGSZQsGxZMPgNW4IaAkFml-Ce8o25yTvib6XEOH4pmQ4v4q68L0Pjw84KrWPzda8wb27WtqlsTBHHuKFwEVWF1sbUkaB2dxrj4Owla4bsqAC-RdH26AhT6VWxBwjWbgYhHxOq4BxErWQktRgkkq5orX4ZyPA1w56ba934s6lr7Qfp4WoeFdE2EeI-4N-tnixALhNc-gC2GJAZJAA.RvjAtym_AVCxOzO6wwjW5_TqQ7hOFtFplVk_WQRneqY
+https://live1.quickscoreboardz.com/live/channel6/playlist.m3u8?wsSecret=da245fb7527e38a68f09bc3a65afcc6e&wsABSTime=1797487948
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",CD Castellón vs Albacete Balompié - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#EXTVLCOPT:http-referrer=https://gavang33.live
+https://live2.zktsva.app/live/300523.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",Reus FC Reddis vs Real Sociedad - DAZN SPORTS - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -34,7 +39,7 @@ https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/rgilyeubta/
 https://live1.quickscoreboardz.com/live/channel2.flv?wsSecret=af65dbe43a026d65fe68b38a1923dd03&wsABSTime=1797486086
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/330/image/dark",GVVV vs Feyenoord - SD STREAM
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=RFdqb6YlifpZOnDhlVC45ZWLDOBLGfv26mg93daYhBtjGtV3HOfSIqWG1CeAKGeQl6Au9s_Kowb52nvWxRkOWwUoUrl0KwcAr51nI2ZCYAIlCQtSo9Fmy3wjBZs0-mOxUcgKMx736CgD3PhpzXToOSdn5TwrilbQlwbMCCWLdcW78huEGAdeiN9-GmmitatJTc_5msC6FrBaODP7fU84zA5X3f9eXh7esWkWzcJNwOd-t7OyetcjDD-Rf9uiUo02h2yDrhFvwgP2r-r2WGrxxt3X9PN4dpIRTsoI2r4XfS1sKulpijNb241Sf4vfbW24rt1tsmY6vbAvKOivQtkh04GL4MDhb6aPulHdpiAkhy9a_FUoDUwu7LEeaKs6kPW2hebw7tWnYa21pp3KwOL7Jw.-tE-i7VHnmDCCBQ68-rhX84UWyiyeyxK0qeH3LYkrdg
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=wP3xQwOkhysrvd91wd47hzsKvA3YlWckRslJFhySfVlNXD2ycbskBkje_jy4O2OxOvn8sZDdZafdybsvF5ror2uOcOzy4Vn4NzyLAqACCXxpjhpS8EVklW0-4hcrk9eG59RoaHXnpWVnCkT4JNBlCVYUcR8raeeugdq7HhJrWcH7cMQGz0Ei--rTt1bkZkTIKJmjU4aluI-WuNA-J6Kmu24Qu1ySP2Usx4yseP1Qn-SJV4myKpFQT_I1kvYEVPhtFJhZhHnaNe6TCTwSEQBBMvrsUfLiSzCFtsw42LjjQEC3BPS-aEeLBPUYJTXurNRq1jh-qUs9GxPSB83DEiuobxGH_Tgw6C2-dcCtx25R7sz-wHSX7cISfIyZ5j3ELj6bXjswo0gfLbL-R75rLPJycA.qxc_Fzz8bo31FDa-Ov9LVg0pEqX4C8GqnYvu1KQX6fQ
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ILT20%20vs%20ILT20.jpg" group-title="Sports Live", ILT20 vs ILT20 - WILLOW FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -130,9 +135,6 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3eyutz3sbr/
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/GOLF%20EVENTOS%20vs%20GOLF%20EVENTOS.jpg" group-title="Sports Live", GOLF EVENTOS vs GOLF EVENTOS - SD SERVER
 http://193.47.62.59/hls/UUUU.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/CD%20Castell%C3%B3n%20Vs%20Albacete%20Balompi%C3%A9.jpg" group-title="Sports Live", CD Castellón Vs Albacete Balompié - HD
-https://live1.quickscoreboardz.com/live/channel6/playlist.m3u8?wsSecret=da245fb7527e38a68f09bc3a65afcc6e&wsABSTime=1797487948
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://iili.io/CjUgT6G.th.jpg",T Sports
 http://103.114.11.37:8081/T-Sports-FHD/index.m3u8?token=sbox
