@@ -1,9 +1,8 @@
 name: Auto-Update M3U Playlist
 
 on:
-  # Optional: Uncomment the two lines below to auto-update every 3 hours
-  # schedule:
-  #   - cron: '0 */3 * * *'
+  schedule:
+    - cron: '0 */3 * * *'
   workflow_dispatch:
   repository_dispatch:
     types: [force_update]
