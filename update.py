@@ -8,10 +8,20 @@ from datetime import datetime, timezone
 # --- Configuration ---
 M3U_FILE = "live.m3u"
 
-# External Sports JSON Source
+# 1. Primary Worker API Configuration
+API_PRIMARY_URL = "https://masfi-tanha.adriyanmimu.workers.dev/api/v1/user.json?username=DEMO1"
+API_ALT_URL = "https://masfi-tanha.adriyanmimu.workers.dev/api/v1/user?username=DEMO1"
+API_KEY = os.environ.get("STREAM_API_KEY", "").strip()
+API_AUTH_TOKEN = os.environ.get("STREAM_API_TOKEN", "").strip()
+
+# Optional Category IDs from the Worker API's "channels" array (e.g. 66906 = Live Sports, 43635 = Live TV)
+# Leave empty [] if you only want live match events from "events"
+API_CATEGORY_IDS = []
+
+# 2. Secondary GitHub Sports JSON Source
 SPORTS_JSON_URL = "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.json"
 
-# External Movie Playlist URLs
+# 3. External Movie Playlist URLs
 HINDI_MOVIES_URL = "https://raw.githubusercontent.com/streambd/streaming/refs/heads/main/hindimovies.m3u"
 BENGALI_MOVIES_URL = "https://raw.githubusercontent.com/streambd/streaming/refs/heads/main/banglamovies.m3u"
 ENGLISH_MOVIES_URL = "https://raw.githubusercontent.com/streambd/streaming/refs/heads/main/englishmovies.m3u"
@@ -24,6 +34,9 @@ PLAYLIST_TEMPLATE = """#EXTM3U
 # 🏆 Sports LIVE
 # ==========================================
 
+{DYNAMIC_API_LIVE}
+
+{DYNAMIC_SPORTS_JSON}
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://iili.io/CjUgT6G.th.jpg",T Sports
 http://103.114.11.37:8081/T-Sports-FHD/index.m3u8?token=sbox
@@ -483,8 +496,21 @@ https://live20.bozztv.com/giatvplayout7/giatv-210728/tracks-v1a1/mono.ts.m3u8
 """
 
 
+def build_auth_headers():
+    headers = {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+        "Accept": "application/json, text/plain, */*",
+    }
+    if API_KEY:
+        headers["X-API-Key"] = API_KEY
+    if API_AUTH_TOKEN:
+        token = API_AUTH_TOKEN if API_AUTH_TOKEN.lower().startswith("bearer ") else f"Bearer {API_AUTH_TOKEN}"
+        headers["Authorization"] = token
+    return headers
+
+
 def build_channel_entry(ch, match_title="", fallback_logo="", default_group="Sports Live"):
-    """Formats a single channel/stream object into a valid M3U block."""
+    """Formats a single channel/stream object into (clean_url, m3u_block)."""
     if not isinstance(ch, dict):
         return None
 
@@ -506,7 +532,11 @@ def build_channel_entry(ch, match_title="", fallback_logo="", default_group="Spo
         return None
 
     server_name = str(ch_lower.get("title") or ch_lower.get("name") or ch_lower.get("server") or "Live Stream").strip()
-    display_name = f"{match_title} - {server_name}" if match_title and match_title.lower() not in server_name.lower() else server_name
+    display_name = (
+        f"{match_title} - {server_name}"
+        if match_title and match_title.lower() not in server_name.lower()
+        else server_name
+    )
     logo = str(ch_lower.get("logo") or ch_lower.get("image") or fallback_logo or "").strip()
     group = str(ch_lower.get("group") or ch_lower.get("category") or default_group).strip()
 
@@ -518,7 +548,7 @@ def build_channel_entry(ch, match_title="", fallback_logo="", default_group="Spo
         block.append("#KODIPROP:inputstream.adaptive.license_type=clearkey")
         block.append(f"#KODIPROP:inputstream.adaptive.license_key={drm_key}")
 
-    # Preserve custom headers if present
+    # Preserve custom headers (User-Agent, Referer, Origin, Cookie)
     hdrs = ch_lower.get("headers") if isinstance(ch_lower.get("headers"), dict) else {}
     hdrs_lower = {str(k).lower(): v for k, v in hdrs.items()}
 
@@ -544,30 +574,18 @@ def build_channel_entry(ch, match_title="", fallback_logo="", default_group="Spo
     return stream_url, "\n".join(block)
 
 
-def fetch_sports_json_live(url, default_group="Sports Live"):
-    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-    try:
-        with urllib.request.urlopen(req, timeout=20) as response:
-            raw_text = response.read().decode("utf-8", errors="ignore").strip()
-            data = json.loads(raw_text)
-    except Exception as e:
-        print(f"Error fetching Sports_data.json ({url}): {e}")
-        return ""
-
-    # Locate the events/matches array regardless of root structure
+def parse_events_json(data, seen_urls, default_group="Sports Live"):
+    """Extracts live events from a JSON payload (shared by both the Worker API and Sports_data.json)."""
     events = []
     if isinstance(data, list):
         events = data
     elif isinstance(data, dict):
-        print("Sports_data.json top-level keys:", list(data.keys()))
         for key in ("events", "matches", "live", "data", "streams", "results"):
             if isinstance(data.get(key), list):
                 events = data[key]
                 break
 
-    live_blocks = []
-    seen_urls = set()
-
+    blocks = []
     for event in events:
         if not isinstance(event, dict):
             continue
@@ -576,7 +594,6 @@ def fetch_sports_json_live(url, default_group="Sports Live"):
         info = ev_lower.get("eventinfo") if isinstance(ev_lower.get("eventinfo"), dict) else {}
         info_lower = {str(k).lower(): v for k, v in info.items()}
 
-        # Check status (supports "LIVE", "Live", "live", or boolean is_live)
         status = str(
             info_lower.get("status")
             or ev_lower.get("status")
@@ -600,7 +617,6 @@ def fetch_sports_json_live(url, default_group="Sports Live"):
             or ""
         ).strip()
 
-        # Check nested server lists (channels_data / streams / links / servers)
         sub_channels = (
             ev_lower.get("channels_data")
             or ev_lower.get("streams")
@@ -616,18 +632,96 @@ def fetch_sports_json_live(url, default_group="Sports Live"):
                     clean_url, block = parsed
                     if clean_url not in seen_urls:
                         seen_urls.add(clean_url)
-                        live_blocks.append(block)
+                        blocks.append(block)
         else:
-            # Flat event object containing a direct stream link
             parsed = build_channel_entry(event, fallback_logo=match_logo, default_group=default_group)
             if parsed:
                 clean_url, block = parsed
                 if clean_url not in seen_urls:
                     seen_urls.add(clean_url)
-                    live_blocks.append(block)
+                    blocks.append(block)
 
-    print(f"Extracted {len(live_blocks)} live sports streams from Sports_data.json.")
-    return "\n\n".join(live_blocks) + ("\n\n" if live_blocks else "")
+    return blocks
+
+
+def fetch_worker_api_live(seen_urls, default_group="Sports Live"):
+    headers = build_auth_headers()
+    data = None
+
+    for base_url in (API_PRIMARY_URL, API_ALT_URL):
+        url = base_url
+        if API_KEY and "apikey=" not in url.lower() and "api_key=" not in url.lower():
+            sep = "&" if "?" in url else "?"
+            url = f"{url}{sep}apikey={API_KEY}"
+
+        try:
+            req = urllib.request.Request(url, headers=headers)
+            with urllib.request.urlopen(req, timeout=20) as response:
+                parsed = json.loads(response.read().decode("utf-8", errors="ignore"))
+                if isinstance(parsed, (dict, list)):
+                    data = parsed
+                    print(f"Fetched Worker API from {base_url}")
+                    break
+        except Exception as e:
+            print(f"Error fetching Worker API ({base_url}): {e}")
+
+    if data is None:
+        return ""
+
+    blocks = parse_events_json(data, seen_urls, default_group=default_group)
+
+    # Optionally fetch selected category endpoints from Worker API's "channels" list
+    if isinstance(data, dict) and API_CATEGORY_IDS:
+        for cat in data.get("channels", []):
+            if not isinstance(cat, dict) or cat.get("id") not in API_CATEGORY_IDS:
+                continue
+            cat_name = str(cat.get("name") or default_group).strip()
+            cat_logo = str(cat.get("logo") or "").strip()
+            cat_url = str(cat.get("channels_url") or "").strip()
+            if not cat_url:
+                continue
+
+            try:
+                req = urllib.request.Request(cat_url, headers=headers)
+                with urllib.request.urlopen(req, timeout=20) as resp:
+                    cat_raw = resp.read().decode("utf-8", errors="ignore").strip()
+
+                if cat_raw.startswith("#EXTM3U"):
+                    parsed_m3u = parse_m3u_lines(cat_raw.splitlines(), default_group)
+                    if parsed_m3u:
+                        blocks.append(parsed_m3u.strip())
+                else:
+                    cat_json = json.loads(cat_raw)
+                    cat_items = cat_json if isinstance(cat_json, list) else (
+                        cat_json.get("channels") or cat_json.get("data") or cat_json.get("streams") or []
+                    )
+                    for ch in cat_items:
+                        parsed = build_channel_entry(ch, fallback_logo=cat_logo, default_group=default_group)
+                        if parsed:
+                            clean_url, block = parsed
+                            if clean_url not in seen_urls:
+                                seen_urls.add(clean_url)
+                                blocks.append(block)
+                print(f"Fetched category '{cat_name}' from Worker API")
+            except Exception as e:
+                print(f"Error fetching category '{cat_name}': {e}")
+
+    print(f"Extracted {len(blocks)} unique live streams from Worker API.")
+    return "\n\n".join(blocks) + ("\n\n" if blocks else "")
+
+
+def fetch_github_sports_json(url, seen_urls, default_group="Sports Live"):
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+    try:
+        with urllib.request.urlopen(req, timeout=20) as response:
+            data = json.loads(response.read().decode("utf-8", errors="ignore"))
+    except Exception as e:
+        print(f"Error fetching Sports_data.json ({url}): {e}")
+        return ""
+
+    blocks = parse_events_json(data, seen_urls, default_group=default_group)
+    print(f"Extracted {len(blocks)} additional unique live streams from Sports_data.json.")
+    return "\n\n".join(blocks) + ("\n\n" if blocks else "")
 
 
 def parse_m3u_lines(lines, target_group_title, skip_first=False):
@@ -677,22 +771,28 @@ def fetch_and_parse_m3u(url, target_group_title, skip_first=False):
 
 
 def generate_m3u():
-    print("Fetching Live Sports from Sports_data.json...")
-    api_live_data = fetch_sports_json_live(SPORTS_JSON_URL, "Sports Live")
+    seen_sports_urls = set()
 
-    print("Fetching Hindi Movies...")
+    print("1. Fetching Live streams from Worker API...")
+    api_live_data = fetch_worker_api_live(seen_sports_urls, "Sports Live")
+
+    print("2. Fetching Live streams from GitHub Sports_data.json...")
+    sports_json_data = fetch_github_sports_json(SPORTS_JSON_URL, seen_sports_urls, "Sports Live")
+
+    print("3. Fetching Hindi Movies...")
     movies_data = fetch_and_parse_m3u(HINDI_MOVIES_URL, "Hindi Movies")
 
-    print("Fetching Bengali Movies...")
+    print("4. Fetching Bengali Movies...")
     bengali_movies_data = fetch_and_parse_m3u(BENGALI_MOVIES_URL, "Bengali Movies")
 
-    print("Fetching English Movies...")
+    print("5. Fetching English Movies...")
     english_movies_data = fetch_and_parse_m3u(ENGLISH_MOVIES_URL, "English Movies")
 
     timestamp = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S UTC")
 
     final_m3u = PLAYLIST_TEMPLATE.replace("{UPDATE_TIMESTAMP}", timestamp)
     final_m3u = final_m3u.replace("{DYNAMIC_API_LIVE}", api_live_data)
+    final_m3u = final_m3u.replace("{DYNAMIC_SPORTS_JSON}", sports_json_data)
     final_m3u = final_m3u.replace("{DYNAMIC_HINDI_MOVIES}", movies_data)
     final_m3u = final_m3u.replace("{DYNAMIC_BENGALI_MOVIES}", bengali_movies_data)
     final_m3u = final_m3u.replace("{DYNAMIC_ENGLISH_MOVIES}", english_movies_data)
@@ -700,7 +800,7 @@ def generate_m3u():
 
     with open(M3U_FILE, "w", encoding="utf-8") as f:
         f.write(final_m3u)
-        print(f"Successfully updated {M3U_FILE}")
+        print(f"Successfully updated {M3U_FILE} (Total unique dynamic sports URLs: {len(seen_sports_urls)})")
 
 
 if __name__ == "__main__":
