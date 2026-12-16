@@ -8,16 +8,13 @@ from datetime import datetime, timezone
 # --- Configuration ---
 M3U_FILE = "live.m3u"
 
-# API Configuration (Set STREAM_API_KEY and STREAM_API_TOKEN in GitHub Repository Secrets if required)
+# API Configuration
 API_PRIMARY_URL = "https://masfi-tanha.adriyanmimu.workers.dev/api/v1/user.json?username=DEMO1"
 API_ALT_URL = "https://masfi-tanha.adriyanmimu.workers.dev/api/v1/user?username=DEMO1"
 API_KEY = os.environ.get("STREAM_API_KEY", "").strip()
 API_AUTH_TOKEN = os.environ.get("STREAM_API_TOKEN", "").strip()
 
-# External Playlist URLs
-WILLOW_EVENT_URL = "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/live_sports.m3u"
-SPORTS_URL = "https://gist.githubusercontent.com/albatr0ssss/3cff7a26be49b1d352c15f615067e7cd/raw/tapmad_bd.m3u"
-SONYLIV_URL = "https://raw.githubusercontent.com/srhady/sonyliv_X_prime/refs/heads/main/live.m3u"
+# External Movie Playlist URLs
 HINDI_MOVIES_URL = "https://raw.githubusercontent.com/streambd/streaming/refs/heads/main/hindimovies.m3u"
 BENGALI_MOVIES_URL = "https://raw.githubusercontent.com/streambd/streaming/refs/heads/main/banglamovies.m3u"
 ENGLISH_MOVIES_URL = "https://raw.githubusercontent.com/streambd/streaming/refs/heads/main/englishmovies.m3u"
@@ -31,8 +28,6 @@ PLAYLIST_TEMPLATE = """#EXTM3U
 # ==========================================
 
 {DYNAMIC_API_LIVE}
-
-
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://iili.io/CjUgT6G.th.jpg",T Sports
 http://103.114.11.37:8081/T-Sports-FHD/index.m3u8?token=sbox
@@ -509,27 +504,25 @@ def build_auth_headers():
     return headers
 
 
-def extract_live_items(payload):
-    """Finds channel objects inside list-based or ID-mapped JSON layouts."""
+def find_all_item_lists(payload, path="root"):
+    """Finds every list of dicts (and ID-mapped dicts) in the JSON regardless of key casing."""
+    found = []
     if isinstance(payload, list):
-        return payload
-    if not isinstance(payload, dict):
-        return []
+        dict_items = [x for x in payload if isinstance(x, dict)]
+        if dict_items:
+            found.append((path, dict_items))
+    elif isinstance(payload, dict):
+        # Check if this dict itself is a map of IDs -> channel dicts
+        dict_values = [v for v in payload.values() if isinstance(v, dict)]
+        if len(dict_values) > 1 and any(
+            any(k in str(sub_k).lower() for k in ("url", "link", "stream", "m3u8", "name", "title"))
+            for sub_k in dict_values[0].keys()
+        ):
+            found.append((path, dict_values))
 
-    for key in ("live", "live_streams", "liveChannels", "channels", "streams", "items", "results", "data"):
-        val = payload.get(key)
-        if isinstance(val, list):
-            return val
-        if isinstance(val, dict):
-            dict_values = [v for v in val.values() if isinstance(v, dict)]
-            if dict_values and any(
-                k in dict_values[0] for k in ("url", "stream_url", "play_url", "link", "src", "m3u8", "name", "title")
-            ):
-                return dict_values
-            nested = extract_live_items(val)
-            if nested:
-                return nested
-    return []
+        for k, v in payload.items():
+            found.extend(find_all_item_lists(v, f"{path}.{k}"))
+    return found
 
 
 def fetch_api_live_streams(default_group="Sports Live"):
@@ -546,7 +539,7 @@ def fetch_api_live_streams(default_group="Sports Live"):
             req = urllib.request.Request(url, headers=headers)
             with urllib.request.urlopen(req, timeout=20) as response:
                 raw_text = response.read().decode("utf-8", errors="ignore").strip()
-                print(f"[{response.getcode()}] API fetched ({len(raw_text)} bytes): {raw_text[:250]}")
+                print(f"[{response.getcode()}] API fetched ({len(raw_text)} bytes)")
                 if raw_text:
                     break
         except urllib.error.HTTPError as e:
@@ -567,54 +560,114 @@ def fetch_api_live_streams(default_group="Sports Live"):
         print(f"Failed to parse API response as JSON: {e}")
         return ""
 
-    items = extract_live_items(data)
+    if isinstance(data, dict):
+        print("Top-level JSON keys:", list(data.keys()))
+
+    all_lists = find_all_item_lists(data)
+    for path, items in all_lists:
+        print(f"Found list at '{path}' ({len(items)} items) -> sample keys: {list(items[0].keys())}")
+
     dynamic_m3u = []
+    seen_urls = set()
 
-    for item in items:
-        if not isinstance(item, dict):
+    for path, items in all_lists:
+        # Skip highlights, VOD, or finished match lists
+        if any(word in path.lower() for word in ("highlight", "vod", "movie", "series", "completed", "finished")):
             continue
 
-        stream_type = str(
-            item.get("type")
-            or item.get("stream_type")
-            or item.get("content_type")
-            or item.get("category_type")
-            or ""
-        ).lower()
-        if stream_type in ("movie", "movies", "vod", "series", "episode"):
-            continue
+        for item in items:
+            item_lower = {str(k).lower(): v for k, v in item.items()}
 
-        status = str(item.get("status") or item.get("is_live") or "").lower()
-        if status in ("false", "0", "offline", "inactive", "ended"):
-            continue
+            stream_type = str(
+                item_lower.get("type")
+                or item_lower.get("stream_type")
+                or item_lower.get("content_type")
+                or item_lower.get("category_type")
+                or ""
+            ).lower()
+            if stream_type in ("highlight", "highlights", "movie", "movies", "vod", "series", "episode"):
+                continue
 
-        stream_url = (
-            item.get("url")
-            or item.get("stream_url")
-            or item.get("play_url")
-            or item.get("link")
-            or item.get("src")
-            or item.get("m3u8")
-        )
-        if not stream_url or not str(stream_url).startswith("http"):
-            continue
+            status = str(
+                item_lower.get("status")
+                or item_lower.get("match_status")
+                or item_lower.get("is_live")
+                or ""
+            ).lower()
+            if status in ("false", "0", "offline", "inactive", "ended", "completed", "finished", "upcoming"):
+                continue
 
-        name = str(item.get("name") or item.get("title") or item.get("channel_name") or "Live Stream").strip()
-        logo = str(item.get("logo") or item.get("tvg_logo") or item.get("icon") or item.get("image") or "").strip()
-        group = str(item.get("group") or item.get("group_title") or item.get("category") or default_group).strip()
+            # Extract flat stream URL
+            stream_url = None
+            for url_key in ("url", "stream_url", "streamurl", "play_url", "playurl", "link", "src", "m3u8", "hls", "stream"):
+                val = item_lower.get(url_key)
+                if isinstance(val, str) and val.startswith("http"):
+                    stream_url = val.strip()
+                    break
 
-        extinf = f'#EXTINF:-1 group-title="{group}" tvg-logo="{logo}",{name}'
-        block = [extinf]
+            # Extract nested stream URL if links/streams are stored inside a sub-array
+            user_agent = item_lower.get("user_agent") or item_lower.get("useragent")
+            referer = item_lower.get("referer") or item_lower.get("referrer")
 
-        user_agent = item.get("user_agent") or item.get("userAgent")
-        referer = item.get("referer") or item.get("referrer")
-        if user_agent:
-            block.append(f"#EXTVLCOPT:http-user-agent={user_agent}")
-        if referer:
-            block.append(f"#EXTVLCOPT:http-referrer={referer}")
+            if not stream_url:
+                for nested_key in ("links", "streams", "sources", "servers", "urls"):
+                    nested_val = item_lower.get(nested_key)
+                    if isinstance(nested_val, list):
+                        for sub in nested_val:
+                            if isinstance(sub, dict):
+                                sub_lower = {str(k).lower(): v for k, v in sub.items()}
+                                candidate = (
+                                    sub_lower.get("url")
+                                    or sub_lower.get("link")
+                                    or sub_lower.get("stream_url")
+                                    or sub_lower.get("src")
+                                    or sub_lower.get("m3u8")
+                                )
+                                if isinstance(candidate, str) and candidate.startswith("http"):
+                                    stream_url = candidate.strip()
+                                    user_agent = user_agent or sub_lower.get("user_agent") or sub_lower.get("useragent")
+                                    referer = referer or sub_lower.get("referer") or sub_lower.get("referrer")
+                                    break
+                            elif isinstance(sub, str) and sub.startswith("http"):
+                                stream_url = sub.strip()
+                                break
+                    if stream_url:
+                        break
 
-        block.append(str(stream_url).strip())
-        dynamic_m3u.append("\n".join(block))
+            if not stream_url or stream_url in seen_urls:
+                continue
+            seen_urls.add(stream_url)
+
+            name = str(
+                item_lower.get("name")
+                or item_lower.get("title")
+                or item_lower.get("match_title")
+                or item_lower.get("channel_name")
+                or "Live Stream"
+            ).strip()
+            logo = str(
+                item_lower.get("logo")
+                or item_lower.get("tvg_logo")
+                or item_lower.get("icon")
+                or item_lower.get("image")
+                or item_lower.get("thumbnail")
+                or ""
+            ).strip()
+            group = str(
+                item_lower.get("group")
+                or item_lower.get("group_title")
+                or item_lower.get("category")
+                or default_group
+            ).strip()
+
+            block = [f'#EXTINF:-1 group-title="{group}" tvg-logo="{logo}",{name}']
+            if user_agent:
+                block.append(f"#EXTVLCOPT:http-user-agent={user_agent}")
+            if referer:
+                block.append(f"#EXTVLCOPT:http-referrer={referer}")
+            block.append(stream_url)
+
+            dynamic_m3u.append("\n".join(block))
 
     print(f"Extracted {len(dynamic_m3u)} live channels from API.")
     return "\n\n".join(dynamic_m3u) + ("\n\n" if dynamic_m3u else "")
@@ -669,15 +722,6 @@ def generate_m3u():
     print("Fetching API Live streams...")
     api_live_data = fetch_api_live_streams("Sports Live")
 
-    print("Fetching Sports channels...")
-    sports_data = fetch_and_parse_m3u(SPORTS_URL, "Sports Live")
-
-    print("Fetching SonyLiv channels...")
-    sonyliv_data = fetch_and_parse_m3u(SONYLIV_URL, "Sports Live")
-
-    print("Fetching Willow Event channels...")
-    willow_event_data = fetch_and_parse_m3u(WILLOW_EVENT_URL, "Sports Live")
-
     print("Fetching Hindi Movies...")
     movies_data = fetch_and_parse_m3u(HINDI_MOVIES_URL, "Hindi Movies")
 
@@ -691,9 +735,6 @@ def generate_m3u():
 
     final_m3u = PLAYLIST_TEMPLATE.replace("{UPDATE_TIMESTAMP}", timestamp)
     final_m3u = final_m3u.replace("{DYNAMIC_API_LIVE}", api_live_data)
-    final_m3u = final_m3u.replace("{DYNAMIC_CHANNELS}", sports_data)
-    final_m3u = final_m3u.replace("{DYNAMIC_SONYLIV}", sonyliv_data)
-    final_m3u = final_m3u.replace("{DYNAMIC_WILLOW_EVENT}", willow_event_data)
     final_m3u = final_m3u.replace("{DYNAMIC_HINDI_MOVIES}", movies_data)
     final_m3u = final_m3u.replace("{DYNAMIC_BENGALI_MOVIES}", bengali_movies_data)
     final_m3u = final_m3u.replace("{DYNAMIC_ENGLISH_MOVIES}", english_movies_data)
