@@ -35,6 +35,7 @@ PLAYLIST_TEMPLATE = """#EXTM3U
 # 🏆 Sports LIVE
 # ==========================================
 
+{DYNAMIC_API_LIVE}
 
 {DYNAMIC_SPORTS_M3U}
 
