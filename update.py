@@ -1,17 +1,18 @@
 import os
 import json
 import urllib.request
+import urllib.error
 import re
 from datetime import datetime, timezone
 
 # --- Configuration ---
 M3U_FILE = "live.m3u"
 
-# API Configuration (Set API_KEY and API_AUTH_TOKEN in GitHub Repository Secrets, or edit defaults for local testing)
+# API Configuration (Set STREAM_API_KEY and STREAM_API_TOKEN in GitHub Repository Secrets if required)
 API_PRIMARY_URL = "https://masfi-tanha.adriyanmimu.workers.dev/api/v1/user.json?username=DEMO1"
 API_ALT_URL = "https://masfi-tanha.adriyanmimu.workers.dev/api/v1/user?username=DEMO1"
-API_KEY = os.environ.get("STREAM_API_KEY", "")
-API_AUTH_TOKEN = os.environ.get("STREAM_API_TOKEN", "")
+API_KEY = os.environ.get("STREAM_API_KEY", "").strip()
+API_AUTH_TOKEN = os.environ.get("STREAM_API_TOKEN", "").strip()
 
 # External Playlist URLs
 WILLOW_EVENT_URL = "https://raw.githubusercontent.com/srhady/willow-event/refs/heads/main/live_sports.m3u"
@@ -213,7 +214,7 @@ https://m.mxonlive.xyz/proxy-5441/auto_proxy.php?url=http://alvetv.com/moviebang
 https://d1rc86nwwc9fag.cloudfront.net/260723/smil:zeebangla.smil/chunklist_b896000.m3u8
 
 #EXTINF:-1 group-title="Indian Bangla" tvg-logo="https://iili.io/CEtU2af.th.jpg",ZEE Bangla [Backup]
-https://raw.githubusercontent.com/ahan443/vibe-tv/refs/heads/main/ZeeBanglaHD.m3u8#tawfique-iptv
+https://raw.githubusercontent.com/ahan443/vibe-tv/refs/heads/main/ZeeBanglaHD.m3u8
 
 #EXTINF:-1 group-title="Indian Bangla" tvg-logo="https://i.imgur.com/lLhY3yS.jpeg",Jalsha Movies
 http://live.balajibroadband.com:3500/live/457.m3u8
@@ -499,6 +500,10 @@ def build_auth_headers():
     headers = {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
         "Accept": "application/json, text/plain, */*",
+        "Accept-Language": "en-US,en;q=0.9",
+        "Sec-Fetch-Dest": "empty",
+        "Sec-Fetch-Mode": "cors",
+        "Sec-Fetch-Site": "cross-site",
     }
     if API_KEY:
         headers["X-API-Key"] = API_KEY
@@ -509,18 +514,22 @@ def build_auth_headers():
 
 
 def extract_live_items(payload):
-    """Recursively finds channel objects inside common API JSON layouts."""
+    """Finds channel objects inside list-based or ID-mapped JSON layouts."""
     if isinstance(payload, list):
         return payload
     if not isinstance(payload, dict):
         return []
 
-    # Check common top-level or nested keys for live stream arrays
     for key in ("live", "live_streams", "liveChannels", "channels", "streams", "items", "results", "data"):
         val = payload.get(key)
         if isinstance(val, list):
             return val
         if isinstance(val, dict):
+            dict_values = [v for v in val.values() if isinstance(v, dict)]
+            if dict_values and any(
+                k in dict_values[0] for k in ("url", "stream_url", "play_url", "link", "src", "m3u8", "name", "title")
+            ):
+                return dict_values
             nested = extract_live_items(val)
             if nested:
                 return nested
@@ -531,21 +540,28 @@ def fetch_api_live_streams(default_group="Sports Live"):
     headers = build_auth_headers()
     raw_text = ""
 
-    for url in (API_PRIMARY_URL, API_ALT_URL):
+    for base_url in (API_PRIMARY_URL, API_ALT_URL):
+        url = base_url
+        if API_KEY and "apikey=" not in url.lower() and "api_key=" not in url.lower():
+            sep = "&" if "?" in url else "?"
+            url = f"{url}{sep}apikey={API_KEY}"
+
         try:
             req = urllib.request.Request(url, headers=headers)
-            with urllib.request.urlopen(req, timeout=15) as response:
+            with urllib.request.urlopen(req, timeout=20) as response:
                 raw_text = response.read().decode("utf-8", errors="ignore").strip()
+                print(f"[{response.getcode()}] API fetched ({len(raw_text)} bytes): {raw_text[:250]}")
                 if raw_text:
-                    print(f"Successfully fetched API data from {url}")
                     break
+        except urllib.error.HTTPError as e:
+            err_body = e.read().decode("utf-8", errors="ignore")[:200]
+            print(f"HTTP Error {e.code} on {base_url}: {err_body}")
         except Exception as e:
-            print(f"Error fetching API ({url}): {e}")
+            print(f"Error fetching API ({base_url}): {e}")
 
     if not raw_text:
         return ""
 
-    # If the alt endpoint returns raw #EXTM3U directly instead of JSON
     if raw_text.startswith("#EXTM3U"):
         return parse_m3u_lines(raw_text.splitlines(), default_group)
 
@@ -562,7 +578,6 @@ def fetch_api_live_streams(default_group="Sports Live"):
         if not isinstance(item, dict):
             continue
 
-        # Filter strictly for live streams when a type/category indicator exists
         stream_type = str(
             item.get("type")
             or item.get("stream_type")
@@ -570,10 +585,9 @@ def fetch_api_live_streams(default_group="Sports Live"):
             or item.get("category_type")
             or ""
         ).lower()
-        if stream_type and stream_type not in ("live", "livetv", "live_tv", "channel", "stream"):
+        if stream_type in ("movie", "movies", "vod", "series", "episode"):
             continue
 
-        # Skip offline/inactive entries if status flag is present
         status = str(item.get("status") or item.get("is_live") or "").lower()
         if status in ("false", "0", "offline", "inactive", "ended"):
             continue
@@ -596,7 +610,6 @@ def fetch_api_live_streams(default_group="Sports Live"):
         extinf = f'#EXTINF:-1 group-title="{group}" tvg-logo="{logo}",{name}'
         block = [extinf]
 
-        # Include custom playback headers if the API provides them
         user_agent = item.get("user_agent") or item.get("userAgent")
         referer = item.get("referer") or item.get("referrer")
         if user_agent:
@@ -607,6 +620,7 @@ def fetch_api_live_streams(default_group="Sports Live"):
         block.append(str(stream_url).strip())
         dynamic_m3u.append("\n".join(block))
 
+    print(f"Extracted {len(dynamic_m3u)} live channels from API.")
     return "\n\n".join(dynamic_m3u) + ("\n\n" if dynamic_m3u else "")
 
 
@@ -687,6 +701,7 @@ def generate_m3u():
     final_m3u = final_m3u.replace("{DYNAMIC_HINDI_MOVIES}", movies_data)
     final_m3u = final_m3u.replace("{DYNAMIC_BENGALI_MOVIES}", bengali_movies_data)
     final_m3u = final_m3u.replace("{DYNAMIC_ENGLISH_MOVIES}", english_movies_data)
+    final_m3u = re.sub(r"\n{3,}", "\n\n", final_m3u)
 
     with open(M3U_FILE, "w", encoding="utf-8") as f:
         f.write(final_m3u)
