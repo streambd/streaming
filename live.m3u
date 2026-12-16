@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-16 16:25:29 UTC
+# Auto-Updated via Actions at: 2026-12-16 16:30:28 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -33,15 +33,15 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/e3ozww2yny/out/v1
 #KODIPROP:inputstream.adaptive.license_key=51c0ef23b17297e5c01cd7f36dd0a6ce:8823f713ba6fdb9bbe0a2ad82d309a4b
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w8kwdfmlgs/out/v1/3aa321e477504937a439b602e078eb18/cenc.mpd
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23674/image/dark",Paris Saint-Germain vs Mamelodi Sundowns - CAZE TV - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=34475edab991ad5e92548aebd710410a:501b209cccd323ac00bf5ac15b406cb4
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/3ynrpdanq2/out/v1/81fd4c26584044d2b1a1cc5b32fa9af0/cenc.mpd
-
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23674/image/dark",Paris Saint-Germain vs Mamelodi Sundowns - M6 FR AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=316b11f7fd8140b729df1ddd78def261:186041390d9edb3cd14ea0eb8a4316e7
 https://otte.cache.aiv-cdn.net/bom-nitro/playback/m/zjwiael6fa/zjwiael6fa/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23674/image/dark",Paris Saint-Germain vs Mamelodi Sundowns - CAZE TV - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=34475edab991ad5e92548aebd710410a:501b209cccd323ac00bf5ac15b406cb4
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/3ynrpdanq2/out/v1/81fd4c26584044d2b1a1cc5b32fa9af0/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23674/image/dark",Paris Saint-Germain vs Mamelodi Sundowns - Arabic HD
 #EXTVLCOPT:http-referrer=https://111superkpra.blogspot.com/
@@ -49,89 +49,7 @@ https://otte.cache.aiv-cdn.net/bom-nitro/playback/m/zjwiael6fa/zjwiael6fa/cenc.m
 https://superkpra.publicvm.com/my/1/index.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23674/image/dark",Paris Saint-Germain vs Mamelodi Sundowns - LOW SERVER
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=8HbIrIccM1NQLKoaK7O4ZyXx_EWa1gqGkZGevH9Ea4lD3riTUYi4uvPmqLgwMzKTAuHdOWvt73GN84CEocenyWXxLTzjB0Kua3YJvrUggkkHzdMEqjTvZmtHC7jzflQz2xt9-1d8m8f-_yC82PJF7I9Vmt28azZlG9yOcVjTfLcZAcSk3isy2OOKR_UIqZ3zcn3_I_Iy3pdH7vBG3VnO0CpCnO0IEE189w1TiAe1Lw7pC-3CgDtsA6jHBENFfnwyYDlU5cbsm_tPd-N9Jf2qxsFux9Ft9a0uamG9rNVek7a33jmfM4RCJ73GLfWl2YwARH75ydRCIcI_9STukmteDZ2IYCzd-YoGxbUChgFeaKjUqcKt1BB3AzS8lixQiA9qgnDPpVi_f_tkzHcqS0hFOA.WUAvbK_Z-0C9gGVcPPMs6RTJGPMl3CTTHNVJXvs1KD0
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",India vs Sri Lanka - WILLOW - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=9aca61d1dfc0022931f4862a2f9f1447:b46dd995bd7b5e84b39e252ab2282060
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ph2lmfqirv/out/v1/cbe57a78295b4426b54dfc29cc56f728/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",India vs Sri Lanka - TNT SPORTS - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",India vs Sri Lanka - WILLOW S2 - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=9aca61d1dfc0022931f4862a2f9f1447:b46dd995bd7b5e84b39e252ab2282060
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ph2lmfqirv/out/v1/cbe57a78295b4426b54dfc29cc56f728/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",India vs Sri Lanka - TAPMAD - AQ
-#EXTVLCOPT:http-referrer=https://tapmad.com/
-https://multiregion-asia-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",India vs Sri Lanka - HOTSTAR EN - [IND]
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=14d0c8ee09944c32bafea44a987d0000:74d35f4034b14854bd3ca83dd3aa2fb1
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169%20(Android/15)
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTHTTP:{"Origin": "https://www.hotstar.com", "Cookie": "hdntl=exp=1797432817~acl=%2f*~id=8ec368a5eb424365938a9a614032d60d~data=hdntl~hmac=2e64ae11d330c91c80a974e84039205a2e5648270a2ee02943667d3e71e97136"}
-https://livetv.hotstar.com/mp1/gec-india-1540068250/1d0752e2f605404886fec4ab49cc3350/index.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",India vs Sri Lanka - HOTSTAR HINDI - [IND]
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=effcadcbcc634296a6cf65e231f10000:569c794c69ea496e9ad1887f557ea4dc
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169SportsLovers(Android/15)
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTHTTP:{"Origin": "https://www.hotstar.com", "Cookie": "hdntl=exp=1797432817~acl=%2f*~id=8ec368a5eb424365938a9a614032d60d~data=hdntl~hmac=2e64ae11d330c91c80a974e84039205a2e5648270a2ee02943667d3e71e97136"}
-https://livetv.hotstar.com/mp2/gec-india-1540068298/9f99e1af0bdc465b8a3015e3a1a689d8/index.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",India vs Sri Lanka - HOTSTAR KAN - [IND]
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=ae315fa52d544372a525f8b947a50000:8224183f754244c09664e825535aea4e
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@Premium Plugx(Android/15)
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTHTTP:{"Origin": "https://www.hotstar.com", "Cookie": "hdntl=exp=1797432817~acl=%2f*~id=8ec368a5eb424365938a9a614032d60d~data=hdntl~hmac=2e64ae11d330c91c80a974e84039205a2e5648270a2ee02943667d3e71e97136"}
-https://livetv.hotstar.com/mp2/gec-india-1540068325/822fe9161d924f25a8f14d9a4e6f1b34/index.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",India vs Sri Lanka - HOTSTAR TAM - [IND]
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=8cecd7ec1ee04eecb49ddbdc8c420000:499ea72b59f14337a0acb057cd9dffc0
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@Premium Plugx(Android/15)
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTHTTP:{"Origin": "https://www.hotstar.com", "Cookie": "hdntl=exp=1797432817~acl=%2f*~id=8ec368a5eb424365938a9a614032d60d~data=hdntl~hmac=2e64ae11d330c91c80a974e84039205a2e5648270a2ee02943667d3e71e97136"}
-https://livetv.hotstar.com/mp2/gec-india-1540068337/9e957d4aa8054fdfa75a02de6c38e8d0/index.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",India vs Sri Lanka - HOTSTAR TEL - [IND]
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=4de245d511444b37a263c1d86ce70000:b326780ffb3d4dcf8d30fbc0f3008a22
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@Premium Plugx(Android/15)
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTHTTP:{"Origin": "https://www.hotstar.com", "Cookie": "hdntl=exp=1797432817~acl=%2f*~id=8ec368a5eb424365938a9a614032d60d~data=hdntl~hmac=2e64ae11d330c91c80a974e84039205a2e5648270a2ee02943667d3e71e97136"}
-https://livetv.hotstar.com/mp1/gec-india-1540068283/9fdb797729344658957bd7382590c557/index.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",India vs Sri Lanka - SS HINDI - IN
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTHTTP:{"Origin": "https://www.hotstar.com", "Cookie": "hdntl=exp=1797448492~acl=%2f*~id=5cc4e0abaee8bcead98e2d32b17275eb~data=hdntl~hmac=5621a97a9adc0220de8613211cc626eb6d8710e5a0a127ed6f7cdc1500d4ac39"}
-https://jcevents.hotstar.com/bpk-tv/3e2fc1dd48093e6be356a1120c941e84/JioHotstar/3e2fc1dd48093e6be356a1120c941e84.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",India vs Sri Lanka - SS HINDI HD - IN
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTHTTP:{"Origin": "https://www.hotstar.com", "Cookie": "hdntl=exp=1797448492~acl=%2f*~id=5cc4e0abaee8bcead98e2d32b17275eb~data=hdntl~hmac=5621a97a9adc0220de8613211cc626eb6d8710e5a0a127ed6f7cdc1500d4ac39"}
-https://jcevents.hotstar.com/bpk-tv/082c75fa2fec61647e9192140d488d30/JioHotstar/082c75fa2fec61647e9192140d488d30.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",India vs Sri Lanka - SS TAMIL - iN
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTHTTP:{"Origin": "https://www.hotstar.com", "Cookie": "hdntl=exp=1797448492~acl=%2f*~id=5cc4e0abaee8bcead98e2d32b17275eb~data=hdntl~hmac=5621a97a9adc0220de8613211cc626eb6d8710e5a0a127ed6f7cdc1500d4ac39"}
-https://jcevents.hotstar.com/bpk-tv/ee610073191492bdc18f85cafadf2751/JioHotstar/ee610073191492bdc18f85cafadf2751.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",India vs Sri Lanka - SS TELUGU - IN
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTHTTP:{"Origin": "https://www.hotstar.com", "Cookie": "hdntl=exp=1797448492~acl=%2f*~id=5cc4e0abaee8bcead98e2d32b17275eb~data=hdntl~hmac=5621a97a9adc0220de8613211cc626eb6d8710e5a0a127ed6f7cdc1500d4ac39"}
-https://jcevents.hotstar.com/bpk-tv/b4c84678b55d580d7a9037d265be102f/JioHotstar/b4c84678b55d580d7a9037d265be102f.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",India vs Sri Lanka - SD STREAM
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=c1LnmFekXfMBA6O0i9kHlhfX0di8KUxaPNuGqV41Xk6w7AK_jjqdTY4Z7frVJBTFpjAI5u7YoZHJNdFhYLpPbzIvStQUdHQK9-Z9LvjBmIjhnzjdUx7P12h24kPygDVtO7xc4wKjtJg4kmQI2OAfuyUukWdUAIXj_uUo5ZtMngUGyaHYWUmOMHtnwqxBQ_bQApiegBzy-gww-JANmUd5otFKxRumd-v8HAEspB8ap9rIGarhlO2ksAWwVUf2CmURVPNJ3gpmx7VSzrEh9qV36PEDQkli6Kj-7MPQY_JCbq_AoF_cR_b0Zm_up8JBGPgb6tpninBCZeRm2hYjduC3lrMRm5DPID0dyr4Xzr5okYYC69ij-_bjwAKaZffdULFKvcsub5ThGqtESFYcH_sbMg.XYzBYnATPxTH7OAPOW-9xQexxXtB8q2UnP8IkA7g8hk
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=x0Dy8c4Drfk7_EYgBN2VvxLMBJmolcrsZtvQh-hT7f5qcj0qaIw6-sAs4c38n5_Qs-6X_NNED60egRD8KbYiDn12a2ClzkIkxslB4ANL801buYqHsM3fsdIpV9VY-t5x_1qwCgTVxJEQpc_Ka5KTANLUUlFl578kpM60F-J1vF9IhIGzuIFsWum85fC854LRZ86Gao97zJKNqD5xKCPIs89MsDmk3idIXGSfNWw1JKuVAWq9yXBCWe-oc-4KwaZ1ulUkWD2AFaPRsFfni1V4yuTOWXOviBiyxPrHybUtfzOKb1TUlFMCcZauXn6gPkDOGsyEBjZ8hTEVsgnzZ3BY1mAC-DBPZfmI1gX2I835cTxoRhnlWDXdfJww7FgEOuMqWjUZWoIuhxX0cqAu8t_YOA.CVaBn-3T-NOLMArOpKAvcjDTAVBtIksZYwwSVDlY6wM
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",Scottish Open 2026 - TNT SPORTS 1 - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -153,24 +71,6 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/dash/enc/48ywi9f1xa/out/v1/32245ff
 #KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://dash2.antik.sk/stream/nvidia_eurosport1/playlist_cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",Darts Live - WM - DAZN DE AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=579f8471f03655bbc10e8c3d1c0263cc:66ed16890236fdee9d3938c7e884a118
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ispteluz42/out/v1/af41d9ed68314e6e8407db33b44f84df/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",Darts Live - WM - SPORT 1 DE AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=98f2ab49605f0469a4b97de40277fca0:7ed06b6908edc372f2cb8ef2df2615d0
-https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",Darts Live - WM - NOVA SPORT CZ AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
-https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",Darts Live - WM - SD STREAM
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=-NsSiCC4I5RITnbbHnfQwB1o8vWvLXlRudFcjYTAmeizLoGKIEGvaeHE1GgloEyvdC61AuHUWZfxUVakj1TjmDQYnc2wgp7-VTLlJ-9RX8_kVPkxUXne3oWrzsVLUJ6ocl7RfGgSHVJoG-vV8HNpJf2y038JoT0oewJPTtVVXiW2yEgoo60H_vmbFE-7c4adt_o_3oxe2zsReD8-tlm-mX_Vs0cluCNkA7tlcb2Kj59OLNGBDcgHKND8x-QyzkPD4vShLLBnss403emdLyXDyhvhXOiYWMHaHKnxHuz_1FyHPa3TZST3hVQmEbm9bB1xjjkC2pF0Z6mfDZXks8KqK9t0MANYOeINRqbrF4eoLwOlD17gG4PAgMyP2RE-t3UFZQ8A2rWzwQ1I8jcYdk98OA.TknHnZJiP_O9hHzQrb6KIeoPogOMkTwXjCJS87wH4Qw
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",International League T20 - WILLOW - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -203,7 +103,7 @@ https://dai.u0k.workers.dev/cmaf/live/2109038/ILT20S5-M01-141226_HIN/master.m3u8
 https://live.msnetworks.net/ten-sports/master.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",International League T20 - UNITE8 HIN HD
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=RuePc-vZvWZ5alQM6In4Zp2urRhO4O48qUwH9bswhwZtEJPi62Fkmb2gPFVYWI3nFNdVHdcxr3XFym7I_hagP_kkmZEsy6Vi8gM5JxxQPgTlpFe0uIEYQm9EBHPEc7G0JDmd78KGY3tZlD9E59Hk5wqCcHhSG7n7jcpcUwzmJwQ.AI93NVwiNhWkpEcfxF89Vat1rUK7cW6hZgf6S3ZnFSc
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=Nva7c1r3YokLkJtbDuXrcsFHWoH5wUc3phu5uvryMkkuxBgJPMV7PqQsgocxfBtaOYWSvrp2SBwSS7O4bnq-EmbHdM8rgBV5m6c0Y6ilHoltI37xaBmZioeyhw5bJ4hMSShHUS8DmQQRp_AwL3AVfjxnErxRLGIoIaSCz0haGQY.MqRjtpeTrwdmhHY6Gasko8splb0gOFcgLndzz-XSdYg
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",International League T20 - UNITE8 SPORTS IN
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -215,14 +115,19 @@ https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_
 https://live3979.zundrixmediapipeline.com/live/channel16.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",Al-Shabab vs Neom SC - SD STREAM
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=KBEwQ9EtlARll66PPmjFPhPr2r-KjKHnl4b8L24y4nroagtee2SlywYe23sjwEGU_vK-Dj_XDVvyms_1u6Um9ySXX24DfA0xqGOnNFQVGfbtGZ8cBc2lcIxye_QMUM80vCgbpuirlMeNm2sF0zc71tNE3Ml5159ubW5OyB7_HYlV3ItXmmRnZ5KKpuFUUHd40u6WYkb0k5MR2nR3AOlxIIHHvVAy7fK62MoUnshOzwLrpIedpOxS-a2Jx2PBhtG6l54teqZ7WC_Ye0c1E91SRc8SbJZY0xiZaoZfTXjbR3wFEEMh0ETsCkQJgKGU2ugeRUbQgcVNYyC4SphVm_NzmqWcDwLlw1dVYtTFTZF86_FdqdVECHizs_v6jEuvxUF6wO1Aba5_ZyWlMKdxLUGODQ.0K-GgNr-NOoZwo4KpRAGzZCEdHohjBBROsn6I4g65-g
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=UnDxXakUQUl48e14dE8V3_b18K9MSIn2Bn-Nd-b5cHcvRVRkz7qZBW0awf_cZs2bn2jmD8UxQ_BxWYQgvbRonyJFjw2HFBe9o7OZEwSnnQ_tZliktUDmazv-eJcfGCXgCBO5Jh4mmM_sfhRxZ_78MgTyrWwv-6blbfpW8FnjQ3h8I5EiCXE9oDIS4YXb6uif6FEaQh66yq8Ds_jnWPjdVsXxQDRo11LiAX8HYVCwXx-LtUtJkGNUOhuMyXNB6tTx5gfqWNBHJdoJB9jAfGrFpAUf7uyBlA4Ag2OzxSfdAeOB9WOz7ejOpcaSluXW4-3L6fi5EbOnK44zCv-0_kh-Y2Tj8WxVmb6ApNuz9SINDNxGHujiS-vy-o5118igGjU8vRrnFjXOIt-n9qPRL39y4Q.wY4THm6mNH3OMDLOf47mjnBCD3ZoP4DgQxzM5gqQM-w
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",Al-Fateh vs Al-Kholood - Live TV Live
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 https://live3979.zundrixmediapipeline.com/live/channel18.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",Al-Fateh vs Al-Kholood - LOW SERVER
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=dqRipGqZQuxtuF9AtUFbJIlLQGvfryNjFRSfTQ6shymA6AerCfu0TaIF9RaA6Djy5uXinHxQVrQDjE8-LIcslicrofhalo2vpmTetT0-QPW5YPeDF2MzawRGp_mO_5Z7zR2qbSCvzy08N2SxyVWhVDbcj_hz5G1oYfmF79DhdrYS_rdxbMqf-kvlpbQ8uavtrvVSmzYmzzi8p2qzJRtqehxHkmDW9lXHwSw1ZM_R8K3z45vNosovvNEt3b8QVh7b2udC7LHR6nzyzB_9OBI-gQXKE_o-ZF9GzpXBncnGoaZr_a02B1VMZgJO8pFO77vO6fZTpoduhxATaVtrwo0183XQhmC5Ctzmt3R_g5SHOtwTIqYlxXpjfzU8ZbGaoiiYOhYXjlpjzA5hgYdYRHHQj6V_SWA-EMtuYA0U5cM2mEg.TQd6-Tpzwb5ENi3rmZI3LWuXeJHuuEIKZV0zmtBbtxg
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=Rh5KpdWS_X6p5zIVZRVXYJdy7BnmmmqYOLh7GdWafyX3eEGFQHwbLZknjMykl0XgbZokPl2UQIRIVABHJoxI-XaTrsT_XOVXOEUUnewdDBwvDAfzu1ddsnlTm3GVxJQQhGNZ2sHbx9i_zKPkQ6spjbFWFrcYrbPhr3h7eh4hcUyoMOOR8qnUYGLwxeSpvUclROBerR5VmGlTL5JwYNjIsIekivoNoNQF4e-EB4e3Fs5mdYerlZyYfM_EqsFOtsYM93q_sY8GgM3_m8Ne-t_XUpbGjvAuP_jlHGvh6Xxtzfvbs3bD11-BEnC1mdDNa83qa2duwGd18_aOLNFipqmg9di70T4EdeUj1nkIVgq27GVsWApWEXd60kAftZHHl5vR3XmRAA0y9OLrS7TX6eq6KHj61dZOxK1fkdeIEsbr7-E.Ew3_repdq_0gw6dNDloTVFKkTjXolF5u7HhnoOUcWOE
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",Al-Fayha vs Al-Nassr - DAZN SPORTS - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=a2d7501fc88a6575009dca5908730cf5:d59c3b13ef502c24b8621a5fa0f72fb5
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/krutqlgdkg/out/v1/23e45d438edf4c71a591a10c13227cb4/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",Al-Fayha vs Al-Nassr - DAZN AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -268,7 +173,7 @@ https://live3979.zundrixmediapipeline.com/live/channel15.flv
 https://live3979.zundrixmediapipeline.com/live/channel15.flv
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",Al-Fayha vs Al-Nassr - SD STREAM
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=mmQ2vfNTmevKd4i4CyrBPOzHMw7RST3-zAtAb5V3y3PSEogaLUrQO96t88YWJy27GGW7JdFbK2jXcEoGVYI9lQxMMxHKmM5llsZQOh0aOLKBAT3eL6ewivXQOi7hweEGNZV1_swD2dSjPlUVQ_TI83vMKdRqh5F8sAKuMzNkRVRRbOK5CeK0qqY2tHIKvt21n7BIWRNRQxpk2BtqVjL0_ixKrbOP0EkRMraPMujcva1H61pQuohr67kEUf5OMOfVHuQCU9C4bdMrSBuxx3m1v0VF2Dh8rserYriGMtLm5pY-BD6jhZjsCsBkXSHsi_DgEhm4u_fccDluuXiElC-ePZJ995AF2q2n_5HRrWStAnhFGwrCdi77iMhK7WEr5KBhyyN-JzJKnVMKdm94_cdryw.Ps4YurT8CvCjmiKr9lfILrAoGIYV5N7RMyHqZt8B5-Q
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=hhscIzb4NIBwXw-vjIuZWSPH5kDhtbEdgKnjEHH7039StbrTumoIsEP1jM40R2B91nOaJpHIYUbwbwYuCrryolTVb6j4GqQyoSf0i0wMeTOqYMrbt1GhHprJ71ygkcrceZS1OobWPuE8dCnahGn1TZ62dtOmsKeqA_glvAAz1DpFx1UTfu47J-CJ_goO2mlO6TTFBYb7NziXixVMRmqH9dbj-kvJUfxaMKIX3Xjl0DGWSIJG6gI-ml21dDOXtg9NamISFYnMorF6oQ4SEhcXXXJW-ptGmrqbISMZ6gzyD_uXby38HZN3zn9LqNV7gwrsGW9nslMs_Gaix-kqW5i5v8fb-lJa_325Xqvk7ZLbWzotHdVeA2psf5zupJDdqP2Gx_VbV-iBz7gT5SKsvFAasw.PKJtDZ0samP2LSKNPOu4zxF2tKMmDVi2XMBZaVNV1QQ
 
 #EXTINF:-1 group-title="FIFA Intercontinental Cup" tvg-logo="https://pbs.twimg.com/profile_images/1800424366703857665/cFuM2ynZ_400x400.jpg",PSG vs Mamelodi Sundowns --- CH 2
 https://rrty-sound.hunbiad.cn/rrty/sd-1-4669725_gqzm.m3u8?auth_key=1797438401-0-0-f6b1114775d199830b2394d903d509d6&token=8cd5214f1aba2199&device=4&platform=rrty
