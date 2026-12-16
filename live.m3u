@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-16 08:15:21 UTC
+# Auto-Updated via Actions at: 2026-12-16 08:20:19 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -29,6 +29,18 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zuakwsymhm/out/v1
 https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/fxasfgzp1r/out/v1/1745c8759f9e4baca74e9b93b687520c/cenc.mpd
 
 
+
+#EXTINF:-1 tvg-id="tapmad-20716" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17968866901020x576.jpg" group-title="Sports Live", India vs Sri Lanka - 2nd ODI - Sri Lanka Tour of India 2026 - Server 1
+https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
+
+#EXTINF:-1 tvg-id="tapmad-20716" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17968866901020x576.jpg" group-title="Sports Live", India vs Sri Lanka - 2nd ODI - Sri Lanka Tour of India 2026 - Server 2
+https://serieAleague.akamaized.net/hls/live/2107107/tap-BK-PSL-D1-E/master.m3u8
+
+#EXTINF:-1 tvg-id="tapmad-20817" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17962867741020x576.jpg" group-title="Sports Live", Sydney Thunder vs Adelaide Strikers - Group Stage - Big Bash League 2026/27 - Server 1
+https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
+
+#EXTINF:-1 tvg-id="tapmad-20817" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17962867741020x576.jpg" group-title="Sports Live", Sydney Thunder vs Adelaide Strikers - Group Stage - Big Bash League 2026/27 - Server 2
+https://serieAleague.akamaized.net/hls/live/2107107/A1@25853-tapmad/master.m3u8
 
 #EXTINF:-1 tvg-id="tapmad-20906" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/mobile_large/17969008531020x576.jpg" group-title="Sports Live", Kerala Tigers vs Westside Falcons - Group Stage - Melbourne Super League Premiers 2026
 https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8
