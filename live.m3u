@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-17 01:40:20 UTC
+# Auto-Updated via Actions at: 2026-12-17 01:45:36 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -53,10 +53,7 @@ https://live.msnetworks.net/ten-sports/master.m3u8
 https://live.msnetworks.net/ptv-sports/master.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",Boston Celtics vs Washington Wizards - Live TV Live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://sportsbite.org
-#EXTHTTP:{"Origin": "https://ppv.ppprb.workers.dev"}
-https://sportsbite.org/selfhost/cdn/s-937d7c63dc901c010c68.m3u8?cdn=1
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=Jk19kOGlNJR14nvggKTeX8uNiNkpxBqkyfJi-52xsIUyRWRqjbV363WMl8uu667dOwsbMrXxbm_EfXjk5s75CGn_wnXBHQQU7NgksMklEhnBYywLXfif3l_AN0cuVFeCGzQZ8zkLNUVEs7ZKSVKV8_uH_yCebRdjeklAXtpdABqo7BEiB7QlX2b3F-ZL2muGJJj554C3ZAHgDWwMCyoqfdt77P6ztHXAqHeMCk79QWTRWvyXC2Oh3Il8Lkl4uVhtcAFMOtAQF2Glq3eY5qS_icgM1piftU2M1VFftTpbdZLDQKRapUb1n5xhtFbHRpLHAFvWW3FHp7bC70BKHx8GFn7ZR9aNY_3jR6QEXVFVkb786xw3FVeHmYnwku4HXs2bpcWI-NCIU-Xev5CFVqS75w.GsUpGvCV9NpSVZM5ilZogKEDKOOjAOfeY8lsvuhwONU
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",Boston Celtics vs Washington Wizards - FAST HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -64,7 +61,7 @@ https://sportsbite.org/selfhost/cdn/s-937d7c63dc901c010c68.m3u8?cdn=1
 https://live3909.quarnexedgedelivery.com/livecdn/channel-1.flv?auth_key=3000001797438788-0-0-d675d5165080a0dbf67c1d18a3f710d1
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",New Orleans Pelicans vs New York Knicks - Live TV Live
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=LgSY4paTxFeHFkhojZFTteH1sTHAiO-FBmC8B_5r3GftXPSkgRl9_o1Mo8e0lKCFDX5LHjrMlNa9a2yl7tiIvzLkkbGiZ77xBuEjlCv1lzFzSMo2sd5rb-cZ_pugOlMshzf8MH1PI24ZSjLR-KvVJLQxqG9RzYCoD3z_fn1Lft4yMxZA0QX9mVHH1apz4L5DUnfr3RTllC7ma6X4qWWcVExjXZaPgnM8oq2rvcYSKda4MaFPNSfE84FTrPHLcID4I1vGJ9sMkRn-Yc3pYbG1ljvQ24ILpLFpJUxN48lh107jItiYCYq06hNXffvyGSPi4wLqeuXFhw2ckDHQi3XbjkWYfxZAdGagxhzZkqxOH1XM--daXnYvE1fvtUqqwaqlfnFs8OL4EjQHeeZQ0tMYOg.XZBvRd8QRi2gEEoLuThYofRGOqR0UfcoDlwbjVixv3M
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=3Vd2k5azwoe81AaBMW2SZLswfAsBIlIN37paX9M76EZEHStQ8OtSg_1feixKDbLnfCvI0fDFiZOh5UNjC974tV2Xf1kQmy5fLTAnRwsGS0U_N-B5fn5aA9fr2nWEZIu8MqU1GT-thLoWs4yawr4PYVtkKSC4sJZr6rZfquP4ns2hEjksz98G_n6bn0Oowl8GGfboZj1RnT51Aco6E2pITFKq5f5M56NWMsMi2P3K5VXtrVNDrHu8kUwBaonaFa0oUrLOr99bH7mgG0Kg1b0tRPGTZpARHu3_GZ-_xDHmnMXdTvnoWBY-f4XAIM3qPXggQof76rfhZXO3g6RFjRfr0_ecFT7eQjdKvtuXAf1ZaVK9lOLhPHvCPN-2QUIXambdzIgAJEj76eoEAUvLr6sG3Q.pmog8En8ZVKregzTxBvbqikCgAMuPv7DUg2HUzf4eeU
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",New Orleans Pelicans vs New York Knicks - FAST HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -72,7 +69,7 @@ https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=LgSY4paTxFeHFkhojZFTteH1sT
 https://live1.quickscoreboardz.com/live/channel49.flv?wsSecret=a222d10d10e904a4ee4b285cd0445d6b&wsABSTime=1797490703
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",Houston Rockets vs Milwaukee Bucks - Live TV Live
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=OjNGF38K4GWef9ceZ2kjSM-nTVKpfQ5YixxO-S9uyCcZMniRBWNUdCs4p8CN8pUzV32SaR-H82WHuCjDtWx4D3Vh9A2NbjZtQhgl3upU_Lm9XWYBW2SCIFQ7P-CeMD6ZAcnKpqkAmzpDO_MAO7OaZuaRcfl-gBmO7BST9tL8rwL2GwY2Uep3ra8rOAe7zQ-cvhAJylxMgC4X6ccFFaPY4wtYx9luvJXk7i5COv6bGj6bIxTLaWHIhgGSgMMO-wI4Qw0R3JKq8qT_HY8uJd9W-UFewkIEPhdY85DV1trlSw8kKueH59ylefSZ52K5PQHxhjIRQmpDrxFv2hyvHdNIvIyDMvz25NbFxOn0h87z_7sUNSo7eNdiMMF2fbePsSrQTDE9MwPBLhpocKvoUvxIGQ.rOAWZDmk0Tnr3nJ_ig8FyldqPXcFOBeTh2nVd7MOMZ0
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=SBi1vRpKGfSCFxsSHprD5CH4S8z1dXSw-kXRbwMhVA-R7YDtAnOe3l_E0D13or_kw51zERBWYM8XgIwMCrkmrkGdBApx5WskWU7sfTtbbkIcJeAaxruSMHlLPUhnpv7xV6mEm1AgxNTs4CAp9VtoVlcrUvj4f1r-gKRhbv5qXSUvPMn-NmlbkebcvKG-kZIaG8tvIHTraWgd3laMu_bD58MU4TNq4iQpaAFnHtK-K3RCTQ8uwoxDXa7F8yoqPBQjgIns1DuY-hLimLy4USP0_vgpi8iLbIC-5eTNZcOh7J7ot3ixRaXEKeWgKIWZ_lrvU9YkcJmks-9BoWglSSgeyVRzxC-Xy9yI8l-tkMFlqKZ9D7a1GgpoZTis_RLO76ggqRFP1amY6cfAFQ6wAsJLlw.yAmwVuTmBwTgndxCDhQEtLRMUfQ-m_xlevrfkUcSKF4
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",Houston Rockets vs Milwaukee Bucks - FAST HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -80,7 +77,7 @@ https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=OjNGF38K4GWef9ceZ2kjSM-nTV
 https://live3979.zundrixmediapipeline.com/live/channel27.flv
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",Charlotte Hornets vs Los Angeles Clippers - Live TV Live
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=YP1EIDuECKQK4S3toHP4ETTHTT1Fen_N3pDI8YytpyAGSi1S3f3HhcLuCVIM5J-zKecLZDe1FHpHHPVWj0hQ2zkgmf-V9m33sTTBgs77j2JsiuEsBwx-hhlGAGPwL_LcvZAf32yZXw39YfyPtv_xPgZJoRLn3g6qhNAk90f0n3R0hBMFywcuBPdAfokeoOW_u_1VeMpK0vtOBp_rg42ERxRq6ypeI0c87tRuH1ITij0_i-qAO4aSevj9Z-FPCgg5TSjalXx4-17RNnQLSvovADnO2r96QtOIhHK1hT8ZdJO0uQ4eg7m815bwWjLbRWq8eSp4QuF00lIOZ2yR5QHqCokWqnQVs14q-lb4TwYo8QBquJGrh4HJT4TLd0UN-3uWZiOTxvWdKUDsqSN1sNAkY8FRojL3oATN85i68_ngmoc.6jrhlRcGILDrLDVgkaQ-TtKWxQTkjSzUtv8ySxp8Xf4
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=LBZErXELyKY825uI_3bIEO6YIRhF9U631UnIVkTzf5NmfTg-9DjX24dx9KDx3E6f2k1Z68nQTMqZdSS7oPoGxZ_G3d-vKcFMa738lOYCLw_mjypyTFP1n64N8UPWGwE8Sk7urTniProLwCoxo9o-4OBE4jjsbkXpcVRrYp_3rIWmERhe5xl2IKD5wVSHOf1Csr6vXMk2wIVd31bUl2wP4ljm7vpID6BScFhYGP9VBr9ZmMu712zcqC0GV3FDuDiFaJ1xC9V-23LptsAHQurlquBwoJT1Px4YwgdN4gMUh04741Eay1E4pD8zpeTG9SpYYThA3v6SsRvAY-V_fAsrIDYfqsoCauPyvX3g7rrz6zyJsCa2zhlL1SBLXoomZcfdWpsZ8efYN_MKihdGCBn3ew.7lzTV3-vXD0ssHfNg8N6GKUydo2fL0ME9gx9Mxz3kAg
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",Charlotte Hornets vs Los Angeles Clippers - FAST HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -88,15 +85,15 @@ https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=YP1EIDuECKQK4S3toHP4ETTHTT
 https://live1.quickscoreboardz.com/live/channel45.flv?wsSecret=d667ff69980b6e1b3f559ed983614a3f&wsABSTime=1797490542
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",Detroit Pistons vs Phoenix Suns - Live TV Live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://sportsbite.org
-#EXTHTTP:{"Origin": "https://ppv.ppprb.workers.dev"}
-https://sportsbite.org/selfhost/cdn/s-42aea73246cbc9a5689f.m3u8?cdn=1
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=Em_Bq8ym8KZOxC2aQb1qaK-SwAI773fNO9XPxhH0BTP3w1nRLWX-ld_SzMHtxiLux5JCa03dXcDCBg_xnbki5dx2GTrhB3_v2GYGrtvxb8et0VUZdKM5WKu-kBGp1PBSEgHAH-KQ4f2FesfyvnKLiKV5akfe_Qae369zx8o2QTU2qTDrLpb-ct9wIgyE6L0-94ab37dtKLIVxaT3ktfhizxkYSMSwYxakbP8fcznSb-4IBsoOz86b9TI8YzrTJYU6Gr4FIY47Chfer7B9iM64O4f6BhPJME691RtSwqLDbuWwB02eBzgdWWNxu6Xl0vu96t9yuCGxJ9nDD64jjCImaJTh7vDnx2HPB7AgwB7v7wrSooDGjBm9bdVub8FHKIx0yODciCSk5z2jEzomutYDA.O2_GWq1bXfrmy4JGEK1hDXR3bzQ6jULla9_qoizZl8E
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",Detroit Pistons vs Phoenix Suns - FAST HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel44/off-tvc?is_off_add=false
 https://live1.quickscoreboardz.com/live/channel44.flv?wsSecret=a0d42b366937784884e568778636b7f6&wsABSTime=1797490568
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",Oklahoma City Thunder vs Sacramento Kings - Live TV Live
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=4NXBOaiWBtCiREfUALHwZLXtG6LUrYSBqlvsm6Iy3qQFkifvcLxAVNtyWpEHFQEIRw48R0YMI8Qua8V52MCrT1_yRqaLXfB33O1JEzV0j13HanlQTr6GREMPUOiNH7N2DkWVGaq6KqEvsAMpgmUNnb0e5gZiQuDtxfLmQ1Thwuhc60pj8rYVrxhEeas1cDIIUAUGGeMAWjUF9Koc1YPrPO7weY2yytDCyz55uhZz7AyorXhrsIWB1F1lEob745BoWPQg72rWPD7hD-zZl96phG3mmpH07RZ8SrbNUdwwBfGU50co6TzVN-XlH_cc3BT1bO0hpohy9xMLPwcZ8FyzfWsxpjHohSfxwXYJ6HS69iQX6tQsoTBfQoPGHkBWxD7u6KFG8qPWaxW4JIx3P1ourQ.afYd0MMKX7TA5x50ocElDq2wMtubNVzd9OvvpC6MvtA
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",Oklahoma City Thunder vs Sacramento Kings - FAST HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -104,9 +101,7 @@ https://live1.quickscoreboardz.com/live/channel44.flv?wsSecret=a0d42b36693778488
 https://live1.quickscoreboardz.com/live/channel48.flv?wsSecret=f26387cf76e1c1e1458a6aad662fabc0&wsABSTime=1797490772
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",Memphis Grizzlies vs Miami Heat - Live TV Live
-#EXTVLCOPT:http-referrer=https://ppv.ppprb.workers.dev/
-#EXTHTTP:{"Origin": "https://ppv.ppprb.workers.dev"}
-https://live-en.aisports.cc/moviebox/3038150405265018688_3_2672444046068576304/playlist.m3u8?sign=da70f95145ab733a2942730fce1a6416&t=1797470935
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=kL1p1_0JZqXX7RkjrnIqyYT5Ttv08mrsdvn7ybqNtlorVfL5kp0O_ZIKu4IGpShVtxLGKUCAEtBfYL1gGs9bHNkEH9gc3GAlIgANJH0-XpI4Uv0vTEXH9laQfIczMi5RoW5ExDYepvM5wCK2G0pzrjERsoNm3jWQZkXWZXsdEA35MqC5pcnlGLBZ9QXcyZVR6atLvANX2Yxf73saqVHrzqhZSqUO3zI4FohQFcSl8aQL7EW9qu0y-fuN0vePIDT-GbRe-faYWC_oHGQWZp32Bcqk7cDAdiNeoKQResUVeGrN0dPKDdkCsnbA_ovKuKJEvZYiV8SdPcuPfdNuD37Lqg2arl_y7Ei-Xh0StOZ6-0pXbQg_4vK_oH2oMuztOINQ1wFRuuRScFMiVJDeDTqMxA.uzK6XQfJaxNvBgADJZxR8sQfT6BqKiWd5oIDvTNkrOk
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",Memphis Grizzlies vs Miami Heat - FAST HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -114,10 +109,7 @@ https://live-en.aisports.cc/moviebox/3038150405265018688_3_2672444046068576304/p
 https://live3979.zundrixmediapipeline.com/live/channel25.flv
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",Indiana Pacers vs Golden State Warriors - Live TV Live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://sportsbite.org
-#EXTHTTP:{"Origin": "https://ppv.ppprb.workers.dev"}
-https://sportsbite.org/selfhost/cdn/s-c5ee3e15585ff0da66be.m3u8?cdn=1
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=0-IdQES0Jl5P0NdDH4lRiUU58ue0h-ymyMQJ7YDf0FqiX-RUl4UivPUtW15S7Kyym1ED71RGJ8S5PI8k4vSvTesMLk2IUeepqdfDarUZ8tJ5kfhMlwcaD6nuBdOuAJCxzUyzHpYNxrOfTVO6UyqD7e1Ja2uLUgC22H0-HRl_e2Vtf3Pj8XzRFisGdxrQT2Am1rS-X7ZX52LgJccdXOpWdGaT2pHi6VAtRv8bN1OyIp-lTmCEnd5_sQqMkpWMYlq1pZPfBFxSC3JYY3P5JimGNBEm_EtNrFnNKKtGKcgRzYMV96wERLvBuEAd-CjL2O98GKQwTNeN73ZpdWSBrRDSbNUe4WOOd-qIOqk4xHPvfJ0w43fsXwvps2sQIy2z3wSTeQous2xozi0ey_mN58hLqQ.T4XIgAxUJZyhiKIWJGu56CckV1rpu9USgOicY1uGVw8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",Indiana Pacers vs Golden State Warriors - FAST HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -125,10 +117,7 @@ https://sportsbite.org/selfhost/cdn/s-c5ee3e15585ff0da66be.m3u8?cdn=1
 https://live3979.zundrixmediapipeline.com/live/channel29.flv
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",Orlando Magic vs Cleveland Cavaliers - Live TV Live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://sportsbite.org
-#EXTHTTP:{"Origin": "https://ppv.ppprb.workers.dev"}
-https://sportsbite.org/selfhost/cdn/s-ed81c8d359b9fead0814.m3u8?cdn=1
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=cmkrmkp0-TlSMjytz4J8faf3sgXq6Vf-zEW21okmtSs8ZIeYCHoMQciB3gMnj5lHTXtubGUVwQITKpTHMJxzdbEGqyTjx4fs9XMmm1cgQiBhodFWWcd3724CjzsF4cbhMSoQz7KA0JaPYH4-N9_I41ObkCVAnFV7_wApdxpTImLZ2IfaKxgihzKH256PJerziOxXdFIexXbof8RaWTNKKgsGVOlomvKu_NC8FLflnPHymNhroYfjHAUaOvdxTP61eQj3CoGVTAVeTxljssUIES-6EWVuKAmRDbu0INBjYj7GN-ZpLJTOiaEhm5TDM4PxN6qS3INmaElGOhLy3klO5G0GI7VozFKdb6sx7ceCwpqvygjxuYeLzRWu4J1iMWmk7Z9KblNiNWJlObqjR4O7kQ.Hua02a2m1VbeNKpSZua9mDGUvHH_Ynrrohj5AgAfsk8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",Orlando Magic vs Cleveland Cavaliers - FAST HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -139,11 +128,6 @@ https://live1.quickscoreboardz.com/live/channel43.flv?wsSecret=fb280e3087d19aec0
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",Toronto Raptors vs San Antonio Spurs - Live TV Live
-#EXTVLCOPT:http-referrer=https://ppv.ppprb.workers.dev/
-#EXTHTTP:{"Origin": "https://ppv.ppprb.workers.dev"}
-https://live-en.aisports.cc/moviebox/2461689652961595200_3_6359977347210798728/playlist.m3u8?sign=73677317f7fda3478e9071f89614808a&t=1797470935
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",Toronto Raptors vs San Antonio Spurs - FAST HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
