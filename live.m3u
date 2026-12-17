@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-17 14:20:24 UTC
+# Auto-Updated via Actions at: 2026-12-17 14:25:21 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -26,6 +26,11 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/dash/enc/48ywi9f1xa/out/v1/32245ff
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://dash2.antik.sk/stream/nvidia_eurosport1/playlist_cenc.mpd
 
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",Darts Live - WM - DAZN DE AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=ec2d5a0e996b7b50eecccd72377036a8:7dd66bc673bae92485a945cfd1bd0f5c
+https://otte.live.fly.ww.aiv-cdn.net/dub-nitro/live/clients/dash/enc/v003sehqba/out/v1/32c51ceea9ed425ca52261228cd1f925/cenc.mpd
+
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",Darts Live - WM - SPORT 1 DE AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=98f2ab49605f0469a4b97de40277fca0:7ed06b6908edc372f2cb8ef2df2615d0
@@ -40,7 +45,7 @@ https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
 https://admin2.formaturamaxi.com.br/darts.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",Darts Live - WM - SD STREAM
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=8HphnqScT39okO64Xv4Dxn2GvosFO65hKPXoQyj3U603KfW1VL0euurxP-V6Etf_hYgt7lTv-7ct3hBXi-hKONybELr0WzlHKHx8xiVyQBydSx01SV_uX9Gajj1GI3lalG2nnbhXvS3zVYYfOmTXuTDRx0yoNpjU2rrGkjiJ-r87Ny49XeuOjcjzjsU-Fld_s6ToYwVsp-fE5D7jCWO-2_fy254v_z55CWd6wezHtHwD9HkCVVZqSagCE9grHNYULKjoz6YsFc_OVivWzJ7gd5az-FF9KElTBYtRS8GSrWdnnzxi4GLe7BAgBJ70LnGSoCZdpquKBzy4uPC4CNMXAYPhWAzcXv8WK14xVMD6O3q19Qu6S5aZwwHwzxzlBAOwyIu8DY8eeS78QN8C6EKIGA.xS6JV5N9tE4jEctOE_nlrWSZswYYDPYuE98KStO2O3c
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=yBRLDeytAAa-d1BrR-yNMPPLjN1iuA0cQVh_qd2UFjZWUaO9Oz7Pm01v2ptBdm4KLrGREqvcthv_Ql5JB4CV3QSV2Xzym4ADI2YKhZKKvaDeAyuwtmbZ6zgLhseXf8jh3c81kA1d8zyfo4jlwqt_XkbW7k6v8GW7hQYamQ8XlTB3wFYpL0_xK9eeXVsBou2Nb5GWwwglk-nuGN8mZmi8NgyZrxJxIcTYW53x65fNzuzhG68qHn9bwGz2uV8E0bmuYTRL5HSJqON_Sm56TRxvYwzhmAXzd5Vzx2LaIfAJqvWAfMpc3lRaWips4bdqI93JV0L0r_NSHAtWiYs9jJjhJHOzYzIE5MK-3p83ovRSlUmE9ZJK21S1iQ8aRI_Yg33SYXQFVO3T4s5pFtBF8dz-hw.QRoXBc9ZLTOYX4T1GcG5o4jGXaPS4QL3dTFOiAUHLBU
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",South Africa vs England - WILLOW - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -69,12 +74,18 @@ https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea
 https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",South Africa vs England - LOW SERVER
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=XaBywZr1tCppCpY2RxdsVdhVWQ3N-ZqcQAA3njiKDI0jgx-a7tkmKFWGHNoEEAFY6tAeD3ojyHfgg8ekfe-e0oulXt6ru2e2odmK21pVfyEq9sUA9r1mXZUMs4z1hbqhbcEaEOSqDTFPIsAouCPMLTPP62n8PRERt6Z2mYswC_KkCTOEPpjbrCdRaPkWqdkTPzVFEBC1BaV7W_XXHwHVawMMiX-QCVk5DO_pCThDPktOOa5xnfV82QgCkYg2bSguH0o1yxt8rG53odsPGSCxwh6FBwvBcOoMtEMdqtWMZrM44II4DdVWq7XHtMELTreKByN_nTy6yrAy3lR8Bx7aKRftm4BDwnIfoJWp3QXYIKBWhSt8hgdEA_jgpJJBJTthRkT2fCJIMezeNSTVPnAMqA.rxXWXZ5jXMb2cUsHN00yDz9yVyUJu0jexePGHX6hQo0
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=bhfRFdiDn31IsCgLY-smDsabeW4y9WzUt2qcExzr1inE1b5e1v4IlxykGvyJzeuE29JwSSX1hSX2B_KMFtb5K8uYTa9d_81otaJ5W5TB-W86XfZVGg2s8SdL-2WlEBm6w0d-nJtEgEx9cjK_DN0-tAInz_FSWPRT86JY-GKm2adBTNV8LbNb0J6g_cjLJ7Ok_XRxIwuGqCUr0dH03ss5GrrMkAG52M5EABs8-E4wUrxRSEFPMjwe-mktPeLhWhg0ULIVA17fltfHPJFMfKzmmE1RsNnDMoxjXQ9s3Oze0-4dX0qKP_Xd92m2F3PjI2UJtlsyqC6HWHbnE3cYQGymLYaHlTHljFFS_sE1_U7zgag6GWbOlwYDpzKqbK5HP1_HJSn4nvnhtp-rYHu8c5evrg.qRtO2qi8IM0SwJaQtPBXw7R8hpwBZTXgiZINOwX_pJQ
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",South Africa vs England - FANCODE [IND]
 #EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
 #EXTVLCOPT:http-referrer=https://fancode.com/
 https://in-mc-vod.fancode.com/mumbai/4251128_english_hls_8c2b8e42e647281_1ta-di_h264/index.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1900/image/dark",Bengaluru FC vs East Bengal FC - SONYLIV PPV AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=667a56c5e1bdcbd4261d24acbfae1161:4720aba4f4cf0831ef78d1612fcacf17
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; CPH2631 Build/BP2A.250605.015; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/157.0.8103.50 Mobile Safari/537.36
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vxn5d6w4hk/out/v1/90583c5c09ca4fa4beae4fbee90d676a/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1900/image/dark",Bengaluru FC vs East Bengal FC - SONYLIV ENG - AQ
 https://sonyeventsglobal.akamaized.net/hls/live/2120299/Footlive1712/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797558385~acl=/*~id=51015565347609356506999524326313~hmac=5be46a343291251440cbadde6cab4635c39ae1d53989b52c5a0e40d12de40e5e
@@ -91,7 +102,7 @@ https://sonyeventsglobal.akamaized.net/hls/live/2005444/Footlive1712/BEN/std_lrh
 https://live3979.zundrixmediapipeline.com/live/channel24.flv
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1900/image/dark",Bengaluru FC vs East Bengal FC - SD STREAM
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=_fUIR_kItSx9B0Uv1btRNBzJsQrHYqujfZG8m1v93rsPP2NFleNo7Rg_jVoTiLT0Ta9WVExpd2lOSgonOF8-zNHzh9Oe-WA_AKptP4ZrFm9Du5C6AsVA6n9tjSe7YBhhV0WuPqnAE2y_mCRVzPSvlbKhbNLPhC8JOOnemV1xd-rIC61XINePBeNi-JofYKms8yfVcQ-6V9WQf3TSO6r8_xEUSwnd1Ce2J5DF1EbdiXyHdyRld6SRtblDyp4Kx-u5qNBoYMPPEXV_s59-Uuq449vTLdTH8I5ffKpE-L5spgbCtXkFb0PI5XrO8eYWTVipK5CEHNs_bm0LIbtbaSCCm6cMnX7j61hEeViR6KIfdatmt01Tifn3b_ErCu_iFV5zkcwGtserjbbxQ-w4FAcuWg.I7mEv6nb-JkbpU_4aI-42ZJyNzetHCHBGiRB1FTNQ6c
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=O48iSljrOJHJatx-FTMZFYb_RLhZ6pUpScW3e4FMtcrbNT26xvegDfpA_FsjX_wXR3c-FjddPGb2KG5oRRylE-lk9FnK3hbJWvglKpIosZWdym8cXxlTReSfzh02uUcTEZbr6omiMI34AgGdabeEy4zEj1_yzsfrxTHva_csu0qCVhkjpsnmYFoYaXiXLfy1aDS4k1xsto3ZNXHuo34_zX-uLhxRRUGGDa5oCZXeqpqso-eWwIJz2thJSUq5OMonJmN_zu-8i9kqCCm6FvQRPZe0IsEHFOk6GfSDXsChm5QMJiRw4WVLPHPAU3rF3Sab-9Ggch-DK3iJfsjE1HozXCsYXXub_kFD3i1A5OVcbukh9cowkFDMTBmMeVh3RH2a_vgMPgfZAD8L8p1LisUGpw.JBAiNmwJraQkG8t4COwJVz1MmTrQCV6wXF0Jw2h5OU8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://iili.io/CjUgT6G.th.jpg",T Sports
 http://103.114.11.37:8081/T-Sports-FHD/index.m3u8?token=sbox
