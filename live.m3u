@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-17 17:55:19 UTC
+# Auto-Updated via Actions at: 2026-12-17 18:00:30 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -36,7 +36,7 @@ https://dai.u0k.workers.dev/cmaf/live/2109038/ILT20S5-M01-141226_HIN/master.m3u8
 https://live.msnetworks.net/ten-sports/master.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",International League T20 - UNITE8 HIN HD
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=BgExqA0uJA4pDVvbqcsO5-F18nCFUdHMqFTXQma8px-UrxWjimAN8vGkso5wzqzmJinqi-IM6jioxzXz_wycGXPS1myeapG6sMMXhAdg3hOTZPpCk4jMlyLq1WeYRfjyDYXtP1Qxo7D-lXgBkuz-wMtS4M7wQlFYNFxtPYKVxog.QkD1ChtuBm9ONuEari29y0SzszR1dK37zngsjcGyVEo
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=a2gQ4CbA8oVQo0rbyUsmsAUua6GGZSFKEqaj1jnkmdeRGiXwwyRsgiJX0sOAS9uYXqjVE2CAyeIIeM3FoIGEpPl0JpJShT8fQe8oDrqxzTZ9jE7V_a9spLAFcrdUHAo73gX2M-i6cAqQPEZSFsz-0zFtq7ZgMws7TmQ6wFewWek.S163rLhiYR-UYckNS3ccO9rxwwSEHI4o9f-V4ZoaN5Y
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",International League T20 - UNITE8 SPORTS IN
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -47,6 +47,26 @@ https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_
 #EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
 #EXTVLCOPT:http-referrer=https://fancode.com/
 https://in-mc-vod.fancode.com/mumbai/4251080_english_hls_6be27b12a758623_1ta-di_h264/index.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",Cádiz vs Sporting Gijón - HD SERVER
+https://live1.quickscoreboardz.com/live/channel29/playlist.m3u8?wsSecret=2adb059e17c8b5597f4273c6504fdb64&wsABSTime=1797573248
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",Cádiz vs Sporting Gijón - Arabic HD
+#EXTVLCOPT:http-referrer=https://10000superkpra.blogspot.com/
+#EXTHTTP:{"Origin": "https://10000superkpra.blogspot.com"}
+https://superkpra.publicvm.com/my/10/index.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",FC Andorra vs CD Tenerife - FAST HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel10/off-tvc?is_off_add=false
+https://live3979.zundrixmediapipeline.com/live/channel10.flv
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",FC Andorra vs CD Tenerife - SD STREAM
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=XihY1laA6KKQCxRvA8GqVVrsWDIWNwJx4Fg8fFnkyWoUJjHJbYLxmMz-VbVauGfCDLLggT6Cc6UM_e4QgJwqnC43Jx-quujEz5oJdaKFemL3on-ZqHYSoUt-wAqf6-xf4AnazRLjwa7LCttLVE4XJaHzxuU-ks8yIazRQXjnbim6v7ABkpiymxW39KMzrjFY-HAH57SLK2K9GBQoIhQdAbA8y1lOOgWXPJrHENspmOrAs6aiS4TKujVDtihkzVBYAdwN-YEdw469vHTvwQDHN1xaS-RJx8L2T4vFtboSCk_kRuEngL_3JUlSDZG6DMtcN9YFvwa4Lq5xnJbPfn8pYEzkiliyUtmezeY0lj09VQ9fW7UZL-I5g6Ya54-zQ2o2TZ-z733lXWAHWSn4AYiHSw.nk1ewxrzKOUp0LzTwC4wCR8SdSaHGK82ubpbDLkMcjk
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",FC Andorra vs CD Tenerife - FHD STREAM
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+https://gckc0525.edgemaxcdn.org/live/chuoilua/playlist.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",Al-Hilal vs Abha - FOX Deportes
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -62,7 +82,7 @@ https://vi-cache02.atnicdn.com/live/edsche/fox_soccer_plus_hd/dash/fox_soccer_pl
 https://sdn-global-live-streaming-packager-cache.3qsdn.com/77693/77693_264_live.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",Al-Hilal vs Abha - SD STREAM
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=pGAuRSTxzEb1O2T_48q4Eq4V6CBfEHj3Q0zAKTTZOuCOzyNiCUfExhcUzhT_FndfYvLnMBYIMB95wW20dNLa-Vb2HQWX5v3cI-BT-cD_7cUPuRg4n2DLyJDjcBNUyEDTSs3oe8Fbv9J7Dw4-3OtpwKI_YRpggA27BN0gj4x-RUBXQ8x_D7BDU0nLjmNp1WbbiQHyG6C5-vn34wanCUR3NdwFYgrgaQ56vRgj384mluyz-UobOngkiCWogAe5_OHKaD_APcZM1IusKR0Ly_myeqjcfqmMW74vk2OK5K8bw13NWi4h4-CzzKLJVy9-rFiowazsdZ95SvXdsVxY8IC5CV_GevcLQxu9GX7bzAD-CevT4QFkUPMkK-c_k4ovA4isRe_z8wNqRnUaUwUzKNAT781UhMe_29-1I2P_9hKPpPA.UQkwyRqc74v768i3pVR8Z_uu3aDuWXnjMxqYPEtPp80
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=uio_kdDOKT-6YTr4ZxZxq9NGRhbcNgjmb53aDCmVZIYW9t0n06jUMhmfiTEHIgERf2RP2cLAiowd6y27EAtP3teHN1UC4RxvkjphZjCrnZjZbmvjGj7gpEE-UJeCNtqIX6Qi5PUtXyTrMUznj9G3hH4t63uQwueECYdA_acyRHi6y6tf9fWDqXYspZgIjfVEl72Ek3TrxpfP5MuMQunJL9RZShK6nXB-aw63T3dOVXqY5sRliJFj0yfoaFDnZEobgmtgHemWIyBiubTn_TVA62mSmwk4NMg1l8gJUKPaiMiePIBFfExBefTTFlKygs_gDHoqNT-kj8sgyjbnA3SLGJf5nOD8DRt_Jd-GOoE5fvr4MOpLQ0GBGs-b0Wr4sFblju14mFMgMAekR1-C5fXH4EQfBKlOK7Aj3gfjpaWLWn8.e0-a6e_FNXE4A4WSX9Za3DPB3Csu5t7puKklWNAcZcc
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",Al-Hilal vs Abha - Arabic HD
 #EXTVLCOPT:http-referrer=https://1333superkpra.blogspot.com/
@@ -80,7 +100,7 @@ https://live3979.zundrixmediapipeline.com/live/channel2.flv
 https://live3979.zundrixmediapipeline.com/live/channel13.flv
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/330/image/dark",Excelsior '31 vs NEC Nijmegen - SD STREAM
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=6-kyA3RwPyOHTjhiES0PrgLjNBK5FPfb-CLNv06L3odh6TNg_8IgNnB71duj8fY_tOScvUMvDQkNmYQFPI2LJf-QhR42YaYcBv8Wf-Cf4QjfAAxig_v0t2sjvY4BEX3otdTWMljXYK9MdkxQKrG9IYSjG4CA0y0bFF4NYG_eq7amWK4YDeQ2pn2GHPJmFl8p_TgFWalNxBJwBnxrI6NQu4QA3ZGpPUbib2QCNhyavGNMa1aOe7aV2vmtWxOLhy9YYYREgNKX6C3bs5SuUhKjj9cdAUy5_aB8pxlBp-HufplqEIYShJmz50UpoufR3dQXYsmRAHorNCAFSxMrnRE_MZWHdP6AO3GmisJXm_jIu2zkF8SK4fddic9Q4R3KioSgCSaRbN0jqYRpGYjTzUjJMA.BqkKfJe6GofmUDFi5DE0P-Y4mlfKgXZBdXxk0y6KvM0
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=0O7O85sv_txt2ICi8p77W8Fb9sjAhJMXcxqxtkpZZMQdOYIU_LtQEhjdWL7Q6uyWCc2z9EbAdVVqeIeOYZ7sQR1WI1t25gUkpR5TMTu9sWO6WBXWMjxYm5JnvpsWQ2-sud8W1l-h1zw0Kx4kZswMe4LIPHjS2bLORSrOFBS6ZkU7-W17wPKVuPd2ow5bw_X24xXC_8BpMcyN9Ft3A3r2LndKHu4fmbAKiGd4jnkvMm-kWrvGcSJyVsKrn_Xqef0Efz4J02FQ-Rz0vYFlC8iC7BOMlybQEt9LbGdqnBEaas1XIhDoZb3XkOL74zMefFv5oI_nAgJ_KJGYB11VcTLQqVVOrVaxnBKGji1_vMKLFToKjln_IVKPFrRgyIfklfIo5yxtkRKl9UNngyVDd-rbhA.EYa_5mTPq7wDP-5UdL3ejqP9SLC0s1hJngOJnXFwUwc
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ILT20%20vs%20ILT20.jpg" group-title="Sports Live", ILT20 vs ILT20 - WILLOW FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -148,15 +168,6 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/doyw7j0gba/out/v1
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://flagcdn.com/w80/au.png",⏳ Australia vs England [CA • T20I Series] (02 Dec 2026 - 02:15 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",⏳ West Indies Women vs Pakistan Women [One Day International Women] (18 Dec 2026 - 12:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",⏳ Cádiz vs Sporting Gijón [Copa del Rey] (18 Dec 2026 - 12:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",⏳ FC Andorra vs CD Tenerife [Copa del Rey] (18 Dec 2026 - 12:00 AM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/336/image/dark",⏳ União de Leiria vs FC Porto [Taça de Portugal] (18 Dec 2026 - 01:00 AM BD)
