@@ -45,6 +45,7 @@ PLAYLIST_TEMPLATE = """#EXTM3U
 # ⏳ Upcoming Matches (BD Time)
 # ==========================================
 
+{DYNAMIC_UPCOMING_MATCHES}
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://iili.io/CjUgT6G.th.jpg",T Sports
 http://103.114.11.37:8081/T-Sports-FHD/index.m3u8?token=sbox
