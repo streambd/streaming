@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-17 16:55:19 UTC
+# Auto-Updated via Actions at: 2026-12-17 17:00:35 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -25,27 +25,6 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/dash/enc/48ywi9f1xa/out/v1/32245ff
 #KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://dash2.antik.sk/stream/nvidia_eurosport1/playlist_cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",Darts Live - WM - DAZN DE AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=ec2d5a0e996b7b50eecccd72377036a8:7dd66bc673bae92485a945cfd1bd0f5c
-https://otte.live.fly.ww.aiv-cdn.net/dub-nitro/live/clients/dash/enc/v003sehqba/out/v1/32c51ceea9ed425ca52261228cd1f925/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",Darts Live - WM - SPORT 1 DE AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=98f2ab49605f0469a4b97de40277fca0:7ed06b6908edc372f2cb8ef2df2615d0
-https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",Darts Live - WM - NOVA SPORT CZ AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
-https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",Darts Live - WM - SKY DARTS FHD
-https://admin2.formaturamaxi.com.br/darts.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",Darts Live - WM - SD STREAM
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=5-zRT4yGWsDoaegHNkWzmhMF51LSnJhR_gukl6dtVcLwGm8N-ahtEP_BRt4o5nxjc9SR0sfkBEPRroUXwkzfQ3wEirOk_oyUV90SYctlms7eTds99eR5GR5TKDcV2r-7zFf6zIrgUsKTkyHxfCDA54worivUO-o6BROyHPs0AxsBIexbO6NqiV5wIt_rCcFkpqf_qjWMC0-zf7Qh8n93VlawcVlrLFoocc1usoGp81-X8hWkpPW0v6-G84DdxBQug8jIrHpsUntDSjeMaipfY3sP2SUqwWkRAiw7EMkTcn_nZ91NbrmtTJJMcQ-z9pXyLcy8ufzrcwWE-OCTHUZuepW0dNydL-yUwlqrbVNYC9_Ul5I0pEtUoV77lynANdUWwiHD1RZjrVVvFBqzOTR1dQ.y9tPkLCkUb2Qndwq8kYe0L4kYPrzhEPPIhtUNB1G0ew
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",International League T20 - WILLOW - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -78,7 +57,7 @@ https://dai.u0k.workers.dev/cmaf/live/2109038/ILT20S5-M01-141226_HIN/master.m3u8
 https://live.msnetworks.net/ten-sports/master.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",International League T20 - UNITE8 HIN HD
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=xHiUgfwbe6IKl2mKrgYkFX79nAvnbcYByV4mttylm_C-WnJHWMKIdlFL-G6EkT6pPgLNJM4pkfY914GYnU6yhoQM41vd2pmd7mKnM6JmG2sxd8n3krLRXatdbC26wlwqDYcJpnEAwGXPV6YcKd5uDOLteBVwpJ4QqngJWKacW10.NhQt-VehN8g9HyB2qUtQF0y1ySogqoE64k51m7iWte0
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=wIzwzxxLcJYaZoXZ7wHCihdJEKjDfx60x0I6-meKOHgL_RlokE2zkRjoEoCMlIJD2M-0TC-SnRUWC1JKX87uzVRbtjzaajpwIWKduENdyndjFsJ_pa1vzlNLQuY5_qLpBnOpFrv4TC5ySLWifgv2WtYOBe4badcmz_ioXdtM8CE.bGwEglIGTtklPC09HtOWK9Hx6nfJH510kBQ15gXrJxM
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",International League T20 - UNITE8 SPORTS IN
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -104,7 +83,7 @@ https://vi-cache02.atnicdn.com/live/edsche/fox_soccer_plus_hd/dash/fox_soccer_pl
 https://sdn-global-live-streaming-packager-cache.3qsdn.com/77693/77693_264_live.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",Al-Hilal vs Abha - SD STREAM
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=WPVwViXcYg5dN94OGifDQMAkdG7VHV-nkid25VSnCvybl42N8ojewEIs16D0wFF2Xn3SHZuOptRHPSvgXU1USpmOmT9N2jSUnCAKsCV_Bt2bAzF6BZW6CT-ST5marXKQfMI0KNs12kMue-AyPEjaIN579vL6oGRbE1AUJ0BFelvNZdngNXZZshT6HhjA44gO0Qhxnn8KVLrMo7kCtlXsgv__g-zuvid_c9o-pEowNE6LBkk_9bDXD0sLkF2pCqeLB5lHuT1JjSx6yw5EstRq5vUbqF5Wd1VsGuNOc6j5qFNKFY-SjKDa5LqLdH7q6QhRMNmWpxQgfdFAnGgiomqUq21T7L6qjr05TTtDgRhXEHFlFZd4qHOwC3vA5gL-X8fvPFXZVrb8w2ZmcbrBRGfYUqgXZA99Idol2GwtXm4y_kc.gVJsPaZvVWeZBJ2LfNbhA7EIPXu686zFm30Qo0JO78Q
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=iG0XMveSFXQkNu8PmE5h3FAOEEd8P_7DWtFkdxVjGAwEWo6tkf6QL8oowXSx-nICTkpyiEkrnz1axjzmCDgE3uLENHb7QoOxV-JsbWHDivCdgTWpdz9XXeEgYf8VbY6ARmYRNSVfLqZTHAXvB6szSW-ZO467Z2yaOKrBS9V_VuXiXGx1Ci6mSPd-KUv60gUSwRyGGtk9mtB4a-mczkfL0pwCEPBJNelFw4wHkuBKl1RkOtLE3mTOxC2pAoR8hvmwlRy8eIaWZIg5l3aLW9hI1do_rJRVXD4Mdtvpuc0kO6KddO6jBHB_hZt1KaZ9ACVP0RiXV-GHtu_PTpDzUAOOkvK4A7GtxS5CFbsDYLJ-Wo8AQY_woSC7nrtvYW_qkzfUvIDsbg0imBpI6ATJHmaayEISk5_RhjIayhbrjMl2Tzo.4xLvTmBFWny9WqJttVPZo3GGK3N7jJ6uRp9Tn2n1aME
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",Al-Hilal vs Abha - Arabic HD
 #EXTVLCOPT:http-referrer=https://1333superkpra.blogspot.com/
@@ -127,7 +106,7 @@ https://live3979.zundrixmediapipeline.com/live/channel11.flv
 https://superkpra.publicvm.com/my/12/index.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",Al-Riyadh vs Al-Ittihad - SD STREAM
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=fAygsAxoGXpRLulk0EREOLFDbIMioKRiUam5h6-HLX6wwcN2n9DtKQeycSBYS0GAi-0opfys6QW4yzwQ7pwnVwg5pnOuKtRzBwCPjT7YCE8y0gpbDcCQITcfgMz_MzHbBf3pAEAAUmXxk761XB6ZTkjfVoIi05uZaHFogMJd0Y4xGdmNj57AmEay1VTy7FsL4kOcoSiq13jgsE_nzNZPHcAugDx4odoXtcLyDgxhkrxZqBrUNyMVp9ZJlnyttaGoEzKUBB2Nff9AwdUdHD4TJkXf2nbZFrTvrIyVtLTURRqZ-u-5dejZMhcQ1OcPuDN243CKKIT6PunRRcWDBav3VtLdxb6x0hU2gqpIcLFhnmFG0tLjBFxY6sGS7O6dpy5dxE465bNhfMrnjAnQqNs6ZQ.fiAR3-ZEl80F3DBynXDblCmxj_Ct5FkQABZ2flimeEk
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=Tz4IFiLFW7PB_-E505luNAwRovUfGLnTGEOrJnzD78-S72IZnHq0gDHmKNElLEfnl9uTUUOv291Kz1rvWaLDLbnCBw91eBQ4YdlWHCJe56Ah427fgCUEO8X2eT0zqVurN_gaYNN0mfFI6g7EfwE_iATXadZDz_NEH1LOSKytqMpWryGSDYaF4g2b15wEKsJmPIivJNUrnXDKqfHD2jUmr8J_ce27jnOJKaxlAKJ7brOyEI2YHdTsMTdWpOCJzFd2pOdC4R_pFnuH1-cP0J4vjPk2uMxqodSG68qvx3ODbYlRgNygvGGaaVulIseM4to0OI09XS3C9Yxy8KDzoXcFb4fJ87Uoxkq3zODgRE0fczGC3giyDD1VgwFy--NNxZyRMV7rGEDYW13WXjegeff18A.kKUGY2l0xtwZtspmkv_ddb9aP_YAoZIi_Mh_ep-CD7c
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ILT20%20vs%20ILT20.jpg" group-title="Sports Live", ILT20 vs ILT20 - WILLOW FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
