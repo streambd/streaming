@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-17 08:35:18 UTC
+# Auto-Updated via Actions at: 2026-12-17 08:40:20 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -71,7 +71,7 @@ https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea
 https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",South Africa vs England - LOW SERVER
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=IP5abrC1T2JqrZNPe1jKQ0Fv-Zi2sv7D99Qb5mYuhWBGN9oh_aAn6afZJSco885hJC0WiljbxRjpTb7lDeTD-CzZDDCatPPeOSR79VSHxaiOZIigVBSMluAP-8VsEZ00GlaqXwxPpz7drAZMq2CaRaHr-p8KIdKL1TWkfouhjDrb0yjaA8k1zDLBsljs7vEcYuwWujHmBmS8QqCQuxA9BI1HPb-2Pnc9KHxcTFZmlGovB3Ic8KiSHRwddmiGXpQBODaQ-Fi--lS8IRJW4Qdo-u-v43eA_OcY3qgSER5q4G-xlEHR7KKFxNd_UM_28iUJmVoBv4A3o-MhpxYc4hFVt3vAkp16JGy_aUyYjMzBtSlnO9NzkpvB7GuvlEYTTFLWtWs5OtcoZKmfx3QuhLslbA.5yJ0pjZof1K3nrfrFFyLGLZgqe_J0odDHGWK2pcrbEg
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=ads_WYtg5Dt9orfxXuNxDSJUEHGJaPzH8SxXxkYcjejoWtRue349TT5xYTK42Ly0ozrzoWWiHUY_UccEhp7cFAc0attb8VvtHGfqE5xjP3Zh1JMLUuGLG1WiHDpHSBiDyXPHaPFrKOt8OjsdHnxlw2jdwMksqcU1h73zazwDv94r9b_n2l6VjQfvhcmKzDP3IM7gAl-fWVBFfo0jdB3NAD6LePaaVBrj00q7CQiXioDSiTqVVtqK_0dz1aaQb4e4V4iRRo851YRKUqOShvi5q_27wXicCuXOHD1hteLzUpJ0ssMw37g_T8I_zBQUUwlef1BODDebo5M-kjo_Nrr5XgLn5c4sSDDWiWC7uNxgEZb8klqP5THU2OgDResDP_3JLZujK6UlF5bNFgu-grCXfg.g6Zqbx5ba48VzJbroZQKSo4NrHfsfXwHh5iauaP5iPw
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",South Africa vs England - FANCODE [IND]
 #EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
@@ -107,6 +107,9 @@ https://live.msnetworks.net/ptv-sports/master.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/AUS%20vs%20NZ.jpg" group-title="Sports Live", AUS vs NZ - SD SERVER
 http://193.47.62.55/hls/55GGG.m3u8
 
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/HUR%20vs%20HEA.jpg" group-title="Sports Live", HUR vs HEA - SD SERVER
+http://193.47.62.44/hls/KKKK.m3u8
+
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SA%20vs%20ENG.jpg" group-title="Sports Live", SA vs ENG - Link 1
 https://no_link.m3u8
 
@@ -122,16 +125,6 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3eyutz3sbr/
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/GOLF%20EVENTOS%20vs%20GOLF%20EVENTOS.jpg" group-title="Sports Live", GOLF EVENTOS vs GOLF EVENTOS - SD SERVER
 http://193.47.62.59/hls/UUUU.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20Vs%20New%20Zealand.jpg" group-title="Sports Live", Australia Vs New Zealand - WILLOW - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=f7d9238af20705fcead5886c3ff817ca:b532be1d037318c83f4345f7fd977645
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zoxjp9a3dy/out/v1/36ae1c864a294b98a7a2be833f1fb7f0/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20Vs%20New%20Zealand.jpg" group-title="Sports Live", Australia Vs New Zealand - WILLOW - ALT
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=f7d9238af20705fcead5886c3ff817ca:b532be1d037318c83f4345f7fd977645
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/zoxjp9a3dy/out/v1/36ae1c864a294b98a7a2be833f1fb7f0/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://iili.io/CjUgT6G.th.jpg",T Sports
 http://103.114.11.37:8081/T-Sports-FHD/index.m3u8?token=sbox
