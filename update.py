@@ -3,10 +3,14 @@ import json
 import urllib.request
 import urllib.error
 import re
-from datetime import datetime, timezone
+from datetime import datetime, timezone, timedelta
 
 # --- Configuration ---
 M3U_FILE = "live.m3u"
+
+# Placeholder stream URL used for upcoming match rows & heading
+# (Most M3U parsers skip entries that don't have a URL line below #EXTINF)
+UPCOMING_PLACEHOLDER_URL = "https://viralclub.top/upcoming.m3u8"
 
 # 1. Primary Worker API Configuration
 API_PRIMARY_URL = "https://masfi-tanha.adriyanmimu.workers.dev/api/v1/user.json?username=DEMO1"
@@ -36,6 +40,12 @@ PLAYLIST_TEMPLATE = """#EXTM3U
 # ==========================================
 
 {DYNAMIC_API_LIVE}
+
+# ==========================================
+# ⏳ Upcoming Matches (BD Time)
+# ==========================================
+
+{DYNAMIC_UPCOMING_MATCHES}
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://iili.io/CjUgT6G.th.jpg",T Sports
 http://103.114.11.37:8081/T-Sports-FHD/index.m3u8?token=sbox
@@ -508,6 +518,19 @@ def build_auth_headers():
     return headers
 
 
+def format_bd_time(raw_time_str):
+    """Converts '2026/12/17 08:15:00 +0000' -> '17 Dec, 02:15 PM BD'."""
+    if not raw_time_str:
+        return "Time TBA"
+    try:
+        clean_str = raw_time_str.replace("+0000", "").strip()
+        dt_utc = datetime.strptime(clean_str, "%Y/%m/%d %H:%M:%S").replace(tzinfo=timezone.utc)
+        dt_bd = dt_utc.astimezone(timezone(timedelta(hours=6)))
+        return dt_bd.strftime("%d %b, %I:%M %p BD")
+    except Exception:
+        return raw_time_str
+
+
 def build_channel_entry(ch, match_title="", fallback_logo="", default_group="Sports Live"):
     """Formats a single channel/stream object from the Worker API into (clean_url, m3u_block)."""
     if not isinstance(ch, dict):
@@ -571,7 +594,8 @@ def build_channel_entry(ch, match_title="", fallback_logo="", default_group="Spo
     return stream_url, "\n".join(block)
 
 
-def fetch_worker_api_live(seen_urls, default_group="Sports Live"):
+def fetch_worker_api_live_and_upcoming(seen_urls, default_group="Sports Live"):
+    """Returns (live_m3u_str, upcoming_m3u_str) from the Worker API."""
     headers = build_auth_headers()
     data = None
 
@@ -593,29 +617,57 @@ def fetch_worker_api_live(seen_urls, default_group="Sports Live"):
             print(f"Error fetching Worker API ({base_url}): {e}")
 
     if not isinstance(data, dict):
-        return ""
+        return "", ""
 
-    blocks = []
+    live_blocks = []
+    upcoming_items = []
+
     for event in data.get("events", []):
         if not isinstance(event, dict):
             continue
         info = event.get("eventInfo") if isinstance(event.get("eventInfo"), dict) else {}
         status = str(info.get("Status") or "").strip().lower()
-        if status != "live":
-            continue
-
         match_title = str(event.get("title") or "").strip()
         match_logo = str(event.get("image") or "").strip()
-        for ch in event.get("channels_data", []):
-            parsed = build_channel_entry(ch, match_title=match_title, fallback_logo=match_logo, default_group=default_group)
-            if parsed:
-                clean_url, block = parsed
-                if clean_url not in seen_urls:
-                    seen_urls.add(clean_url)
-                    blocks.append(block)
 
-    print(f"Extracted {len(blocks)} unique live streams from Worker API.")
-    return "\n\n".join(blocks) + ("\n\n" if blocks else "")
+        if status == "live":
+            for ch in event.get("channels_data", []):
+                parsed = build_channel_entry(
+                    ch,
+                    match_title=match_title,
+                    fallback_logo=match_logo,
+                    default_group=default_group,
+                )
+                if parsed:
+                    clean_url, block = parsed
+                    if clean_url not in seen_urls:
+                        seen_urls.add(clean_url)
+                        live_blocks.append(block)
+
+        elif status == "upcoming":
+            league = str(info.get("eventName") or "").strip()
+            raw_start = str(info.get("startTime") or "").strip()
+            bd_time = format_bd_time(raw_start)
+
+            label = match_title
+            if league and league.lower() != match_title.lower():
+                label += f" [{league}]"
+            label += f" ({bd_time})"
+
+            upcoming_items.append((raw_start, match_logo, label))
+
+    # Sort upcoming matches chronologically by startTime
+    upcoming_items.sort(key=lambda x: x[0])
+
+    upcoming_blocks = [
+        f'#EXTINF:-1 group-title="{default_group}" tvg-logo="{logo}",⏳ {label}\n{UPCOMING_PLACEHOLDER_URL}'
+        for _, logo, label in upcoming_items
+    ]
+
+    print(f"Extracted {len(live_blocks)} live streams and {len(upcoming_blocks)} upcoming matches from Worker API.")
+    live_str = "\n\n".join(live_blocks) + ("\n\n" if live_blocks else "")
+    upcoming_str = "\n\n".join(upcoming_blocks) + ("\n\n" if upcoming_blocks else "")
+    return live_str, upcoming_str
 
 
 def parse_m3u_lines(lines, target_group_title=None, seen_urls=None, skip_first=False):
@@ -679,8 +731,16 @@ def fetch_and_parse_m3u(url, target_group_title=None, seen_urls=None, skip_first
 def generate_m3u():
     seen_sports_urls = set()
 
-    print("1. Fetching Live streams from Worker API...")
-    api_live_data = fetch_worker_api_live(seen_sports_urls, "Sports Live")
+    print("1. Fetching Live & Upcoming from Worker API...")
+    api_live_data, upcoming_data = fetch_worker_api_live_and_upcoming(seen_sports_urls, "Sports Live")
+
+    # Add a visible heading row inside the Sports Live tab when upcoming matches exist
+    if upcoming_data:
+        upcoming_heading = (
+            '#EXTINF:-1 group-title="Sports Live" tvg-logo="",--- UPCOMING MATCHES ---\n'
+            f'{UPCOMING_PLACEHOLDER_URL}\n\n'
+        )
+        upcoming_data = upcoming_heading + upcoming_data
 
     print("2. Fetching Live streams from Sports_data.m3u...")
     sports_group = "Sports Live" if OVERRIDE_SPORTS_M3U_GROUP else None
@@ -700,6 +760,7 @@ def generate_m3u():
     final_m3u = PLAYLIST_TEMPLATE.replace("{UPDATE_TIMESTAMP}", timestamp)
     final_m3u = final_m3u.replace("{DYNAMIC_API_LIVE}", api_live_data)
     final_m3u = final_m3u.replace("{DYNAMIC_SPORTS_M3U}", sports_m3u_data)
+    final_m3u = final_m3u.replace("{DYNAMIC_UPCOMING_MATCHES}", upcoming_data)
     final_m3u = final_m3u.replace("{DYNAMIC_HINDI_MOVIES}", movies_data)
     final_m3u = final_m3u.replace("{DYNAMIC_BENGALI_MOVIES}", bengali_movies_data)
     final_m3u = final_m3u.replace("{DYNAMIC_ENGLISH_MOVIES}", english_movies_data)
