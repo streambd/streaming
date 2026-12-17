@@ -1,30 +1,9 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-17 17:25:20 UTC
+# Auto-Updated via Actions at: 2026-12-17 17:30:27 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",Scottish Open 2026 - TNT SPORTS 1 - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",Scottish Open 2026 - TNT SPORTS 4 - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",Scottish Open 2026 - EUROSPORT EN - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=8c17752768447a2ff801b87f7a390781:90375b77c0f6d271caef3c8accd4f1ae
-https://otte.cache.aiv-cdn.net/bom-nitro/live/dash/enc/48ywi9f1xa/out/v1/32245ff0035b471fa7470acd23a0bb42/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",Scottish Open 2026 - EUROSPORT CZ - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://dash2.antik.sk/stream/nvidia_eurosport1/playlist_cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",International League T20 - WILLOW - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -57,7 +36,7 @@ https://dai.u0k.workers.dev/cmaf/live/2109038/ILT20S5-M01-141226_HIN/master.m3u8
 https://live.msnetworks.net/ten-sports/master.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",International League T20 - UNITE8 HIN HD
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=KHXMIEDPCP6etow2zED_8e5MrWrQCjcgbBoGT599EVy1T3QE8_UYsJjHpo21X5BO70YIuTHhs3BNLpE9WvYitQOHNsT71Lwwd0kvMVXnfmaKw_nnD0uw00U357UF4-mk_f9bpYYr5Wz6wTynamSlCzhHtIaW55jw5103vdq8D1s.UZ3-YqXLreITl76ZMHWJBLB0y4pyE0fEqi3_Jvv-ykU
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=angDFiP3f4bef5SEzsLWV3kg3TihqYq0rVpC_4BTA8iJtrTRbLmul0MmIVGGBf4xR4-oHqshMGmf7TmpbgPWCC_qF4UNqRMj_oUds8Rcyo1XBZqzlmCzRSbgQ7k9jB5MmHS9womGBIno-1FoIgXHp36UJBeso9CMXYsWmBFrQ4o.yZSxpQo-HsUHmHLCFGPHfDVVVWdWbrnMZxOECC-DzK0
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",International League T20 - UNITE8 SPORTS IN
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -83,7 +62,7 @@ https://vi-cache02.atnicdn.com/live/edsche/fox_soccer_plus_hd/dash/fox_soccer_pl
 https://sdn-global-live-streaming-packager-cache.3qsdn.com/77693/77693_264_live.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",Al-Hilal vs Abha - SD STREAM
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=PAQYYHWbM0G9RgDJLWR85EC1mgnRvB46R5PMUZUjZCCJAHeCa1FDDcPKx5isnFuaUmBKdWygMm9GQShdD9x4w3eW3V8et7fCE1yRtQiHVjEqSiWYNPzK7KNyJwGbH1lPWtIp86R0hBPqjaIm8ZzNVBF03zmwsxIzh0C2-c3sF1-lx-3B6X4vZ-ZBXg2YHOn07gA652_6MhqUX9UjB8R5ppZo-w1PP2VKTelivZeQwXoe0eXevLh_dCMzdJuSgr-j7dNA7On45Fl0vjQoYwF-oQ1N5Jy79rSAsMdWZ_KtSIqV6AcS7tSN4QFmpqppUT2WLZb580W_16qSpDpvj_R4eHn7zmlEBVa7aHER8rXxoD7vDxGNihHiviEBSgO1q162Faa-4Pat2ZMKxtWPh848pKGJUlOpABIlG6fJvT6hspA.P2TPTepAdrchkR-s5P_mVNUZ9W7-NIbmgRUuSA55xU8
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=nGPTZVGdGnsnZKPYWppULSeTBQjHDBjCpvMQTwPaWWbao5jSKqv-TEIKxGefcvlzWdx7jcWyk2YlxNH7jbZjSV7u0py6p74ZKrQ4uAKcYXjQUWL2HTZaVN2icdwhzLDiT1a-AFfJ78brXnpv901Y_OYwcahlmtLCBNUcy89AJMnGkmeHWkZzxCZRzfDoxwhhod7-fjE2Jz47dWcLYS6-bsTuQDfrY-zLtWsMvWwVyaRR9OyOdJ_KOZ2YeLI-SXemhMAjcMNe9c9tDjaQqXzyyiw1u5XIWvGUIqGhp-bX3xotC92Yo2ws5LC84IbE_TT7ZdOGgyQmDd3YSHTNpywh3g-7Cerbywr5AcHnU5EdbrQHPasmbs4gafD_IRtleg_CNFFy-9--iSOnG6B8QIg6BcgRUrAoexust-94CJDgRLI.YG5Np2XX8kI29JptjG71d_u-jf5kt8uKsFU56IHfWdc
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",Al-Hilal vs Abha - Arabic HD
 #EXTVLCOPT:http-referrer=https://1333superkpra.blogspot.com/
