@@ -1,115 +1,9 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-17 12:10:42 UTC
+# Auto-Updated via Actions at: 2026-12-17 12:15:23 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",South Africa vs England - WILLOW - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=3536c872ece65a3a436ad8e9abb25c88:758b23919cd1d9f80a04bad83eb11abb
-https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/ektakvor9a/out/v1/8bb9c5fe2111459da5bf20fdd332eaf0/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",South Africa vs England - FANCODE - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",South Africa vs England - SKY CRICKET - AQ
-#EXTVLCOPT:http-user-agent=Mozilla
-https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",South Africa vs England - WILLOW S2 - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=7b374b1e00ad0c1c18751a5579346068:effba77a422c3797ea7100f9de347f69
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ujy7ekln62/out/v1/7677b48dd546466ebfd1a2bfaa378580/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",South Africa vs England - TAPMAD - AQ
-https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",South Africa vs England - EUROSPORT EN AQ
-https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",South Africa vs England - LOW SERVER
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=3yGxU0DBuYrPOq1Igi1xuJluYw1OC4qkRJMpubie-5_fqwHKmyJUo4rvjDjLfpQMM6qB1OI49YINZQU1uHs4hEZqPPXEATzrb-RfdvnoABErGGONAg4tPMORNGPHOT57-JBnfnc9pJKptcKFoSlxMOco8GV-IukrMWwjV-eBg7Ztn3PTrjHX2gQVVVcUzX5YTe-StRrapnkb3JA-llPobhxCAWH_9IbY4CgQ-QpUDj8OT1hdn6KhseLTG_uDvh7X9wcMtv6FKyHW3K8pwfhAPuQqDnGYh64rtgxTrM7TdqE1_cYxUV0DCsd3a8VH5Lo5YX1xyLh-uXwPfOtjCVFssl3ra0wviChhkdIfqXLZlt8Y4jLdG-cxaL08W9MW6zqoB2ha0SVOMu7-kY6rdyBKKA.6XxzdZ4DjgiHoOSFXxS7P4itfGSYowXyuwhm7MCRl7U
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",South Africa vs England - FANCODE [IND]
-#EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
-#EXTVLCOPT:http-referrer=https://fancode.com/
-https://in-mc-vod.fancode.com/mumbai/4251128_english_hls_8c2b8e42e647281_1ta-di_h264/index.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1900/image/dark",Mumbai City FC vs Mohun Bagan Super Giant - SONYLIV PPV AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=6940e039a94b85359e53f00a4f2b665a:eedd5eb2b3c8665b999488f34e8628fd
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; CPH2631 Build/BP2A.250605.015; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/157.0.8103.50 Mobile Safari/537.36
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xdbazoewbj/out/v1/8202c554de9848e788c826c5115708f6/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1900/image/dark",Mumbai City FC vs Mohun Bagan Super Giant - SONYLIV ENG - AQ
-https://sonyeventsglobal.akamaized.net/hls/live/2120307/Footlive1712/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797548075~acl=/*~id=72634393123732254680954814040620~hmac=79fbf1f723ab54cf96a8124c6093af2ac2b9ec1540cb04e1c9a1a626f00e14c0
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1900/image/dark",Mumbai City FC vs Mohun Bagan Super Giant - SONYLIV HIN - AQ
-https://sonyeventsglobal.akamaized.net/hls/live/2120306/Footlive1712/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797548075~acl=/*~id=72634393123732254680954814040620~hmac=79fbf1f723ab54cf96a8124c6093af2ac2b9ec1540cb04e1c9a1a626f00e14c0
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1900/image/dark",Mumbai City FC vs Mohun Bagan Super Giant - SONYLIV BEN - AQ
-https://sonyeventsglobal.akamaized.net/hls/live/2120308/Footlive1712/BEN/std_lrh-800300010.m3u8?hdnea=exp=1797548075~acl=/*~id=72634393123732254680954814040620~hmac=79fbf1f723ab54cf96a8124c6093af2ac2b9ec1540cb04e1c9a1a626f00e14c0
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1900/image/dark",Mumbai City FC vs Mohun Bagan Super Giant - FAST HD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel14/off-tvc?is_off_add=false
-https://live3979.zundrixmediapipeline.com/live/channel14.flv
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/28308/image/dark",Persib Bandung vs Johor Darul Ta'zim - RCTI MAL AQ
-#EXTVLCOPT:http-referrer=https://playerweb-pis9.pages.dev/
-https://kebunjeruk.selina5.workers.dev/index.m3u8?id=3
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/28308/image/dark",Persib Bandung vs Johor Darul Ta'zim - Live TV Live
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=hlRoosPsdci3D4JI8bw2KVpXzsjlCINmGmg1SKmC-YROAmsflk8AWSw12Q9laJl1lxjrX03xBGE8yywUFFUzGl085Xols5GYkuxY-hTSmCD7Iigeiwsqu7YlHgx72oBGcZHACC9QIlbgJTDXr0N-rfkX6d6J0v7N74i7ArVqzzCgQ6vNxwAFFi8xSldw4hcYb3iI1JUzPQbpO9i90F6YSM5ONfCrrTy24h3Cm3yOfonrZWYAEU7iasPORycgLfcNHE_7UgFrGIAk4VE_TBNj5BOuPiVDUGDI1tPlKU8lCj1AwZByYHCkOJAhspsdxifxTnNPvc9DH44arL0ABkBtQFxpuzxJ3FPfKsUUi0byOi5DIi8fj-lG5ZS6kbrN8HDws6EnNSceJpM3jcZoIEhkjg.LE7hAwqM_nfKKjUnPlQ1_YvlOHM2Mq6BPs9iiqXWDKA
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/28308/image/dark",Persib Bandung vs Johor Darul Ta'zim - FAST HD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel6/off-tvc?is_off_add=false
-https://live3979.zundrixmediapipeline.com/live/channel6.flv
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/28308/image/dark",Persib Bandung vs Johor Darul Ta'zim - FHD STREAM
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoitay/playlist.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/28308/image/dark",Persib Bandung vs Johor Darul Ta'zim - HD STREAM [BK[
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://gavang33.live
-https://live2.zktsva.app/live/300523.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/28308/image/dark",Persib Bandung vs Johor Darul Ta'zim - SD STREAM
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=qD0PzobZ1AmR-e-9gXLA6dLQDTOxM_R1qQorh4gkrWFcFEHkFqA9xRSS53q22GscB341SwnvRUb2My3ChZfVZBIAA4pCDh8x8ILpd_V9OeGGTowk9DXgtjhFt5iEtIYIDaFEZalVqqbz1GjruYuRvN0TqfmqlpUIWy2VLWzpxJgYPNoqNNwD9_PFM6M8OWCVab-W_3iLseQNDVA0aX9aRZ3DuRaqbKy8gFfbxxMJcZH3nXSvEKbpbmIS8U-tibznGn-3S8vasI396JcOwp5pb4d-YVpYS1SpTW8l9A6oYLUb0r2xNcu0T74H1egdFqXrQaOjPeS3eXHtuKNFimSMDI5_nfY_CrQY2nZgDWSj-2g0Qf29AhOiwwiN234iK86PwIeqAndlJl46fYUNiY4fkA.GFSXjEZ6GbElLapH8ciCTdljwlq12wDE13HDOI0IH7U
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/28308/image/dark",Shan United vs Port FC - Live TV Live
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=an-4psMhqe0oXeZokMPXVMHzxqofSyc_P75btzAL8OZ-BhDJWok-EPBPZyCs7AB0QJJJ-jkZsgh3Xc0-VzDUvJ0C5bw6VUWKDzs0lxD3-fj4jPS4Z5GkFKC2xYYH9zRjwoQHwGUoV7lPt8mhN0NKzZxpG1bdl07iES5TFI4rEIyCBRA-cbg2CeJ84pILxV0kWwStTY4nKqzXZkY2wMu8GwtgGZV5SPZaBDMajiseSQcZHJRNPKK6JZu0oMmlY8iTm80pyOxN80evhUiKOMdrlG-giFnZ4OLCYmnMgjcAe2mKzEv81HqVTC1B6y4KP084yOwau_tFDFWCr2q7CWY_5Qi1xENdn-GqFtlss6PxFY6xyYEOIvzUo4-uUr-t7mtdXht0L54xF0yOcgATw8rUBg.EfeyV1OTKiopmysAC0Su7S3r5bWKFiNSC7oP568PAtc
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/28308/image/dark",Shan United vs Port FC - FAST HD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel16/off-tvc?is_off_add=false
-https://live3979.zundrixmediapipeline.com/live/channel16.flv
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/28308/image/dark",Shan United vs Port FC - HD STREAM [BK[
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://gavang33.live
-https://live2.zktsva.app/live/304565.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/28308/image/dark",Shan United vs Port FC - FHD STREAM
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilua/playlist.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/28308/image/dark",Shan United vs Port FC - STREAM HD
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoilua/playlist.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/28308/image/dark",Shan United vs Port FC - FHD STREAM
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoiluahd/playlist.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/28308/image/dark",Shan United vs Port FC - SD STREAM
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=S1hr-dZoN3fzHMpt8113NF7HkSxKBj4O7n3BxTp87TYS-y9Co9h3Pbhj8we5aXLP1xFhoSlxI1ZuiW1fwkLVAeFU4lLEBK7rpuscCA-LB5GdN99Aodjd2TM1brRQB9FT5RxeiqQgUnZf-X7Cj7hOxWT60l5ahZ8EyKkEsd8m-IhWH_WEy_M1ln57fxSJyO87MeDPkS-ooH30MRq3tQFhi5e6VktRijtMjwqvAztCngawnr3d9C5Ye-lBcVg7neOP8vv6-MG1YmKXTshcGLFzFhBgoH1ROaBI3X-iEs0WF6BguceN5iAqF0J7G9DjITfPLfBzPh-9ZIIcPi9_sDA-zYephXXJXxIzhVWy-RWMYi4UwtBT3X1d_yxBV7-GOVSOQIiCaQKuSUX37JtX85Kv2Q.5DNBu6ElJkBTH4_TzqRjw9mAXfHXf2CkX8CAC-BtlSc
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/HUR%20vs%20HEA.jpg" group-title="Sports Live", HUR vs HEA - WILLOW FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -145,8 +39,16 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ujy7ekln62/
 #KODIPROP:inputstream.adaptive.license_key=7b374b1e00ad0c1c18751a5579346068:effba77a422c3797ea7100f9de347f69
 https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ujy7ekln62/out/v1/7677b48dd546466ebfd1a2bfaa378580/cenc.mpd
 
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SA%20vs%20ENG.jpg" group-title="Sports Live", SA vs ENG - FANCODE FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd
+
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SA%20vs%20ENG.jpg" group-title="Sports Live", SA vs ENG - SKY CRICKET FHD
 https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SA%20vs%20ENG.jpg" group-title="Sports Live", SA vs ENG - TAPMAD FHD
+https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SA%20vs%20ENG.jpg" group-title="Sports Live", SA vs ENG - SD SERVER
 http://193.47.62.44/hls/KKKKA.m3u8
@@ -172,6 +74,14 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3eyutz3sbr/
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/GOLF%20EVENTOS%20vs%20GOLF%20EVENTOS.jpg" group-title="Sports Live", GOLF EVENTOS vs GOLF EVENTOS - SD SERVER
 http://193.47.62.59/hls/UUUU.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Africa%20Vs%20England.jpg" group-title="Sports Live", South Africa Vs England - WILLOW - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=7b374b1e00ad0c1c18751a5579346068:effba77a422c3797ea7100f9de347f69
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ujy7ekln62/out/v1/7677b48dd546466ebfd1a2bfaa378580/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/South%20Africa%20Vs%20England.jpg" group-title="Sports Live", South Africa Vs England - SKY CRICKET - AQ
+https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://iili.io/CjUgT6G.th.jpg",T Sports
 http://103.114.11.37:8081/T-Sports-FHD/index.m3u8?token=sbox
