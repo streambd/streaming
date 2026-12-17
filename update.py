@@ -106,7 +106,7 @@ http://103.114.11.37:8081/WWE-24/7/index.m3u8?token=sbox
 # ==========================================
 
 #EXTINF:-1 group-title="BD TV" tvg-logo="https://iili.io/CjUVOHG.th.jpg",Bangla Vision
-https://tvsen5.aynaott.com/tgUzrtunsdrhnsn/index.m3u8
+https://tvsen5.aynaott.com/tgUzrtunAFgd/index.m3u8
 
 #EXTINF:-1 group-title="BD TV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpLHadezgXahsoVDya0qDQXw81vBZjEgKwQSnyc_m_YQ&s=10",Jalsha Bangla
 https://dish.porosh.com.bd/hls/jalshabangla.m3u8
@@ -120,8 +120,8 @@ https://drk6xq0vhn.gpcdn.net/hls/channel_1_hd_720/index.m3u8
 #EXTINF:-1 group-title="BD TV" tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1735556516924.png",Channel 24
 http://premiumtvs.space/live/YqXTywueEV/damp2purchase/391.ts
 
-#EXTINF:-1 group-title="BD TV" tvg-logo="https://www.jagobd.com/wp-content/uploads/2024/11/news21.jpg",News 21
-http://103.190.133.68:1935/news21live/live/playlist.m3u8
+# #EXTINF:-1 group-title="BD TV" tvg-logo="https://www.jagobd.com/wp-content/uploads/2024/11/news21.jpg",News 21
+#http://103.190.133.68:1935/news21live/live/playlist.m3u8
 
 # #EXTINF:-1 tvg-id="NagorikTV.bd" tvg-logo="https://i.postimg.cc/Z54fVGww/20240822_230947.png" tvg-chno="90" group-title="BD TV",Nagorik TV
 
@@ -129,22 +129,19 @@ http://103.190.133.68:1935/news21live/live/playlist.m3u8
 https://srknowapp.ncare.live/srktvhlswodrm/srktv.stream/playlist.m3u8
 
 #EXTINF:-1 group-title="BD TV" tvg-logo="https://iili.io/CeMZ8fs.th.png",ATN News
-https://tvsen6.aynaott.com/da6WMXAksrtyhsysry/index.m3u8
+https://tvsen6.aynaott.com/da6WMXAksrtyhFg/index.m3u8
 
 #EXTINF:-1 group-title="BD TV" tvg-logo="https://i.ibb.co.com/fV9sQ582/images-16.jpg",Rana Cable TV
 https://ranacable.duckdns.org/RanaMovie/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 group-title="BD TV" tvg-logo="https://iili.io/CjUEHuV.th.jpg",Somoy TV
-https://tvsen6.aynaott.com/4Xcqdofghuighhufge/index.m3u8
-
-#EXTINF:-1 group-title="BD TV" tvg-logo="https://iili.io/CjUEHuV.th.jpg",Somoy TV [Backup]
-https://tvsen6.aynaott.com/4XcqdovJzbbC9WdJA9gk/tracks-v1a1/mono.ts.m3u8
+https://tvsen6.aynaott.com/4XcqdofghuAsdsdfS/index.m3u8
 
 #EXTINF:-1 group-title="BD TV" tvg-logo="https://iili.io/CjUX1CN.th.png",News 24
-https://tvsen6.aynaott.com/dsrhshRnsfmjsfj/index.m3u8
+https://tvsen6.aynaott.com/dsrhshRAfAvfsde/index.m3u8
 
 #EXTINF:-1 group-title="BD TV" tvg-logo="https://iili.io/CjUTzjj.th.jpg",DBC News
-https://tvsen6.aynaott.com/pF66Tkzxfnunutnusu/index.m3u8
+https://tvsen6.aynaott.com/pF66TkzxfnunSFSdS/index.m3u8
 
 #EXTINF:-1 group-title="BD TV" tvg-logo="https://iili.io/C5XhmFV.png",NTV
 https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/ntvuk00332211.stream/playlist.m3u8
