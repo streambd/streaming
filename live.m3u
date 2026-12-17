@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-17 23:00:36 UTC
+# Auto-Updated via Actions at: 2026-12-17 23:05:18 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -9,25 +9,6 @@
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/336/image/dark",Benfica vs Tondela - beIN SPORTS
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=4fce30c060b7b0464ab765e24fee5ecc:65d612238736eec3794c7e75a6fd362c
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n7hbpksb18/out/v1/be5403be4a674a7da8b3c81b1fe79692/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/336/image/dark",Benfica vs Tondela - FAST HD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel13/off-tvc?is_off_add=false
-https://live3979.zundrixmediapipeline.com/live/channel13.flv
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/336/image/dark",Benfica vs Tondela - SD STREAM
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=ia0SAag27xI_jcZfcO2FSIF1isgPFRzTdximg9h97dE0LkTZFGHm1vOr_yIX8ZVntFeqtYFpwfGOXzJi6LlFZvlhFTMQHcmobvgF7Ze7zNVhQ3JOJK8gW4pQtSUYHM0zhJcMGK8n2qlxhuWmwSeccDBawtfhQVhHJEtkM5Zd743AOpTuFiUHdaW5D74W0rnXHROtVMozde7qiqiURGkHufISVCp2IM7sG94P3FiKWszUeYghzn9RtV_v_kqCIg5Xfsc1t0CCGXWTfrzBF7gIEN5hXOwjJH6Wiv1mDBK9z0xs05zWN3lWByBJp6ds042AvVdAmKKy8CojruWfAk82iQKsJpvYnE6ehabr2KX6-R6kkWK_poWVzhEUcT9tZXZxmXem5-xTKg7BP2HoHhlKoA.scnqcl-cDonGMU8xPHbwMFUw847D2zjkhCPuumWnk1o
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/336/image/dark",Benfica vs Tondela - Arabic HD
-#EXTVLCOPT:http-referrer=https://1333superkpra.blogspot.com/
-#EXTHTTP:{"Origin": "https://1333superkpra.blogspot.com"}
-https://superkpra.publicvm.com/my/13/index.m3u8
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
