@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-17 04:55:20 UTC
+# Auto-Updated via Actions at: 2026-12-17 05:00:29 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -36,7 +36,7 @@ https://live.msnetworks.net/ten-sports/master.m3u8
 https://live.msnetworks.net/ptv-sports/master.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",Minnesota Timberwolves vs Los Angeles Lakers - Live TV Live
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=UoNQqO4_OFdjEFIr1ab1SzGdlOsAD2YfyxlKnCEFEWC3QpQ6yEEoe8H0n731D2Nr1eFFDT2sMM4Ag2cmxaxia-xmbi7D3o1DOnL0-XUtI0b8oACnfwOgGqvRwla0TKIuVLNRu5Xt6y82Egmnd_aXh2oV8us2BGQy5FzsE7CRFnNGRwfpkMCQX1o0lBOLGLhPy03NeCyeWhtHt-E6mbzMv3WJpAEKQ1RXrqQ1hI-AmNOq_0dCzhsEAx4h-qYJ0WAFVr6DhS16GMzcb7UFGfks-ujZZBWEMDJ-l2WKjpmDgI6ndLgqXzbZkUta3c6ojIpHK2esWXOcSZl3b076Q1SeCPFQ9lbQnmUTT9aIknHaJ_NeHp3JNbs1WUGc15GzDmpy5qG_P1j_rswbJP0Z3XQDHQ.irFPgTUcb79JwIgzMb9CgJk7eujHDT7BB6Z7c9vWeN8
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=n-AUCf-n-m3t4fugntbhh1WQiu9X_FoOElzB1H43TEr9Z7a2kYlsjzqP58teWTaUhbCh7chLFPVGWwqU46uWnHzMmB7G8nOvPs60F3t0vpFplKVoQKmQm7h548YWZQeMpmu1-U88f1gkQJTWRol89Qahg_FLJ1OreL7TFgRDbSLYTyoU5cV8N0x3VJ6W8kWKGwdN4VLp3BKh--M1GXzUWIuYmAFK3hFO9HI8cCzua2aXP7tI6cSrs4E7wSHAyfZKhNwU188YeafoZtn6NeO85EoXvG5s7lA8WODSEHNbMbn8hK5aKUMxmAPxZUspLRath8SJGJRpPy7krXxawQjD98SyamQ-HQ9tPkEv7vmhhCEtLBjVHqWaJqKVPCOqrMhC4kcWIGYqRJN2hhBMvVxbDw.P6SW3Neg9HllLKTGsMCOzAFvWCQCshjgWbr2SmYzVTU
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",Minnesota Timberwolves vs Los Angeles Lakers - FAST HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -59,23 +59,6 @@ https://chatgpt.hereisman.net/playlist/62794/load-playlist
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTHTTP:{"Origin": "http://www.fawanews.sc"}
 https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/abb5b3d9-122a-4441-b976-f5a28e5d57e2/master.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",Anaheim Ducks vs Vancouver Canucks - PRIME VIDEO AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=fa8be55018897db43aaec50c10cc67fa:32775fb2f9f72627af96c949a01d6492
-https://otte.cache.aiv-cdn.net/pdx-nitro/playback/m/jcbz2piuiw/jcbz2piuiw/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",Anaheim Ducks vs Vancouver Canucks - Live TV Live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
-https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/bba32d60-cc23-4c19-8e0b-7ac3653424f6/master.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",Colorado Avalanche vs New York Islanders - Live TV Live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
-https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/abbdc7db-898f-4036-a6a6-ed72e68729ee/master.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",Jersey vs Canada - ICC TV AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
