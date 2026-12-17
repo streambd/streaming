@@ -1,57 +1,113 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-17 19:55:26 UTC
+# Auto-Updated via Actions at: 2026-12-17 20:00:40 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",Cádiz vs Sporting Gijón - HD SERVER
-https://live1.quickscoreboardz.com/live/channel29/playlist.m3u8?wsSecret=2adb059e17c8b5597f4273c6504fdb64&wsABSTime=1797573248
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",Real Ávila CF vs Real Madrid - PREMIER SPORTS - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
+https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",Cádiz vs Sporting Gijón - Arabic HD
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",Real Ávila CF vs Real Madrid - FANCODE - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",Real Ávila CF vs Real Madrid - DAZN DE - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0a3a53852489855cd4acae2728800d53:898d45eb47775998e5beff59196885ee
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gea9bdvff1/out/v1/270030ca5b2747078e0dcd8431b59a3f/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",Real Ávila CF vs Real Madrid - ESPN DEPORTES - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7
+https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",Real Ávila CF vs Real Madrid - Arabic HD
 #EXTVLCOPT:http-referrer=https://10000superkpra.blogspot.com/
 #EXTHTTP:{"Origin": "https://10000superkpra.blogspot.com"}
 https://superkpra.publicvm.com/my/10/index.m3u8
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",FC Andorra vs CD Tenerife - FAST HD
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",Real Ávila CF vs Real Madrid - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel10/off-tvc?is_off_add=false
-https://live3979.zundrixmediapipeline.com/live/channel10.flv
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel44/off-tvc?is_off_add=false
+https://live1.quickscoreboardz.com/live/channel44.flv?wsSecret=b35f252be945dae2fbc02020b50aff0a&wsABSTime=1797575842
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",FC Andorra vs CD Tenerife - SD STREAM
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=FBIEdi1dU1MjAUnnQ-PM1KAlZWIX7gFo556ZNdKP4793zg0tB0s5B4ragpA02xzG0B40aUvflmrZWbGDAxXtucIaZaZIEbSb_lE0zICeO6poo-iPc57zQv1DN4B7nJAggy4EeZnQPZSJkM2I3HTkfGsZmLq7lBk_Nq1tcL3-xtOmhTq7xf11EuSa2_EvYJ3hlf7UneNTkfB2f0eaoEHwEEyGUhqx9jpDl8-1QhmV6Ni_aH7FGC5iNcq26ehJDqz1mMN5m4Yk1lPhnkSZW4rwlAfhip0AHXZ8rXD8vWC5k-4N6MM_fgZWhWjHNR4ffhfMa6VRqNMqj5fwcNwfB_uXQGwEpn8BFKTFQOmRPX4bGScc5R4NHtKVaie3Uy7i64xR8q_CYarSXfL-Cdi8eDfwGA.3vZscwbW0Iw5yGCBGYPN8dl56lZR-oxwV7oQ2aRTSPU
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",Real Ávila CF vs Real Madrid - SD STREAM
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=pGBI5Qj-p3HvLAc8tYDtaDOfxKgBtNunSz-jRmJeLxTW0F9by8Mt5fk9OJDdU9aSZ6YiBCdtu9Yyf6XCd0iFBu12LghtqZCAkPJgvzupe3Ul44KTf9GoWGp12cwF0-36YU27unf1Fi2tXTiL7hWyin6hq21RuSBgZLt8iIZCXCtJJMUgfpZya9jjnfj18GrZ1pxls8uod-3ZouviaJd_4BIwgNetlzHljhwuED56zyeABsTkCgwSwt7BL6m-sr6cVoV2FvXoBXVVWKSYuvoMFqO7DWDKlfZ-c4wVr_gpJf_0qlZW0bTbHMEYGhFJiVwgRvKkWdOd0JXorH-rsgLRLWu1xXFn8w_xjOLDKpcoFml1yck3TNRjsgQYmgrImDa8lp377EyNfFcx7QxJOTUcZlPcNhwnhPMjGSZUMeFwa4U.D46adeZ0q_X8Ll0w5mFa95W_kHy60h1tXimN5rJiKNs
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",FC Andorra vs CD Tenerife - FHD STREAM
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoilua/playlist.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/330/image/dark",Excelsior '31 vs NEC Nijmegen - FAST HD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel13/off-tvc?is_off_add=false
-https://live3979.zundrixmediapipeline.com/live/channel13.flv
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/330/image/dark",Excelsior '31 vs NEC Nijmegen - SD STREAM
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=UMq2L483CexwPJ4-Jx-Y8Z7Qs12ZIvi7fQGCNn4FLfRmIn5mTwa3ZGVLKEBZ2DB9k2qKnGcQEN1AqmPbJ6L6grlG605ykCmk-4cOob0lG7ycZZgdk4f6OPy6nWk7eMmBvGtoWhr78AOXgbcmZB7xlU5SeAhwF7VGWVLil8kdDEPPPCKRQJP3al98VqOuPr_rthGQjIhkOfy7YSR4X7r-XYQByPJUARkkQ1LoIYZZRz7qdJeJi78sTkicvdez3qO5UdngzBfu9ortR8oynxwZHfDwaFhFeHe1gj-ti7BCyGBhtaN-s3Yv4HTa7GjIKmVXnAYIio0GZkZg2sw-NrkuExqbz-9TfQkd2nIUlMS2xi15hzv_JYLASrCCd17tD6FnzKxvOVO2rMWut0gfmedeMw.dp4AfhSUw7xYNE9QUU95iQYFDvoFngBJyzD2BoGeb1o
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/336/image/dark",União de Leiria vs FC Porto - BEIN SPORTS EN AQ
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",AS Monaco vs Lincoln Red Imps - PARAMOUNT+ - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=58f012e185077362d903a2d8a7ab5fed:4ae5a01952dbd8431d97dd39106241db
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kvgteutj8p/out/v1/52578da1ec084aab828dd50b4358a514/cenc.mpd
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/336/image/dark",União de Leiria vs FC Porto - BEIN SPORTS ES AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/336/image/dark",União de Leiria vs FC Porto - FAST HD
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",AS Monaco vs Lincoln Red Imps - FAST HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel28/off-tvc?is_off_add=false
-https://live3979.zundrixmediapipeline.com/live/channel28.flv
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel11/off-tvc?is_off_add=false
+https://live3979.zundrixmediapipeline.com/live/channel11.flv
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/336/image/dark",União de Leiria vs FC Porto - SD STREAM
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=DLN_j3mbbjcnxOf_6yRU-YfccynRFlGhimMU9scv2-w4MMEXw-YAAQP8DHnkU90U3fC-5Qr3BJYQ7VBrfILwoTXX424asm4gPyO4qo7nDhZ59UMM1ELoqJgGpvp_BNMQNKU7AD4NJyNcXOsQ1CD1J-lVAgZDQ8jROsq9hkpKAshjRS6KBJOOEWdpBQdpM8qmtpgRdh52w9t6JX7fpsrdYuMfa_ELpivIKIte59lDJ_BZqcJ_MnCvdkmQLQs1DAA-d486VKuE7kS9p3MuDZ9w5gxVEKUDjVC9tHx7jfxMWiMsECCJiO5R5pWyhYFmqEjjGhdisEm0m00axbz4q9Ebojc4FzVmaypEOneqkiaOX23B6UnY_hpmgxz2gbMAW1tATts41rWR6Jh-S3-MfwDUnw.zzTy6Cg4lusaqTydutY-zSVS7lJ_JsXJhD9kMfyE7TI
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",FK Kauno Žalgiris vs SC Freiburg - PARAMOUNT+ - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=99fcf2f230b27383e341ed823f1f48f3:48e174bb0d07e490393caf80c292aec3
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/y3gqoz2lmx/out/v1/d0697904f0674514be7f68a0c3c948f4/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",Sporting Braga vs KF Egnatia - PARAMOUNT+ - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=4f1acf89722d1cd946b2795354350b8c:a18d393110e9879e64e1410d64054f94
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/p8waj832cx/out/v1/fa4e0286eff54a1b89b7bd6426b944b0/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",Pafos FC vs Heart of Midlothian - PARAMOUNT+ - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=bdbdc41b2c1cde97d5184e60517b4594:4bafdff4612f4c896ff60d928a9cf7dd
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/myaqkndcc8/out/v1/a585ac96ae964e9e9bb761e966edc96e/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",Pafos FC vs Heart of Midlothian - TNT SPORTS - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",CSKA Sofia vs FC Thun - PARAMOUNT+ - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=6b71720850f00c244119f4f93288d270:d2d70dd5cc421a3b858e8fffdd80edfb
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mwbksveqz4/out/v1/90528f65a7a74b7cbac588636b981a1a/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",FC Lugano vs Sint-Truidense VV - PARAMOUNT+ - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=cefe3c25d65ffd49b3e2272cf4e38364:c7f40ca5f6cbc30e8036524620c30190
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rq7lsscou8/out/v1/789c784a752e40d88f9dd607328f53cb/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",FC Nordsjælland vs Kuopion Palloseura - PARAMOUNT+ - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=82d4998faafa30695baad3ce00a8c019:e065966a658488025c00ab5e76afa755
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vh86ceylyy/out/v1/1d8adb6d72464737a887a2e002f8f73f/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",FC Twente vs FC Kairat Almaty - PARAMOUNT+ - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=4f0d4eacba3e88954f8dbff3693dc31e:d2bcf9310ec2d0c77f5535271c31fdec
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/l9zborarfl/out/v1/cd71c2e6134448bd9442988ae1c57b05/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",Atalanta vs Mjällby AIF - PARAMOUNT+ - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=a0f43f87dcc4025db673e55b4a3a3cbe:2c4130ad3482eb18c77c4dc092e81678
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n4u0t9rkq3/out/v1/cfe9d99cde9b4ae19eb6185ead2ef681/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",Atalanta vs Mjällby AIF - Sport CZ - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
+https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",FC Midtjylland vs HNK Hajduk Split - SPORT 2 CZ - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
+https://dash2.antik.sk/stream/nvidia_sport2/playlist_cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",KAA Gent vs SK Brann - PARAMOUNT+ - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=a49a694e26c1bc9aba746361b1d60ac7:8b7e03d3b38e5d287abd245ffe81ee78
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/p1zsjsq0pb/out/v1/3c8fded9890d41dcbbe3e244116bd2fc/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",Scottish Open 2026 - TNT SPORTS 1 - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -93,7 +149,7 @@ https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
 https://admin2.formaturamaxi.com.br/darts.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",Darts Live - WM - SD STREAM
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=pGygbm8OnUdcYgUiAlu4_ebO2Zv99pGHXeyK0ozyvkne8bOPQCn44FXzBALhrG-v2WJMMTcBTLctGeYG76funbswi80t_gzONF8UEyBTcEFGRFjvXAUTERrzrs8N4rKm2xgiHlb6CEKftvOYOVmoVUEmQc28qFU14VHdoms86vvC-HYF08V31MV4tMBTVrW_Yo02fmU9ssN_YfVwQ264iRMuCJtz_7Nztbn6gcCUUtv1i-IDd1O9xu2K2wUb8yLCrBkuQgLedhs85ehufleYYn405XIG_PqH7CVBXzp--L-L0W1QFnvR92x7-pXk0o8kEOX6FUpJTycwuoi9lzHo4SrSVS949H45gmdHzarbmBQXKN-rD0YGIAMoyOK5Pv2wt42vYvjnhSTisDfO2fHsvg.OcuUh5601dpwoeXQecSmcYr8kmt-ceif9wtHNaTWNeY
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=H59oiRQZQObF5GtcBvBshMtYNhALGHXeNdxhch7AvL4xQ935N37Ekrbl5JbCxDANLsO2IEXaBtM1X5khdzRV7HgQr3Iv7UKF1vJ-XnTjo-hZeBxgt8MWEkXyIIvymVeP8pNk679NrSSnNRTYhV4Zsc54KfaQEylU_yqRAf2-7HIIi2aWvy2fIIEWG_KRhDtL9HBUXIedXfYynRdN7lPhhoaWG0-9ZP7OEN-IqOi6hMKY0dFaZj4Se0M_6Uigwtj1nkilyuDR0cXD6NZZk2de1lMujp8b-p1JXqkIu2L5GB3uw8fICTrsCZOX3CRhJwOsWM4TIIMdANplIdM-n3MsDP8ffqggYPEUUt6ZxiRIEPHvoJ6SCaGnliZxwYdepe29nik7j4Cryi34wzhIneQlqA.DJm8kElkGMbrFEYE0Cyx6E8WsQTJhtjiY7BbzVe7nZ8
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
@@ -103,72 +159,6 @@ https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=pGygbm8OnUdcYgUiAlu4_ebO2Z
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://flagcdn.com/w80/au.png",⏳ Australia vs England [CA • T20I Series] (02 Dec 2026 - 02:15 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",⏳ AS Monaco vs Lincoln Red Imps [UEFA Conference League] (18 Dec 2026 - 02:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",⏳ FK Kauno Žalgiris vs SC Freiburg [UEFA Conference League] (18 Dec 2026 - 02:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",⏳ Sporting Braga vs KF Egnatia [UEFA Conference League] (18 Dec 2026 - 02:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",⏳ Pafos FC vs Heart of Midlothian [UEFA Conference League] (18 Dec 2026 - 02:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",⏳ CSKA Sofia vs FC Thun [UEFA Conference League] (18 Dec 2026 - 02:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",⏳ FC Lugano vs Sint-Truidense VV [UEFA Conference League] (18 Dec 2026 - 02:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",⏳ FC Nordsjælland vs Kuopion Palloseura [UEFA Conference League] (18 Dec 2026 - 02:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",⏳ FC Twente vs FC Kairat Almaty [UEFA Conference League] (18 Dec 2026 - 02:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",⏳ Atalanta vs Mjällby AIF [UEFA Conference League] (18 Dec 2026 - 02:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",⏳ FC Midtjylland vs HNK Hajduk Split [UEFA Conference League] (18 Dec 2026 - 02:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",⏳ KAA Gent vs SK Brann [UEFA Conference League] (18 Dec 2026 - 02:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",⏳ Universitatea Craiova vs FC København [UEFA Conference League] (18 Dec 2026 - 02:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",⏳ FK Jablonec vs FC Iberia 1999 [UEFA Conference League] (18 Dec 2026 - 02:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",⏳ FK Borac Banja Luka vs Riga FC [UEFA Conference League] (18 Dec 2026 - 02:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",⏳ FK Crvena zvezda vs Trabzonspor [UEFA Conference League] (18 Dec 2026 - 02:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",⏳ Inter Club d'Escaldes vs AGF [UEFA Conference League] (18 Dec 2026 - 02:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",⏳ Panathinaikos FC vs Brighton & Hove Albion [UEFA Conference League] (18 Dec 2026 - 02:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",⏳ AFC Ajax vs Getafe [UEFA Conference League] (18 Dec 2026 - 02:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",⏳ Granada vs Athletic Club [Copa del Rey] (18 Dec 2026 - 02:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",⏳ Real Ávila CF vs Real Madrid [Copa del Rey] (18 Dec 2026 - 02:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/21/image/dark",⏳ Fleetwood Town vs Everton [EFL Cup] (18 Dec 2026 - 02:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/25/image/dark",⏳ Crewe Alexandra vs Salford City [League Two] (18 Dec 2026 - 02:00 AM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/336/image/dark",⏳ Benfica vs Tondela [Taça de Portugal] (18 Dec 2026 - 02:45 AM BD)
