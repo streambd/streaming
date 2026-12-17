@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-17 07:05:20 UTC
+# Auto-Updated via Actions at: 2026-12-17 07:10:21 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -36,13 +36,13 @@ https://live.msnetworks.net/ten-sports/master.m3u8
 https://live.msnetworks.net/ptv-sports/master.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",Australia vs New Zealand - SD STREAM
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=J_PUKI1wI-tiDhxJ9uHcadgBhK6ODbDVhiAuAySs3RiN4HitT8j7nHzPxiFUEol83My2u-U7exd9YufZvDh499afvLbmuc6K_D9PVrsHBILHqcV4XMSqRu6THdTk9Gvf2VRAM9Vq-J-D0sYFHmaCONDXpeAMd2owc95lGWXnSbgi-tzw542sAtShYn16e258AgLw37ewWdBPXD0xdO2CYiiogv3PgZBQIwf0B8AY7tKqXxgXJHCIkiyrdrXCbSR6m6IpxO5LfES3rdmCIypyv-yt0J-RVCnrFud-8k93LcXmIbWXKzjW7YRwfq5VgLNXnXQcbgLCO1GfwWNE55ZmrvLTv2fwL8ieTqosPy7hTtECbAfn0HDdaCNaYqy0HsxVDRCsFysXBYtTSKwQNZQb8Q.KmP_lwS5Uucd7h6zIwkA8BoQdYkSC7UrCK_hn1SBkOk
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=rD0wTx6sI-ATMPlSIw2uKrEn6gDagm0zRWBNCcernpYDGBtxt-Lh4sWp0yiqBgtcSEPWDKE1bBHAjJX9VFLNw1j4UGio19LmzVGwINqx4yKOlzFhr7Jp1499gaNZKGPXmzzW-MWkvSc_Flpd0xBt6FojFpv5M3xmekvllsCafZ83NgKaDDxQvfSiGpU72lPhwoH88LT3tnrJ4tspejSMEqDsbd_GLZwb3qhb1m0k0uePe8OG_8IUVJhde-ZLJY3sp9STW5i_o0V4eU-g5lxfCe8QuRTVH0O76D107GlLUN13M2KbKcD0h8ldafi8thO9t5tZVXO83N9yEhMu1VmFYjSt3bhzX8sgydvbojuMvlRj0ws2twkANOHlmvkxRMAiySzg_2rBLfWH99BDT-RmEQ.QzMtmkifkstdNeNMeOWWYZ4CN4Cz019HTncpJgRf2D0
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",Jersey vs Canada - ICC TV AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=39bd302cdeed3710a89fb004d232ab67:9869f804ba18d7e508cbff781829221c
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36
-https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-07)/hdntl=exp=1797506435~acl=*%2fchannel(vcg-01-ch-hd-07)%2f*~data=hdntl,QjtJTg%3d%3d~hmac=255f3bb244549af61619203f7f897b8d4bbcf6906a8868595554f7d58abe0534/manifest.mpd?vcfilter=057cdcb6-fd97-4351-8767-f276a10af12b
+https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-07)/hdntl=exp=1797518739~acl=*%2fchannel(vcg-01-ch-hd-07)%2f*~data=hdntl,QjtJTg%3d%3d~hmac=f727ad325c6e69a30945c807e131cb700f6d650161b819dd91e801012427e1d9/manifest.mpd?vcfilter=17803f19-f633-4730-8d0d-6523aa42139b
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",Jersey vs Canada - FANCODE [IND]
 #EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
@@ -53,7 +53,7 @@ https://in-mc-vod.fancode.com/mumbai/4251195_english_hls_7b3818524912649_1ta-di_
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=39bd302cdeed3710a89fb004d232ab67:9869f804ba18d7e508cbff781829221c
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36
-https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-06)/hdntl=exp=1797506434~acl=*%2fchannel(vcg-01-ch-hd-06)%2f*~data=hdntl,QjtJTg%3d%3d~hmac=0d87fc345a3d3c747a4627c1223a0a6ba56b070392de43a292a6e2b8caf0d4b2/manifest.mpd?vcfilter=ada9c199-ca59-439b-9bec-d9275a90df01
+https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-06)/hdntl=exp=1797519653~acl=*%2fchannel(vcg-01-ch-hd-06)%2f*~data=hdntl,QjtJTg%3d%3d~hmac=f691f4eda69bacecba99d5df8b868b77cda463464dee9e23ed9690be9c38ecc4/manifest.mpd?vcfilter=1f79e76b-9c0e-45d9-aeb2-824a49db5414
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",Italy vs Kuwait - FANCODE [IND]
 #EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
@@ -72,6 +72,9 @@ https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clie
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/AUS%20vs%20NZ.jpg" group-title="Sports Live", AUS vs NZ - SD SERVER
 http://193.47.62.55/hls/55GGG.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SA%20vs%20ENG.jpg" group-title="Sports Live", SA vs ENG - Link 1
+https://no_link.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/GOLF%20EVENTOS%20vs%20GOLF%20EVENTOS.jpg" group-title="Sports Live", GOLF EVENTOS vs GOLF EVENTOS - SKY GOLF FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
