@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-17 10:55:17 UTC
+# Auto-Updated via Actions at: 2026-12-17 11:00:30 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -21,28 +21,6 @@ https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc0642156
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",Hobart Hurricanes vs Brisbane Heat - TEN SPORTS HD
 https://live.msnetworks.net/ten-sports/master.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",Jersey vs Canada - ICC TV AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=39bd302cdeed3710a89fb004d232ab67:9869f804ba18d7e508cbff781829221c
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36
-https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-07)/hdntl=exp=1797518739~acl=*%2fchannel(vcg-01-ch-hd-07)%2f*~data=hdntl,QjtJTg%3d%3d~hmac=f727ad325c6e69a30945c807e131cb700f6d650161b819dd91e801012427e1d9/manifest.mpd?vcfilter=17803f19-f633-4730-8d0d-6523aa42139b
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",Jersey vs Canada - FANCODE [IND]
-#EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
-#EXTVLCOPT:http-referrer=https://fancode.com/
-https://in-mc-vod.fancode.com/mumbai/4251195_english_hls_7b3818524912649_1ta-di_h264/index.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",Italy vs Kuwait - ICC TV AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=39bd302cdeed3710a89fb004d232ab67:9869f804ba18d7e508cbff781829221c
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36
-https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-06)/hdntl=exp=1797519653~acl=*%2fchannel(vcg-01-ch-hd-06)%2f*~data=hdntl,QjtJTg%3d%3d~hmac=f691f4eda69bacecba99d5df8b868b77cda463464dee9e23ed9690be9c38ecc4/manifest.mpd?vcfilter=1f79e76b-9c0e-45d9-aeb2-824a49db5414
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",Italy vs Kuwait - FANCODE [IND]
-#EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
-#EXTVLCOPT:http-referrer=https://fancode.com/
-https://in-mc-vod.fancode.com/mumbai/4251194_english_hls_95d8c5e2e558982_1ta-di_h264/index.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",South Africa vs England - WILLOW - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -71,7 +49,7 @@ https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea
 https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",South Africa vs England - LOW SERVER
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=yzf84AQA8xx8aJoxcXa66vXEpQqOyYRAUBrJN0pp2T1pBO59cWhyC9SoWbRl2XPWxq8zq1Rz8aEBxo5-5lkrITa9zqOF1MLGeS3jV4WY7Jal2wMJXq572iBVcum8ou1NbQxFWRJi8epPxB1YA7YxtRrgS4Lt5YyLmND6-_aF_IzDsSTnrfWHxBvBfIAqrJOGcT2eyjP0wTODnnjNPL4Y4eSNXOAfXqq02I_HU9dJhabb69zBd7CNcwa1OSZpwJ9CtY_-W0XM2Fz2Ufp4-UH3VhBxl5b9rMIO3eBCerYmH-RUy59M85hO6oMyPJ3prZgaw6JwRTUrUJDAmmo_vr7yEg3-aKLBnE1TaYKKZ3Q1THNl4Vof0f7XLQE6iYcbSUzUFq5X5njx3Ou-GoNjxwBHXw.IZkrYWKkXmZfbGL5m6Q11KcKmny4Y4vF_92y_I1Hl8Y
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=U_-8SYEGBiIw54rliddZg_rRK5yQwN0jYxFrCdzMzuab0fY-awydUfheH0iMnYjVfbZQzuG93BIHnxcgvyLZO9VfKkU-X4dUzAH7e54MzXhm0iGiVEkRR0hBWoSlNVdLgXFO6s6jZjvh8F_b2RenItB7e7aeX0QylLYFc-4bgo-BFLece8GF7Ea8V6JhBF-FVbL3drHXU7GR9XjmujZdnz-6UdO8Vyuhefq9fgzspWSZ441g5feQ7d3BmBaU378GqSn_8uvx-md3f52vs7IOu0zklXVDb3yQWSNMErirPc4m6z31jR5Q3GNBsd98HJ3t1gMfh-O4ekRkEu4-LQp2tK9wv9i-X6XRj2zyP0WqNowKSljIpAZO4Vd5FaFVX0E2jDxj7bHdOdTHgM0ffmHPGA.uQ2DZEX4AyDJjWbFIzcxSlKo8Fqb1jjVbsdPodNRC_g
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",South Africa vs England - FANCODE [IND]
 #EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
