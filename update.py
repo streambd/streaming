@@ -162,13 +162,13 @@ https://tvsen6.aynaott.com/rtv/tracks-v1a1/mono.ts.m3u8
 https://183.giatvcdn.com/giatvplayout7/giatv-210419/tracks-v1a1/mono.ts.m3u8
 
 #EXTINF:-1 group-title="BD TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-01/images_99c9ba1977777337bdc037f79ed921ea_playmist_channel_i_500x296.jpg",Channel I
-https://tvsen6.aynaott.com/FNHpYdrthsdrthshhh/index.m3u8
+https://tvsen6.aynaott.com/FNHpYdAfsdrhgAdfsw/index.m3u8
 
 #EXTINF:-1 group-title="BD TV" tvg-logo="https://iili.io/CjpNgix.th.jpg",Ekhon TV
 https://tvsen6.aynaott.com/fbgZdfyjudjdj/index.m3u8
 
 #EXTINF:-1 group-title="BD TV" tvg-logo="https://iili.io/CwNc0IS.th.jpg",Desh TV
-https://tvsen6.aynaott.com/ryFkXfhmcgjfhfhfnf/index.m3u8
+https://tvsen6.aynaott.com/ryFkXfhmSFDfggA/index.m3u8
 
 #EXTINF:-1 group-title="BD TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/d/d7/Duronto_TV_Logo.png",DURONTO TV
 http://103.114.11.37:8081/Duronto/tracks-v1a1/mono.m3u8?token=sbox
@@ -189,13 +189,13 @@ https://drk6xq0vhn.gpcdn.net/hls/independent_tv_720/index.m3u8
 https://tvsen6.aynaott.com/tnuxfnunffynyunudn/index.m3u8
 
 #EXTINF:-1 group-title="BD TV" tvg-logo="https://s4.gifyu.com/images/image534fa27d7683f33d.png",Ekushey TV
-https://tvsen6.aynaott.com/y4mEVZNAbxfgjfj/index.m3u8
+https://tvsen6.aynaott.com/y4mEVZNAAGbbZX/index.m3u8
 
 #EXTINF:-1 group-title="BD TV" tvg-logo="https://iili.io/C5X9K1j.md.png",Ekattor TV
 https://nkafmbewiff.gpcdn.net/tile_1/1080p.m3u8
 
 #EXTINF:-1 group-title="BD TV" tvg-logo="https://iili.io/C74OoNa.th.png",Jamuna TV
-http://dvltv.cc:80/play/JvsXz_cArojddiYVPA_CZdWA3445JbC6AnIPX77j6BU/ts
+https://tvsen6.aynaott.com/KGdZEdA7qzsdtjAd/index.m3u8
 
 # #EXTINF:-1 group-title="BD TV" tvg-logo="https://i.ibb.co.com/zD6f8mT/images-3.png",Channel 9
 # https://nkafmbewiff.gpcdn.net/tile_7/master.m3u8
