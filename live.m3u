@@ -1,52 +1,9 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-17 18:25:18 UTC
+# Auto-Updated via Actions at: 2026-12-17 18:30:40 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",International League T20 - WILLOW - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=f2ec30c810045b6b8246cc41c787049e:6a09a835e65f06799445568348785625
-https://ss-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/c2utwbc7q9/out/v1/3e36a6fa83bb49a19503f4d2a1c96dc0/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",International League T20 - TNT SPORTS - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",International League T20 - FANCODE - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",International League T20 - WILLOW S2 - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=8ba0967cefe433f067505edb6319126d:97cbbfb28eb068cd206f806ae590a044
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/doyw7j0gba/out/v1/48aab73e44be4710816184b55b3b6962/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",International League T20 - TAMASHA PRO AQ
-https://cdn03lhr-n.tamashaweb.com:8087/appcast/ILT-S05-SVOD-abr/playlist.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",International League T20 - Live TV HIN AQ
-https://dai.u0k.workers.dev/cmaf/live/2109038/ILT20S5-M01-141226_HIN/master.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",International League T20 - TEN SPORTS HD
-https://live.msnetworks.net/ten-sports/master.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",International League T20 - UNITE8 HIN HD
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=kVknxubMBjmMNWCXsAPu4YB2Q94vZFsTralp0Q5O3-3Ag_6AtMhVjdPLcmiNi0-8yhf9vyOFzFQDI6mc4MXWLzuyeoBvGDbdIBygMccQxZ6gqEborq4VwYWfaxNPJl9OX7IO5V9qEvkEPSN4cQ8eSgto9_oIEx_p4mvdlI5cDWo._XFOQvsLeYJpABSHqWyF4gVNtJhf22WeBTaZk_ASwO8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",International League T20 - UNITE8 SPORTS IN
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=a6a3ca35ffab4461a3aad236c95cf672:01b547c2ef92a51b724d532d587dbafe
-https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_Sports_1_HD.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",International League T20 - FANCODE [IND]
-#EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
-#EXTVLCOPT:http-referrer=https://fancode.com/
-https://in-mc-vod.fancode.com/mumbai/4251080_english_hls_6be27b12a758623_1ta-di_h264/index.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",Cádiz vs Sporting Gijón - HD SERVER
 https://live1.quickscoreboardz.com/live/channel29/playlist.m3u8?wsSecret=2adb059e17c8b5597f4273c6504fdb64&wsABSTime=1797573248
@@ -62,7 +19,7 @@ https://superkpra.publicvm.com/my/10/index.m3u8
 https://live3979.zundrixmediapipeline.com/live/channel10.flv
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",FC Andorra vs CD Tenerife - SD STREAM
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=besEYvKsFjILxvQvvlMv7cRRWSkNLmMdaHXx1-KOJRdE-IhJAZnOxEcxUu6zU2V7pXW2Slrh398fkxImPODLj8p8BZfCX2QZXOvLizES26Rx9COvquPX68I5HrtNNl05TNb-xOayvuE4zKl-FUmLxvZWJAQqVAt94OVPJyL0mHEuLTnkmxAdxvn2tG-eD62vIENF-ZZhkJpYUqVPANbtpeSrD4niKt_nCrbLw3vgo2WdcO7zWPJzCv4X9NMtBEFlsXEFjv4VAERgXz2Ah4nPLHQvwrbYZkAR9VwMIjobc-Fq23BMvSv8iRGFv9awhYn-eZW91ysBbb9IcSl_VExIZYqyBhY1NTJH4zcVbSlRpfNa64S7lNpcCFOQv_jUHWxmun3eaoq6jypwCrmBvU8J4g.7JaoLYMLqmnku-1A1syMb1GTG2DuKgoy0QJ60u0D5vM
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=TToU98UfgIkelumzB2bmAmkkBxyy8o9WXmQknAAbj8BgFonzDcbWwL-qU0YKbSe1mYhOLdOt_jHy8XBmRY7kEZy56nE1Qkb80ouKPTackQbJQa5DUahe50rVlM2X0SE1sa2Xwe7rQ7SZs-5S6u3R7Ia-KIrvQRzvjDv4wzDb5aLg-dqlDvmmUugkXKSbM3dW6XwamD9nHnYVrHRGnCXK6xcaQT7lhpnKHUFNRQRPYiApBgGQsl-A3JATwnC3-F6YWFSKzWdTGaiWYdPB9Ht2pd61-JL_gsDiOX7zH51CkcxwcN8MnLB7phhC9kE-h9365lGSgukLrHtCz9xzvMr9c3SmbIVLrCs4mD3Kzf3Y1O-tNGWBezzJVo603itcG7KM9-PMW95NUMWd5QCuwX9U2w.Vi7MLk7PJtrYTtR1O0BvpBot1WDlHruWMhrb14-xxTk
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",FC Andorra vs CD Tenerife - FHD STREAM
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
@@ -74,7 +31,7 @@ https://gckc0525.edgemaxcdn.org/live/chuoilua/playlist.m3u8
 https://live3979.zundrixmediapipeline.com/live/channel13.flv
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/330/image/dark",Excelsior '31 vs NEC Nijmegen - SD STREAM
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=i_zKdt0FiRqICnmGLMgcZ9C9De5j9F-vO4NqJT58FUGeSC7r3bHr-Ax9cIvpwJ3XedcF92_4xzeaMwmUY-8YWPJTw9CtwyhQEtoX4HftpBBoEjRwbVJd8GbDeuAyXaBbCXUQ5EwK-TCfJf2QgGFaf6ZTmzkxm1TrdAmrfCMNEEtQwWnOiWcmkpfUkK9kTwwaJ3RUI8Gcyr38WoipigKtkTzksAS01lVF5FE-IEQ4G34_ghQzVz4sUiXNNE1O6sT73SLV1zbDL4fguCgmLen2-MhJl3ih9jo-vD2EsOS5eJgn5mx6trDvvbr1q3w0qgVbpNYzkpfzW82cCOwDH5o5__9qlwIcof6qOFCXPRrlFXILaUP91GTveh5Sqg1_KTsSAkWGDUrl04OPuL3F9bbhTA.jnXp1aZG-y5wtsdXBI__odkvQT6uZjXVj92UboNNpu0
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=F8sE_fk68szOS-Rw4A0lmjBoPtD59Dg-yRbh4NbLh4GJQlc59RJb3QdtPkl2A8guxpxBXCUkrWx4Bd6UhA1w68rcu9ZDyXQK_nXoLnFLsSWJBNx6aYMDb1V3xZbms8LG4VcawgYYptUUw8H8DL8KAZQHhK9puHMv9-RRuCfmG1knZL1xHbniQuHbzEJXuXvU8fa9AjwbrkH7T4DA3m2FejNKXEDl91STD4PO0gU-Uo_quCRiOAgFIOvB-vkMWSILLeBsfPcUoMhAv5EnYxaIYkO8XcJzW_bi0q-7yfHUrH9qW_mvFrKrvVHwgT8RK890gAzOApoAnF4GUpdUhRjEMitwOCIQ6svfVC5eDS1lGUFDcZ0uQHjMe3GKF-0XjAtGyZhyVWogQD-cqRHjoj4AOg.9CWLj0kjRS6kMgYeFLZpkUXjlhf_ZTbrvnz81XbsXf4
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ILT20%20vs%20ILT20.jpg" group-title="Sports Live", ILT20 vs ILT20 - WILLOW FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -91,6 +48,14 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1
 #KODIPROP:inputstream.adaptive.license_key=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd
 
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ILT20%20vs%20ILT20.jpg" group-title="Sports Live", ILT20 vs ILT20 - WILLOW ALT
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=8ba0967cefe433f067505edb6319126d:97cbbfb28eb068cd206f806ae590a044
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/doyw7j0gba/out/v1/48aab73e44be4710816184b55b3b6962/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ILT20%20vs%20ILT20.jpg" group-title="Sports Live", ILT20 vs ILT20 - TAMASHA FHD
+https://cdn03lhr-n.tamashaweb.com:8087/appcast/ILT-S05-SVOD-abr/playlist.m3u8
+
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ILT20%20vs%20ILT20.jpg" group-title="Sports Live", ILT20 vs ILT20 - SandBrix HD
 https://amssandbrix.sandbrix.live/sandbrix/streams/JoLpoIfXtZdMMVVJ791008995728.m3u8
 
@@ -102,10 +67,20 @@ http://103.205.132.29:8081/Unite8-sports-1/index.m3u8
 #KODIPROP:inputstream.adaptive.license_key=ffa2f9e64ca542f9a13f6ebc11292468:ac0b546c754884618e5b2c2c986e4735
 https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Zest_SD/dash/Zee_Zest_SD.mpd
 
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ILT20%20vs%20ILT20.jpg" group-title="Sports Live", ILT20 vs ILT20 - UNITE SPORTS (IND)
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=bc07a988d49941908240015df4bcf1ce:0e1aec6204677fe10f2aafaf92f43060
+https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_Sports_1_HD.mpd
+
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/WI-W%20vs%20PAK-W.jpg" group-title="Sports Live", WI-W vs PAK-W - FANCODE FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/WI-W%20vs%20PAK-W.jpg" group-title="Sports Live", WI-W vs PAK-W - TNT SPORTS 3
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/WI-W%20vs%20PAK-W.jpg" group-title="Sports Live", WI-W vs PAK-W - SD SERVER
 http://162.251.160.53:8089/PAKvsWIWomen/index.m3u8
@@ -143,6 +118,9 @@ http://193.47.62.59/hls/UUUU.m3u8
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=8ba0967cefe433f067505edb6319126d:97cbbfb28eb068cd206f806ae590a044
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/doyw7j0gba/out/v1/48aab73e44be4710816184b55b3b6962/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ILT%20T20%20Vs%20ILT%20T20.jpg" group-title="Sports Live", ILT T20 Vs ILT T20 - TEN SPORTS HD
+https://live.msnetworks.net/ten-sports/master.m3u8
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
