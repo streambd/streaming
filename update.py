@@ -8,7 +8,7 @@ from datetime import datetime, timezone, timedelta
 # --- Configuration ---
 M3U_FILE = "live.m3u"
 
-# Placeholder stream URL used for upcoming match rows
+# Placeholder stream URL used for upcoming match rows & heading
 # (Most M3U parsers skip entries that don't have a URL line below #EXTINF)
 UPCOMING_PLACEHOLDER_URL = "https://viralclub.top/upcoming.m3u8"
 
@@ -42,6 +42,12 @@ PLAYLIST_TEMPLATE = """#EXTM3U
 {DYNAMIC_API_LIVE}
 
 {DYNAMIC_SPORTS_M3U}
+
+# ==========================================
+# ⏳ Upcoming Matches (BD Time)
+# ==========================================
+
+{DYNAMIC_UPCOMING_MATCHES}
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://iili.io/CjUgT6G.th.jpg",T Sports
 http://103.114.11.37:8081/T-Sports-FHD/index.m3u8?token=sbox
@@ -96,12 +102,6 @@ https://mumbai-edge.smartplaytv.in/DDSportsHD/index.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-id="FightNetwork.ca" tvg-name="Fight Network" tvg-logo="https://i.ibb.co.com/fYhVP12T/images.png",WWE
 http://103.114.11.37:8081/WWE-24/7/index.m3u8?token=sbox
-
-# ==========================================
-# ⏳ Upcoming Matches (BD Time)
-# ==========================================
-
-{DYNAMIC_UPCOMING_MATCHES}
 
 # ==========================================
 # 📺 BD TV
@@ -634,14 +634,11 @@ def fetch_worker_api_live_and_upcoming(seen_urls, default_group="Sports Live"):
         match_logo = str(event.get("image") or "").strip()
 
         if status == "live":
-            raw_start = str(info.get("startTime") or "").strip()
-            bd_time = format_bd_time(raw_start)
-            live_title = f"{match_title} ({bd_time})" if raw_start else match_title
-
+            # Keep live match titles clean (no date/time)
             for ch in event.get("channels_data", []):
                 parsed = build_channel_entry(
                     ch,
-                    match_title=live_title,
+                    match_title=match_title,
                     fallback_logo=match_logo,
                     default_group=default_group,
                 )
@@ -667,7 +664,7 @@ def fetch_worker_api_live_and_upcoming(seen_urls, default_group="Sports Live"):
     upcoming_items.sort(key=lambda x: x[0])
 
     upcoming_blocks = [
-        f'#EXTINF:-1 group-title="Upcoming" tvg-logo="{logo}",⏳ {label}\n{UPCOMING_PLACEHOLDER_URL}'
+        f'#EXTINF:-1 group-title="{default_group}" tvg-logo="{logo}",⏳ {label}\n{UPCOMING_PLACEHOLDER_URL}'
         for _, logo, label in upcoming_items
     ]
 
@@ -740,6 +737,14 @@ def generate_m3u():
 
     print("1. Fetching Live & Upcoming from Worker API...")
     api_live_data, upcoming_data = fetch_worker_api_live_and_upcoming(seen_sports_urls, "Sports Live")
+
+    # Add a visible heading row inside Sports Live when upcoming matches exist
+    if upcoming_data:
+        upcoming_heading = (
+            '#EXTINF:-1 group-title="Sports Live" tvg-logo="",--- UPCOMING MATCHES ---\n'
+            f'{UPCOMING_PLACEHOLDER_URL}\n\n'
+        )
+        upcoming_data = upcoming_heading + upcoming_data
 
     print("2. Fetching Live streams from Sports_data.m3u...")
     sports_group = "Sports Live" if OVERRIDE_SPORTS_M3U_GROUP else None
