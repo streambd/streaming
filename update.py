@@ -41,8 +41,6 @@ PLAYLIST_TEMPLATE = """#EXTM3U
 
 {DYNAMIC_API_LIVE}
 
-{DYNAMIC_SPORTS_M3U}
-
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
 # ==========================================
@@ -388,7 +386,7 @@ https://3f56f997.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3
 #EXTINF:-1 tvg-id="ColorsRishteyAmericas.in" tvg-name="Colors Rishtey Americas" tvg-logo="https://i.imgur.com/xkOunuW.png" tvg-chno="291" tvg-language="hin" tvg-country="IN" group-title="Indian Entertainment" nexus-score="100",Colors Rishtey Americas
 https://manatv.akamaized.net/090823/smil:ristheyamerica.smil/playlist.m3u8
 
-#EXTINF:-1 tvg-id="DangalTV.in" tvg-name="Dangal" tvg-logo="https://dtil.tmsimg.com/assets/s142771_ld_h9_aa.png?lock=720x540" tvg-chno="292" group-title="Indian Entertainment",Dangal
+#EXTINF:-1 tvg-id="DangalTV.in" tvg-name="Dangal" tvg-logo="https://dtil.tmsimg.com/assets/s142771_ld_h15_aa.png?lock=720x540" tvg-chno="292" group-title="Indian Entertainment",Dangal
 https://live-dangal.akamaized.net/liveabr/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/KjjqnRH/Picsart-23-06-30-21-35-20-283.png" group-title="Hindi",SHEMAROO BOLLYWOOD
@@ -598,7 +596,7 @@ def build_channel_entry(ch, match_title="", fallback_logo="", default_group="Spo
 
 
 def fetch_worker_api_live_and_upcoming(seen_urls, default_group="Sports Live"):
-    """Returns (live_m3u_str, upcoming_m3u_str) from the Worker API."""
+    """Returns (live_m3u_str, upcoming_m3u_str) from the Worker API, sorting Cricket & Football to the top."""
     headers = build_auth_headers()
     data = None
 
@@ -622,8 +620,17 @@ def fetch_worker_api_live_and_upcoming(seen_urls, default_group="Sports Live"):
     if not isinstance(data, dict):
         return "", ""
 
-    live_blocks = []
+    live_items = []
     upcoming_items = []
+
+    # Lower number = appears higher in the list
+    def get_cat_priority(cat_name):
+        c = cat_name.lower()
+        if "cricket" in c:
+            return 0
+        if "football" in c or "soccer" in c:
+            return 1
+        return 2
 
     for event in data.get("events", []):
         if not isinstance(event, dict):
@@ -632,9 +639,10 @@ def fetch_worker_api_live_and_upcoming(seen_urls, default_group="Sports Live"):
         status = str(info.get("Status") or "").strip().lower()
         match_title = str(event.get("title") or "").replace(",", " ").strip()
         match_logo = str(event.get("image") or "").strip()
+        cat = str(event.get("cat") or "").strip()
 
         if status == "live":
-            # Keep live match titles clean (no date/time)
+            priority = get_cat_priority(cat)
             for ch in event.get("channels_data", []):
                 parsed = build_channel_entry(
                     ch,
@@ -646,7 +654,7 @@ def fetch_worker_api_live_and_upcoming(seen_urls, default_group="Sports Live"):
                     clean_url, block = parsed
                     if clean_url not in seen_urls:
                         seen_urls.add(clean_url)
-                        live_blocks.append(block)
+                        live_items.append((priority, block))
 
         elif status == "upcoming":
             league = str(info.get("eventName") or "").replace(",", " ").strip()
@@ -659,6 +667,10 @@ def fetch_worker_api_live_and_upcoming(seen_urls, default_group="Sports Live"):
             label += f" ({bd_time})"
 
             upcoming_items.append((raw_start, match_logo, label))
+
+    # Sort live matches: Cricket (0) -> Football (1) -> Everything else (2)
+    live_items.sort(key=lambda x: x[0])
+    live_blocks = [block for _, block in live_items]
 
     # Sort upcoming matches chronologically by startTime
     upcoming_items.sort(key=lambda x: x[0])
