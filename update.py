@@ -98,8 +98,6 @@ http://103.114.11.37:8081/Sony-sports-3/tracks-v1a1/mono.m3u8?token=sbox
 #EXTINF:-1 group-title="Sports Live" tvg-id="DDSports.in@HD" tvg-logo="https://dtil.tmsimg.com/assets/s158255_ld_h15_aa.png?lock=720x540",DD Sports (720p)
 https://mumbai-edge.smartplaytv.in/DDSportsHD/index.m3u8
 
-#EXTINF:-1 group-title="Sports Live" tvg-id="FightNetwork.ca" tvg-name="Fight Network" tvg-logo="https://i.ibb.co.com/fYhVP12T/images.png",WWE
-http://103.114.11.37:8081/WWE-24/7/index.m3u8?token=sbox
 
 # ==========================================
 # 📺 BD TV
