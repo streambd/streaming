@@ -1,20 +1,20 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-17 20:00:40 UTC
+# Auto-Updated via Actions at: 2026-12-17 20:05:19 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",Real Ávila CF vs Real Madrid - PREMIER SPORTS - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
-https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",Real Ávila CF vs Real Madrid - FANCODE - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",Real Ávila CF vs Real Madrid - PREMIER SPORTS - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
+https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",Real Ávila CF vs Real Madrid - DAZN DE - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -37,7 +37,7 @@ https://superkpra.publicvm.com/my/10/index.m3u8
 https://live1.quickscoreboardz.com/live/channel44.flv?wsSecret=b35f252be945dae2fbc02020b50aff0a&wsABSTime=1797575842
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",Real Ávila CF vs Real Madrid - SD STREAM
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=pGBI5Qj-p3HvLAc8tYDtaDOfxKgBtNunSz-jRmJeLxTW0F9by8Mt5fk9OJDdU9aSZ6YiBCdtu9Yyf6XCd0iFBu12LghtqZCAkPJgvzupe3Ul44KTf9GoWGp12cwF0-36YU27unf1Fi2tXTiL7hWyin6hq21RuSBgZLt8iIZCXCtJJMUgfpZya9jjnfj18GrZ1pxls8uod-3ZouviaJd_4BIwgNetlzHljhwuED56zyeABsTkCgwSwt7BL6m-sr6cVoV2FvXoBXVVWKSYuvoMFqO7DWDKlfZ-c4wVr_gpJf_0qlZW0bTbHMEYGhFJiVwgRvKkWdOd0JXorH-rsgLRLWu1xXFn8w_xjOLDKpcoFml1yck3TNRjsgQYmgrImDa8lp377EyNfFcx7QxJOTUcZlPcNhwnhPMjGSZUMeFwa4U.D46adeZ0q_X8Ll0w5mFa95W_kHy60h1tXimN5rJiKNs
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=Epts_BhsVxEy6oT--3UU8sDhgHzJFe5uoaqE2in_NVT_81kRhGRO3aCHamj4k-TMIRjD3hw2gMNGSzYhBv-GD_n9tlQebKqjYaQbdMeiiEOBz31Wk5rWlD7o_GYoPA-QlckWK4myWq1y6RdtSR-utDMEmdf4LHi9FGFZnyYTIraWjPeiPoe3TjWACNDRMJAY_APam3tqxUpvqvkS1Gcf87vjiB52e9bX6CSAd_bpqPdOPkrhOGljlVcaAdQ8ZRLwGiSEg7s7kBM2qqrnRLT4BcmCsNHvYkhRsCsWR_7sURHzM0nUiTJKzfDWmnBJy_dhzrMlOPXId9g_FV4_BoXnUnFre2lKKEQIl1jn-mLtaAfXIM82nx4ClDVUAmzhNVDErAzt6jfz9b98N--JD9z-79yBOePmnQJ4ZREmi5skOfc.oX-wZK9ybIQDyT0zuvz98vI7lqTAaph1ngJtGdFrJ-0
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",AS Monaco vs Lincoln Red Imps - PARAMOUNT+ - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -149,7 +149,7 @@ https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
 https://admin2.formaturamaxi.com.br/darts.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",Darts Live - WM - SD STREAM
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=H59oiRQZQObF5GtcBvBshMtYNhALGHXeNdxhch7AvL4xQ935N37Ekrbl5JbCxDANLsO2IEXaBtM1X5khdzRV7HgQr3Iv7UKF1vJ-XnTjo-hZeBxgt8MWEkXyIIvymVeP8pNk679NrSSnNRTYhV4Zsc54KfaQEylU_yqRAf2-7HIIi2aWvy2fIIEWG_KRhDtL9HBUXIedXfYynRdN7lPhhoaWG0-9ZP7OEN-IqOi6hMKY0dFaZj4Se0M_6Uigwtj1nkilyuDR0cXD6NZZk2de1lMujp8b-p1JXqkIu2L5GB3uw8fICTrsCZOX3CRhJwOsWM4TIIMdANplIdM-n3MsDP8ffqggYPEUUt6ZxiRIEPHvoJ6SCaGnliZxwYdepe29nik7j4Cryi34wzhIneQlqA.DJm8kElkGMbrFEYE0Cyx6E8WsQTJhtjiY7BbzVe7nZ8
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=KRVIuo3k7M5NQBrBy7Swc7WwvdTSHJ39EVZ0n_iqoOILPzKIBblypSO-aIPI9YWSFYf-_vgrjhlsxstrjCVDtrCN2OtUKKimb3rPy69-YOnMtBsnvoNEKkU0QnXjAkvmixfwejXTCRNQvzWlcaaQw70cQOH6BFbL5t1_kwPbXE8jJ1CP4Dc5fw1e19i7D4OwUvGatP-DF4kVvIs7ygsBymY2KcLtAc0uirZCU4eEso17xe03T8S3WoYXPJ1_j_H7ifNyGLd69vqe-ZfuYK7-qLi58uOLhLq_Kw9N-WHpCiOsHaYzhyLXpy-owHtzitIWCgGMgazfUlEW87zosRYxPHJmo-2_wz1rH1LGrKOZwvMqvbJfE7N-ClQ2KM2yQRgrP00eELyYs91WScdnrBBzTw.p1s2g2H14_qpa1KYG1YMEWCIFl5v4tHiGZ05viiKk0g
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
