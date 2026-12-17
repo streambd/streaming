@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-17 04:35:19 UTC
+# Auto-Updated via Actions at: 2026-12-17 04:40:21 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -36,7 +36,7 @@ https://live.msnetworks.net/ten-sports/master.m3u8
 https://live.msnetworks.net/ptv-sports/master.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",Minnesota Timberwolves vs Los Angeles Lakers - Live TV Live
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=uOyC6pbArEG-pTX4jsGWexVw9eUlkaot5w_m-C0bk8quVxwz6elLrCU3lmfWRvMbt_K3v2Ctz55jElvgG2v1j1wD8rETSQqTWtobdzaOgf1_iRl1PaNYQX9S39DFKpa-DI1f2S6ngxxZxsnch4ptDoNi6s3xz1Hgbp7h-KxG0FKEgqdMXfCV6ZSUhbjIMH4L5vsGZKvFiIcbEpr3-MwySGBk_ijUFLTyWcHpfaHXhpMDNlSlFgVI3kqP0K5knDwO5ST06DsmU8GBOWaO8zdsy-VuqUtOKUCAem5R1hztsz2UYJpV7nxw_2hzk4fITdC4P6nfKbE0O6ROVHKkl0MqIxzFMAmuFta0UNyA108e1eVF963XOUFg_3vg9iNTMVaxamA94ssaNiDD0wurWBGPSw.YBFZ811xuQYSng08VFK5wJhNcMCDXsUfDClbWzQY39c
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=VuMd762BcXQfbvpFw-UQE6Hdlxxd4cLasHGU7EMRdQgIgJN_NIIPrN5ZGkkxbseqYkfvHhYESGVHU7qernTgo6AndNohjEQ85eKV9CuipCkaidxAFuM_emK_tcRlHoFjiavoRo5qf5cBSPpiFMqIvQMG--FNlvnpoE-VMRi3PgiJDL6AapntCiWv46L9EUQjedws-JJuO4VB_JT7skxQyNwPEu9xIaG9WC2tu_awmZMCzW99f1u6YyhNpEInsm_ep32y1kPZOcI2atxBInJP8FYjD-C4-0urfUoXjiQ-RRTGJqxUXwXAEe0SBS148DNnWwYKgYrMzwIDhT5BM3-DnJ-5PUKVqYlF8BHKVyaJquARTGYdS4f0ngbcbhzXthfbqnpgdDLOaIWW8emdjXIggg.5R1bwSTOb09vIeahejh8Ggv1n1FtnjH473WlI_j34Fg
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",Minnesota Timberwolves vs Los Angeles Lakers - FAST HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -124,44 +124,6 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3eyutz3sbr/
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/GOLF%20EVENTOS%20vs%20GOLF%20EVENTOS.jpg" group-title="Sports Live", GOLF EVENTOS vs GOLF EVENTOS - SD SERVER
 http://193.47.62.59/hls/UUUU.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Y.%20Rodriguez%20vs%20S.%20Garcia.jpg" group-title="Sports Live", Y. Rodriguez vs S. Garcia - PARAMOUNT+ FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=89254126d4d791c60652a59e70dcffe4:223bde6ccce31b260323c36bd4cb751f
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/61pvjlznzc/out/v1/46f0da09d2bc42fead033b5743218008/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Y.%20Rodriguez%20vs%20S.%20Garcia.jpg" group-title="Sports Live", Y. Rodriguez vs S. Garcia - PARAMOUNT+ ES
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=c5c9f6210768fee5b7488b0922bc3cb9:09b37aa6525f7d5c7509dda304f11c19
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zv4fnkrrix/out/v1/5cb72377d0834bb68d7bd178dc413118/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Y.%20Rodriguez%20vs%20S.%20Garcia.jpg" group-title="Sports Live", Y. Rodriguez vs S. Garcia - PARAMOUNT+ POR
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=aa5816b8fef37a0cbc58cab8180efe20:ad63fea8e70ac6b4c269bc3589dea84a
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/59tpvr5uek/out/v1/594a532439af49de99b724b76ef5e12e/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Y.%20Rodriguez%20vs%20S.%20Garcia.jpg" group-title="Sports Live", Y. Rodriguez vs S. Garcia - PARAMOUNT+ HD
-https://chatgpt.hereisman.net/playlist/62473/load-playlist
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Y.%20Rodriguez%20vs%20S.%20Garcia.jpg" group-title="Sports Live", Y. Rodriguez vs S. Garcia - UFC LIVE FHD
-https://ubuntu.fromthyheart.site/dailymotion/live/playlist/24.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Y.%20Rodriguez%20vs%20S.%20Garcia.jpg" group-title="Sports Live", Y. Rodriguez vs S. Garcia - PARAMOUNT+2 HD
-https://chatgpt.hereisman.net/playlist/62466/load-playlist
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Y.%20Rodriguez%20vs%20S.%20Garcia.jpg" group-title="Sports Live", Y. Rodriguez vs S. Garcia - PARAMOUNT+3 HD
-https://chatgpt.hereisman.net/playlist/62471/load-playlist
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Y.%20Rodriguez%20vs%20S.%20Garcia.jpg" group-title="Sports Live", Y. Rodriguez vs S. Garcia - PARAMOUNT+4 HD
-https://chatgpt.hereisman.net/playlist/62472/load-playlist
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Y.%20Rodriguez%20vs%20S.%20Garcia.jpg" group-title="Sports Live", Y. Rodriguez vs S. Garcia - SD SERVER
-http://193.47.62.55/hls/lllll.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Y.%20Rodriguez%20vs%20S.%20Garcia.jpg" group-title="Sports Live", Y. Rodriguez vs S. Garcia - UFC TV FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=a49085f8da5e65af1efff0edac830b1f:4659bc58a85c062e3fe0c039a446fe47
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/9v8cttmhcw/out/v1/df4c5196e3d74e7d8f484fc25d9034f1/cenc.mpd
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Australia%20Vs%20New%20Zealand.jpg" group-title="Sports Live", Australia Vs New Zealand - WILLOW - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
