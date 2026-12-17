@@ -37,8 +37,6 @@ PLAYLIST_TEMPLATE = """#EXTM3U
 
 {DYNAMIC_API_LIVE}
 
-{DYNAMIC_SPORTS_M3U}
-
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://iili.io/CjUgT6G.th.jpg",T Sports
 http://103.114.11.37:8081/T-Sports-FHD/index.m3u8?token=sbox
 
