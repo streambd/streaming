@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-17 20:30:31 UTC
+# Auto-Updated via Actions at: 2026-12-17 20:35:40 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -30,7 +30,12 @@ https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_
 https://y.kkkooora1.com/cdn/live3/master.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/329/image/dark",Real Ávila CF vs Real Madrid - LOW SERVER
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=93l69nBa1NOS1kW2MZAx0da4g8tayX1B-5fleoOpB2rA6za23GeDz7pypG3wi6mSRJ2DgZxBN3jpa_RSJxKlkHr_LovU2dXmm7uD0sgvmvPkg1hWJnFf_URkGg_d0yXRllDzDL7rfbE_3A-7GBuO4UCHhgGlK0dZCmwwUaO6YBjRi2GxH63n0yVq1aBSFXhqnCr4bkeJJwjXT2QXUk_3XFZcMh9dCbKtF3-MlasnjvHyI3NEz0s39k4f-ATB-1N3W1du8A9Kcw13SQlgZmL-ZUBSrE2Sxm2TZriibXfYN3E-_kRDC99gNRs5vD3W-9Zl-ERllOIDeqGobyD6RAuVonz98zGfqBnjRdzvEIO2jLK_yxRDlCqt1z0wVzVidaihQqiVN3acm6Si20P5P699Eg.dLCns3M2liUUUfSg6prLA6a_3AqHAekMTj4E1uzHYQo
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=IAHOwbSzajTPm3wuahKf3XzIXwySvs5134YLhz6l38i9IHGvY-_2Ca5Y3OmOd8dSP8Nr_0EnNX9I3pwOMjK2OJqGKIojH3I-PKJ3W4LkGlGpBoV3WRQrqlttvA3n9O6xzHV3JFUE9diG6uiqBX1nnjZu3C7voR_GyIxlUKD0VRsop-4BQgGnebi2ovES7aqL-9KhYZFMbZgCkts0wZTj30__7FLDIdBxHxpQm4-bB5lnYY-n9TtG1SyOUwQeSzhwhuCVte-ljBMouAC_aBciZ7bpPpqEbXdlokWdTSqB2XgIVC4iy5nVTh1ZI3Uxpm5dY6AmjgIxMqto-3eK3Lz3gFuzHvuaUHKPUoqPbbreRCFCTUNt_VFrMJFKJKV9trttNyr4muOD7RGC55EWUOowfw.g_sJO2VGri4UalHgi5VAR9P1baEkOp8eQpTAbTZdg08
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",AS Monaco vs Lincoln Red Imps - DAZN SPORTS - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=2a316d8408d332bd2a31ca09042cb507:f15ce94535250c3176ba923f0332a199
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/7ob7ve7hfj/out/v1/12dc0d45d9f84c76a04af6d200acb592/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",AS Monaco vs Lincoln Red Imps - PARAMOUNT+ - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -41,6 +46,17 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kvgteutj8p/out/v1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel11/off-tvc?is_off_add=false
 https://live3979.zundrixmediapipeline.com/live/channel11.flv
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",AS Monaco vs Lincoln Red Imps - SONYLIV - AQ
+https://sonyeventsglobal.akamaized.net/hls/live/2120304/footlive1712/ENG/hdntl=exp=1797622481~acl=%2f*~id=891bf4eab69ff78ddfeafdb1de0ca579-1797508464058~data=hdntl,2120304,footlive1712,ENG,none~hmac=00ca4b8ed415132de5ec344bba2eb77782222407d0bf3302d3bc2c8f62e027a0/master_200.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",AS Monaco vs Lincoln Red Imps - SD STREAM
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=c4YQ8wIYk93DvZdS4EzSKu75V5AIl2m7FilKkpzva1dlMgv-2Hmnfg31WJj7qfGnB-uVd7EWNGRL8zhfq7fR3Y-5dDmoD3cM_suAaLMeH3vstjTL08V2Bm3_5xPlBsIexJa5WPWVblePRZ1Jv2Rn_6QmgOO1b8v3iEGShEadf1Yj0tdQ05SWf0PcZ5xv-iHSXovKs9BwYzRUtFOUq4o1HOqpBrclndXJZOF8DIQ_NUAP-kNXBx3ogva8FPcNG98yZFLXio-siUPNZ3Fz9h35Xgw4bHoqzTr_SrCG7usvVJvtOQNNMo_QerD4yQif0F4R1VPj1wON1ilpgXAseK4jA1Ox8-fikIV-srZn4LQTvOzBQ_KAVCvtjkm3Jq3RChg8ag1CLFjpjbIYWcN6UutVrg.VMokcGxEYRhl7fjhSCeDb-5mAr4bjuqUaIVdfQKkfgc
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",FK Kauno Žalgiris vs SC Freiburg - DAZN SPORTS - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=2f301b0d57675015616bead67eece179:10af406468c8cae871c113cc09ede1d4
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/nzjnhmy5bt/out/v1/ce228924eb1b40d7a021e0f6bcf34511/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",FK Kauno Žalgiris vs SC Freiburg - PARAMOUNT+ - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -81,6 +97,11 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vh86ceylyy/out/v1
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=4f0d4eacba3e88954f8dbff3693dc31e:d2bcf9310ec2d0c77f5535271c31fdec
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/l9zborarfl/out/v1/cd71c2e6134448bd9442988ae1c57b05/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",Atalanta vs Mjällby AIF - DAZN SPORTS - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=c94bb8eab5bcbeb1d4e5f65cb9685b30:0ab0a0f21928a4033a2f6c686f4f7982
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5kotqgcl5b/out/v1/a2cc03b0bc9a4fb0ab5c0bd80be94c55/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",Atalanta vs Mjällby AIF - PARAMOUNT+ - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -147,7 +168,7 @@ https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
 https://admin2.formaturamaxi.com.br/darts.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",Darts Live - WM - SD STREAM
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=grLiiLM96M43se7ePolUs-EHF8IrVxPqymVexuQdZL3ZRG9GXHk7_qGgfAe67CXxo1BBxrbgNkyZAdyPbf5Hods0UgtNFyGoCe9vO6yuSv2mtPY2qYq8CSdFe8O-LMw1zhmzTudITmDGeuPnZdXdXMMOj45AkNMl9QUyKywwBDDR2nZEL-evSfmZWx1lA8Sk5CNA1LxBkKnv6J3CYc9ty_YqEV8awETTJ2QbBNWjKpCS-7eZYbDxHvm-19OzyHkM1BUcySFeUGNxafppkaNuoQxeKHOaEPCJ_ly8P4fYcD7S6rl2KEIq7bVGpcy4OQNWPx1Z1F2UDcdvLhg6QgJ6a3p-u_oWwub1F7Km6ydpXnvADWL6ksW8DtSkKI0UualZ0dBbJfthpxrr34b-wgLuvg.QOMLqy5LDOo3tvH9FpjS8V9al8bzoK75496WR6CSBkY
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=Nq1KLkZ6Ec_L0Bz7IHG-Fnl6qiL4TbA2fBDqq5KrRjCgemfMVu3sXm0tH7JmKuYrbZxIGR4zvX1v6LO-R-RzgZLCjx-l03sSAfoZN-lzOv8PqvblAvj5bbIxQmiCqp_-pi5EdyF_0thxG6rUDVc__zzu_mlm9gtNL76Txve8MDR7JluZtB1wsHAhtfbB81wgK2zVa557CFULanq_naUkQD388BCGYsUW0yKvzpsVNwieoJuk0Y8dGs28TtgL6FaKfgMzOrh4ROD1oqweThtmQVAQ4qQl3RAwW-LjSzWZ6dmID-FvBAs9VJaxIP5u-tBDztVixbOJAHruV7waMN79T-PeH4qCZt0W7ghMEsX885qPmIYEDekquofkkYkhu7zwZ9i7Pj_7LUtdPSQek4g9xw.kvAMg-l0_b9MwSnkguPXxZbdBPCZd6hjQ2EvvunNITg
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
