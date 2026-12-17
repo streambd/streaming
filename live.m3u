@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-17 05:25:24 UTC
+# Auto-Updated via Actions at: 2026-12-17 05:30:24 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -34,14 +34,6 @@ https://live.msnetworks.net/ten-sports/master.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",Australia vs New Zealand - PTV SPORTS HD
 https://live.msnetworks.net/ptv-sports/master.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",Minnesota Timberwolves vs Los Angeles Lakers - Live TV Live
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=iw1OdeNNGbDqpkDHfGkWtlHi8TRWIFAB7YPvdHrYOeYg4mCQo1JyNXMVmwMbIaJjDktJ37UhbUo3maxQvEpW7YIscNdVds2Z43AfuN4JPatHaDFVOkalB-m8ezSw_SjAHj6hWAiQTWByAALTPDgASOz1fr1TkGgzroPipo-RxpAHID_mnaeQkvCcu6Y5ZnJtaloUt9HoSfNaEfxXVfjeHAhPTMAvQcogwe5BMpgwf_NtJ5jm5DNdjPscpmW5s-d8WJ4m2cU68RdaaqLtNrix6QebGQl-oMOvMngg4bpNaVmxAxq4tGM-ObtJecczw0ohD-h8lzY4A-HFAlOQ1LB6-UYw6baU7dNt_11tIrs25UB3tflSX1uUYlq9QoSe5RbTI7JuxM8LUOBduA3NDop_5Q.hNHp9rO75IXyLpZRwE9IxhObzceGbQDMmGZ8MzJB0pQ
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",Minnesota Timberwolves vs Los Angeles Lakers - FAST HD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel50/off-tvc?is_off_add=false
-https://live1.quickscoreboardz.com/live/channel50.flv?wsSecret=40ec0110d5052e5e06fac71e05a1ccd2&wsABSTime=1797495630
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",Vegas Golden Knights vs San Jose Sharks - PREMIER SPORTS AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
