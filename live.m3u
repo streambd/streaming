@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-17 11:00:30 UTC
+# Auto-Updated via Actions at: 2026-12-17 11:05:22 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -21,6 +21,9 @@ https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc0642156
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",Hobart Hurricanes vs Brisbane Heat - TEN SPORTS HD
 https://live.msnetworks.net/ten-sports/master.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",Hobart Hurricanes vs Brisbane Heat - PTV SPORTS HD
+https://live.msnetworks.net/ptv-sports/master.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",South Africa vs England - WILLOW - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -49,7 +52,7 @@ https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea
 https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",South Africa vs England - LOW SERVER
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=U_-8SYEGBiIw54rliddZg_rRK5yQwN0jYxFrCdzMzuab0fY-awydUfheH0iMnYjVfbZQzuG93BIHnxcgvyLZO9VfKkU-X4dUzAH7e54MzXhm0iGiVEkRR0hBWoSlNVdLgXFO6s6jZjvh8F_b2RenItB7e7aeX0QylLYFc-4bgo-BFLece8GF7Ea8V6JhBF-FVbL3drHXU7GR9XjmujZdnz-6UdO8Vyuhefq9fgzspWSZ441g5feQ7d3BmBaU378GqSn_8uvx-md3f52vs7IOu0zklXVDb3yQWSNMErirPc4m6z31jR5Q3GNBsd98HJ3t1gMfh-O4ekRkEu4-LQp2tK9wv9i-X6XRj2zyP0WqNowKSljIpAZO4Vd5FaFVX0E2jDxj7bHdOdTHgM0ffmHPGA.uQ2DZEX4AyDJjWbFIzcxSlKo8Fqb1jjVbsdPodNRC_g
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=15-Fhyp7iiQdr1HYznpbp8WFLDA9nP9upSPf0G5d5u04JQKxCIRGRnC2WswYx6N6Tg8iDXiBwaWbjMT0rWalmNjH7plAiLeXq7QXHeG2eiIDibQpN5irqwWntigpCNAtRYDMkOBHJaPfZz0IEpiV5MGUIe1MC6D1a0D5aq79JR7AFBhwRnEp8ilfw9NgS7_7MLBqNmKEl7cHZodPBBrr6s3igZ6m198sCSO4BIb7U_OJvjEzLG04q0ClLi3bPFLKmn7QLO4SUrIoOg9LeSEeiz9WGFZ1lj9sbZdLmRbcZ5zzfLi1wtw81r_Feq8p-OFuQ3I90BgxDzhxP54wXzjcliNHghrTN5tBxIMmwJO6X2iLS6npawToE7zldL5b_ztFPt1y1ww3_of0ESfEEZUcdQ.lG-VbDQQHAfiELkp4Kg2OZuSihS1JSmBu5PAsHDA2Xc
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",South Africa vs England - FANCODE [IND]
 #EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
@@ -60,9 +63,6 @@ https://in-mc-vod.fancode.com/mumbai/4251128_english_hls_8c2b8e42e647281_1ta-di_
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/HUR%20vs%20HEA.jpg" group-title="Sports Live", HUR vs HEA - PTV SPORTS HD
-https://live.msnetworks.net/ptv-sports/master.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/HUR%20vs%20HEA.jpg" group-title="Sports Live", HUR vs HEA - SD SERVER
 http://193.47.62.44/hls/KKKK.m3u8
