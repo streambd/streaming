@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-17 07:55:24 UTC
+# Auto-Updated via Actions at: 2026-12-17 08:00:36 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -36,7 +36,7 @@ https://live.msnetworks.net/ten-sports/master.m3u8
 https://live.msnetworks.net/ptv-sports/master.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",Australia vs New Zealand - SD STREAM
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=L6GzFjfcKf6X2VQa_Z371t4ei-YceN5P5kH9zcN0EHoi4prnWUBP7MVeskAw4qDamySAXYNX3MddpTkrf2BrD-HdkC6iCIoLay5nphD_PkyQVT1JpNB4xRSXJN_DYt_sVWLpG4ZgWhd4_zSuuGU6Rd4abLhH4DPY35TDT2gUR23QtnpCSYaTEteNTfaq2i9UtmiqVSljEO3aG7qMgNOhgqOBXY15AtRd53v2NLKnP3NEyqWfvE9zVH66sAWQ0CBa8kkJIYbjftP1tBfIu0UyjzJiOT0kmIxJvMs-ihX2zjKcIhztAEhPteGgsDVK9qXmA2rQZieyFzY3w7bporpfbCRt1SwRPmZeldRL6DKYOPBx3_mR9z4AELOx202PfkznMp0v-9tIH8I1SEVK3zIbgQ.oXO1CztBVf4f_DNHVjjDt0S00sncLtRM9FGcxI1EIvM
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=ZAKPCTbpmh7nZHtQvQ20Z1Nzr8_Vnn3Ju-QSr1a5lrw87h0JCtwzoieuJm0jt-KrSCND0BFkAO4flR2csc3cCC9Uerxjp54Uvp4elAqjTixzw6Ik3qqaL5yGZ5eW7A2gSrK-m2zjlBI1OkJKJEyk9SWJADA0R_tZIfuIc2in2xYP9u6qS2kB6pwSDJeGO0NUDIAHbIqa7cHilJXu5kY9CxwBqIcfumsSriBIP_JJ3OvhoXiPKtu8Lqyi0GGrHveU7rQ65ozOeUvRF8c6Iu9RdajocLhyRiEDSKIz8MC4U4EyHbAh2akIj1F5jdQ3bGr2lRz8ItKTEcWNV2D2sExw_Pf7r3JHlqfsHq8ufraeCDWFtjKNp_nKhtVtdp2Yjc_oaEU_ktNLq2xV5m67oY0WDA.HY5YbzBVmI1BxDl8bSWypld0UaMXyKDTCWCkY07a8DU
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",Jersey vs Canada - ICC TV AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -59,6 +59,19 @@ https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Liv
 #EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
 #EXTVLCOPT:http-referrer=https://fancode.com/
 https://in-mc-vod.fancode.com/mumbai/4251194_english_hls_95d8c5e2e558982_1ta-di_h264/index.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",South Africa vs England - WILLOW - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=3536c872ece65a3a436ad8e9abb25c88:758b23919cd1d9f80a04bad83eb11abb
+https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/ektakvor9a/out/v1/8bb9c5fe2111459da5bf20fdd332eaf0/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",South Africa vs England - SKY CRICKET - AQ
+https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=7bnkGmSODWhSvD7xUkjZYw&e=2075749396&scheme=https
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",South Africa vs England - FANCODE [IND]
+#EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
+#EXTVLCOPT:http-referrer=https://fancode.com/
+https://in-mc-vod.fancode.com/mumbai/4251128_english_hls_8c2b8e42e647281_1ta-di_h264/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/AUS%20vs%20NZ.jpg" group-title="Sports Live", AUS vs NZ - FANCODE FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
