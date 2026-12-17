@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-17 11:25:20 UTC
+# Auto-Updated via Actions at: 2026-12-17 11:30:29 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -52,12 +52,29 @@ https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea
 https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",South Africa vs England - LOW SERVER
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=I0P0sHkDXIVMmHiZa-eEPMAwrZW3uCfClLBmViSdLwN7qNQfPYUtJ4CKjscxqDBDXh6l1FBPooPJVtVBm-Ui_kDW-n60F4RyqNcYPyWMP4Y3BJmwu2RBSmAWHlqXkR9Qxknpq8peqOOtGHUrUsqpluKk4uPp61lX7-0tggvfoT2pHvpag7FZNov8aEJ6AwsxYmnvw3oEbj34naVrEkDbD1I-7iqf0yQ9jS9DPCxx18yK8QqnafLg2CgS3dOvToUrQ4PKgk4-xH57ArufvPiOczM4EdcHHgarorOlnIK7XYto_lfhx177sTq-Jg6zU0-Otm9gEaEp14Y5PrOqQKmefnpJ75kR7AGpJ9k9_kdMWJ6jJW0NdjwHjf8t1DtrXX2GRQZ7jtYKglKsQN4zgnBXwQ.z8BVxAThs35Ndj0kD0XNSyXxj38TfRa2NtAljCGZNDs
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=uha0elkiQTi1wmQGMGyAMbeAp3DI4cfKY1OqjKIQKn3E5ZXEj_T7v7-_cE6_zS4vNJ8NB5fpGCzjsur5UIbqJ9lB0XjmWhv9ZezxMoSm7-q-Sjk0lVJQCgVjcvMvMv01s_PEH0tSdAxN9Z0Jw12Q8sHSrPsoS6c5CIqSqC5SpeBOki9FA3HEXt0orqoRu-xvWmlMfxWMsCkaA0UujDjqvs_Fs6KT0sYrWHJyTCKMCI0oMknSL0cCy9LNvOJHNXbrznCzabOc5qfCttEwbL051xUCP3fgP9Wi2W9FBqYOy8ptC-uuudsc3vbrUxl26ThlZZRfMdgUpQsnwTlMAuWpyeB8Vhv0XTO2bEQd9O3kT3uHMjb1rPwIOSjrNXsyeleiLXEWUAFJbkWSqCo1Sp7NJg.7fIaPNhpWDFSHhRVy5biAdqB2o65vY5ymn7k1XeDSKM
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",South Africa vs England - FANCODE [IND]
 #EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
 #EXTVLCOPT:http-referrer=https://fancode.com/
 https://in-mc-vod.fancode.com/mumbai/4251128_english_hls_8c2b8e42e647281_1ta-di_h264/index.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1900/image/dark",Mumbai City FC vs Mohun Bagan Super Giant - SONYLIV ENG - AQ
+https://sonyeventsglobal.akamaized.net/hls/live/2120307/Footlive1712/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797548075~acl=/*~id=72634393123732254680954814040620~hmac=79fbf1f723ab54cf96a8124c6093af2ac2b9ec1540cb04e1c9a1a626f00e14c0
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1900/image/dark",Mumbai City FC vs Mohun Bagan Super Giant - SONYLIV HIN - AQ
+https://sonyeventsglobal.akamaized.net/hls/live/2120306/Footlive1712/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797548075~acl=/*~id=72634393123732254680954814040620~hmac=79fbf1f723ab54cf96a8124c6093af2ac2b9ec1540cb04e1c9a1a626f00e14c0
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1900/image/dark",Mumbai City FC vs Mohun Bagan Super Giant - SONYLIV BEN - AQ
+https://sonyeventsglobal.akamaized.net/hls/live/2120308/Footlive1712/BEN/std_lrh-800300010.m3u8?hdnea=exp=1797548075~acl=/*~id=72634393123732254680954814040620~hmac=79fbf1f723ab54cf96a8124c6093af2ac2b9ec1540cb04e1c9a1a626f00e14c0
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1900/image/dark",Mumbai City FC vs Mohun Bagan Super Giant - FAST HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel14/off-tvc?is_off_add=false
+https://live3979.zundrixmediapipeline.com/live/channel14.flv
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/28308/image/dark",Shan United vs Port FC - Live TV Live
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=KWqCOjJeyzUnPWRssNIRia1refLhmcYkClvES6sMV2Cxk9JNZylGG_O6s17f_1B5dHKUdU7nhT2exAvDG3T3PNK6NDeOP8lsLi0xOBToHaCeA1JTUaJnYYyOJMKvTY8QZCamb3a_G_Oumu5w90Kun5XoNgkDAvpj7MI0eg7Eg-eGGTYMRGueoGbyxt0bWwXrEgNIBFSLQHpOEbL3wOk8XmCik9hZ9smGMOILy7DDVVZrg9EIacLst90mwo3l01vvoSbCWInhUPOlzRIO5ICUicY0Apx81McI8a0ADl-JXoQZIAXdRgkof9ZusIhjTEc39VBA2AFTZt_pfDxU3_MY35c8l4VxepD8i07fwxTuPTlD3npG9r7VqU_7fLahxiqGZ-Kga3CCv1IQOdiYsn-bQQ.Q6JSaZtym76LFvO5GfoXKSJ5XQHt5iT6oIvBF5ruxmA
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/HUR%20vs%20HEA.jpg" group-title="Sports Live", HUR vs HEA - FANCODE AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
