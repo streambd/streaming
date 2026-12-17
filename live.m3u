@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-17 10:35:15 UTC
+# Auto-Updated via Actions at: 2026-12-17 10:40:23 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -71,7 +71,7 @@ https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea
 https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",South Africa vs England - LOW SERVER
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=3HklyC7Hp37lARH7OpBCeVbPTW0sNrqJ3Mmjjx9M1ZFilOKtfVHox0gprVPwKpRF_z6Vw68XqPk20hIPiFTQmgns8qrL_BOH-gdu0yz_Vwk-yqTgyrbLdhVcLItcLngpACbZ-7hJRZVF8vQ5bT0KzcIb7g90_rBfBgaU17x8SNYiALDfzHTr8usWxdRoOoD6_MqIW_-4irWjuCwLbx72dM0DenIyd2VIq4BWPYXYq-xpnPgqj2eNiTJVCHf9nJ3TtOJ8z4_W50ReK3SPPaBAsEeDZTUOeofYpvzSaVpH1N7UBzXIm4JZOfY_3KfaD8i0TRR_Vw3LvwS7Mb9PVpO1VdH0os5MUMVcNceXKYzdTLEYajaKz_JMx4qvor9yViAiiPxYuvqMyEkrS6xnar0cxA.muXYojSXD_FhUVpGVLxo20IogzKZWVDoEtkEJlTNVQw
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=JWnGr2AriA8wzwUW_h0J0Om_RgL7jULun6STFuocs9y7mJPS5-28sgXJOfEI4McNG_e0FRmuPHI9CvmUddT1U-9p-GY_SEqHp8PrBF0SASK55xgJIGK0oNAyZKekTeIkcfUzhiKsRVoBd5BkMtNPjUg9ea9iJi2EjPshXXmXivI5VGGoiKVKMReACdnXpe4IeZOcC-iNG2YVVnjvCRjNQUa0OS73LFtgMr7m5AjVjRlkhTq1ETo1Aejm8sOz6WV57_jADzxj3I17DuXnVGn1Vc-r8gYOWjauegxzxeM16y5OgHeY--whbUHAZKwVHdM--U5Mwz6fQY4CnoWUYEoe-jZp3ZCHy34sAupX-l94AWdIZaWkLkpsu5cxjxwwbGsX1wFtt8QBNCDU7SgympZPBQ.QiVWt4QP-OqYV4OOykWeu1qoOjKAdKJj1lr5Q26Lkqo
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",South Africa vs England - FANCODE [IND]
 #EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
@@ -104,6 +104,15 @@ https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SA%20vs%20ENG.jpg" group-title="Sports Live", SA vs ENG - SD SERVER
 http://193.47.62.44/hls/KKKKA.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ISL%20vs%20ISL.jpg" group-title="Sports Live", ISL vs ISL - SonyLiv (ENG)
+https://sonymtmnew-akamaized.pages.dev/hls/live/2120301/footlive1612/ENG/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ISL%20vs%20ISL.jpg" group-title="Sports Live", ISL vs ISL - SonyLiv (HIN)
+https://sonymtmnew-akamaized.pages.dev/hls/live/2120303/footlive1612/HIN/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/ISL%20vs%20ISL.jpg" group-title="Sports Live", ISL vs ISL - SD SERVER
+http://193.47.62.41/hls/JRRRAAAAAQ.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/GOLF%20EVENTOS%20vs%20GOLF%20EVENTOS.jpg" group-title="Sports Live", GOLF EVENTOS vs GOLF EVENTOS - SKY GOLF FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
