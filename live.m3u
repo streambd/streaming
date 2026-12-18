@@ -1,52 +1,9 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-18 18:25:22 UTC
+# Auto-Updated via Actions at: 2026-12-18 18:30:28 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",International League T20 - WILLOW - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d61294f19fd9441f9a2bc2cfa0ec5e52:568c03e33d10bd22a1b90e78a4c5f71c
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tzg6tde2bs/out/v1/6a7fb85195b24991bf7aea117924a6d3/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",International League T20 - TNT SPORTS - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",International League T20 - FANCODE - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",International League T20 - WILLOW S2 - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=8ba0967cefe433f067505edb6319126d:97cbbfb28eb068cd206f806ae590a044
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/doyw7j0gba/out/v1/48aab73e44be4710816184b55b3b6962/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",International League T20 - TAMASHA PRO AQ
-https://cdn03lhr-n.tamashaweb.com:8087/appcast/ILT-S05-SVOD-abr/playlist.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",International League T20 - Live TV HIN AQ
-https://dai.u0k.workers.dev/cmaf/live/2109038/ILT20S5-M01-141226_HIN/master.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",International League T20 - TEN SPORTS HD
-https://live.msnetworks.net/ten-sports/master.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",International League T20 - UNITE8 HIN HD
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=CLEQFu6PXrQwIY0tvpT_2I6kkZ1xOGCtPYVjltQxGfAavIq3tZFOis6v-vnDmVlnWl73qLXoMNtrO6goZLVuO_Ihzzqnia2Ygr8VqF7nFq3HjSp932G_QYYwpISpd4k7uxHCBQeWA0eKUX12WntTfBN3WbHdpjebQIoIMBJHRCY.ZaIU8BsxlkN1elvaeF3I_cjP5DAUfjiHlFxP3jy3uGU
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",International League T20 - UNITE8 SPORTS IN
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=a6a3ca35ffab4461a3aad236c95cf672:01b547c2ef92a51b724d532d587dbafe
-https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_Sports_1_HD.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",International League T20 - FANCODE [IND]
-#EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
-#EXTVLCOPT:http-referrer=https://fancode.com/
-https://in-mc-vod.fancode.com/mumbai/4251081_english_hls_761fc1fa615883_1ta-di_h264/index.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",Frosinone vs Lazio - DAZN SPORTS - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -91,7 +48,7 @@ https://hfthertjhrtjhrtjhrt.sir-tv.buzz/my/6/index.m3u8
 https://live1.quickscoreboardz.com/live/channel5.flv?wsSecret=303893d7bc886e2f1983bae892e9a769&wsABSTime=1797655729
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",Frosinone vs Lazio - LOW SERVER
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=QDPpPTPM9iSSBMAf-95Us4T8ALXctmO6Y-5b2njki-_YhocgaFDEaQDjbrws1YWSJ3gUt9O7QDuXLXjpZnSoe3nG5SgHrYL2JNnAgyV7FxMDUI2_4ihP66fDO1_v-y3mztTjj0rwjz2cXPTQer0l9oh5Zt77LPcU2EMtRRljQfjLuM1BR3y9o1UvMh6yPEr3wfNmRsIgdrN26qB2TIcsmRbliYjVtciFtbq-ZGiXUdfpysq4de-hoUEVKIuBlrO_fA8ftK5OZd0MGt76OOdQ-fpeeDp8_oIikQG3dHYYOoGU9Y3yAVAJMg6Bw07UP8SrXKvdPAoMVDnW80N36RK3FZps2WeiKnkM5i5uv6ED1nEGqQccMtvxdZW7N9f9soMQ3cW5Uce1kNSzPDSlFq3Tdw.mXveaXayfnSMBahb1udEx_uHiR7ipq-klKl0Dl5jmCU
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=eRT1VlRQ465bJEF95U9Owd7wq71XyHo7NrINjGHgMmS4K5-PilOuLm_rbr9T6R5iEOOf5MOEF8adKSnE17W04UUnTrTET6IlzIiA600KmxAKxtEQ8BVYBeoXQB3cOgT4BmBu-1Z_5ajDSKP4-EaB1SmO7vuIqXmKxXQWbzgsMzZtIuXsYrGTOr8COHgbRESIlqWarwl3kzu44b8joRgw3P0dY2AlOz6cQTgmqJU2jB7xhsG3Agv82FEd0H7rA-Dp_cOvISiBr8bY8I8qAmNlgycwuDLEUtcDYi0hU1V4kl_p8nt4s75lS7eQMmCZs54bVZrlEvYw4kv1TpbjjST-maRa4y5ecfyQk_mXhLFa4SO1eBoZaxaNnBBHq3t8L-ZeyPpCzSRr91ixQQog2Y1Cyg.ed4t8pHhkI9wDTVRXFS9B3WK7XZfj1mXhcgp9C8vrL4
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",Amedspor vs Göztepe - FAST HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -99,7 +56,7 @@ https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=QDPpPTPM9iSSBMAf-95Us4T8AL
 https://live3979.zundrixmediapipeline.com/live/channel21.flv
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",Amedspor vs Göztepe - SD STREAM
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=mbeRvPsu7IWwzb65DWu6TsiGj71CXAZTJMhOa36m30xr1KWUvXjbFprXfcK2qUobHb4TVkVQLGmSfkdOdujwH1yin9RFEEeqBHas-7o5bD-vIlaDtq83OgPwMHKZxnRi2cwgRCVHFvFUS7IgKxid4a6lDXRKW8D3fRXTM5_4Oem3YDjWvJDrr3HuI9JBW-Qkn9hoJbVgzyzh96qzpR0EC0XZorQYtyt47yfHpIw0qmOHm0crrPw6xS2ahktnb7ojTIR0quAfYmd93RgeNrAr1-N_XVUTPNthwm0ktt4UE5xHG_mydC-stHQkgTqhHkacbr0ZhKnOsiZisrOFIyEbXWsYEErgKB0ZF5HVCxnz9F7M0JmACHI-cM87zyH_nAPb0CMMPxwhS-at6qzQl8Vf1A.A_if7Wdd3RHhSny__A_Ucw92dG50vdXTyewvhLDhaEU
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=phCKeIBdsuLEkxlzJKQNcOpy8vKRodVNg9Pa8Zdfd8AU_k3a32VNi-lZ13gnMTDqdtGw79GkLVGk5GY8q7NffAqgBuK_tOyYq1tSzfg7UL-GmeGxh53295ef4jLUqlBtodchbB9W_8oj2GttJIK4A8eMcUkPbk8iGmJAOsA6ErPzoLYPDmEjO1uPdZ_L1foM6ZDj5FDbpEx7hJecZWX9eENLa5ouSRH0f2s4cTrm0iCYhj1__n0ee4NlcmMx-ioZwgwJGVSL68IS5UJYlMGA6DMwwpVnRwlGGtwuho755knN9HDMxJcfN_gx1T2YGNZx6kY6tTVzOTEUWlbIyKQ6XfEB7ujS3zzf9_uyQEUT9-hB5cZjqBAuyHr-CMBWlLd1Cn11pkysZzOTQsjczN4yTQ.QY3symnRRRuLjNdrjvFdh7pjYSToDW8GUpKOSdwl6ok
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",Kasımpaşa vs Fenerbahçe - BEIN SPORTS AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -141,9 +98,6 @@ https://viralclub.top/upcoming.m3u8
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",⏳ FC Bayern München vs SV Werder Bremen [Bundesliga] (19 Dec 2026 - 01:30 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/53/image/dark",⏳ Hellas Verona vs Cremonese [Serie B] (19 Dec 2026 - 01:30 AM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",⏳ Lecce vs Inter [Serie A] (19 Dec 2026 - 01:45 AM BD)
@@ -506,6 +460,9 @@ https://viralclub.top/upcoming.m3u8
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",⏳ Olympique Lyonnais vs Nancy [Coupe de France] (20 Dec 2026 - 07:45 PM BD)
 https://viralclub.top/upcoming.m3u8
 
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",⏳ International League T20 (20 Dec 2026 - 08:30 PM BD)
+https://viralclub.top/upcoming.m3u8
+
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://cat-logo.pages.dev/boxing-gloves-1-1.png",⏳ Jose Aldo vs Lazy Boy [HYPE] (20 Dec 2026 - 10:00 PM BD)
 https://viralclub.top/upcoming.m3u8
 
@@ -534,6 +491,9 @@ https://viralclub.top/upcoming.m3u8
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/19906/image/dark",⏳ Yair Rodriguez vs Steve Garcia [UFC] (17 Jan 2027 - 06:00 AM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDSrCV3GrmHUXSGDmU8Tr8RxNOSDnAYcHW6L7rHDYYNbScc9A7xDP-qEvG&s=10",⏳ BKFSEA BRUISE CRUISE (24 Jan 2027 - 08:00 AM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://cat-logo.pages.dev/boxing-gloves-1-1.png",⏳ DUBOIS vs PARKER [QUEENSBERRY] (31 Jan 2027 - 02:00 AM BD)
