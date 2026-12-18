@@ -1,19 +1,30 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-18 08:56:28 UTC
+# Auto-Updated via Actions at: 2026-12-18 09:00:35 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
 
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",Bangladesh W vs India w - STARZPLAY - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9
+https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",Bangladesh W vs India w - SONYLIV ENG - AQ
+https://sonyeventsglobal.akamaized.net/hls/live/2094590/criclive1812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797626270~acl=/*~id=18467358997589215886744910056028~hmac=80518730caea1619ca5ad7e5df4ac03455f1ef914b7b4f22be9f7334288bca0d
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",Bangladesh W vs India w - WILLOW- ALT
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=70328959c4ac088a63bfe5778d130055:5aca5003d7a0a56e1cdcf140d8c9ff6c
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/tjkyrwyeic/out/v1/ee583f57283a4ffd86e2f315135908ce/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",Bangladesh W vs India w - T SPORTS
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=x02mVwXfnnVicW6DERcvZg7fSK9fRfATrvvFIH0asz53uYhfaUhkTQkaK0tf8lH4yPz6zPnEt1bIcJEthE06OpMMqXTvWelFlrh02ccNRKEPRZ95Xc7e_PzN-H1DJoV1vG-h5pQdK8mxy5xz51bmG-Jj3mtApwf3xSo8iOyqJQA.KV00NZGn97z_Au6OH81NfSCNYJpbzoQAcXE7liVD_Ec
+
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",Melbourne Stars vs Adelaide Strikers - WILLOW - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=c8b0d490b13aa90e5f317e74fcdd6c74:e570f606b1839bf1e4a746d729114c74
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0zhunlyffm/out/v1/39f3dcf3783f482cbcc95a2d395915a1/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",Melbourne Stars vs Adelaide Strikers - FANCODE - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",Melbourne Stars vs Adelaide Strikers - EUROSPORT EN AQ
 https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
@@ -21,16 +32,14 @@ https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",Melbourne Stars vs Adelaide Strikers - TAPMAD - AQ
 https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
 
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",Melbourne Stars vs Adelaide Strikers - PTV SPORTS HD
+https://live.msnetworks.net/ptv-sports/master.m3u8
+
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",Melbourne Stars vs Adelaide Strikers - TEN SPORTS HD
 https://live.msnetworks.net/ten-sports/master.m3u8
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",Melbourne Stars vs Adelaide Strikers - WILLOW - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=c8b0d490b13aa90e5f317e74fcdd6c74:e570f606b1839bf1e4a746d729114c74
-https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0zhunlyffm/out/v1/39f3dcf3783f482cbcc95a2d395915a1/cenc.mpd
-
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",Melbourne Stars vs Adelaide Strikers - SD STREAM
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=tGU9XVh9irdRsWsRF7OsihODYTHx0PvucY6KfOblBHYDHk5e9utzEyoALkWrVyEa5hZfX1gDo37SND1MHjKyatuC-eNAVx6SZg08qJ1AVg4ZjkJSdvK1jD13Puzviytjy9ZXM52-1t8CX6cszeoLVOLlLNSBjkRYc5knBLndRSvkzEUUvafUw-ozyqV5p0YiZLpTODiKUXaylesJ-D25PxHiry6HAtsp6OuxODye8wYYFiiPHS4kRny2c_VZWlPbs2TlJOLu8O01aKkAzJ_CSeV40gVTGAjNW2nsxAC4lQu_i4hBt90eRb8HJuo6lNZd4fY9Yy_jD9otlYIgqe-WTpTpLH4w0r6tw2Yjs85xx29RqezJsp3BCtoQOqSkHeNcKQGDbkTVCuHhnmuG8C73ZA.q7ABS4QFvMNs58KIPSQJmrYvWiVu5Zzsjzq6SGoNmj0
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=S4pbw3r7Am1i8IZuTgxkekmknjPr4YjtCCyOwpLGJfkn9Ba_mHk-e0T3_sprU4IhsZxRHDTpEDSBWIlErz7LhWHkOJmf99GZZkQ_EX3BUFEOF5FnAQMmFncjddzl8wpDIP9NfQFsmEBxD6xbRYlwHcrgxe0WUX-9_tTw3u5XU8UsQCc6plfV1z61dk6IS5NbGJCGbJK-DrZY1wYCV7dQKv9EjhGLL7H4cYccaFXny423gNmCZALgb9FeqFZvLcHQw2-5uCq3Tdm7vrKBcEdiDQRQE3Uiz64LmGEdLRJE3Ke1FUcl_b-BwubiHYPQzdP8ZjZOob7XJUdbWyjW0_83YZIUUAS5ZEYsDJHOWmbd3_GToqvd3f9ptu1cjaEek3iDv8np_MrxDXuZGbsZNRtqiA.Uwf0UXNo2iTTLWT_TLNY3GGlO_zYjAN3ZRR3WzJfX0M
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",Melbourne Stars vs Adelaide Strikers - FANCODE [IND]
 #EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
@@ -66,7 +75,7 @@ https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea
 https://in-mc-vod.fancode.com/mumbai/4251128_english_hls_8c2b8e42e692856_1ta-di_h264/index.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",South Africa vs England - SD STREAM
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=aXXFTLvZ23rXkUcchO-9s2ZQQlHz53EdY0lecAsBn83LxA7FmN5QvoNx5Nmb_BxoefGqpYVqNyofoiYtvedQBp1Hjr7ATcvsXnYOIjiqPW1ljhIvElGkZHB9om7rDuJfZ16QPwUp5APNEu-PnSqjMmllL9LdjCx7og5TawOSyBUnuyBGHQM-E7sGj2rlLgwo74r5nlIlaaRG5-h4XnMGyEzPFyFPg4uKc2Jg4Ysy_qCmheETo9bjYB_e2QeZLNIVqlpn9Fhpl2bqXKIEv0yGmsMlYp41Io2vvp6DXJX11idInIK_XY8Mf7FWINAPWoEtrHjUDHQZCPzsx40_w2ukpjkoJa-tiSVTJxNFEPCtY1kvKRAwDRu1EIQVBpbMh4A6Ar7Uge0GK7Jq_6Jr8oVNqA.2kdkUHXzkeH5p4o_0cpVrq4BHhdVX_s2waf5lzIBKK0
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=GE5U7AsyuLaXy4YaD4odEhazKn_mQfbaWNq3jHJmXr6NtQZitDgOrQKO8ZgRa45Oub8Q-y8dRHxBUAhQgqlF8eOLo_DS7KMk2sY25yhT7LRV9dwzgqMUTSjNwdzQNPzOaCkG07nxgWzdLXEbzIJdfWDai6vtBEc_pzKNZdIXyzWWNsuyQfl24wW3SYW9bsp3EIL3jTKVBIWEgiwfGtJ-Q67fITYWg3G3w1EFKQoW87A1EojW-GoKoPgmoCkcVHaJIK-DYUaJfxs0geIrcKz3RFc23tJ2PYF-JICqwBrob4zxUoZSUD04pocHyQa1tr7yv2ZoZY9WX-jqX1cy1FrcS-EC3ZFNyeImXfwdndxFhQt-0snWyqY-DT-Bmia83FSwnYoqqkDA8Ku6MSLxuvhf2g.45wRgH-5qLtky-K0bXkENC-zjSnMoHLw2jc6X6RRtV0
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/39831/image/dark",Nepal vs Namibia - ICC TV - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -103,9 +112,6 @@ https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/c
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://flagcdn.com/w80/au.png",⏳ Australia vs England [CA • T20I Series] (02 Dec 2026 - 02:15 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",⏳ Bangladesh W vs India w [ACC Women's U19 Asia Cup 2026] (18 Dec 2026 - 03:00 PM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",⏳ Al-Khaleej vs Diriyah [Saudi Pro League] (18 Dec 2026 - 07:00 PM BD)
