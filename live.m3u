@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-18 12:40:23 UTC
+# Auto-Updated via Actions at: 2026-12-18 12:45:30 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -37,7 +37,23 @@ https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
 https://in-mc-vod.fancode.com/mumbai/4251128_english_hls_8c2b8e42e692856_1ta-di_h264/index.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",South Africa vs England - SD STREAM
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=B-y9da4p_AL4OzvaY3ah-2gI7Qx5CEOfrym43VUNB7hJAJj1ThY7tJfDC_m8yEq4qILcbPN3363P84Q9YSVLApflqbE1jVUenBIyXPEQUj2zpDzWxUYJMEqva2QPcYZQCTQyQdkZ5NeTfy-dUEbgRTshDjoaf92fGaRp6S8qKMKZeenP3lbQNl2go-sbZqo2_E6nh-pNlfKTDWzMlz3JbjqQ9qaNPn87QdZgVMXYXDxJKsHhIrsAa6FOF5p7-AC25kYrIPJ3dgI1HONsxq6BnCdA_U_yaI2Dv12elMqf0CE475-9umR0zPWOpquhd3YlwgiYzXE-xysmXcDjFluWMb0Z7j50uPxt1_Z2cmY-s12p2YlL0tvnu_2RCJy47L2LqC_IbLcAfsCxmvhZHVHgzg.Id7Xj1IQ2n3jWxEpP7rR5wsjXX-hfVECxeeusYC1PCY
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=SfEIv52ITLUmuG3Kf2X3bh39t0C0siTfHqJZ8fhvRKlGQAg530i1WCASoSmfdL1Blwz-U9D_6m8H4F2Y6Z6tgl5RkMMIskn9d3WOUVptF_Jvy_-XRjTT9rJHIBUd-N2hh76vQLyjrI4qggaPwSSVISsrbl0dupREdez71sYSQKxFSWq4Rl0OuyQICGhyfm3-NJVsLHGWn6v7qGdOU-dH6hCpte9_uUgcEO3pn5-TGIqFTDDBU_PO2hAstiqhZ27RG3xu9222wEfocVxoed7W6TmPdghhPNExBBdHBPORTAHnCClmqhgTwBwIoDGcpWGHn-9wk1ObWJb3fqoBFvIYsOt1bse-FOop9FIVKqH7kyes_DrGTj6EPHSK7O0oMiUR-3Y_SDnvfxzvs_d7Ujblfw.DukR4t3kJ-1JOhGHxZF0KeUPKwYDfWoN7oWlQ3vdStY
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",Darts Live - WM - SPORT 1 DE AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=98f2ab49605f0469a4b97de40277fca0:7ed06b6908edc372f2cb8ef2df2615d0
+https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",Darts Live - WM - NOVA SPORT CZ AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
+https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",Darts Live - WM - SKY DARTS FHD
+https://admin2.formaturamaxi.com.br/darts.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",Darts Live - WM - SD STREAM
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=ECxX2wDlIrOICEXaoMSlO3y-LYR5wbZlY9m2Uk11hDqKMOBaYaH-PruHqBIivpmmOJ35lRHdC4Re-Luk-h5Dv3w3azH6T4gzkaSv3KrNH_lrekRouUxEvqEgXAWW88SkTLSSB_mIIyRefLCHLx--jQ6pHlVsvOaDvXj6IK1UzOv6vehse7A16f09jku-F40vaXu388c4oUnmJMvSp_luSJDLVyCHQfpKP0b_d50_kzB2dsKBiG1qCvOYbYo2RqBHmJg4lGEPOndB7HTfa6aZ0teVsaVYctZ_gu1DyXF0DEVGDdOuh-hnqNbnx3YTpEqM7C5sO6Za9pqA5F_ldIvHF1spj--cx3CBOtoGVTu-PzMc_7JxgIuokBJ3GUM6twvCwy9in3swLwyLQKxeoEnuDg.8po6lxs0tPSyy6d7q70J5wMdJc9LmaKhV5OzKmB8fTs
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
@@ -47,9 +63,6 @@ https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=B-y9da4p_AL4OzvaY3ah-2gI7Q
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://flagcdn.com/w80/au.png",⏳ Australia vs England [CA • T20I Series] (02 Dec 2026 - 02:15 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",⏳ Darts Live - WM (18 Dec 2026 - 06:45 PM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",⏳ Scottish Open 2026 (18 Dec 2026 - 07:00 PM BD)
