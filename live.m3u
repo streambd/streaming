@@ -1,122 +1,427 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-18 18:10:32 UTC
+# Auto-Updated via Actions at: 2026-12-18 18:15:24 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",International League T20 - WILLOW - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d61294f19fd9441f9a2bc2cfa0ec5e52:568c03e33d10bd22a1b90e78a4c5f71c
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tzg6tde2bs/out/v1/6a7fb85195b24991bf7aea117924a6d3/cenc.mpd
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://pbs.twimg.com/profile_images/1404378291599937536/b-r3SWlW_400x400.jpg",South Africa vs England - Cricket
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=mVb53QRm5tQUBxVACvS1Hy3n8CBd_QGzs0LeEFhV4pcjWhA7aAlZAcrSRR-sB9KtigPFl47ScTtYOU5_S9FBfC3yw0raKFkwua4tdeQyWcQKCDv8LJRZ8ePTCRoNjd6-ZyQaDt42UwShJDWL3D92NmnA4Uvadt9FKtG87ae3xbROzilEjQKbhd8p8XIuYHFisD9uSopbd609eKlZG9fpP8HVkG7vAGpoiO7v3xb0C1kqgIE6Sisybel0BESTLGVBq8N-MnVmrku-4uAz5r_T9BWkTrtEafiFKJhMax7Yug7vgZMHiubzR-2E1PMaXpyGZnOY_rg6mOj7TruQ6kciP0lv8g_SqZqxv1vDeP_ptNYlrHmrVzWsoDSOXm7gGXt8gWTtRs8e-lZjpQs0yfdVLA.bnc5a8R1QXqU5ypPveyc0fGNsKtWF-OFN-AI-_24_wE
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",International League T20 - TNT SPORTS - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://files.catbox.moe/rwd8mv.png",South Africa vs England - FAWA
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=mYrMyCgPdyAtk0Cw3UGoHM9Dw7vUvGYpxZoHfq9DVOfGXFjC5lwzLp9VA6fve19BW55M-UxLSDrYLqytRO37W0sXoGCfaz7dqU1S9EVr4BjlxRoXQ7ybh_qlD_fLhfL0TubD2_TgGKrwW7r6cMoXj7RB0QMMZaHRLaqAIAueQeMyeMJR_upmUEQBdhJIuWOkc1seZvx7d7Yo7tOAJK4YLDUfEXox7_V3cPa302s9qujee_m_8UBwZ3ELz-QXtVB6CFxob97AYxikN3DtuZ8rPvl_v397JSKuBN3CB31QMbbXeS-ofy8Nt5G3SZv8AFVsS8Yi_n3dE_QVjSk8YKv1HGG2jv3jnG2SRUsawMbpv2g.R_CUtmXBk_eJ5WSw-j37qT5JqRBpwEUEdu-YbdDG2p8
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",International League T20 - FANCODE - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://pbs.twimg.com/profile_images/1986380387874926592/BupvxFYG_400x400.jpg",Pyramids vs Al Hilal Omdurman - CAF Champions League
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=u9ibt_bnlY_Uo8cKAyLEVPdDugka-wKWvZrsm6X0eTygfekbo9tonmYzSwjlG10hJNV_rjg59EwwvFGc3nOd11Y6rYPS0UqkcLuZyzKoBvbNV7CbD7thXzYGPA9TAFS47ZsR3dyWteYs1nCFTi1aqWZO9vFaAJSdPzZK8x41_2-OqAxX4ByCUm6G_Bcpx1vdUfDbA84VxiQKM0dda0Vk580pTGwghyh8O8uCBIbXcg8p5vZZT90Vi0HkGkCMWY6LXbz9XGqUk94XdDLZTqvnx2tfXmpzJh8X5N6NiP_lL_aaPFg2Jqw48wf94KxxqMFMQF3qA0fu_gdt1GDNMccUITM5ZxHFr2zMc-W2pXQOIuNTJl4zaHaeWain6kUWtLv6R92LouMqo-7Hd8E9WjLjtQ.vw-LinsVdYEm1l3ogz5MoswxxocGSH9-weIArI2b4kA
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",International League T20 - WILLOW S2 - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=8ba0967cefe433f067505edb6319126d:97cbbfb28eb068cd206f806ae590a044
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/doyw7j0gba/out/v1/48aab73e44be4710816184b55b3b6962/cenc.mpd
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://upload.wikimedia.org/wikipedia/de/thumb/1/11/ChallengeLeague-logo.svg/250px-ChallengeLeague-logo.svg.png",Wil vs Lausanne Ouchy - Switzerland Challenge League
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=S7TE_bxDWUJVYDMGJM9vjfSvnJqhIcq4FSu1rStcu7Af0aqVJDAv5OZ2yQ3vJPhEbNbiwCs-4H2UNXwmnr7pF1c2_UcZGFtHUEUOb0OIPIu3Kj_8pGcjUb0f1Odszn7SeZONnG1_hcNMi3xdu3OzsMszTO5HQmvT2eIOUnkJlAzvcLmiP2qC3dHWw-IsjtdXatp8khZ8iwC5PFiYQW-Ag31drHV5Tyvj0DQQltJ0UdH-kke0O80cXESiSzm9jLtlb_-NtRKA8eGI_snSVvmHdysY0sNHnd9QiO5XAC-Na2y5_gvXmga5ljz1yoZRjdjM6uomrrPYQUkII1yXc2bUqBxcGi3gmdfNjQDUxXz2y_9cx7RMST6qRBy-0vaufTLBXg47gKJLQcKz7KZBOz-CQPFIR0eMIAvgy3o6cBr381Q.MRkWqzTC5_ECXlsycsXg-neV_HFfMQObKP3TlkJ_ojA
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",International League T20 - TAMASHA PRO AQ
-https://cdn03lhr-n.tamashaweb.com:8087/appcast/ILT-S05-SVOD-abr/playlist.m3u8
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://upload.wikimedia.org/wikipedia/de/thumb/1/11/ChallengeLeague-logo.svg/250px-ChallengeLeague-logo.svg.png",Stade Nyonnais vs Yverdon - Switzerland Challenge League
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=b11ey3_z4rn3nk1VcuCzvCgCLD1-FuxvXqNjZQslUxpnidyJE8oAlrZ0aKonP9HjAy3tXDCs4gJtF5waSLEcF5dFR6A6YeQRDYd1gBpzwwkHRAHBtFCXlGTqaUqdrU7QE21bQCiVGdmGWaXKPLAyC1gerjf8j43lnv270DmkXGk30c6t-AyTx0XnN354SN1s6ekMyHw2IU4X85Rw4vkktoMgtJEEPs144dQxLk0WchNSG-CxjHLR6DgddEOpjiu1faMRFJlasChCajltxz2Wz7zM1UiDk5WS5oIXMisq_6MXeWlrOvPc2-2niD0alWjMxOjUguxMS1xDJq7GFjiGyWf0P-E2apkpek1SHBl8FQI97n7cSMaceMNVPI9lo1iI7v9oOqxYCmLJnYu6V7YzQA.fOY78rlJDs-YlK5D1uGhqgpXDwyxEHG6dxBZ5MVcgOI
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",International League T20 - Live TV HIN AQ
-https://dai.u0k.workers.dev/cmaf/live/2109038/ILT20S5-M01-141226_HIN/master.m3u8
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://upload.wikimedia.org/wikipedia/de/thumb/1/11/ChallengeLeague-logo.svg/250px-ChallengeLeague-logo.svg.png",Rapperswil-Jona vs Etoile-Carouge - Switzerland Challenge League
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=MqGzv3xe-hUahGzJb2Tb4DOI5Bwga4dtrbZCTwNShnO6CJse_NPsZEwEHS2Sjfz7OYgW_tVvlILPkbaRlDscN4f_TiqsOvSrpW7u_ryzQvUtQeYTzVznTRx1IJU39z-6QKShM8x787M-rAJvESYW1lzuPoywYDyvBRzp8ZpIQ7C_CItC8pe-5djYj46gAsBYTkwEKMkfh1dfFRAJ8TSL2Nvh3X45UDzORvPpMDt8t68GzOgsZxxrtfeAUclKqz0coot9PcTRRn1pe6vYOM-xsTT49rsc5Dx8C_9SRneSWU6y2bc6pI4RGjnCGfC92UxN0Q32w35iWNcxO8TZAHnL8eTgq6Nnoqr7ChKnNiHElxwMdMM-UvxgfeChVVz9t8Ni0H5739JMBgSdgNpoVpQqZg.0ZPbUJt6rSLr8gHs9GOcZ5ycNFA0gdmZoblPItQj2Sk
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",International League T20 - TEN SPORTS HD
-https://live.msnetworks.net/ten-sports/master.m3u8
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://pbs.twimg.com/profile_images/1658978316324356098/0MfeHTZ8_400x400.jpg",Valence Romans vs Agen - France Rugby Pro D2
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=tbEIkDiHGqfSlSbsbTiSh38eDWLu2fTZD8sRQNkZ0rE4eHIse9ireGGhY6BOdB1L51bE6yLvwdC7QXro4EACeKPffB_TV-qTXna5qiMSJBiKmjowIMXpJUo1hquqzx_8MLRA-a57eU5bPTcTUoij8mLxOgRjNqsl71UU7T4yohEy8SGedbscqxG7Ee97v1xkRC9vEPK4B-3TRDFdUnku0m3r_D3DVSQu8FSEiM9g4baFOcKJNy4GXB3j7eWL1cYH7uN1kvcHG68lGalNjI31BeBOd_2HNg7JiZbRzOS1mtDyrKAITEVoMpodNAmEs-y4d9r0Bs0cGZsPl-GnmYlqJ9acrxP31xESaA3m4vRk4AxhmAW3AkJFMyXfSWsEfSo3gXc8ltUkopXGOf9gQ7glKA.EPWx58ONuDnSOtnh2NeUjf3QPyJ8aQpWG9SNd-7WLwU
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",International League T20 - UNITE8 HIN HD
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=WiJbaIaTWpp2e6wm89EB2VnyV_OSYkJIAMw-LPTyC0E30M0iAwMW1X64E-gTSjmoZqUDSJ9l5OYYWuM1HCKUoyGQzCHHBGHHnGAfUpb84KmwSOFVJ8NggjDkBmhuq-csoisM7WyuXqE1kGeIioG9SGl8lBtVBYZ1W_t7S2BGKsU.7eCabWyMY1fBXNWejIxwzb6KsBxy8GWRO28QKbzsN0M
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://pbs.twimg.com/profile_images/1658978316324356098/0MfeHTZ8_400x400.jpg",US Oyonnax vs Colomiers - France Rugby Pro D2
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=SLOaIq-Hn2jAUjYNfxMqczRjSusI2uThezkI4AfRIcwff1YuYgbTu0B51ixYEMxu6JVSZhwDzMHRQwnKulmc_EK2aurnBKOxCYuHPflA05JNfuesw3tM8dktZK3COGdqBlFUIRSrNNEDPXANMJG7scH4mc-eViAHl5gyrVPMwSUPRiwbDwFgmBT_YNJrBGWHZCHgrqQBXIBzGd7QkaUmsq_KvyYxegHVwEK05goRax7irUUZwxyW4Te97tvhao2aVdDZGiWve03VoC4Ou8QJiKTAuduHSnJOBtZgyxQeVnKFnHbsIWRoPAppnQkaN38HLkOrFWfsX55DOKP5UZAxjW7rpHeYzva_zxpvYzG7L313l4Q9vjA4FFtFDesl0x6pW1E2SFr6Li23ghQZTJNH-A.wqbe7Ar8zAPWPLn6wY2ftsMysfRxtsWfxZ4VUMX4UT4
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",International League T20 - UNITE8 SPORTS IN
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=a6a3ca35ffab4461a3aad236c95cf672:01b547c2ef92a51b724d532d587dbafe
-https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_Sports_1_HD.mpd
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://pbs.twimg.com/profile_images/1658978316324356098/0MfeHTZ8_400x400.jpg",Montauban vs Nissa - France Rugby Pro D2
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=hDFelY1_iA_69RSPSLq5TSqSnMBDEh2fM2JTpBJlrGGIn6p_u2_3GuQDuNUT4niCugonsb6ssby6qesQKL_04LTLpYX-mmmHhwGuBdSV-l5UT6JmqktLF4NDckJ8qqLKMWZiZa9rQ_rk1gSbJa_OXp17wcteZfziFpY6ohOzRO74cjBduv3WqFnP-VVTfO-B_ovngiZYpayd8184AmICBZN_fn-_1bVAYaGNgeLSDQeNlihBF4hZ8N7wv2WQ0fd-mvUdrDkd8eG6iwy7SDKi08BAO41-_UxDh0Fi9VtPG9SSVWmVY9FJqzStyRoqa01f1HHnr5Oy24qtOrVDuH3gq4Uan2VquV0I39tOJa4y39J5WMD9CjzYDjSUiQrC1iwWx1dURKvq1bwvgpxr0cCqrg.jQQaefuRG-grSYae6Hah6LVUKKU1UNA0EEH52_XafkE
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",International League T20 - FANCODE [IND]
-#EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
-#EXTVLCOPT:http-referrer=https://fancode.com/
-https://in-mc-vod.fancode.com/mumbai/4251081_english_hls_761fc1fa615883_1ta-di_h264/index.m3u8
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://pbs.twimg.com/profile_images/1658978316324356098/0MfeHTZ8_400x400.jpg",Aurillac vs Narbonne - France Rugby Pro D2
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=wsaYzBa8sanBGcY7s5lRqA7eQI7Hz6P3wqFZ1twEqaBtHBjPazrsW_X61hcrZnOeiE6lJyucH8tBGwV4OrqEQ7xPzZiIVr-urcJSrnZI_Vkwld637-sVBYn2fTWXSS6WfBJS65Giui-Y54DGsLKw8Q1MwJjtICX77son5e9Lj0gw_I4lk8-nzisuz6f39rOsr_U1e0rnjLcMG_xOJj08y_wddOJmuDuqrEc0HOzWQxO5dCH1tb73sAnGbtLFAHwfNgeKd010n9lU7Jy8y_5XkmgiCSBM3XOIMEF6gG-eHFg8aAv806ULFxcEctwz1gWSDGDeZbIw2USNJDVcIRwioLuvUdu8OLHbpPyI-ra3Cxk0YhAeugJlgGgiOuM-i0eVRanrTswnrUdEPHpRFltOMQ.Vwa73lejZ2wma4BlN0VSwXH1SqwCTr7jQdgp-nQeU4E
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",Frosinone vs Lazio - DAZN SPORTS - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=83d85f5dc82b24f21048a402d96b35c4:fd9ab5e05f3568e359a259d3928113de
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/2ndtga1njq/out/v1/bae7a423143f4ab993b74d5624fb6165/cenc.mpd
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://pbs.twimg.com/profile_images/1658978316324356098/0MfeHTZ8_400x400.jpg",Nevers vs Provence Rugby - France Rugby Pro D2
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=cRYeEW5PDCrlI5fAzaaPYpLOB6CRSNCD1kuEYd63AJh0MTp-D30s2Wjhzzz8ELEe8LgJ8vTnkOX-ylEhZe0AgiDJwv-5vT7iwh2KzcBUmVdx8scLBmGE9g-KuZiWCIf9MCTKjW8Sa_XS_7Bd5NDeoAEm_jqxSWp2F-uF8bVyIhv21vB70WDX9Nip69PfW9Ld0ZYwqUUJAY4GTRjpqx_zDGWEWiYqyo8xGMyEhDHIBeL335tKAyyx9hjOBWi5Q9uqiLKZlc31AV0YPPj1Pw1TzioZF2Xz8CjNYzSIeGbOxNJLhE43dXA0Om75B0l-LNPg745TOgaJk4wphOxYWiR_DntcywdIPNLbYJB-6I59ueGP5GgfnBtrN0easHK5ATSEXqxS9hXHuCG2EuVQTUDNlg.RcKQnB7VRK_FIov3fxqJHC-e3ntxg1bNxTKJA3jcEs0
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",Frosinone vs Lazio - PARAMOUNT+ - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=744b9b0c131e33164fb3deca3dee8c05:83f68cb31d2fb4c00443358b42a308f4
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/d6luyoq7f6/out/v1/8a4e7d29f6024f45b1f35ee1e30ea64d/cenc.mpd
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://pbs.twimg.com/profile_images/1542967955742498816/dJ9DwIEs_400x400.jpg",CFR Cluj vs Corvinul - Romania Superliga
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=RHVFqvqQKVzmzIOymGuGnN904KMRzHrzK_tAb1qPFaKRT4uj0faXxgfeTZPOaZfhF-5ECFLpd_g_dG6Xzh8cjUrtO_AkFJ8GXC49mk0xOdzp5GMixRlTrnSfqbt6Nq8cNs4ynJy6dX3dQE-1XbD7xMeJSCkolThOtonmJp5Bb5uW63ZnWTG3mdPNJRVlQoF7MyNMG7YRJDjoTsBXhBQg-fbbjnmiJp4hNIcWjNBniKVBnku6LG1QpbyWYvqowtHBRREAWXB5qYqIBdyaq9isjBF7Rb9f9sAFHk7c5iuVgEn-hddKv1gdHecSxvQWq1vH35hnjQxU7wOAuLA6THU38Kl8js9SY510mLXtdzP3gsp15cpJ3I_PjE4y0URpi9IC8bLE4kpYiE8MbbUzu77oSvZdNmEk4uZdS-d_6Vakhq8.RAmxOJJQCkQUohwzlswE6FqYjME7t1R8xznLeVpOPoc
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",Frosinone vs Lazio - FUBO SPORTS - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4zomejgnew/out/v1/aaaab12c95924d80a77f87f7c745782a/cenc.mpd
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://pbs.twimg.com/profile_images/1921193789244256258/tbBMT3R-_400x400.jpg",Viktoria Koln vs Mannheim - German 3 liga
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=ZOPgz-ysY-TLnmmCs2x8EmS_8bhi6HaUwRxEbNkzqTH1ySEWaNRaYFkvO-ziiJiJnWb1V8T81YJOHV_1T4304acoom2s06iA9JJHJ4QoH0VS9MDSSgtyf4cnpv6eQeJ8PQ0XVoz6TisDZGEDDPgHf4sJ6wVsusUbmDHN5UR9seZc8TQ0ketGvmgjYNPQyHJZvA0AK2wUj94g7o9Qb4ALxDe9LkELio9Wn2WLbhC2NOr8uy80-MmWJkaZdrv1RMNPo1lWHsmVAOwF8CojErAK1VSNFZ0Y2lsNlO1EQdwGFIQ-72yHNGQI9-w3I_gOpzKZKi4LHLThBuA768-z5uB9vUItAHpai1VX4FaivIBxz9NmUtq52aB9daGyRtZvlvr6o_Hxs8Kk_OXAcc6Z0_4Sqw.h4lzkW_Z488U-ow5S0H36sUq-wFMlefKeKW65btRZj0
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",Frosinone vs Lazio - DAZN ITALIA - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=84636b8007ce910fa92392b857aad4dd:d0c68500952d561c35c20157c0952361
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/banbjfehju/out/v1/fbf2260ed8e84c03b543359d5ac82e73/cenc.mpd
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://pbs.twimg.com/profile_images/1861375185980379136/UPqGyGOt_400x400.jpg",Frosinone vs Lazio - Italy Serie A
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=CSSPU9X5m3iVlXoa_ISsmM59mBovx7BW0CP2PLB_SjEiYrl30WYRNYTxNxILafDEhP5SXNClqAxfQzR6w-xYSssT4HUa89mhvTuSq_vG9vOSwM6l__xk9SjLcAfeVQs1LTyWA5oS1dPyWNRlGNuplLEf0UFi6piGCiSt3vicMdnxwscQyt3x1YiTWUiyyMlCEGWA06UCI8BewDRe5a0mpMbUSQUzwtJ4PelYbckevtAgnVX70iE4q_zGW2Fu3yEfmihtqszKpbIUCjxVHDCiUXMOGc8L6uxDJGc8Txmti6AJMxRL4-O3kyDDfljISfU4zbzu2_IYYXS42QQPeAngTP4BO5FUvixRAPhREWg4mNORmu5EPBNqNcqP_Zg3UdNvn32v6paYnIWtBTJArLst3w.FJ-74Py5i6FV27uhd6BtLue37Z0FuY0-5q_8Gk9WHss
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",Frosinone vs Lazio - CBS SPORTS - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
-#EXTHTTP:{"Origin": "https://amazon.com"}
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://pbs.twimg.com/profile_images/1500628606988558343/MLN0_jMP_400x400.jpg",Nurnberg vs VfL Osnabruck - German 2 Bundesliga
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=_v7zgjLWIWsw-GU7MZQiqOsG0zclzE5ixo2ZqV8l1_rKkc5fKidv4fOth3Gorwop2LzsrxYnWfdrKWEgiVFfak-2NptRd01b1o46MkCUt9GKutn7S572-o0-zkfSnLW4jyoYwZdvoSR7cxXaD2B9sScU2YZ_f_lok4ufLOG8mYkv83mZyLPtmFWWY4-QIsiWX3by_kQSWnVcsZqQFFs6OV9edUKTjrJAEURcQ9Mxpz5Xuw2ofzXtW-6l9soDDKoS4Fo9zg7LERDZNFlWbP3Caw4lYnt5e6eTKnGkTPBwajop0CX9UAu4NcTcetG_h_I9AN3q2I0kPwS_o549CU7qdRg3FFrGtSHYa2tudjLajuuvUQXCEdUGz0jJ8vIB2yqKkO1TbEoC4DjEeIkvWEGMzw.Z83GA0AtEm0GLnaiJ_e4KNThjkVb8qWM-kSO7Vr6X4k
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",Frosinone vs Lazio - SPORT 1 CZ - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
-https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://pbs.twimg.com/profile_images/1500628606988558343/MLN0_jMP_400x400.jpg",Cottbus vs Holstein Kiel - German 2 Bundesliga
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=jsB0K1mX6mTApVDLhgMEyYDtOQ3P9F0Mc_Bg2ek7XkVHinK0a07ahdhN0o4NGjq42GsL1GpfUU7SgW3XknAmPYq9BzqtTxGlz3kH_pxyh_iuoL2skCM5Vk-SQ2I8kO-HyXVUHKLWA-_OORNmWqqyMJZetD7eGhYl5AnxhVGfucC2jGV1pxaw-5UkCAntE7-RoFVf81B7c9je0eln7m25A0wIOeP3MFBKU_0xfkEjzWBbyk2biq3GwFpjJgVfkvumuIwL9gb4m1YuBR1byJKxQT_Mh9Z6pBn4Vptr8vr4fHVEoh7Zo2Z2hScZpKujTL2JyuR-727ipPznQXcxoWU-_lWQe-xQOu0FAwOaKcagZhlZ9SRHiB48Gy5JfYTqeljzvmYUTIVK-95-8CrHUpnxSg.87TzbBy3JAN6f_tKD_H_TBIJAka4P48GNt_BnMUJbOw
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",Frosinone vs Lazio - Arabic HD
-#EXTVLCOPT:http-referrer=https://66666superkpra.blogspot.com/
-#EXTHTTP:{"Origin": "https://66666superkpra.blogspot.com"}
-https://hfthertjhrtjhrtjhrt.sir-tv.buzz/my/6/index.m3u8
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://pbs.twimg.com/profile_images/1500628606988558343/MLN0_jMP_400x400.jpg",Eintracht Frankfurt W vs Freiburg W - German Women Bundesliga
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=kMBc4KQ2gcgI_K5wU1d-puthVg2MzNgMz8mqhYO3NVGsfbY7UEFJhDtgTO2_Vjfji-JSFTqC5TwtdK3ITb60sS715znAlR4Bi9u_p7ur-xhfhT77uSevPPWwfHnn7hQfamxlAr-DIT_sAN6NN8a5WnlI89UTZkqfNPqAd_pYlfZudiig9e4fd1mTORkZa_qDp2lKwcAvvhn8gqkZo5c1zq0eV3dPDlWzWIDARdlOLQ6ep9mzNdSS2mbUwohOqZZpAeVaPGRVCwEmKtvWrZdpfLka3enPa7AfTJAgNeU4YJiCFb3-44L9aAFMT87rcAgpQNdlGFyODIub0tuCqyKm-TuyDusvERh3yI0av-nFtbvYsL0dcTcx2cw-Ytr_fEO7xQ-f9vct48uVa3ku0mVByQ.RvRXkAyyyzAK-qzfszDDzx6BJJMfRpkPXvjXdvGEcTw
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",Frosinone vs Lazio - FAST HD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel5/off-tvc?is_off_add=false
-https://live1.quickscoreboardz.com/live/channel5.flv?wsSecret=303893d7bc886e2f1983bae892e9a769&wsABSTime=1797655729
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://pbs.twimg.com/profile_images/1838828164295864320/wNv3wpY7_400x400.jpg",Kasimpasa vs Fenerbahce - Turkey Super Lig
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=BBb06sG8Qa6Fc288dVkRcnzoUawyAOgGVxDY6ciLBw2i4suPP7tnOhp-1dFcQElKYL1LpgtffWVQSVCpG33emr4UBtgz9ahb8gMjKr20Uc9i0Taa3LlDd6p7EU5HklCFgbVyDNb0clr3BPdBAzRpu9dTyE9sbC0I70F_sD4Zcm2DP6wLLqxE3Zcrt_30SbxlWP9N2bTLBIy78C9JThgETJ5NVkXONONU5zgQwTje7696BKUqpUWno-Pya2BvD5hVnP8SBj3-FVbMhSlaWBZLmNB8rV-zfE3bNIBCc-K-l1b1_CxdNe41TQLAfTbq6AGWggWMbTHJAgbp-GalJkhHqtLIjr3EOioJRybbm42sXMP8hpvyZ9B34pFdBQcLQOtIuzuN2eF7NU8CXMF4EQfoDN2RBY60Au5INi2gX3EOpOE.7NFp8rlYnMq08gdt-Jl0QOgZnT2syz2ymb1YpPczozc
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",Frosinone vs Lazio - LOW SERVER
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=-tdfafAtmczUUBDXbMlzQDaX8Cbym3Vij3ecCEMpbCO6xl465IKXOKSdzz_m7pfUJ7sBefY7LPlcua79lPI68rz6MCkkIF5mFbaRoZVOon0E4BrmIvFuB6JhTq2c3SBD-zwFiQeBZAWgV-QJere_HkN1JDkoJ9v6t3YSp8TxZBUn-no_zXlHm2s8sWPt23uBw1EMK51tpsljX9d1YfNHSzT-vN41CLjDiavGzMTRghmIHvGts0J2H9eWz6XImFZoDI5iO90CNsx5mE2Pk6vow097AVkL0PeRTDeeNTFgiKuBFA1rdLGOBvPfiss_Ys5XYoN7hF1y5HOkJ7BSXEG4d4GPhU7w9QSG5NjXH6x5bKWKxRiBjVTLUuyfydMJXNzMtWD4Vc5iEJa8UIrk77YkHQ.NfzREiV9iTKGfrWMOP2J6zn9oiAgDYhtQOt9ywIJv1I
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://pbs.twimg.com/profile_images/1838828164295864320/wNv3wpY7_400x400.jpg",Amedspor vs Goztepe - Turkey Super Lig
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=KC_yGhqV1_uKKHrD_zWkcB3om2IID-PS-aKZW_APSWQgigPedXaYmH6x_ohQLseIOLokQL2oA_DgrJ5PtxmqkKWRqriJSwIHA_EhNT5EK2iWk8U9XFS7tGyz65dgxpfNGCFp5wf1VwGDlWD5YrqpWtXuDny8bfddItRHfI9nyepYoAwk11atV0KpD-hLWtkUCR3PKj_ghoEY8yqC7yYxDerRrhhv2HsqA500RX3UGKJLWlh9l3nZ7rOlhgy6vhXqmCRW6ntkBHRFQQ70aHSwL_nufn89O44XH7P9HpnS9t1WJ7uUGs8m3ENAlJYqVUKw-s_SyfKIG1M3WhVv1VIkJ3HjcYhlBThnpqhwOzF6ABExsqVPzwMs4KPpWlPSpYC4MbpHOR1_8DoHpzTztAULCg.0aXTx4WXHWrrLLuPaf16knsFh5W4BfoYU-ij557Sts4
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",Amedspor vs Göztepe - FAST HD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel21/off-tvc?is_off_add=false
-https://live3979.zundrixmediapipeline.com/live/channel21.flv
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://pbs.twimg.com/profile_images/1640292682609180674/tVFOSQj3_400x400.jpg",Bursaspor vs Umraniyespor - Turkey Lig 1
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=zRkH-LsqvkVoQMj7S3oTMhChmjFnQTMFiSd1tzpiGxPmrLLNTVI4eAsgWlljVedXVmfJfZREkV-mXjzysFvFA4rlYjcn9r-liRU2eEcbWHAXNDg_EYQ0rmoh2h0IN2czQ9Q2a3XoK0Jm76W_LNdiAMJB_9kvUi9s1EM1EtQlQeBtTeVHfxX4KCSH1VnuQwijbb3ITBqnWT6gRMlaU6tuPd6hI488IDJQrnboNbO9f7CBJEkTNlWwuk4TTfpkTL_MjPLRB8saIcnkvONOXEUsz_PasOEezBy77gNyInsQaZrWT13DFRSBnAUO5eOKN9JhgehGlf33Vkrif33KRCGI5DfGnr_xO2L8Bn-mliFOb44GVah0UQOGHPXmtws8Quz9k0BV1L3JAF2lUvbGKpL0pQ.ddUzItoChLfUg8NvuacenUTtM3qOJdcmzc5hNZLZnuQ
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",Amedspor vs Göztepe - SD STREAM
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=nleHzHOEExGqWN-BvVtFMVXFHd5_nEchs2QwC-kW9JLgHh2MtkqFC35HePN0lerBliopqlXJn950w9CKESbZheyYD8xMtr_owH9Dm8vOL4QEVKR2tr_pk1J1lpphw-Rhr9htGxTmTPXx5-FJMLd2ME9TtywnOoyotHI-Zj-rAZqjz4O7QzJdsEk3A0jbQjjBSXqP8NzY2Te_suH8a-OL-SJIRbxZFW5JA6VQogP4anoN4ZmfQSNINXNVoJErhbgZJdAuOeLtHo1mZCCvodoRnbfZPOdKA3tLNloQXM30vPlU0lG3IgzSjsdMVo2Bc7yt-EXIClqOpNnrPYaCruBVTGxKsyJ6HDyT-M9LLrNJw9dt2FgxEgJrBqFcICDNadnSnpl2tAqqZ5H8NLl6vg9sag.2m7y2MfBUtvNxjo0ho_OdA5JOXy2a1Lm3UqYkMHi0do
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://pbs.twimg.com/profile_images/1673315739833364480/Pv1mGpOB_400x400.jpg",Istra 1961 vs Osijek - Croatia 1 HNL
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=rJEUHc-Ikaf_dgUZWH1ki5mZyESzd9jOegGVo-dgh8v7B0PR_wV2n2ErMZE30RHCyJAZG-Fn0fbT8w5PiSoXxHHDaGZaT42Kj48yCgkR5oQJJEycY3_s8GdR6F_ynRF6osjSfzN9iil53c_V2FFBk2sfLGbHB7fL9OMLF4VodAmlBPJm_F4r6ewbwf_NZ38PoiydvVGPQYU43jvvyKWMO9ffdFiLyZZqVePckYBoX1luQpHnVPU39EcaYWSTrdP3dws05lgws1dSg6yFTCE8vi_oJr9h0um8WYm53LabBBoCo4Vw_nJyBJ56uYkNP8x2F9ivXpA--n-5eoo387pBFxVn682nRj6lySSLv7HwISQS20aqsd4vU2NSSgcPRPz2s7Oq0fnL1SZqUbz4mZNDHg.4Ddl6xB99wFGS0pEyxeRvej5I2FySrA9XrKTpVEXLx4
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",Kasımpaşa vs Fenerbahçe - BEIN SPORTS AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://pbs.twimg.com/profile_images/1958798345301884928/P-Sub1KL.jpg",Reims vs Rouen - Coupe de France
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=PxUhuqISv8FxGsofjxjUWkabiucU4snFg_ctuj2xElWwwE7RpRGTc5FzCGR9XzOCD63j-brja56-ZQwHnNpbdZUKyPy-ZSGzjLl5YflDiau10aoz8bPfpjUFKS6M6r9qHFUNI9_kBRzRQq49dcVpDAI49YGD_d5eW3JDyP5BSbTZO5zgYpYCUVja3OB-1WE_p-hN21VIAuNttGeCNRO_cSe3E87SdLR6GaspjETkja00k0LC63lu31tbupmDYwrhptqLqWvFCusZC_tH80N8fq94yfGFr3i_ItIQcmaJFOgzT_35zkTz3qEs6mY9QKaqAIKHg9J2MdeOv7AZcLfCTmE2SYgzo_4Wyp6K1DcwGib5aqp0y-OWpkRA4FwyNGBBnhivhsH1CKBricIOYws_uQ.WGlqwrz8x8g_KmIc_V9xMyPxrWIwWPJ1hikANj2Nqnw
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",Kasımpaşa vs Fenerbahçe - beIN SPORTS - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://pbs.twimg.com/profile_images/1958798345301884928/P-Sub1KL.jpg",Nimes vs Cannes - Coupe de France
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=0ksTl23D4nnWGNaQYUP35L9IFao4BQ6X6sNLCEVLnd3bXDuSY4j6jGxmHKjj8MgPlEttFBM_Fh7woW-vEaCc-rakl6gSD9YBYL2ni28Go_FDHccp28-FWIXTFpuuq-ve7fb36rwPM9sV0yAmXzJiVTRFfB2EPXEhuFxjWyPOXGj7Qx4Wr1BaEKYeP-ypSL8ICH80ZhNscMz8dazllQXirPnDTmEDbggA3mEcAwbHFAdYsE34KX_gGkZSj9a7zK7X_hAj2uaze6k3-guDgXFYuYJyIa1cY3NeepajyV3Cbdbjj8ScehyMKK2BJ37l_eF_oUNnahCDpzgvIx_VitSCjSYvDJndDRpg6H2ZP1h_HjubdXAAcYEPJPH5Wc9U7Gx7T5zDxamUjv6jaH4--N8Wgw.breWtRxImdOA-XvFrwf1EeG0fYInjUKKT01wVorJk_U
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",Kasımpaşa vs Fenerbahçe - beIN SPANISH - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://pbs.twimg.com/profile_images/1958798345301884928/P-Sub1KL.jpg",Nice vs Toulouse - Coupe de France
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=UGF1U49Tfz8N5UYhpRQ8J1OyB_ryHWaqdOj3kzhpKZi6eZewrcl08FIl-NgcCTumF2mky8jqm5naAF7zEJ0sOxzHs0p6bLhLM4cOu0P1si9h4r6D6_oWm9ymGJZ-TjdgeDpVYWQYWfUyFeOOWMCvDH3l8EfY6mlXIZylgCmY13vKbUe2y-TvYdBaVrN7nAmx9RDwD74st_VPWDpBH2CgO-lTIbUxhpEhzTM4rgJCGIEktY0qFXo5MPF1CU12l2KPie_wbjE_uXJpZOKTBky6ujwUMx49qfubfo-97a2ICebapCRJjGEYs9cufOBZoXgH4zpIFVpPP9WuJGvkwMdZnjK8wEzYxg7S9iPUlN95Ut-NP8S1VdfCQgsW5rJPUkBtE97KLZhGZBanbUbG5Mq_wQ.rSy-4y6IYKDSBQ3t_P3ELmWAY1OodLUIRYoyyenQjYU
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://pbs.twimg.com/profile_images/2028493750138286081/s1tpzLrO.jpg",Hungary W vs Germany W - Handball EHF Euro Women
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=-gS_bowUcY3UkdfiuC7GMFLIF2WqCd-cTOu05cXZE9CjBzVatJnwz1CSmUeAO7lWAQO5Sy2caLleF9Y0-0aY8F3Yn4n5gGgJ7mOD7UEifiZMzC9365fw_kKKoSp-aPs8SFGDKJSmFIETH2TiUWTcro-n-uHbyND7-vtwA-QINguXgCPny3hc_SdO2JIhErB0pZZw8yugFCs6JWGYQjjL4KEDHaxEg34q4mIBNtJTr0xy4iqJ3iiSwjiFMzeC-0IQBYH1jbLyq8C5r_mn6mePRb0udhGU37FfPc58Zcv7-hVTSdltNVTZ9f6A13N2w4EwWmt5svt8pu8wC9hLKYeKQMJzBaBB6oOOvgQ3XemJz6r3TjRInOtJm0GQl78m616r6IWD61jea5mqg29M9ksDJ_4KCzRy2ea8Smdqc0McVOE.eAanIrQ_tGAZ4fG9xw2Dr2bXGisu_ZsiE0DGEJCTXQQ
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://pbs.twimg.com/profile_images/1874131743009382400/4xdlDIiK_400x400.jpg",Al Ain vs Al Sadd - Super Cup UAE / Qatar
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=Bg_oYY6hhiLHjF7zZrvTSi770uhBSNGANZMCVycPU7VgIhmzzU7qaxTvq84-4kKj1v82fjtm786Te4lEACz72bvIlWACoUM3S0sb5W71Qk0XMub6uMk1D8rSK8q2wgyimn8wcTg2xV7zw9pyl_vAdh1Ncj3QzaAY4JcQA8jRqlo6FxHkC1mnAyjcbisittk8jblAZPHNILbJ7g9-e3tJ09aCZZXOSlhpUS1cvc6fym3MxQSbPRaU5popjeosChaf5XTm50BQR2skKdSWa5PAzLCltpfiO8BMPecC51WV2SOlU_iBsL9WAcAvIDporcXtWGeyQTovAU7OIl_RHycgVB1_IK46B34GsYoznW7pFu6eQSf5fC0eKWVtn9Y8T0dAgHE8I4Mq5o4Wc6Ez5WCT7w._NIaGK5txeJW7cSAHpYxnAAQp9z91CFN8s8n5SX6mic
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://pbs.twimg.com/profile_images/1542967955742498816/dJ9DwIEs_400x400.jpg",Farul Constanta vs FC Arges - Romania Superliga
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=xUKVPafucULlYFrPG0lZfFdXOkd7bIIrFI9H2W1-JRSFPRJ3sKT69gXr9kyTdeD34uF20u6rSF_UqpNX5mREs8Pe0LfmPFPA5V3KZNiR1hAaSIT2YGFmZKWN-J2IUBtYVk1yH0XeuBCfoP9UdvYw2_DfMsZUHDmJ6mXzjnFqczyVv1b5V7cb9DsSpQLpGpgG241ZLtvkpjRQ3i3fWvsf8E9iBZjXrO4GE3nLXVMDdXoNtQwmre4I5Ynm5ZF_y3zJUAfHY9eDHgbTq5-niubdgmbBlBXEbIfIImA8YbBlgUaQzEivmeha_XjkbiTGCSZq5VK1M8Xo2OYwUX-26QMxP4QopJRI6q_e63qiayAr8zCmB5r-0r1CZtNtOr9Iu8LQ0Mbo5YIZVKk2cLEJOXufCMqbGmHFuZt8uR3GfVao0xw.MhBlSjCoW0TkflSWQwLE_b0q4e5H-n75Ut9gZC21Erc
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://pbs.twimg.com/profile_images/1843984898018676736/BSt_D74t_400x400.jpg",Al Taawon vs Al Faisaly - Saudi Premier League
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=6f5h_qhnmPxKrWJlSstOPW-shc3LnNAhN-Rp7f_GQGvoi9hdjS0Ws6WcShW7btzsguvGw8FII4u5vFu8iuw7P6w6S0cpM08i_6iC9Mln3dpJY1sm4apO7oVWrPlw9hL_LiIWnoEuWJ9sEohGhUfIHZ3B4UkZcFz17BuhULkuwfk64M7OHdef1sVQ5PnNoCM9kKzQB7Nl1YtSRcVpLswcz567kJuh5Z7u2Lrd787ww7rswkAO1kiWjmdvdzDfKYFClCVnMgMukrzM9qVX5Hw0zxGq-DHyJvxivMBtjhmyUwEZGNRUbgIZDlVyTLnY9_Ucl0uL751Bg2RyirYKxMYlArXAdeYWn53oUuPTbJbKTS5W-gVitdJtJl5ZYDmeAaASADonu14ZmWitUVreP4aIFwqg4SYXDNdDv6ZWwaIM2cY.1PX-kL8hRbdg43uuiqz-8P03lx0pm4AcU2uK7gJYmSA
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://pbs.twimg.com/profile_images/2028493750138286081/s1tpzLrO.jpg",Denmark W vs Netherlands W - Handball EHF Euro Women
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=avtVceErQCeHUOFXPqiKf3F1utFGivlEY1fhXMymaxXUxu6mkLghpGTSTEOhAFKBZpZl_60Qf-cuzECvz4puSVb-4JMXJ13JMLsxXQd6uojVbOEjingFy-hOOLyD4rhgTTCoY0-X3pFjVS2sB5hpMhPL6Wo04C_UzWlZ7MHWPUSWakh8d3PwYV4ICWFILTeLNucKg71KMwloi6PN_zmCTB05YMkVPTmxSD_CsKtcECqc8ZkV3CyXdOEh3FN8JWGFmYG3lsmpwK2pn4rGakO5qoGPhPUzBcOIZtNI3qfMYv6RLRLx07IEbB2n9xnL4GeXZ0x-2jcGXWRurQbUCztCbzYKGs0OwWwFrURd_zm3MANiCHCzo-LNZOXwojoOtvuBCBKCDcAagJr9RhjXp350qGDAF__9ltbD8al8sqLostk.Zrp3H9jOF6pfpl3B2YklaWi7Cu2NndRQahvYW9EKPRc
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://pbs.twimg.com/profile_images/2107366708532912129/f7nyYguG_400x400.jpg",Alpine Skiing World Cup - Alpine Skiing
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=0Gx-2Kj0aKDlT92lvxUTTp_fVEw82r3JG2K1Bkf-Zb3X6bMQ0cRz1o6jEsUvx0TjlCr6UzULcRdDbMODffiQcGyvRYyeDUS9YCXPyJULWVmkZvwhB7YaQBrDBgYK_F3VrIPOl1Jn4Ftk_M49rExRM1wHMQRCvE04owIks39unuOiTtjhQSFgsRwvK1aRvYAsHUZSZs_BYHodrX6BkzF80f6ctyM0LD4_KqPhR9pB3sCLn0Dvy0jtG0jWWXrgtVOAdtEyuTuR-ACcsLRDQnuVFjLcjqsplh5QsOEBr1pKZ8t6FBQDwx_unLaK_7S313AJfo4ui2JJ48JUCbzJEjKsYakOPSkvZEOAplm7fu4Gz1ryKsE3G1Q7Q42EWyYqimnzlJWIBXCB3VDkprLlOVj4MA._shb-n3ONUfmOlrwJvfFq8BMdTwTEiryRFWVmCrDAhs
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/7/7b/2._Bundesliga_logo.svg/1280px-2._Bundesliga_logo.svg.png",1. FC Nürnberg vs VfL Osnabrück - Español 1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://la18tv.su/vivo/canales.php?stream=disney2
+https://bmf0aw9u.fubo18.com/disney2/mono.m3u8?token=8b563553da74ec9424e29824d3c8fab54487fd48-13-1797630312-1797612312
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/7/7b/2._Bundesliga_logo.svg/1280px-2._Bundesliga_logo.svg.png",1. FC Nürnberg vs VfL Osnabrück - Español 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://la18tv.su/vivo/canales.php?stream=foxsports2
+https://dglvz29s.fubo18.com/foxsports2/mono.m3u8?token=139398eb939794f7571c42c6d2d9e2372272e892-73-1797630313-1797612313
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/7/7b/2._Bundesliga_logo.svg/1280px-2._Bundesliga_logo.svg.png",Energie Cottbus vs Holstein Kiel - Español 1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://la18tv.su/vivo/canales.php?stream=disney3
+https://dglvz29s.fubo18.com/disney3/mono.m3u8?token=0a11efb9ac5c59123b164371b1ea647dd985ec44-7b-1797630311-1797612311
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/7/7b/2._Bundesliga_logo.svg/1280px-2._Bundesliga_logo.svg.png",Nürnberg vs Osnabrück - Fox Sports 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://tvf90.com/3.php?stream=foxsports2
+https://3.ftlly.com:443/foxsports2/mono.m3u8?token=83b99ad6dbe24427506c40b06e6e1e20451a469d-16-1797628482-1797610482
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/7/7b/2._Bundesliga_logo.svg/1280px-2._Bundesliga_logo.svg.png",Nürnberg vs Osnabrück - Fox Sports 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://tvf90.com/2.php?stream=foxsports2
+https://14.ftlly.com:443/foxsports2/mono.m3u8?token=504cf34711f7dceefc6a68a4241270b21c1208b6-f2-1797628482-1797610482
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://files.catbox.moe/jd3pxq.png",Alpine Skiing World Cup - FAWA
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=oBc39QxoidpacQiQ736nvqdZB_wZcCZYhXEw3mJBzJeNu9vmT5Wsx467D8v5czv9wUkapmN-eW4YUcfDF1GrymFMZVHYvFYUZ4OKP4akVrovbxLfgf8DZm9P-Gc7xKWSDtS_nFWlIRZTPNxZ4rHptOQHeTaHc2bmrzj8qmUlxbdDfMtnCv99hFuo4oIAju2RWhJv2oApj0sERR1VmNoBuV7HO1cFRaC_lqu1ioBGsVUCIpk5EJaZ3cuiQ70FvvYcEL6_0elQsvD-929e920bdefJi_LwbP_Q4Y7AMv1nfpccPXv0Vi6QfE4gfZdt3MbZ8tBNJMkLQ8CjisF-8t1r0dpIbgAjoVaqwG3IcXjPevI.sPn8z1PM3Z64AqmrTfRV75y9YxH6GQW8aoUUzGCUssU
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png",Bayern Múnich vs Werder Bremen - Disney +
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=disney3
+https://khala.futvivosk.com/global/disney3/index.m3u8?token=34e21fdfc98616e1d33aa7b014da03371e3553ce-ce-1797647418-1797593418
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png",Bayern Múnich vs Werder Bremen - ESPN 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=espn2
+https://khala.futvivosk.com/global/espn2/index.m3u8?token=472927aabf83bd60e62cfa77eccecc13f9cbff81-c8-1797647419-1797593419
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png",Bayern Múnich vs Werder Bremen - ESPN 2 AR
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=espn2ar
+https://khala.futvivosk.com/global/espn2ar/index.m3u8?token=8e8d31a6eac0334d33c6d19e244f771b619efc8d-33-1797647420-1797593420
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png",Bayern Múnich vs Werder Bremen - Sportv BR
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=sporttvbr1
+https://khala.futvivosk.com/global/sporttvbr1/index.m3u8?token=2c96ea2562f61a4e586ea0ef72f58c563f0d953e-25-1797647420-1797593420
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png",Bayern Múnich vs Werder Bremen - Universo
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=universo
+https://khala.futvivosk.com/global/universo/index.m3u8?token=cba900361e5a346fbfae5d43dc00a22b45b55ced-83-1797647421-1797593421
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png",Bayern München vs Werder Bremen - STP
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://streamtp99a.sbs/global1.php?stream=disney3
+https://razen.futvivosk.com:443/disney3/mono.m3u8?token=3f9507f1d0ff8d500c34ab526411e8a7050ca270-8a-1797628446-1797610446
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png",Bayern München vs Werder Bremen - STRM85X
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=disney3
+https://99.envivos85x.beer:443/disney3/mono.m3u8?token=8c4f9c634bcd134499043ede8cd64861db28c9c3-7d-1797628526-1797610526
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png",Bayern München vs Werder Bremen - STP
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://streamtp99a.sbs/global1.php?stream=espn
+https://razen.futvivosk.com:443/espn/mono.m3u8?token=2d5f66d62f913b7fc1e99e605bc6490aba1860ee-44-1797628446-1797610446
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png",Bayern München vs Werder Bremen - STRM85X
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=foxone1
+https://99.envivos85x.beer:443/foxone1/mono.m3u8?token=7066ac72fc8d8a26119c47d5c16d0a9e9d7b3ff8-1d-1797628526-1797610526
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png",Bayern München vs Werder Bremen - STP
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://streamtp99a.sbs/global1.php?stream=universo
+https://93.domhsd.com:443/universo/mono.m3u8?token=9d997a325da2cda3e9cb86af811f2346b13b3ca3-a3-1797628446-1797610446
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png",Bayern München vs Werder Bremen - STRM85X
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=espn2pe
+https://99.envivos85x.beer:443/espn2pe/mono.m3u8?token=a931cca2c29ebefb4e6a3e01b5e057cfcdfa754a-b8-1797628526-1797610526
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2391.png",Pyramids vs Al Hilal Omdurman - FAWA
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=sDBO924Ph5b1DI6pRZ-tfR9wt_1wrqcIVAl3nKl1I7Cy0aoGc6IdSG6t_xN_PnCnYXFt7GvaTa7f_Pnc6i_C4g9jA7tLJPfDkfj2W5yuKpA8rH0wmCjKA0J8Ulb_Dp-YQ0Y2qjhcnih8-4EG5AXATs5pIotR7eYxwaGP2VQo0Kl4qDq9zED1oGwSWcMWUwp9lpYtwk0AkAwY3KrP7_flnOHEtiNhFxyEoeCqldNbUd320_wr3Mi3oJcOvSE1sqa9Xlk-zQQFGScygFKnfMzWG7dgN_hDt5lQ7kJ_DZTgOZULunU0EwbCp3DQAcYsinujwfKu7ISdY-C9mr_UwSL6MLDFUX3PTpaiBeiFiLvmFjY.itHcJ8q1YVvQQ2MQB27kxKQafSeu-bbPVUxP77kyjCc
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png",Florida Atlantic vs Connecticut - iSTRMEAST
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/62853?ad=111
+https://chatgpt.hereisman.net/playlist/62853/load-playlist
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png",Florida Atlantic vs Connecticut - FAWA
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=7JvMWREa_cuYDn9hJ8ohXgN3JNYdBgkfrpe1d9v_S80dhcH-3XBy3IKjg4lSrPlBOOE2QoFusDm1sdI0Ll6O9Rb3k33Ufr-qIXcrLTZHpa-yrhDzvs4U5chMtrY-DQj8MerBzOtYOgj-aJbMLdYawKHhiPOVW4WVCf8hAAjqC6Tnjgeql7Ge_nqqrJfEOys6A5zbb0QPA_vImDUhnL-J_pkeZaouh9UJnfDF4RGqYJckRLn1GnSpfR3ZKarhd72tfwLfAVI6Le5qTpVPsokt3CWZPKZCk32nNUpraNEmw527m7-gv_cf7Xqw-iKwQr_XsO6ZuFr6WUSfjjKGK3T3IylE_FQk0rECefmc67yYZLw.MyfLJbvZZbm1iTq4GUdwiIHOnHrujLIdosdwYQ1lnoA
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://files.catbox.moe/r05ma0.png",Caen vs Guingamp - English
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://in-streams.click/livetv/hls.php?stream=tv401945252
+https://edge3.candyshop.st/live3/tv401945252/index.m3u8?st=mx7hvJAhLyn21mkPdvfq6A&e=1797622294
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://files.catbox.moe/r05ma0.png",Camboriu vs Caxias do Sul - English
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://in-streams.click/livetv/hls.php?stream=tv401939268
+https://candyshop.st/live3/tv401939268/index.m3u8?st=ZmdsvLNpC2595LAhRuTM7g&e=1797627607
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png",West Bromwich Albion vs Sheffield United - STP
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://streamtp99a.sbs/global1.php?stream=disney5
+https://khala.futvivosk.com:443/disney5/mono.m3u8?token=098a866103ca8b54e82e91f2c01ae844de4bd513-a7-1797628446-1797610446
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png",West Bromwich Albion vs Sheffield United - STRM85X
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=disney5
+https://99.envivos85x.beer:443/disney5/mono.m3u8?token=863134797129b18143ed78024fce76542436ae53-e2-1797628527-1797610527
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png",West Bromwich Albion vs Sheffield United - STP
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://streamtp99a.sbs/global1.php?stream=espn5
+https://razen.futvivosk.com:443/espn5/mono.m3u8?token=1c0b8a4a95b3a2b09cac6134de5e456936278dbf-c5-1797628446-1797610446
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png",West Bromwich Albion vs Sheffield United - STRM85X
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=espn5cl
+https://99.envivos85x.beer:443/espn5cl/mono.m3u8?token=aaa013d8a1074a5847c2f0a122094b12abd9298a-68-1797628527-1797610527
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png",West Bromwich Albion vs Sheffield United - STRM85X
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=espn5
+https://99.envivos85x.beer:443/espn5/mono.m3u8?token=0435a5458c667a7e0cd2f48d076634fe2fb5fa0f-a0-1797628527-1797610527
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png",West Bromwich Albion vs Sheffield United - ESPN 5
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=espn5
+https://khala.futvivosk.com/global/espn5/index.m3u8?token=7e4483ce7e4148102ec79aa40997e319c9e9b25b-4e-1797647422-1797593422
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://files.catbox.moe/jd3pxq.png",Nice vs Toulouse - Win Sports
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://tvf90.com/3.php?stream=winsports
+https://6.ftlly.com:443/winsports/mono.m3u8?token=4b34d51f9e343e0f9832de321fb2bca735ee9df7-f-1797628483-1797610483
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://files.catbox.moe/jd3pxq.png",Nice vs Toulouse - Win Sports
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://tvf90.com/hd.php?stream=winsports
+https://4.ftlly.com:443/winsports/mono.m3u8?token=7412b527fb60bf1500af8f6ab61c2b93014daa0f-7f-1797628483-1797610483
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://files.catbox.moe/jd3pxq.png",Nice vs Toulouse - Win Sports
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://tvf90.com/1.php?stream=winsports
+https://3.ftlly.com:443/winsports/mono.m3u8?token=b439531bf8a4fb03690b83457967075bff620c0e-9e-1797628483-1797610483
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://files.catbox.moe/jd3pxq.png",Nice vs Toulouse - Win Sports ┃OP3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://tvf90.com/2.php?stream=winsports
+https://2.ftlly.com:443/winsports/mono.m3u8?token=b19fb6247ded46520eee7588798f9e4faf86ac9b-80-1797628483-1797610483
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/182.png",Nice vs Toulouse - FAWA
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=Im41TgT3Gm-7EnQA5QTe9P5JC32BH0LSYPv61uc_n_2AZR99d9esymjXLZCcT-7VDxl_BcLPCDKW0b0AcePseIvu1blKQGLXalUTQdPBHChS5gE9uhkpDgE_XwSn15o6Xb3R_cyV3CPbXjO4AcPsGVU4VDd6xXqne4rc42yw-9zEVpST2hkvbFly1pVNdM6__ksgnBTvR0V1chZ8u-N9OQNNaJ3Eq4jffwDbGZMZlsiI-SH7Iu-qIV4WOivgHmwz9j1R9dZU3wSOIGttVqIlnrT2RiunbBoqAb_GOyNc-raOHWRTHmbYevqzSutnQWFWhRt8Io1qIrpqcb6bc71GEwr3dh14PEFr9vVmdPl2t3c.czNBkl3jxrRU3ZHkfUsGZkp0avVzJcDbqzXut2iQXH4
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/182.png",Nimes vs Cannes - FAWA
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=S-pe2rmSLIgMAp1CEyznW4aoJJJ53mpAgr_NLuYss_BunVUnCPsis9NNYhb6e61QyZelG40cbKuNalc8pBegfPGu0o5437l2NIqaYCoQqSpuudzydoLCi7KaCXqhn-alPiZzNyCQ8wzWxvA0Dk9Fy9jUoAZB4MMrrd4HgbbdkQEAzOMPyQ138vr8TEC_F72kdirtlh5oPLDZ8tvPLSmEUptCRbqJPrfykxQxLjIMbTZxOuBt5f8PesKo7Mx2IHsxqUtBrfhHGsEl-oZnJxOjuXnT0_CbPYkbkYmUozCghmo18K550Ik7zLNK_amLezF4_MjEcoGJNmTSuseW_kwkfiJEzuJe0wsRQkPKaBJuth4.Nc_X_cHwSEDjP-Eq7T2xPOv2a5ZoBTx4kpMNl5oG45Q
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/182.png",Reims vs Rouen - FAWA
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=-ZQg3tGOPhmt31FYL3u42ru9rhcp4NH8SbrY0I1AsDTsaGTD87_OKiPMsAVP6sNqD9Su8EyHV8uPMBjEujfQ_hmMxReOKNXFKfPhdhB5LslA-k6UjUy_63WUNw7Osi9Dcr-pXwUZz2GDf7LcCseHwHSWkeydWimHqsMqlWuRuiaHQpv1Uc23JY2-tVrTgn7toE8hYABg3l3VB1zwZ0wYXdiI0Jk-USVdSG6J5oIMieXT_EuxqKl7n8YFRwlIPYCmokHFF0gFPGjan3j_BciiftEL1kRVpH-eXYVbfuAFHuEDbRBlF-V5n2xFx61gsAlVNiCqlDnGSUMGRV_nr7w3nkkbR4rxLN8WonGZK6Eo7iA.-EpBLtxyxjR8hS2MF4tj5l1I4_nL1apzoqwbp74p-fI
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://1000logos.net/wp-content/uploads/2022/01/Prva-Hrvatska-Nogometna-Liga-logo-1992.png",Istra 1961 vs Osijek - FAWA
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=H29LssYdrdUpsWPnuim0qx1M6cJWGKAwik83xmUgrd7Lfr4Fr-udlDyqUWY-tvB5yIecytao5Ltkupn_lt2yVxufVVCL6hDf3Yzz1spL0IsO0lLCLNsRNeyF01mjLl8q0Ah8uRW7oUSQ7XHSylzn-ZO7sp6leo5Hfcp6LLnph-56bJKNQTLU-AASY4YGCja-9Nl7Y0tqfE1FpfgzjPRfBAGVCeM9WJIwHuBR7W1267Tu3jB4drfCP028QZka0J6946vBm3HU7qWLX6Etfdw7MI6VBjNo0Msrt7rtjY4keZ9EmjPJRKIxRcj2w_Oza2_ZES9c1JEJBOxLIMek17ysEwq3kLh-HVyNwSFCNCr7O1E.ow0bDi1iglFvRRJLnG4C6DcMtXZpHScGyj52cv6IL2A
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/105.png",De Graafschap vs Heracles - ESPN 3 NL
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://tvf90.com/1.php?stream=espn3_nl
+https://7.ftlly.com:443/espn3_nl/mono.m3u8?token=f6a3545489b9739cc46617b454ccbe42625ae4e4-31-1797628483-1797610483
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/11.png",Telstar vs Willem II - ESPN 2 NL
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://tvf90.com/canal.php?stream=espn2_nl
+https://7.ftlly.com:443/espn2_nl/mono.m3u8?token=04672aa7c985a5502e5e8f3d9c02c7e5308f8748-56-1797628485-1797610485
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://files.catbox.moe/jd3pxq.png",AS Cannes vs Nimes - English
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://in-streams.click/livetv/hls.php?stream=tv401937562
+https://candyshop.st/live3/tv401937562/index.m3u8?st=1H-pdB6ZKsD6K0vPqRvuiA&e=1797622295
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://files.catbox.moe/jd3pxq.png",Rouen vs Stade de Reims - English
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://in-streams.click/livetv/hls.php?stream=tv401937597
+https://edge2.candyshop.st/live3/tv401937597/index.m3u8?st=rS0iBuJgsSUe_hYzZY7Zqw&e=1797622295
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://files.catbox.moe/jd3pxq.png",Toulouse vs Nice - English
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://in-streams.click/livetv/hls.php?stream=tv401937565
+https://edge2.candyshop.st/live3/tv401937565/index.m3u8?st=fZXa7qvdRLxN5XVEwAV1uA&e=1797622295
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://files.catbox.moe/r05ma0.png",Frosinone vs. Lazio - SPRTSBITE
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://sportsbite.org
+https://sportsbite.org/selfhost/cdn/s-f54b9dc0f747e2a35e02.m3u8?cdn=1
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png",Frosinone vs. Lazio - FAWA
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=lT81Yt9qk2eJi4QFlLw8SQGL_P94fnNxzuT22oeNZDaClNTLohBDKwBZCdUVeHFhqz2Fdev5RvHmqEtqDxGNbz4A5I1x-jxhPSaIXHdje2-NYz5sdRg2AejKK2tE4_tpRnDPOrIUW9V41d_mBBRhjdxBgLZMFksx3hEv-vuILh2J1Dh1F9q3JAoxASztQL6vbEDwR1txkUj_YoycjhkhAHTJuWLDWlkQacJwLMggC3dFyS48S6HXgacsUsySNsEkdF8Qm7CgvW4xART2DvW4CsYjPRynGpT09Mx7XDeX6-YW98SGVsXRwp2cxWPkwoSYzvgqriZ15Fr_IHygNvVryW7JejR0eTX8wB5O4e9nl5Q.cGKRH_l-GFF_vBdWYOplxYpEONj-T3UwqwtzqajbAPU
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png",Frosinone vs. Lazio - iSTRMEAST
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/new-stream-embed/62857?ad=111
+https://chatgpt.hereisman.net/playlist/62857/load-playlist-multi
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png",Frosinone vs. Lazio - STP
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://streamtp99a.sbs/global1.php?stream=disney2
+https://khala.futvivosk.com:443/disney2/mono.m3u8?token=d32fbdbef0eb413d8e345b482407e80fcefba975-2c-1797628445-1797610445
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png",Frosinone vs. Lazio - STRM85X
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://stream85x.sbs/global1.php?channel=disney2
+https://99.envivos85x.beer:443/disney2/mono.m3u8?token=373a71111923f676dd2d3879cf959080521a0a77-85-1797628526-1797610526
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png",Frosinone vs. Lazio - STP
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://streamtp99a.sbs/global1.php?stream=espn2
+https://khala.futvivosk.com:443/espn2/mono.m3u8?token=d842cf2d0f4359ef122c68424f89a91b8276520b-f9-1797628445-1797610445
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://files.catbox.moe/jd3pxq.png",Aurillac vs Narbonne - FAWA
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=DAGw3xUk7poxXNAhCws8ZRFpfWQs9VK01m_8m4rlIhLJ9oX1S6LAK87CLnNKcX_aH2Nt8dpq2_Ad8Qr97vWQU14q2ZSocQmyCv9dYg2ct72olBG18njtLgoSDSpeBUpIiB7imKAwHMWGbf9h1HN_Vc290H5ezIhmENODpoTEOCdnRlzwGzXaw2M5S7HLJXubPz-VzIa29lHv7GrF4GLzTyD8w27HhkxXeu8753vnSq8eUElOlZD9JEiudbkO3C7fphSxNeR0vsboK7OcEmx0f3JvO9_yna7eliYPeOPoKdDTTEuFjjEoBx26yzfJGZkRV3CKPllv4WbdrLVt10OEqn3qZtTqe-GPuEAKyBTCKdM.mtUaWvUzF7-jfDN_FxL4L8VshJ7EtIF9chVO39vjyXc
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://files.catbox.moe/jd3pxq.png",Montauban vs Nissa - FAWA
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=Mtrplg1wYLL355NjVU9KpPJ9s1xmPedskxpgGygf2MK-_d9fWM1oWC_cGvEX43Dq1VFDKZs4cmhR9zWIOiYFqwI7jWf1COVLojTvW4ZFrcc3XSGJ-jQLMrVsf8qgvLkeg2ETznD0x0PldqSkXvRyhXyc2_gENRZulNSq3iaNk7pMCNHaFHvGpOLKD6lsqVhJwKyxyV8sYJ5O-PW7MWCkcq_jYF3pT1dJhQrkfbjrZHyMYM0LmeapLyYYAFGMpXfaTF2vvFW34fZy81Gokm-hXF9IxoEjzt5KRNg85mR2v3GS62RiO2cK04F6Z7hC0MOc3hlOkBMrPGh1z1Y3PQPws3G3JjRvxC8yNoDkR1xwBsg.ACE451l1z3jTJb6wbjio16wJ59SsSXgSE1QEJr-iMco
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://files.catbox.moe/jd3pxq.png",Nevers vs Provence Rugby - FAWA
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=SO3Bh4VAZo1SQ-F-T9Npz_dD0gpA3PKkZYrWXvdUNiAWYut68EiR6CK9P_x01nbnAPnMHJ5gv_wjgPlzHwStvPdvUlRi-Zg2eK9Fs10bJ717rNfxJJPZ8Ywups-YaByZrQHr6b6gF9i0Ie6tJj5bQk48y-5e1nrOS2yYA6NHdIVYhGtnnjZe14V1hKKkVjuTxclWBzShNLW4smZk5dF1p_K_qcyP5w2bAp6NcaZeL_Ht1LgurWsVX9N9FEljCsx3UMpC90I8RnA22CqoZ0l2j99jZzLtQKYcH0ZxZmNJqJb6Yl0zitCGd46ac2qiPhVxN_VNDaownV0442GOk06c56jWu9FGR0jmm8_ExMI0UBY.2SDOeQZLjcxu75erN6cSnZ8k2tchg69WQ2Zx5KKgDeI
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://files.catbox.moe/jd3pxq.png",US Oyonnax vs Colomiers - FAWA
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=W0WHyAE3_S3UAM9pffvZgo-SPBDq2NPCgujc1BJIAHsk9kMDgI91j5QeA841gU7_7YYbBOIiC2gAgMhHnbaTnVQ-QgaCD4d6XYIUFcqQqeWbwcrS1OSQgywza07HisXWyLI321S8CPJhvu7WfAueLMjMG3micQWLwOBAWXapxIt5QilxEAcZTAia44qbD8nan8ZYQcvXzDlMSg1RN7wy1doDOP8rOxXsiRW-GvOsMm8dWtb3B0B6r1Ngrh8uZR2hEbdksLJzw71t0Aj2_YQml-24np4kLWeuxWlJCCE5O09nbTLxZNlRNbXhYWNmjuWgQOqNA8Q6Bimt00-aO-VuN3WgSwrcBzyBJkKstlOdwKM.gZ7bKXmd-cxo1tk2yDLb3o3czj-ilLBOvGg0dGFwuI4
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://files.catbox.moe/jd3pxq.png",Valence Romans vs Agen - FAWA
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=IWJXIh3cdTP6iRg-M03CrrW9W0bEs1b-RLB2t0T3Z8evVcCHTexXWm8q0n3i0sOdRxNBC9MbGQwE0Cs216-D8Bc61VfAIpqFUoAMK279tIR839oD1j5UGxcPu8cGhCJk8dyt5BXdyXLqKjp8AASVTvQcXHQFKbFSQ0dC7NtLncgFCfJ73A6B61csACxZXvUkEOmJHOOHcE8kilJK3IVw7CvMw2SXBly4_QN5NIhPYeXAY5UAQAkGjaDbbGIceWRa9SB5LzfEiMVWWcVb8DzHY4aNXeMKGe7IeD1zwKeOwzchtevGgJr0xUJ_YRm5Few8cIPnqDEjbJccDc7Vuly1HouINtDj9kIP7ybnzGiX74s.HeaLlD8Z9zWtUBQrtZodQu9bSEohXyo5t9ifGvUyBUw
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://files.catbox.moe/jd3pxq.png",Holstein Kiel vs Energie Cottbus - English
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://in-streams.click/livetv/hls.php?stream=tv401885012
+https://candyshop.st/live3/tv401885012/index.m3u8?st=ta2E_UMouImkQa_E_kZ_vA&e=1797624007
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://files.catbox.moe/jd3pxq.png",VfL Osnabruck vs 1. FC Nürnberg - English
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://in-streams.click/livetv/hls.php?stream=tv401885015
+https://edge2.candyshop.st/live3/tv401885015/index.m3u8?st=CGwldEo13q67S_fA_2r4kw&e=1797624007
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/7/7b/2._Bundesliga_logo.svg/1280px-2._Bundesliga_logo.svg.png",Cottbus vs Holstein Kiel - FAWA
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=HfEXOXZEUd_4TgMMtvf9rKSjr3gcs1g9c6qe9FOVBOip4Zarc-GUdACF-1OL_-zSs3kZLd2m1UKdthDjoYgva7WvEcC9n0xMU3Sem8ciE7YguwNp4mcPyMpvF-mO_2omSgMrKNZGO5vMH_6px_7finU8420IAnLqJC81kjS11TDEe1GUk3xzTBVdtWcPi-9aaHKl-2k8eod9DWE8dPoASy1X64f8kndHV3KksJEFk03XYv8WjFuwO17EIIEG8X_ziBrzbJwPtqUtCkFhvU0RSJKMS9fgITB-mY-1jEoJ2fy6FFBnhPsl9l1BLcnAulZ6ieMIr072JMIgerU8HoDiGWY1WwHa-FzLXqDYtFedFx8.imVYuWTjFqlLLuLhpZF1aq-RIp1vbndlIQUMizH6nhk
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/7/7b/2._Bundesliga_logo.svg/1280px-2._Bundesliga_logo.svg.png",Nurnberg vs VfL Osnabruck - FAWA
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=7geyZ-vqXzxICc5nYXg3XLnWLVWttfUUOD1-D5Qo0_lhHTtR1esh7GAhlpIPdl4sEGgUm4vMV8lANGurKPrCsIbZWe3V5UVaBZiKBZnJk9MWp1uje6_3H6M4cIy9RFpagScK3ZGFpEXw3uIynLeRmqEIl55FatqIZDqFb9EmB1o9aax2VxIHueSleeuXkOURb4t3wCeiNixeHVZi09bJ0aMbQpRNlpKZksspdWYmQkAETyI8RN0YkNjx4m0puYKGXElk3M9fgO94Z_BWgzEwvlVPsiZjHyJe6twuh55FqjGmxpHRTwq13iPMAp5vsSfX1tlKD92dAOyWuiO8ApppZ6lZU77javBqzHci2r-RhV8.ugOng_uiBGo2Jh2ZveS3U4YGQJkzOigBrH8W_rdEvAo
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/73/3liga.png/revision/latest",Viktoria Koln vs Mannheim - FAWA
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=QZczodLr_Z1BqC0MnJUZeU2r0wJAxrd7peUoi82qagLpnBLxOm9HN6UX6OsMCxPL7tPl1xgTPThqQMuwckyrXORO_9v-2cJoJrQlU7Kq4TGEjywOUH5KkH_AUOnJXCR5wpIlk-D_lC5MwZCfl1GEknuxoMNceDeWR5f89Zc1KpqlLpa2VvRxF36mLpGt7hg5CpPJO2coSldZUO75lOr_iYn2FF2HRgyLL-YP8uJby6bL5_jzOnaXXGD50s7bF6YVr52x9j023ZlOOBntxfL_5SCEnKXT1t4dRhUPl-DPQjAnVLhJNVVwoS6XGGfkiAxmzOWWqHua4KB7zf31gX-T6fqOqmjPnm3mC822ZNh1_hU.Y9OIk6ajkSTkWK2dP8NzhWRiyCUi_6enWaedoV3SBP4
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://thumb.wikimedia.org/wikipedia/fr/thumb/e/e4/2._Frauen-Bundesliga_Logo.svg/960px-2._Frauen-Bundesliga_Logo.svg.png",Eintracht Frankfurt W vs Freiburg W - FAWA
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=Z18Ct650UI6QIBb4-jHIVSwKmmHJ332svGSAqYYbdQL61DK2fqoOJGqwMEjA7hclVYZewAieHl0q3swLyjuoCzfK_RuZ_KocGOiEfD303rFyPPH1cODCmB4lNK4ogV3epVgVCKyy9kS4NbF10DgnkR1YyanIJ5SrIygTj231MGAcigdF9ve9U1HdN3b6xb95roe1QbEOLhM7zpL802GX2fIx2acJU8DWRYv9gQXkov-bWhVeD1_ZKHN-TIh8t1isXenTYBEvKrCeuONAnU_RtVnuzRS8U-MkBS_TkiF-9z-WUURF5P04RTG6IlQHgpV4JjcPetkXdhrUMw6Czh-vL9h7azOsgEGkPleg5hPhigc.VwUKCNxWmYXaJ4y4GnA2Sx-jBsy-W1aYFI8Ofcxio7A
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://files.catbox.moe/jd3pxq.png",Denmark W vs Netherlands W - FAWA
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=Y4uQ-52kZYhXm8FL85w6FB4Gt0bFo2xGdBJ9i7cLu916FQCzGraTmz0BH6nrLoJblaJvZ1Pl4dQdQJnVQptFixSf4cO0vP_Rujkb__TXM4JVO1jbgRVNtpFRfyOYl1IQp7SWK_WnG4UOimgISDDrWNeABe-CZe4FRkmNhwPZj_KX1KnE4e2-m7ZjpzAGYObdDpjrDMw7fVLrl1vnvmaaNKKyP7qEGoaATzyByob-EvixaOrJlLxPwdy6czGB57-wRt7iYlBj_08VHvD6EaRDXabY1DylijFl8HD-l9D15ebm7hCOCqfm1fY0IPCYoEktgP_d9KjNzM9blVgNdJeHIrqq-8mVMRo2pXA0-guBSL4.P2etFI8lbKBNI4_Gp1GiycoLlG7Fd-OXrvu5yL1QXvc
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://files.catbox.moe/jd3pxq.png",Hungary W vs Germany W - FAWA
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=svI5CNAMwt4_yrrS95z6JD2oCXsmxA7gHUv3419v6Vmlp7bz4leK-wf1Z7LcZqXtD7-lOEf9gKGEnIVkwP--9M_pQtwVYtOn_HoPao24IA66-VpufnatClAmTnhL6aPrHec13IZO2hh4ShGbgxq570Bplc7fvKb-dVEucuDF5da-FJTjqoKoIt-0Mg8yYjpt2pz55IStoD62yXE2_QGiZf25FFuHNY0oNwKSynUAoFIes-Sl1leumgJcG974LKq2lPrN4a11SeacgSM1kKO58wd96CBpH0NrtP1V3kP4nJ02fNPQVyP2pEbnQqiLhoofiLcFPHMxzeRusr0WRmzoMJng18s5Nx-KuXn0p9WuY-s._Fo1l4pf_49vhNw7cN4wpOqH0AMYBJO3jmoHx5qAgjQ
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://pbs.twimg.com/profile_images/2018282038109810688/wNoYio2o_400x400.jpg",Olympiacos vs Partizan - Basketball Euroleague
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=TebdJ2zXnI1FllWbDaHUBMa880IQ_aqAXcsJAD3xRBVXOnMmebSmY1fhjrn6nBs5pDjCdihsDkC2oyZunXPeL61Auf1zgQNzEFcPDQOId6yzKyu0vz5n_Z-RQ5pItJmR_dXsgncPXct9PchrW4Hsv9X7nO_nsLxwJ1-w8CfBaWcltM02c5dXU1-FsBwb7Cn5LoQayuc8XX6otwVNvnhjCD0RqktqQenCrC2n1qpYb7iniD4GoafENVsQt8t6_XbzLeawdlLdiLW6Qec2vvMYNhYBYBAZIJGC4ZUMV5mQbcCjb6tuvXHp_Q6ADp2qJODDNscdo5NTTLgL31WoMWVf8-UseXWfIgwvbWOl9JaFE6_drRco_HTeQGVoxNECcw3lyPl1WJBJtM2r0qPH33rygh1XAvcOWYK1_HmsQ68jWf0.8uPqEWgih35OEw7uKxVk_9bcq3rnd3e6EuC2fba26AU
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://pbs.twimg.com/profile_images/2116752375062872064/iFYL5_LV_400x400.jpg",Ottawa Senators vs Chicago Blackhawks - NHL Hockey
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
+https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/b9798543-0d54-46f9-babd-6959448218b1/master.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://pbs.twimg.com/profile_images/2113886552912769024/yOMqfoLU_400x400.jpg",Vimmerby vs Visby Roma - Sweden HockeyAllsvenskan
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=0hgiF7fosM1mAqjNDUObtQLnL7LYkObmoE69qh9C4GJZHPDtpy34lw-6va_Qo1GTJ87AYH0tMapFHZm79dkLK4CRBcxuhekD91fH5ZBcIWz0QEXDflSWq-GJGwv1qcLPXeMnH6p-JcEb4ZHU_ys6DGVwL8tWEw3YBgYYbDrxOZV0alYzF7MWCxkK1or5IkhVFKEUlvtnWsDI8Uum6OiMrijFQ3O9VjjsvQwimAnDt1nf0Lz8uZrhmHZ0J0YysAGd8K266pyl2HNgsXpalwXfLto2-gEm5NKO-9WD_t94ctg3DcyicZWmOxFKrtu6t4Ye2BUr8DsvukbAmIVkjfYDOEAXzMtMvzpephBOaPuaQ8fbTk6a-sL3dxQlKDJaFeWKJgfIedM2nuNLDNPf2XWi7Q.3iRcjnD5YoqCLcQWQfGDTprr2eIhyCOd0GwjRz0GaEg
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://pbs.twimg.com/profile_images/2113886552912769024/yOMqfoLU_400x400.jpg",Ostersund vs Nybro - Sweden HockeyAllsvenskan
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=6yz97s8SMVfh2HS8TSoCyBTQWYFAkDXU23hF3LzkFiHHY0gHKzJ5R63H3zPO80M7uj7ByA2U-EDic4vrStOF0bwEt8i4wG0UOZ54q39S2S-hIyB0pL1Q2wjx4buaxt9eqFCUJTyyhnmymxexTzftq_GXAFYCxN1lW9CsXEhS-0H_tRowo7sqrqoKRHmCkjHNTXkSyEP08xdHnHZYM0pdpRcIq_ZK-xtlEoZlsVDBsujQN6NC1SLMsEKn_XaiePyR7F_yFOF8j2fQjlsybGOPbCJpBEP88rfDwpXJp1wsF2ZgENa2c854j43-pnncPNvCpH3c5E30NNxUK7fhSXpXkce4XrMJJj-OMB8fGTNpdm-BKgTENzHCYC3tcrmTYixYn6evTGzHFlsPc8rZDRiptQ.DqGP2uz2gGWckM7v1uC8JiISNWz6PmdrqPerRi_RUa0
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://pbs.twimg.com/profile_images/2113886552912769024/yOMqfoLU_400x400.jpg",Modo vs BIK Karlskoga - Sweden HockeyAllsvenskan
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=HNrqjDOGoRzAUvzX9dNG8R51teRUy-X4AIeGvy5M1OHi8QcR3qRA0bSVD3GBJGL1vKf8IfIHcTpwdOSZ_WBC9Z6Hg330_NQgMc_mXTE-OhvXoXoIViXK6UemxC1xRv-k3BlCMIxjLa20EUtgZBBP_T1nNZ2spOjdiKwNDkfuKXVVc5NzFO0sE192qg-sfbZ7XcnBv5rS7E1maf5-dH1G1RzMQO9P_yjP3FiisR2qvGJcmIb7ICQI6aoCqHdYv6E7GBmVELIq9vKJPyRu0OSs7M2t1vaC-dQkMmFXCwBvZ4mJcfw_ui0FR2jXIJB1UArxHi63373HVes0vDskUi4BoaKuj7PuXq3tSjxHM4F3Ud0XATsEGpIkXnQx-3HoGEvbFSc_1zoVbcDO89SLdDV--A.6ucAIqUIMOY1otQc69M2rIuoXPTAsxkT4XiEA7tZPmY
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://pbs.twimg.com/profile_images/2113886552912769024/yOMqfoLU_400x400.jpg",Almtuna vs Kalmar - Sweden HockeyAllsvenskan
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=H5rdSS6K1eLYMW2OCUWQDswnvN0AoGTWOeUG79D24e5t5LRAL9kicB3UXVDxqzHc6YraIGMwLg6TxsMQUfAWCNFrkoV6FDN2aseV7uZ_pZxwM8KtsvjicmASPYShT7EgFw4Gsi1sVLHFogEQVQAP71VkKPF3hHAEt4SKVgqjHSo5SvpiIgVSxX5ppD2boewH4qZDIwNKv4e4h0osZe4eXF3Skds-51Bjf7lsqVuztfmQ623bewDMDwHo9uGi6GBW-0RcCM_BBTfDuDVDwNl7daOqS2iLl4IaDuCD7o9dHJQ6D0xrgjQcABaYh8WWRX3W71MnXTxq8WnOLc6lukt343ajhg2zt2vWxr9oKOzCnvKF9sO-hphUW36JbABoOzaInY36rL-PLpGqfFbnDD_l1g.bzK3TATYoWZvrmHxraqznWZRbD6Cn07fwFLj-oX6_N0
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://pbs.twimg.com/profile_images/2113886552912769024/yOMqfoLU_400x400.jpg",AIK vs Vasteras - Sweden HockeyAllsvenskan
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=vomtFMr_u5Ylg7qpIYjIhmyFFWwPmwjSPZXS6HRiIwLkRo1EueszlVfVF2FA7rZLvdlI5Wcfurf2Gr6NDDJx2Qa-4sYciBqS06-onrvScadmCX3tE2w7FeGSBmO_vCFwsTs4wUgBwCgjM07gzP-Hf3u6-c3ZcQFN23DMkM92G-f9wVAhgwAkuUpzKbU2KaFlpxB5vyEeh9j6Eu58r6naNcMVsbAYyJR942Usi7dmXuaom_-BdGpH3Yx1qi3RL_5WIofoC9MbRMWBVh3pU1DDbend4F5LFOtjQjmb5TD1_1jBiNh11hgdKa-_2SDyv2h5HWnc2s9CZQ7c_n5V0UB5ydrGck637cUOFeSR7rFWrRH0Txbj9fFGF3HTWXX-AgnpwpV1S1NQf8uflEDLrBk5Ng.5892VA4APWXOowHDhXFwlsLcDMefh6LiXr9DDhImCg4
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://pbs.twimg.com/profile_images/2018282038109810688/wNoYio2o_400x400.jpg",Anadolu Efes vs Olimpia Milano - Basketball Euroleague
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=omh_ek9I68c0vJUer1V65QPzZFkKMO0s1fDZq3fxZcLqfRz83_yBKGTgVnpNsYoMEczTFEWGWE1hmJWi1qST2ivMwX1Gl11q2LyzotRZWuDrqSMquDrF3AlgB1f_3cFWiWwRoarV3HbwHa4u43E-cr6bpqMpiKzPnAWy9VX-SgtT4gGRFb2bpgutOvkyPGJTp130H8SfgZG9efLyGiDathRksyG7SW_yBIcD7bA91buFn3aGTdRDACGG-__NO2PY9VaQzZ5A9Pom5iqXbIrQm9XkQATddWIOJ6uNA1zBCyf48ufS_bJx_mIzGGvs-9kI_25zuPbewQPcmNLH1DCBPSZyADRuGGjyS3_6Nw25GtCOFh-hxoEViwl0NEImg0pJwGmJDiPwMvRfPRnemewArw.hRkm19bgG5iJvBc3-ItrLCJJmNK9gdHAtGBcid8E8d4
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://pbs.twimg.com/profile_images/2113886552912769024/yOMqfoLU_400x400.jpg",Oskarshamn vs Leksand - Sweden HockeyAllsvenskan
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=goqCooV56f2retj751Qq2b4t7Y6IUHn-mbzYXGqLRY56mN_JzAsBLwf-KPp_whBEnbttQM1XVrSxR-an4L1EqbeNVz_xNaazeqWIIgSUaCpVJCZQER0aKKX2bgXICY1OXjwm1EEE5wyNCvoK_bhDesCiCVXU60S1_fTxUHK0jOp4Mzfh4ZPEINT4BexRIa77hgUmaMp8wpyYYH4qb_HgLfWM2lkX7WYSwmeEbkyVax8cRSg517ebHsD84B9oxGQyEQip3urbo6e1otf7RfglF7fDSMBZrJThvBZuV19Pz8RxI8sYkwvvlZBWBlZm6vy8KJkyGiP7RtzNMU-JMAEYYTzdLeI_mT1QkWoT55Om0D1cIoNzaGjHfZ24B8wzxezFPz-V_H1mdfp61ZrfTzNuHQ.JtweiKocXOtQKw85EM5wDgly5WOWJIUomwhk-R52-jc
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://pbs.twimg.com/profile_images/1945520203653165057/BRp76d7W_400x400.jpg",Darts PDC World Championship - Darts
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=uBJDb3cqVA7qIAB9EEe2Bj6ow3GojHZmXkNFudocYqlIhV7rnDYId2c2adhm_m-lel6Vac91SUAGmbweU9efMvgUv2TetGoR5nSCa3a7RO-cZqxQWqcpzjgTHfsZ7nlE32bn6bn3uH4Vr65i36OU7C2kePTiw2UEeqDJeZlsH29uwWDM8I8VU8kZygt6UHstaWyPXFLVbEoKzUWX9lup4H63DB6pJ3Q1CtLYQhKdA3KoKDVls549GwDWqGn05gYFhIKf40VzCIzAkkxzF_Ih1kpsvYPM0SEHxU1f8-OqAtMo50siqriShQCW8LAMIoxtdbWcBzTMCKZxcBzqJ4OVusW1jlZsNUY4cy_y_vOTr0wXtq39pX8M6pHWaZHracMC-cLRQLHB7JoMyyQGvsyXeQ.s4WDF7sZxQ0bltYPykk3M53Z8-aLqmzHpQEVXmyCyuQ
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://pbs.twimg.com/profile_images/1425944292317704200/ST3crOq2_400x400.jpg",Florida Atlantic vs Connecticut - NCAA American Football
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=0ZSHvhGiPlwyMI-mXy1_ZtV-2dUKhjd_Ih6hkzv35e7xNn8bJNDU3CiTmr_Qwd5ARyP5DgdOhNSZ1dh3uf7H5ZzP0oFWm4FmGiZkQYM6x-AbSX55PKA-VzCJLBhPgmB6n3o8GHKJWhMD02Ig3bQRMVJJ1bWy7kmWKDVNtiofrHTBsgcdXue_9b6Vhg_6_pQ2ZyfPFabPvAa4wzQ9vFAXO3AK3QpV4WmOsDiw7yQnjU1p2_5ZqdTFWR80_gWwhS6-LZC5yo5ocqJL_tRhJfmRBdsqIMYbbiY5PHxE6Z3-jLDpF3N-FSxBvUCFFM3kRR7dFDg4I9XM2p5nR9-HYiR5KZSKKnxuDza0i5b3KkXtnQUtCRezqdmJdK9FS9xtncUCoHEyfHAR1Qm9qI4KBqKmAw.2KOCViZFES1tOuLKxcOnlC5ZQG_F3TIEDELaje0O43E
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://pbs.twimg.com/profile_images/1788917844987596800/smSNUUNt_400x400.jpg",MMA ONE Championship - MMA Fighting
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=0j6SlfEyMhm2qJ0sptV2co1db9bQMG0G-3dnv2yR3CJqkt3eVSw9ZthJEaFh0JGVHjmxShBgc5OtKIPJvdhgKzEslaDbb06B8yoI4K4K9e1e5Ru-CorStsmVBVVYo0522SJSkC8ZNR6qEjGY0roYPWBK0Ndse6b0s4kn5a_z3Y6GlcTx5cssaaCoX7ycipJHqlqa44wiOlqycYv-SK-MFLYNGMbmP52sjVdnUQssT_YiPwIBRyHKptGDLOK9o4IPJzthVkRQYklFTqxEBTPjLTHfaDSZ_ymqbiONSydF0m_PJXl33410JwRDdBZPu74t06nbfKdNx7kYJbhi6FGMm2D03sGSxy65S6hmS5PzwRoKQWHnhdjXTKfonPZ5qSF5-KBye2I-rDpnZGtFk5qJdQ.ePSCwjXJiMg55PxgIlSvFpIYr6cNCVG2aefE59D99PQ
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://pbs.twimg.com/profile_images/1818178290231787520/UgacIQ2j_400x400.jpg",Snooker Scottish Open --- Table 1 - Snooker
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=f13KDDo8Q4H_bNMcUllv_6afefvPB-v9iqg7PlQm-emBevX-aeF3qyM2hT-lWyOIDh85ScOF8p7u0_Qt3pmA5tMn3t8ALAFAhDveMaE9nY_0uH5fDxjY48LG53_VXT0gPxgWNUEfsjW7n4oCsLSUHT0YZY3tE6oHHDcqT7dJEEw4CRgienicypCpjfE7yi7_FWWYzHPArf9-GEZsxykOblrABH5O6IkUJQqBRQVBlhI3cO_AToDPl7GJXCK7VNys6Ke3UhQLkZ6JO25Qxx0zSBl7qiYo1ncfxgC_P3AQLU2ez-bGj4rmrOuvjDtbNhYqTvJxi76FW12jwN0Zhfx-QOpNRJfSRaRRrFMFso8n5jlDyRypZuuavKun-dlCkMcMs4ryuUzNgnUlNCkQ1Pe5Qw.pdcewNaf8IQMKSnsTk5Qxp_2N_BlDUReJcD6rLTBfSM
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://pbs.twimg.com/profile_images/1818178290231787520/UgacIQ2j_400x400.jpg",Snooker Scottish Open --- Table 2 - Snooker
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=-LTU8oSBWDcgL0E9Lfm2J3Fw_t-Jbj3Y3uz0CaYsYAb8iHUMR_fZawTJtqZor0UqEb4NhY6UC1JLlQQbmi5kwxwTfQS1Q1iyR0PoHIVkN0-lg5Dg1oiDD5uNZAvVaxc9vuG-Gsq51bJG0JEfJnYzAFe53XsjZ_AiCLUczzCX8dL_vfF6eZRdEBAEGwiS6WgNLAReCZ2AdJuJM2nOyg8ToktNay8LTMEa4lh-2Q0iAmonWWynb3QdXIWj2C4rgru9BGLECukV0mZPj8U1O94sVcGCoUzWMOsIaPMttKZQTUhNx75hy9Zvus9Xz_JjOTIhiUAtvnbEi5t0nBLie6to0lYTpfIFRsteea_sdoDHgW3jMP53vQZoBuZFBlV9gmRn-FefvfD5cVRDnL_RHFzDMw.nWyuVc-OQuKbU1111dQD3mBXJoBXKw7JnjD2XtPY5lE
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://pbs.twimg.com/profile_images/1597146257889312773/b_9FkAVp_400x400.jpg",Horse Racing - CH 1
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=JMuECtUuFawJ-f6Eq1WdNQIrDNRPtQXcMJ7XpC9og4zArzzFrgbcq-uPpgDzCJ0CAI-757snkyPoSosXzQjczvm_CYUrUvX0x0xcFBUNaRIlVk39CSLKyC80m224eiH6gnEEbV_Ic07_0FgGeB7wpsmmlj1G4HPW_PWJwjjYuNqiwDLGnEAkudX38Rw8cMji7KPzIKdkVVHR9dQ3D4EMa5tQ2hSVZyD6yIgjFixy9EwXTUiyUXpXmbasMzBv5R2XEIyHJRC34A-tqX6XLellbhXKknXTTXYadhydE3aUVE3B9GOI5LtBIr8y2E65VAERsqfLidOZODCfrY1x4w7hqdfVtvqzWVUpKETEw7na3AqDRtXtcXmYB12vMA3xGKeRShiu9qELD9sAI5EL-yWvDw.pYiEZBy8GYbB0eZ_mm3OW9GQHYxcNwBHhXor9bPW1i0
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://pbs.twimg.com/profile_images/1597146257889312773/b_9FkAVp_400x400.jpg",Horse Racing - CH 2
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=UqZfzYjWEy7X6GV6hCDMyFWfD9Tdo-Q9joIfm8NSgmahNP_W1Ws-jRUtQY0u723u_kdWdlEh4YuqrPgaRJeTNKjvfbIo_oRifSVclDYnaHggmjkd63tFns9IfFN9z1FQ7zodr9zllXlwOTgRZBcfufXTpetgGJ6rzeVAzRS_xfV7c4W4yM_wh_GsmzlVWhr7Y-1EvqqHAeK4vrU_rhPxqEH84Ea9n_tVzp1FHSZi0lFDu5G-vGzQsYWeHDMGkTzy_pJUTHlclWlxvfF1kYZFR0uQc3smgi8ukut8gZa2siqzDRtZDv3viKV9BaHMpLfJp2bwol_rkQ3VwYx3VlND9Z2ISjSPrXgHRjGfzhTtyJuHW4sOCUwDQxxtFRrUJQ714ZU8Xnqks955pYRb9zwNLQ.J0691tmXyHgnhNoJv3OL2kTsVoQ7GoT4wlBduDLmmJY
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://www.euroleaguebasketball.net/images/logo-default.png",Anadolu Efes vs Olimpia Milano - FAWA
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=uFHEXIRPF_3eUAxa1P92Qv8WGKMf_7anaxexlHqbiEK5TrC-gEg-pf8wvhjMn1WGREhZrB3CDX58OqKTMX6oyXFDfNjSbHCLzoTxAJYP23HKGGcoXh5Z5t4mI1iqluCzaRNlmyyrQAHLjoyNxD9GN1CXuXthwQFqEbMR1I3m_0bMjZzURoPCC7iNrCalKkFacrxo2q_YzOsla1BlnUeHsgHRHv-UlFBvADbnHn7iEk8kVTBDtLBbN68gfrdbXH6IfptShyv4nLbsXITyjYTdacTjXWyqpNGz57fY5eTFW-sRNx3HK1ygcqa0IydZYtZmvBqpf9SMQtSQkxCSbaw-XiIGVWQmQ4S2c-2ESdErlNs.jvIAU_kM2mH65QCz5iVbDUCjVJjW87T0GQv9mb73spQ
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://www.euroleaguebasketball.net/images/logo-default.png",Olympiacos vs Partizan - FAWA
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=OlJJt4r2cXi_KzT1SjWo0UptEXenDWlfREqSqthqE2bPxgZMJ5zIgt87zK3vqXNd3xGQCK71soCXDcN1obtmpYoZ4C2hNa2h7C7V2ReUXidTd5k9j6Lf9AVgGHj6VAew48rVRtkHLDjTEmh3k4WAfqHUjgPiWzG4K7kVHCAVq8FADniVoA2fJ_YXYMLEKDTWwam8VqJtNeKEqlrOAfvBdNDZDrW6FM3_BcLqKkh17Jsd7FuCZQKdUGBvX4BRsKRMcW4qYJ0Gt11AK3-1aaHyAeBxjVGc7-xbgCdm8sEL2RyGleQEEtg_Nfx9jHMXhu4e1pI21kqSqPwoT9aFYanFBH_UwJvmzkBVlWB8NccD9_8.oARZ9FwMkJW3WmKQLiD9jNXeAynth0aGkolSXz_j6pE
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://static.vecteezy.com/system/resources/thumbnails/013/468/398/small/darts-board-icon-png.png",Darts PDC World Championship - FAWA
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=mjUZbzV9LP0FyOexEHYiKx-FGxd6nCQTn0q9_x7Td4g3_XXB99wWGhW6VoEHzXtSI5w7UeElxBg8MX9khzVaK4VDTYoDgi94meAsqHL6Uiad__glzZklVF-QjKUDXMT-S330U_1qC1kYpzDzQkpvyDpUAvxYVrO0H8Gmw9ZtHD4fQzXHkYeTdoHCTrCdUUboAUr51QK_1qIM-NwZtLPFKoFlB9bVd3p_R5lfNHJlaBa2fUGmZEx_K8q_H7EBo3ZAsbdZULABlp1eV6RhGx3WTJhXts5zY8MmkoSNQO4WshIGDtgUjXF1SIFyJXoxAQmVc2JQtTXmpIkhP0pDNuuhf836hQTUvMy80yzJELVKLrs.liemX83xo4ZxG1cB5-kb3Sz04Iz04k0VjGZ4cQ5Yqh0
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://files.catbox.moe/jd3pxq.png",Horse Racing - FAWA
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=46Rm6Wz3Ik2eVBd0zUJ5PZwXSVdLQ1vVdIX7lUre9afkgJZ02UK9KLv-4gaExIR-WEqLbEAR5ZMfEiFpNj4_F6319r2l2_kOp4ZVRxZltW20JsJ1e9AwXmqkmIsShB325VibXVVGp547XDtE2S22Y2uGiUDagkjVniqIlvKHETGfNtlER9oP5Tj8q9Dxez8Wr7naeKvgmsT6z_W49sz057M-CfXZLcrFjuRoLateW2gRBkz6iWnSFOn4_zdEIDmwd6MEDBso2QZ2WNboAUUB6DWoKG56O1Vx5M_xN2LVLhe8xtZk2Nn62aKZQGnFTR7fwKYlrxdjjDF0dmh0g1K_WA8gku-F8dTmbN-5eJdqX_s.yO1ggywqQuiY_YpUdyy-AFSOi58z-h6HpRtUxo5yu0M
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://files.catbox.moe/jd3pxq.png",Horse Racing - FAWA
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=ZpGp8q9G2vokWKjPH09-wIIOL75D4aUaJlu9ay22HNS59JfOrCZs_NrqEkSVzsa7fbd4NShTBH_EW_gZoPI9PH7fpb52YtJ_mX_xxcwfO4s2QrtcG5UOy8WZmXMNGxRg15g7UJ5-kBO9nJ00kxkFviOeeEMGLVtW51hkbyPMeqkfOiyy6zo2FOBqe1BCnVrVLLaQvg7kNWliNCUTUNRHdKMz7XgEgt9h7oYTuOQT8fU6Oew2JOtmWSswX8uyO-2EErTGW6A39w1zW4AM_QqiOTU5S6qnht94g_NNBNFPS-16iP-XH7eeqk0WKPmao3qQDSF2aGDKvNNaxkk_93FUBEbHt1hFA_CuoGC97DZUo6c.bfpXK5QWLizOS1NleqQRtXS2kizql4s85XjrCsfVw8Y
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
@@ -128,391 +433,79 @@ https://viralclub.top/upcoming.m3u8
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://flagcdn.com/w80/au.png",⏳ Australia vs England [CA • T20I Series] (02 Dec 2026 - 02:15 PM BD)
 https://viralclub.top/upcoming.m3u8
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/131/image/dark",⏳ Jong PSV Eindhoven vs FC Eindhoven [Eerste Divisie] (19 Dec 2026 - 01:00 AM BD)
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250028_52993_WBA_SHF_fc-web.jpg",⏳ West Bromwich Albion F.C. vs Sheffield United F.C. [EFL Championship 2026-27] (19 Dec 2026 - 02:00 AM BD)
 https://viralclub.top/upcoming.m3u8
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/131/image/dark",⏳ Helmond Sport vs Jong AZ Alkmaar [Eerste Divisie] (19 Dec 2026 - 01:00 AM BD)
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249538_53075_TAS-W_VCT-W_fc-web.jpg",⏳ Tasmania Women vs Victoria Women [Women's National Cricket League  2026-27] (19 Dec 2026 - 05:30 AM BD)
 https://viralclub.top/upcoming.m3u8
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",⏳ FC Bayern München vs SV Werder Bremen [Bundesliga] (19 Dec 2026 - 01:30 AM BD)
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Thailand-T20I-Invitational-web.png",⏳ Singapore vs Philippines [Thailand T20I Invitational 2026] (19 Dec 2026 - 08:30 AM BD)
 https://viralclub.top/upcoming.m3u8
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",⏳ Lecce vs Inter [Serie A] (19 Dec 2026 - 01:45 AM BD)
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_cricket-old.jpg",⏳ TBC vs TBC [Gelephu Men's T20I Tri-Series 2026] (19 Dec 2026 - 09:30 AM BD)
 https://viralclub.top/upcoming.m3u8
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",⏳ FC Versailles 78 vs Nantes [Coupe de France] (19 Dec 2026 - 01:45 AM BD)
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249875_53101_WEL_AFC_fc-Web_1792223293367.jpg",⏳ Wellington Phoenix vs Auckland [A-League 2026-27] (19 Dec 2026 - 10:00 AM BD)
 https://viralclub.top/upcoming.m3u8
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",⏳ Stade Bordelais vs Lorient [Coupe de France] (19 Dec 2026 - 01:45 AM BD)
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251109_53163_ROS_IAI_fc-web.jpg",⏳ Royal Oman Stallions vs IAS Invincibles [Oman D20 2026] (19 Dec 2026 - 12:00 PM BD)
 https://viralclub.top/upcoming.m3u8
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",⏳ Aviron Bayonnais FC vs Angers [Coupe de France] (19 Dec 2026 - 01:45 AM BD)
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249876_53101_BRB_SYW_fc-Web_1792223292296.jpg",⏳ Brisbane Roar vs Western Sydney Wanderers [A-League 2026-27] (19 Dec 2026 - 12:00 PM BD)
 https://viralclub.top/upcoming.m3u8
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",⏳ Clermont Foot vs Red Star FC [Coupe de France] (19 Dec 2026 - 01:45 AM BD)
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Thailand-T20I-Invitational-web.png",⏳ Thailand vs Singapore [Thailand T20I Invitational 2026] (19 Dec 2026 - 12:30 PM BD)
 https://viralclub.top/upcoming.m3u8
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",⏳ Cambridge United vs Stevenage [League One] (19 Dec 2026 - 01:45 AM BD)
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251653_53191_JWK_GAW_FC-Web.png",⏳ Jwala Kings vs Ganga Warriors [Haridwar T20 League 2026] (19 Dec 2026 - 01:30 PM BD)
 https://viralclub.top/upcoming.m3u8
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",⏳ US Oberlauterbach Eberbach vs RC Strasbourg [Coupe de France] (19 Dec 2026 - 01:45 AM BD)
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251272_53175_THU_SIX_fc-web_1797426126370.jpg",⏳ Sydney Thunder vs Sydney Sixers [Big Bash League  2026-27] (19 Dec 2026 - 02:15 PM BD)
 https://viralclub.top/upcoming.m3u8
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",⏳ CA Pontarlier vs Saint-Étienne [Coupe de France] (19 Dec 2026 - 02:00 AM BD)
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249877_53101_MLC_MLV_fc-Web_1792223293467.jpg",⏳ Melbourne City vs Melbourne Victory [A-League 2026-27] (19 Dec 2026 - 02:45 PM BD)
 https://viralclub.top/upcoming.m3u8
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",⏳ West Bromwich Albion vs Sheffield United [Championship] (19 Dec 2026 - 02:00 AM BD)
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251110_53163_MFR_MUT_fc-web.jpg",⏳ Mustafa Fragrance House Strikers vs Muscat Thunderers [Oman D20 2026] (19 Dec 2026 - 04:30 PM BD)
 https://viralclub.top/upcoming.m3u8
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b5/Misfits_Boxing_logo.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",⏳ MISFITS (19 Dec 2026 - 06:00 AM BD)
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/FIH_PRO_league_Men_2026_FC-WEB.jpg",⏳ Belgium vs Netherlands [FIH Pro League Men's Season 8 2026] (19 Dec 2026 - 05:00 PM BD)
 https://viralclub.top/upcoming.m3u8
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",⏳ Toronto Raptors vs Golden State Warriors [NBA] (19 Dec 2026 - 06:00 AM BD)
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251654_53191_VER_ROS_FC-Web.png",⏳ Vedanta Royal vs Roorkee Striker [Haridwar T20 League 2026] (19 Dec 2026 - 05:30 PM BD)
 https://viralclub.top/upcoming.m3u8
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",⏳ Washington Wizards vs New York Knicks [NBA] (19 Dec 2026 - 06:00 AM BD)
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250029_52993_BIR_WHU_fc-web.jpg",⏳ Birmingham City F.C. vs West Ham United [EFL Championship 2026-27] (19 Dec 2026 - 06:30 PM BD)
 https://viralclub.top/upcoming.m3u8
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",⏳ Charlotte Hornets vs Oklahoma City Thunder [NBA] (19 Dec 2026 - 06:00 AM BD)
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250783_53038_AST-W_LCL_fc-web.jpg",⏳ Aston Villa Women vs London City Lionesses [Barclays Women's Super League 2026-27] (19 Dec 2026 - 06:45 PM BD)
 https://viralclub.top/upcoming.m3u8
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",⏳ New York Rangers vs Nashville Predators [NHL] (19 Dec 2026 - 06:00 AM BD)
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250784_53038_BHA-W_CHE-W_fc-web.jpg",⏳ Brighton and Hove Albion Women vs Chelsea F.C. Women [Barclays Women's Super League 2026-27] (19 Dec 2026 - 06:45 PM BD)
 https://viralclub.top/upcoming.m3u8
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",⏳ Pittsburgh Penguins vs Seattle Kraken [NHL] (19 Dec 2026 - 06:00 AM BD)
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4247728_53004_SEV_RAC_FC-Web.png",⏳ Sevilla FC vs Racing Club de Santander [LALIGA 2026-27] (19 Dec 2026 - 07:00 PM BD)
 https://viralclub.top/upcoming.m3u8
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",⏳ Philadelphia Flyers vs Detroit Red Wings [NHL] (19 Dec 2026 - 06:00 AM BD)
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251111_53163_YSG_MAT_fc-web.jpg",⏳ Yalla Shabab Giants vs Majees Titans [Oman D20 2026] (19 Dec 2026 - 09:00 PM BD)
 https://viralclub.top/upcoming.m3u8
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",⏳ Australia vs New Zealand [Trans-Tasman Trophy] (19 Dec 2026 - 06:30 AM BD)
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250030_52993_SOU_BLK_fc-web.jpg",⏳ Southampton F.C. vs Blackburn Rovers F.C. [EFL Championship 2026-27] (19 Dec 2026 - 09:00 PM BD)
 https://viralclub.top/upcoming.m3u8
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",⏳ Boston Celtics vs Utah Jazz [NBA] (19 Dec 2026 - 06:30 AM BD)
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4247735_53004_VAL_ESL_FC-Web.png",⏳ Valencia CF vs RCD Espanyol [LALIGA 2026-27] (19 Dec 2026 - 09:15 PM BD)
 https://viralclub.top/upcoming.m3u8
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",⏳ Brooklyn Nets vs Orlando Magic [NBA] (19 Dec 2026 - 06:30 AM BD)
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4247737_53004_OSN_VIL_FC-Web.png",⏳ CA Osasuna vs Villarreal CF [LALIGA 2026-27] (19 Dec 2026 - 11:30 PM BD)
 https://viralclub.top/upcoming.m3u8
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",⏳ Detroit Pistons vs Cleveland Cavaliers [NBA] (19 Dec 2026 - 06:30 AM BD)
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/FIH_PRO_league_Men_2026_FC-WEB.jpg",⏳ Spain vs Germany [FIH Pro League Men's Season 8 2026] (20 Dec 2026 - 12:30 AM BD)
 https://viralclub.top/upcoming.m3u8
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",⏳ Buffalo Sabres vs Montréal Canadiens [NHL] (19 Dec 2026 - 06:30 AM BD)
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4247730_53004_BAR_RS_FC-Web.png",⏳ FC Barcelona vs Real Sociedad [LALIGA 2026-27] (20 Dec 2026 - 02:00 AM BD)
 https://viralclub.top/upcoming.m3u8
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",⏳ Milwaukee Bucks vs Phoenix Suns [NBA] (19 Dec 2026 - 07:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",⏳ Memphis Grizzlies vs Houston Rockets [NBA] (19 Dec 2026 - 07:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",⏳ New Orleans Pelicans vs Sacramento Kings [NBA] (19 Dec 2026 - 07:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",⏳ San Antonio Spurs vs Chicago Bulls [NBA] (19 Dec 2026 - 07:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",⏳ Miami Heat vs Los Angeles Clippers [NBA] (19 Dec 2026 - 07:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",⏳ Minnesota Timberwolves vs Los Angeles Lakers [NBA] (19 Dec 2026 - 07:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",⏳ Minnesota Wild vs Anaheim Ducks [NHL] (19 Dec 2026 - 07:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/242/image/dark",⏳ Vancouver Whitecaps vs New England Revolution [MLS] (19 Dec 2026 - 08:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",⏳ Colorado Avalanche vs Carolina Hurricanes [NHL] (19 Dec 2026 - 08:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",⏳ Vegas Golden Knights vs New York Islanders [NHL] (19 Dec 2026 - 09:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",⏳ Wellington Phoenix vs Auckland FC [A-League Men] (19 Dec 2026 - 10:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",⏳ Brisbane Roar vs Western Sydney Wanderers [A-League Men] (19 Dec 2026 - 12:00 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",⏳ South Africa vs England [Basil D'Oliveira Trophy] (19 Dec 2026 - 02:00 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",⏳ India vs Sri Lanka [One Day International] (19 Dec 2026 - 02:30 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",⏳ Melbourne City vs Melbourne Victory [A-League Men] (19 Dec 2026 - 02:40 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",⏳ South Africa Women vs India Women [ONE Day International Women] (19 Dec 2026 - 06:00 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",⏳ FC St. Pauli vs Hertha BSC [2. Bundesliga] (19 Dec 2026 - 06:00 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",⏳ VfL Wolfsburg vs Arminia Bielefeld [2. Bundesliga] (19 Dec 2026 - 06:00 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",⏳ Karlsruher SC vs SG Dynamo Dresden [2. Bundesliga] (19 Dec 2026 - 06:00 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",⏳ Brentford vs Newcastle United [Premier League] (19 Dec 2026 - 06:30 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",⏳ Bristol City vs Cardiff City [Championship] (19 Dec 2026 - 06:30 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",⏳ Birmingham City vs West Ham United [Championship] (19 Dec 2026 - 06:30 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",⏳ Watford vs Bolton Wanderers [Championship] (19 Dec 2026 - 06:30 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",⏳ Swansea City vs Preston North End [Championship] (19 Dec 2026 - 06:30 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",⏳ Millwall vs Charlton Athletic [Championship] (19 Dec 2026 - 06:30 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1044/image/dark",⏳ Brighton vs Chelsea FC [Women's Super League] (19 Dec 2026 - 06:45 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1044/image/dark",⏳ Aston Villa vs London City Lionesses [Women's Super League] (19 Dec 2026 - 06:45 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",⏳ Başakşehir FK vs Erzurumspor FK [Trendyol Süper Lig] (19 Dec 2026 - 07:00 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",⏳ CE Sabadell vs UD Las Palmas [LaLiga 2] (19 Dec 2026 - 07:00 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",⏳ Sevilla vs Real Racing Club [LaLiga] (19 Dec 2026 - 07:00 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",⏳ Sassuolo vs Parma [Serie A] (19 Dec 2026 - 08:00 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",⏳ FC Chambly Oise vs SAS Épinal [Coupe de France] (19 Dec 2026 - 08:30 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",⏳ St Pryvé St Hilaire FC vs US Orléans [Coupe de France] (19 Dec 2026 - 08:30 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",⏳ SV 07 Elversberg vs Hamburger SV [Bundesliga] (19 Dec 2026 - 08:30 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",⏳ ES Thaon vs Quevilly - Rouen Métropole [Coupe de France] (19 Dec 2026 - 08:30 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",⏳ 1. FSV Mainz 05 vs 1. FC Köln [Bundesliga] (19 Dec 2026 - 08:30 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",⏳ FC Augsburg vs SC Paderborn 07 [Bundesliga] (19 Dec 2026 - 08:30 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",⏳ Limonest FC vs Annecy FC [Coupe de France] (19 Dec 2026 - 08:30 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",⏳ Bayer 04 Leverkusen vs Eintracht Frankfurt [Bundesliga] (19 Dec 2026 - 08:30 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",⏳ Montpellier vs La Tamponnaise [Coupe de France] (19 Dec 2026 - 08:30 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",⏳ Southampton vs Blackburn Rovers [Championship] (19 Dec 2026 - 09:00 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",⏳ Wrexham vs Queens Park Rangers [Championship] (19 Dec 2026 - 09:00 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/36/image/dark",⏳ St. Mirren vs Falkirk FC [Scottish Premiership] (19 Dec 2026 - 09:00 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",⏳ Burnley vs Stoke City [Championship] (19 Dec 2026 - 09:00 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/36/image/dark",⏳ Hibernian vs St. Johnstone [Scottish Premiership] (19 Dec 2026 - 09:00 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",⏳ Bournemouth vs Coventry City [Premier League] (19 Dec 2026 - 09:00 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",⏳ Manchester City vs Hull City [Premier League] (19 Dec 2026 - 09:00 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",⏳ Leeds United vs Fulham [Premier League] (19 Dec 2026 - 09:00 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/36/image/dark",⏳ Dundee United vs Kilmarnock [Scottish Premiership] (19 Dec 2026 - 09:00 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",⏳ Middlesbrough vs Portsmouth [Championship] (19 Dec 2026 - 09:00 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",⏳ Derby County vs Lincoln City [Championship] (19 Dec 2026 - 09:00 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/36/image/dark",⏳ Motherwell vs Dundee FC [Scottish Premiership] (19 Dec 2026 - 09:00 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",⏳ Norwich City vs Wolverhampton [Championship] (19 Dec 2026 - 09:00 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",⏳ Valencia vs Espanyol [LaLiga] (19 Dec 2026 - 09:15 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",⏳ AD Ceuta vs Eibar [LaLiga 2] (19 Dec 2026 - 09:15 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",⏳ Excelsior vs AZ Alkmaar [VriendenLoterij Eredivisie] (19 Dec 2026 - 09:30 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",⏳ Galatasaray vs Alanyaspor [Trendyol Süper Lig] (19 Dec 2026 - 10:00 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/2119/image/dark",⏳ Al-Qadsiah vs Al-Ahli [Saudi Super Cup] (19 Dec 2026 - 10:00 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",⏳ US Cosne vs AJ Auxerre [Coupe de France] (19 Dec 2026 - 11:00 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",⏳ FC St Paul en Jarez vs Troyes [Coupe de France] (19 Dec 2026 - 11:00 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",⏳ Chateaubriant vs Stade Brestois [Coupe de France] (19 Dec 2026 - 11:00 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",⏳ Racing Club de France vs Le Havre [Coupe de France] (19 Dec 2026 - 11:00 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",⏳ AC Milan vs Como [Serie A] (19 Dec 2026 - 11:00 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",⏳ Lannion vs Le Mans [Coupe de France] (19 Dec 2026 - 11:00 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",⏳ Burgos Club de Fútbol vs Girona FC [LaLiga 2] (19 Dec 2026 - 11:30 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",⏳ Osasuna vs Villarreal [LaLiga] (19 Dec 2026 - 11:30 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",⏳ RB Leipzig vs Borussia Dortmund [Bundesliga] (19 Dec 2026 - 11:30 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",⏳ Real Sociedad B vs Córdoba [LaLiga 2] (19 Dec 2026 - 11:30 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",⏳ Liverpool FC vs Tottenham Hotspur [Premier League] (19 Dec 2026 - 11:30 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",⏳ Fortuna Sittard vs Sparta Rotterdam [VriendenLoterij Eredivisie] (19 Dec 2026 - 11:45 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",⏳ FC Alverca vs Gil Vicente [Liga Portugal Betclic] (20 Dec 2026 - 12:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",⏳ VfL Bochum 1848 vs 1. FC Magdeburg [2. Bundesliga] (20 Dec 2026 - 01:30 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",⏳ AS Roma vs Juventus [Serie A] (20 Dec 2026 - 01:45 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",⏳ FC Barcelona vs Real Sociedad [LaLiga] (20 Dec 2026 - 02:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",⏳ Saint-Pierre Milizac vs Paris Saint-Germain [Coupe de France] (20 Dec 2026 - 02:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",⏳ Almería vs Real Valladolid [LaLiga 2] (20 Dec 2026 - 02:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",⏳ FC Arouca vs Casa Pia [Liga Portugal Betclic] (20 Dec 2026 - 02:30 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",⏳ Adelaide United vs Newcastle Jets [A-League Men] (20 Dec 2026 - 02:00 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",⏳ India W vs Sri Lanka W [ACC Women's U19 Asia Cup 2026] (20 Dec 2026 - 03:00 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",⏳ NEC Nijmegen vs ADO Den Haag [VriendenLoterij Eredivisie] (20 Dec 2026 - 05:15 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1900/image/dark",⏳ Sporting Delhi vs Churchill Brothers SC [Indian Super League] (20 Dec 2026 - 05:30 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",⏳ Fiorentina vs Bologna [Serie A] (20 Dec 2026 - 05:30 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1044/image/dark",⏳ Charlton Athletic WFC vs Arsenal [Women's Super League] (20 Dec 2026 - 06:00 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1044/image/dark",⏳ Manchester City vs Everton [Women's Super League] (20 Dec 2026 - 06:00 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/36/image/dark",⏳ Aberdeen vs Celtic [Scottish Premiership] (20 Dec 2026 - 06:00 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",⏳ 1. FC Heidenheim vs Eintracht Braunschweig [2. Bundesliga] (20 Dec 2026 - 06:30 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",⏳ Hannover 96 vs 1. FC Kaiserslautern [2. Bundesliga] (20 Dec 2026 - 06:30 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",⏳ Darmstadt 98 vs SpVgg Greuther Fürth [2. Bundesliga] (20 Dec 2026 - 06:30 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",⏳ Rayo Vallecano vs Málaga CF [LaLiga] (20 Dec 2026 - 07:00 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",⏳ Albacete Balompié vs Mallorca [LaLiga 2] (20 Dec 2026 - 07:00 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",⏳ Samsunspor vs Gaziantep FK [Trendyol Süper Lig] (20 Dec 2026 - 07:00 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",⏳ Feyenoord vs FC Twente [VriendenLoterij Eredivisie] (20 Dec 2026 - 07:30 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",⏳ US Castanet vs Olympique de Marseille [Coupe de France] (20 Dec 2026 - 07:45 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",⏳ Sable Sur Sarthe vs Stade Rennais [Coupe de France] (20 Dec 2026 - 07:45 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",⏳ Paris FC vs Sochaux [Coupe de France] (20 Dec 2026 - 07:45 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",⏳ Valenciennes vs LOSC Lille [Coupe de France] (20 Dec 2026 - 07:45 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",⏳ Olympique Lyonnais vs Nancy [Coupe de France] (20 Dec 2026 - 07:45 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://cat-logo.pages.dev/boxing-gloves-1-1.png",⏳ Jose Aldo vs Lazy Boy [HYPE] (20 Dec 2026 - 10:00 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://pbs.twimg.com/profile_images/1383079031805972485/3sWoMX-R_400x400.jpg",⏳ WWE Monday Night RAW (22 Dec 2026 - 07:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://media.rolex.com/image/upload/q_auto/f_auto/c_limit,w_1920/v1795082945/rolexcom/rolex-events/sports/yachting/hong-kong-sail-grand-prix/rolex-events-sports-yaching-sail-gp-hong-kong-sail-grand-prix-logo",⏳ Rolex SailGP Championship (22 Dec 2026 - 10:30 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://pbs.twimg.com/profile_images/1383079031805972485/3sWoMX-R_400x400.jpg",⏳ NXT (23 Dec 2026 - 07:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB88iK4_VDCc8OWqAQ-UzYdZLl4hPmZSxXRaHiHwyf-g&s=10",⏳ AEW Dynamite (24 Dec 2026 - 07:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://cat-logo.pages.dev/boxing-gloves-1-1.png",⏳ Jack Paul vs Cedric Doumbe [MVP] (24 Dec 2026 - 08:00 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://s3.eu-central-1.amazonaws.com/rausgegangen/StdikrrxRqCvjj0YFms5_oktoktagon-symbolfullcolorbila.png",⏳ JOTKO vs MURADOV [OKTAGON 100] (29 Dec 2026 - 11:00 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/19906/image/dark",⏳ Yair Rodriguez vs Steve Garcia [UFC] (17 Jan 2027 - 06:00 AM BD)
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.fancode.com/aig/match/v1797164445582/4251622_CASACARDS_APP.png",⏳ Almería vs Real Valladolid [LALIGA Hypermotion 2026-27] (20 Dec 2026 - 02:00 AM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://iili.io/CjUgT6G.th.jpg",T Sports
