@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-18 01:10:27 UTC
+# Auto-Updated via Actions at: 2026-12-18 01:15:27 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -36,15 +36,38 @@ https://live.msnetworks.net/ten-sports/master.m3u8
 https://live.msnetworks.net/ptv-sports/master.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",Australia vs New Zealand - SD STREAM
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=yXWd_Y6PSGbv5Dmwosb_NfNZDF_DW9phKdFDFE6Z5Hu-NEqKA7t5XO3ER-flMzXOq95Xaznwu17Lj_Z76kmnlII2-ilfzj-hOhCa9d7W7lYa9Ic_JPECbOd9YfQFs53CVilk7-XDoO7AmamJ9lf8mTFbD4WLXqy8BJSq9FZ8XhmKQ7QY-9ni8mmeXScG25Ad3ZUkIIIpBWH0fuG74ByCB8QzCClwtjdrKAMteVEPDOS1crF8JBXlR7u_ySrtwb-ZRLQZpAzjguToEpj3mfeDc6k7FVWtVMMAq3PzdIvnwC5PftpLFlBnIuQkL962BAh5dhUwFIaoh8OeSuBEzB6qCjhNeIPySu4OycQ9xkpfC1uPNNwIV4N6utju42JrgY4R5-ahw1NuXyT35I-eqtj-dw.eE1Or3dDjpA2-QzSgrLfK_Eo74DN0BsJuC_Q1yq1r3E
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=Jhe_eToemqT4qtfm8_LxC9swK9zG_s0MYRxRNMtGCetjm-way3L3Be8ZNGCD1lKYrEE02Z89xD-wRz2EA1f-oOmTO58igP0EToZLkeSj1g4gyg3RdDsc-EMkYwoWchd_4oLU_ppWtsGu94uBJjaxZGxGRe9O8ec_EAf5WjZko463aoV-83Hjesw7L2u8xQZTWeXghvz6wjXg8qYWT-9FFQPwKBHwTiLSNfTds_Oe0qP6OstQHldms5TyRzqnEnLRrFKAeD1CTbrmFHriY5Z1AoJh32AqmCH5krRVe682617BsfXekSCYQY_5ZxoFK1ZLNj1gSj_qhj9zr0Iy0iyBhkZA8e690F9pwc7Vqok4Eoimz-Vah1D6bdo3YpbdIwHVL3uPKCv4fj5YfpHxZStvxw.2N-TM5ZmOM4SThvpZ5FTb79BG3K-_jknm4Y05LXSLy0
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",New Zealand Women vs Bangladesh Women - TNT SPORTS - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd
 
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",Los Angeles Chargers vs San Francisco 49ers - TSN SPORTS - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",Los Angeles Chargers vs San Francisco 49ers - Sky Top Event- AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",Los Angeles Chargers vs San Francisco 49ers - TSN SPORTS 3 - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",Los Angeles Chargers vs San Francisco 49ers - SporTV BR - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=51c0ef23b17297e5c01cd7f36dd0a6ce:8823f713ba6fdb9bbe0a2ad82d309a4b
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w8kwdfmlgs/out/v1/3aa321e477504937a439b602e078eb18/cenc.mpd
+
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",Indiana Pacers vs Portland Trail Blazers - Live TV Live
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=-3eZN8l5mULjhBFxiyOjSpWrTPi9JxY9eYhuYWnXrkxp_zzy4TIEPX7BKlaIMG2zx3F-CV-tI_11GR-USi2xFm2ZGiH44hx1T1cSM03OOUxq9sS9O4fg0KoROBFWW17fmM4YDzwzIsTnJO5NV_sqUADtZdzKJYm5fhzEy0PFlidufN5MRzr0H1WFNFc0VYKzJfvRGFC_ZuxA0GsF68-z6A92v9-_kfBa2eeSBhFK33l91QqKlSQfmqB5KlaQqTFDSd3BR-S-RymJUNnoymuJGmaxsavD-q_KCYuDuQlKixrVyFakp8Y4hLfXY65cJ4vFCe5Nj_twoJvpmvqM3ZLwMRcs7TrTYh9tKh6q-Otz9odgTeJGsIfb8TALC5ueMiDRNo1UJ7M4z20tztPOKZItkQ.whC7MBhUViLHlVVT3wLpBRJNYpjIyuXg4giDx0OBCvU
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=TxNK-hYhZkV3UqIZDXvrvQd_1p55WOFiCtAW9LyUljLGkOVuxyPLlBa5TdBd2cStdWHkbzGSCiiEE55CQMHM3w8cQQUM5qqEPPLIEN6E8JO_Yq25gQr7RCn8AksxCobHuQxvrnNw2Sx_mozPqJlW-4EmbK1NttB4sfvi9AkJky5t71L6L3tpL8cheWbbZk0jqh7nFGBjmyAHGmjggf-429VQNpy3EA9La7aBpTB06MQ8hUzak0OQf0VyAI38YUN7Ihgs_6keesqP3bQwOOl6afZUReAW-moVt95SP2ayV8-n0_WvSDLevs2F0d-QKfsHI4QFj8zlw9ExbFgMtsWHzhDnSAa7O2Qisx-8MspveRBDUgyhNnvlnk0O6GvuRafnfKnsuFB9uGGE6pMdvkJL0g.auiSixOWf6UhlvpYMnavNLG6Kt7Ucz5968fwdbMX7OM
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",Indiana Pacers vs Portland Trail Blazers - FAST HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -57,7 +80,7 @@ https://live3979.zundrixmediapipeline.com/live/channel29.flv
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",Philadelphia 76ers vs Dallas Mavericks - Live TV Live
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=zqQ-8drx-NErLFHFU9MDqkKy7C2tofslFjw2JDrMP3tgDK4ck8wfbynj0mBLO2WR-Bia47Bx_ukGKpssiPNmXg6DGRkwWUZzzACZsX3uvRlLGuZQL7_mTuU1s0FnovsxneMN2V4cIpBigyyOKCs_sRem38Z612XrF0-KdLobBs4mmK92pMUYVG8rELgfJgu_HBn3IlQbLxqwk_48ryE5naMR4sUeferr9cyS25nMfI8IWvHkgOSYIbuxW3X11fBuOSdPykzRVYhMwdncaO4daJiau9CYsKbX9ONyFnMdm2GD9YEnQerIa79Jg__VfK9PIU7zFcGWqwu6lF6yU5LZ8bEQ4kMgS7KOt9b2BLtC91WQcZjXmmFeSEHI0Ri8ptC1Ia8XkqgZgEGjwqMgTnYZSQ.3TwmM2bl7zkjIA0grBrlxzGW7lDOuBq6aDpPN_yc5JA
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=1TDdb87djYWFXUKgwojmvmUZiHUbuzWSZ-bve9n0srmIy0_t0_CdDlVie906AurySQFz6eq0KeaGJZxD2mCM3YEmCOtJja1_D_hVwPbwkO8U6IVDtKc1b-uBo8Uj1ckVNQcKmhrrnoakugYmS2-VarbMJwrFCcNEz8KYb6jfqJWK-P-TJuA9rlzsikPtAzYF7nlbYdC5fe-Q83_k729tcawFgx-T_V_FRA92JqajLrqS7RaXPW7x7e2B_KqCSiBV_ZeF4XHHs1JS9DV7MQS4P6tvCPFE-KV6viLmSC6moGnIWwMH7wtNKS3IwtrzQmv6OL9t_nwwvHHj_Gp9RQxS5_LVjRub05QASi2qSEf1805DjkBg4TF-nzR1M9G2_IwbfNIi7wIXJWCVVsOZdyrWww.L5LjZQz3JRdll797e-gHoblFXuFYkt4OkrrqG0D6z2M
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",Philadelphia 76ers vs Dallas Mavericks - FAST HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -135,9 +158,6 @@ https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/680cdf
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://flagcdn.com/w80/au.png",⏳ Australia vs England [CA • T20I Series] (02 Dec 2026 - 02:15 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",⏳ Los Angeles Chargers vs San Francisco 49ers [NFL] (18 Dec 2026 - 07:15 AM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",⏳ Denver Nuggets vs Atlanta Hawks [NBA] (18 Dec 2026 - 08:00 AM BD)
