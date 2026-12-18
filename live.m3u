@@ -1,9 +1,42 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-18 14:25:24 UTC
+# Auto-Updated via Actions at: 2026-12-18 14:30:30 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",International League T20 - TNT SPORTS - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",International League T20 - FANCODE - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",International League T20 - WILLOW S2 - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=8ba0967cefe433f067505edb6319126d:97cbbfb28eb068cd206f806ae590a044
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/doyw7j0gba/out/v1/48aab73e44be4710816184b55b3b6962/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",International League T20 - TAMASHA PRO AQ
+https://cdn03lhr-n.tamashaweb.com:8087/appcast/ILT-S05-SVOD-abr/playlist.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",International League T20 - Live TV HIN AQ
+https://dai.u0k.workers.dev/cmaf/live/2109038/ILT20S5-M01-141226_HIN/master.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",International League T20 - TEN SPORTS HD
+https://live.msnetworks.net/ten-sports/master.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",International League T20 - UNITE8 HIN HD
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=AZdRVpJy_Q0_nbnG81tJFOGEnjc_8KFpk_8aAZKrARrfVPlH8e_u1gLlvyD4_wAl7XuEFx1Ijs3HSDCZEKl2lripozl50RBFqKPRYj8h_OanHECtIgdCs6nfPyLK3B8zXYT3qNP4JzJXaPuNrVf4HyM9R9Eqrtpnv6vhVm3kMfg.TPt3GNU_3DlrthGHfZ2oE9YBPzOel86s9nfpPDdZLBI
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",International League T20 - UNITE8 SPORTS IN
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=a6a3ca35ffab4461a3aad236c95cf672:01b547c2ef92a51b724d532d587dbafe
+https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_Sports_1_HD.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",South Africa vs England - WILLOW - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -37,14 +70,14 @@ https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
 https://in-mc-vod.fancode.com/mumbai/4251128_english_hls_8c2b8e42e692856_1ta-di_h264/index.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",South Africa vs England - SD STREAM
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=2mJikWZzgigsk_6CgEziTJlWZPdSv_TKAFqgIXuhuhuVAaC7lxcbIrZuoYFC_5Yn-BbDKKe0ILzwhu3Gl1kWshCPPSP7TpLx9l12rRuZqDAYWPmRjtRUJXHs2Qyn1eX6SpCyK6gfYcKBN2XnuBG71jwZxta8475C0eK2WBgdJbL-BTiUYWkcjPwUfNdy30PbErPScgblUyxeycS7Mb1P_3cEyBJGpueoYAXgq-czi0yAEKMvS7rrd8jvxzjvwTpGYM4fm-Lw1KnwKu-7WRB5fHKCuHG-EWajK9SJPu7eTAyGt3QtHhBPSX56qi4q67Q38u5mqgkMhHiY1XL8gayVLDxx2SD9bFOX9bTUAPtEDpjmmi1E2yFi_tSapXcUkU5t4LpYWcxp8f8II92uu9mSwg.gEz_99BNNnRaRX7Axofn9K1uRX_SdkzRmSvP1hiC8wg
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=E36ggF1rNUqJXgCij3yIKd3WZbYEfevWYbSOy6yF8F5ZTcD7Ps4aeIQRsPHzHWydyQ9jcCwmBIf96lPnxiiUJ6-6yBtp6L3Z6_isJByeE53oUlxvGfZIbnJpI4kMb6ziB8_bBl8zfGjznji2-8Z94fwfalB1FcYAZZ5hKycbjArgVPmeurn-kr0xGA5NWu70auZ4QKb12FBojlCn6gKEsNp6tscnpX6TfoBE2lZRZ2Hm2YNdMaH-3CtA-utv-IL-fqrDrMk2GtOnV5Jt1D4elkiUoDq6F02FSIA4TpvalrYXJSPjk8-NsiN8s59Hx7qnXXO7EKpfgiTUwdju9qhOJE94xaudB8dHXYVmr5KcsbtYVvILTfxs6jK7lY8ZPIJUll1thFwK1azlEN0HzyuISw.5yXw4qndam7keY3BrfzF3x3868uI4ja_aryLEqUMhvQ
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",Al-Khaleej vs Diriyah - Live TV LIVE
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 https://live3979.zundrixmediapipeline.com/live/channel15.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",Al-Khaleej vs Diriyah - LOW SERVER
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=Icx9SWR1vkCZ6VRUmcybEcqOXslzwl1mBjxE0A2ddg-kP7LKnpmGPU7Vlq76Hxl6k3rh3_kRDf9f_Yst_9Cx7M3WKg7tWHK68PFwDCIXlABWyw39uKmNulGrftRUEwPV18m9sFQbB1GHcuNSu0zdCw5q4A6DT3FAKkJpfPO_gS-rZ9OyaGUD-uDt4dOM8SCLe4BTVCuBYehtuQsNjkgUwbH1hQVjLePGEJGQYkAPuNCNR5NPBl4fT67bCBL_2NysIJzUsgBTr7NbBxZbC69MbYE9CkwuS9-mFIDZiK6z98LUCqlJGkULDacWRq8bam6JBqRdBkj9fkBLkjXBMOFfpa1oOYV74NILerOTEqy0CIugLPZBaPP9DhjE6bDxILwY0tPoe5lyx4FbTdBHqrKPTjLeCnOG4GiOrjXOSa0EibU.-cjmCSvN4d51FhAVfUTwOcjStdY56TWDVOH22fj1Q8E
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=vp7BrFhB028uaIwDjXbhzomzaAX_85AjN6-1qkjJ-RPIF95be9ZXQN21maimIpsQOPqGfm_I686McuPAiIh-akb8u2RJlxcLNfiFsyEz_hAy1xvumk1LMInHvuodoh-XPl9bHwxl1uOkS-u22Uvh-A7wfqZgojJVli6beV6lpd9I202IPXn-tdmt56JlrysP9iXQe2HIqblzydNyK_iJqDRgi-v9O48mWwZy92vBomofBHW6koAYXhjOpK8xWjgFDSuRngZmTdMWz3xhTj1K8D1saIVWoZaK1AHiJJC5eGIVt5av4ZuewHw07LUJIWdS65ZWZO7rg9nzyXAhHE-92lQjgwiE3XQozeNcAIbcCT9rJtb97cwvbGjq3mnjc3hGCbsRnopyBD46Cnjj1sNg_XjC03B-hZKxv8aXJ1KDltg.PXwkZRHK34KXsn5MPfdIXbNps1NeKYEGuwnN39DXHlk
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",Al-Khaleej vs Diriyah - Arabic HD
 #EXTVLCOPT:http-referrer=https://100000superkpra.blogspot.com/
@@ -52,7 +85,7 @@ https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=Icx9SWR1vkCZ6VRUmcybEcqOXs
 https://hfthertjhrtjhrtjhrt.sir-tv.buzz/my/10/index.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",Al-Khaleej vs Diriyah - SD STREAM
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=WMVCbnKkJ__qQVYLRtY6BTIjJSbLYNLWEspFcrHcQFXEfKaim0upC97NZe3iLnOSmKXooUFj5G6p5t8iu4aBSD3YzsF7Xp9rs9lYFlpSfNjo7ptXhDl1LyFlRqWgbFL31iYENEPKNcd7TAFu5I8NV560A5VQjK4aweIPFjcS55HZdnw_q7DLF1-EWmldoCCsPb5uQAPxG0oVwQCy6gF5P1BgKBCA-GD_23xSmrta09_7m_v8NhpHEPJTPkIAWcK5Rn3uqrauKM7ssPGAA4vIGhdpO74QGDuZ5Cl5yAYMDWIqS9lw3_8sJcq8PNl_D1J9r8pHLyQYUguO7SX2rVmpjLb6NzQxw5a4Rl0N7iYY2RFe8SPQ7qNpg45aJM0RNC4L40rkCWc0p5ekgh7SdvdwnGsrkijmHGCAuQxc3Zh7ZLc.Gzf2pvFQUHQu02-2ZbQFdFj9mSzwzsfH8eHkLjrAoHg
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=kw54tNilhrZln-L5yra0beJS8q719mw7zbzn5W42LkjsFvqGE36k7iV9ylCRgq4Tij9kr7GWIUWALM75kJVCJtR8UphqEJIfTtbyVkM6liQek7C6UhcdaudABebrOO-BesM8QnXtV-ffe8_AyeNU8fm6wO8e8Dgr94y8ja9H8Jq6ORT0cfy6yhWSA0IQApGqySndD2TvuKEoUlgsoImWN-xCGCEzDNLGTanuMStm4mzPtwUaCBzWj62E3BLmRugeaH2liFDSM_mmkyalw-grhPquO7OKWrZpOkbc2wq2SiDRCYJ4EtIophBwmD-DYEQKX0MnOAuYBYoO3d_yYPe2LDWdSVozpWPe6O29rgPnJRSLXefI5sErLGXx_67DKT2XZN4fJgEEXoahDMKQ9c77j4Fhqi7lqlip_aWbqLvUWhw.47xuz70f5cH8RwLmhTbu1DiEcDVC1s2l0loqS2dcOqU
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",Scottish Open 2026 - TNT SPORTS 1 - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -76,10 +109,10 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/dash/enc/48ywi9f1xa/out/v1/32245ff
 https://dash2.antik.sk/stream/nvidia_eurosport1/playlist_cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",Scottish Open 2026 - TABLE 1 SD
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=IUgUcvXHTVbAho_paBgxpcjvagxZh3pELr5vasjQfFOvB106dp_jAFo9VbJX6CGihkwJk3LEl4Jyl5znWwOSBNptJEUCOoI7EmBOh0DVe309sg11xLdbAMaYMqpSGIcPBWD-jkGcdqbF5vkHAbRpVZ0bRkqLcFTs4csW0_RxkSV7h-w5-3GbfHLm8mBryBwLLmF3N7YaReLZVRMu3GVh6fPoOA-7pdAMIzuaoExGdHfJiiK-cqgRfxQWhNXK6zxfQMZd7X1DaMWyvAOI4-k0NITf1P6YZFQHXbpr5Er_dM0S4fgxI1m41VCS9O-Q3zeR6u3UGZ4beS0RWTrcV9yBrK6RqkFElKAb_cUzAzFi0DkFy39Guc0JqkUhmmrlvop2S-8O4VODVVqbm5e9pFeXhQ.kVrYjtJn85Fm0Gotnh9p-ZWk-RwBnRgUllBhicpNiCo
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=8bkwQZLt6mgLb9iD6PnJM53GLxRBg4K2EdXae_14OJniot-nOpcsIVRVSL5JiI4Ey7Ata-WbPY3Y8BbcynNndRjhODoZtdh6GASyKq3wKsx1k6rZmISvIKMtC9wv404akz5jazsPcAChWvpVToxBvkdMLrX4B2MQy3FB6iS16aPkuTP89cTEIICZJw6LEz4MYKdEs_D8jaGjCwjm92ZsgunyBaPL4lT7YkinKprPniJkNa3HYBQ7T9FJc7Z7T--XKg5YxhkFZLR9jtIdG1BfWrWjwjTbEr1tysSLb0ruWuQ0v_pfXGNGb3DJeuvgLyy2FtZtkgATOTnzRiSKvcNwoGn2KByRwpC7dB4lU9DfzxrIsx8cnvfnHLIsAZDLpVLGl8CDOSmpnBi8IyBNuFd32w.nO-zox-TvV95R65jBqjUUTtNLigdxX5GS7HlyOywo0U
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",Scottish Open 2026 - TABLE 2 SD
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=U_P0x2m6OiTZ0VQqO8M_1iCGnd-Nt46XgD2E2SeiBWjhUGSn1ocMbdhbTjaIf42D9_dPcsHquLZAMQYA6N5yLgUjFPQzFlF5AmrkSMw98aube0oqKgt6n1JPRi_8NQpuvHAAWC9qxbELMRic2UhxmhASY0tFUbQMvKDBHiH0SIsO9jyc5a6HnV-6bdeBEBGWr3C3rwOKZlyOo7O7dLFH1IGtSyUmjsOKHQBN_1UxHdO4YwFrK5ZZ8j5JSQyI_xORzvduDXFUYZRoOiXVxqsc5SE2zYOpl7cJybQT_gkLOxzMKnyCffnXQKJCfezK7HIu6u7sbJ5fIXMKoe2WzAvPNIxcLNWxL-NAxll0YTvBHQQXt2UGnWv3HN070GZBTXLb1WuEIsyl1EIfLDSAKD44IQ.lYT8lhlWmJqJyyaOxsmTukNE3aWw0G9OzKAGmTnUD-Q
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=9bwJYZzCmA_M05OQamcaVKVcm03xpaaDVp1zs_bO91k0cCxfH8fuo7wVYKaQCzdGfPtCAnQU7dSh0MTF9RCP0E0LZjrGScVJTAcN6ggNcdkgVXBwvFvS49DS-W-qP1bA7plG451SvEMbzx1KkEzyfDjvVLoIE6Ry4tAU89D9tyWMqbz-yYX4UfPzptQvoUioBfZ19gRzRTe9hBQJNBxBxOxbZ2SAVrt7lOIieo4LZgPKwT4hXLmomgzhppKx6MAlciO1Ugb9_JOTB6c4kJxdHVjapbYsUfCsQphbjz74E7MK7zFe2kdE0ZYXv6x1MnjWLESI3f1YlCWyAB9HKfF4JFw6mGIVTKc1NL_22lAyZjeOn5-UCgllOvd-e35dcLdf8eL2JvoKTAtTciGrjDY5Pg.3DiqtNpIwW7cl9q_Xd_5MZO3CfWWiB4wgE8ewk_0_S0
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/20269/image/dark",ONE FRIDAY FIGHTS 183 - ONE PPV - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -116,7 +149,7 @@ https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
 https://admin2.formaturamaxi.com.br/darts.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",Darts Live - WM - SD STREAM
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=T7e-RwYNpREwFZ1fFnTMrApMCs8FsZkMIA8PDwpY60YJKghCWPoyu6ZEVCw89pmR77T99ig7CP98IEbevGDgTeYP87HGkgca_YetPSVBOP83_0rCnv0LjNZkL_OtZ9vkeG_eD0uoQctrbwKk6ICA-0SYRT6Xxh6Xx1k54zhUb01roNTgxA-igwQzz7tMfs1k1gIU2kZDQLYaHcv_ZnPEOOB_CNlVMJnhHX22OQey70CS5G9usIhPq2o_q9GwXV4wv5u-dCyrzcNfWro_ZoX5X1M5zpMgS5XcVzgGXGJMKmHIFxVscUOzNjfDY8aim9LePQlVRtlwBJIdWsUqJhTnX4qA49Fz1XUYK_kBNu4ggql-YrWGUhuVmfV0uhDqlTCpbiPhoZQK6zd1TeYUjuje3w.5tsiZwj8C6kw5sUsQU-XxX3u_-HCIqk5UJavUvB4AMs
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=SLTRoIZ8O4790hldJpRpyxksnCeMQImEKGUBXJ-cWBua2dzbh3vxwQ21ZZRXEQpMUy0U_7tkVrFcQLqbslreuXVqz021Qum-nOFzEcNcu3EfEyer86L8yMQgmusMPsbOvsbyO6hs4YG7bi9JdnxBCTs3ErcQM0cUklLHzDj2hjH45fn2zAWJ_TtW-PnDdy780a4hC1dZdMRs9iHX69Qiiz3RGeqdb7KUBtZluS5Ko9ZvMrClNOqFxFTudwcLp-oRcqO478K6qwKppi8Womseu2t-c7iNRx2fH0CfcIJVZ7tZIdHs5ShFxJRRf_eFgyVWhbVIQOJm_Zavm8wYUaR8RQPQE3vhbFb2ilCDXzd7ulh77O8DRBvSRqjGLp6XnEwHtUaxXc0fo6Csx_FZELMniA.Q_EdMzn_XiRKFtvLYfA8HprKoadR0jEcVEzvFzrHWpM
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
@@ -126,9 +159,6 @@ https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=T7e-RwYNpREwFZ1fFnTMrApMCs
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://flagcdn.com/w80/au.png",⏳ Australia vs England [CA • T20I Series] (02 Dec 2026 - 02:15 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",⏳ International League T20 (18 Dec 2026 - 08:30 PM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",⏳ Al-Taawoun vs Al Faisaly [Saudi Pro League] (18 Dec 2026 - 08:45 PM BD)
