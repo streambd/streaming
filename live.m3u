@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-18 04:55:21 UTC
+# Auto-Updated via Actions at: 2026-12-18 05:00:46 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -36,7 +36,25 @@ https://live.msnetworks.net/ten-sports/master.m3u8
 https://live.msnetworks.net/ptv-sports/master.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",Australia vs New Zealand - SD STREAM
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=GHLP2SVH2ectIEivUmQDc5PS91Xz_cCZAExxlMZhm7Ucg82p6slSSWDyBP7CZ6BTGFMNVibUsb6bXj_X7XmkQYo_p_1aVW0eMcIkxl_3S7D3Ilggj1NINySrUDQBTef3oJGHYriBvs3Ab2N5cMcY1z4_dTZ0zOfE2czeeYnHOQx0xk4RoDq6vKeOQIsBR15xKIibTm24aPEy6wfbw6dneBE8Iq3oU-VbX2-1Nfu7ENZzNn2nsLDi0czYeBR_sopNhIyhRovULG_yZ8jQfy6g4i5nTbrKfGRCLDJZCZ9icajXaEn_x1ibtps0a5l11n2ZnZWsT2GamjhROrOz6Vs81RvnqMU5KKsIo3haAP26yLR3NStDZVWOGf8ee4u1n-W_V2b3ocuwfxcXS57TBcJ1VA.gkm0BmVXKrzRVkK-M6QkZqNTV4bcDxcOMrbxdVZ-a_c
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=U4QtBaXFqYtc2J6NoAtI7oqP3IZAZ1rGGDGPowfs7pv1u-uzSEVmX7joICLStyGjvMXj97HAr6LeY6SInaokLmvWEYKeL0q1KAmdI9uzSCnQL4Cv0wTOg4nnJFZ_5Kacjnx4PFwnN3gZySSnFF-olV6PxHWFUvd6sSmIB4NZ0-HCckcGD1XknOez0KBgT2LfHB-cMrL32qFetsWEIhP2EDH9Bgaa-lPhql_4nn3mXc7qTr6VlrlbdaPJ8IuTalwKvPgYfgWpQSD0AQf7RnhAs2-PRvA9ldkUgZe65x5rCNbCaQTyiVDdfhrot_zZ-S1AGnVIDriVs5Ju_EgP5-5I6UrDk2sUtgRtQmQVuyOSwYgLleGy0CL3b2VEQoE1druQd3uDVnL6sBaT9pPd8y16Eg.66sImLqSO1wzC0_iSdIXhDwXMOiGeiedJ-eHVO9mnPc
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",Sri Lanka W vs Pakistan W - WILLOW - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=cb9a18b0dba2a871afd861b42f03e7f4:b4d3623359b55b3d16800490da97d8da
+https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/f5nxg7liet/out/v1/8bcbefdf88de4194b2c83bd552b66603/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",Sri Lanka W vs Pakistan W - SONYLIV ENG - AQ
+https://sonyeventsglobal.akamaized.net/hls/live/2105080/criclive1812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797611719~acl=/*~id=24573395030641357870648515309396~hmac=0dde13601a1631171200811e5789f76bee20de18ebdf9d77953e1c7834476d24
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",Sri Lanka W vs Pakistan W - STARZPLAY - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9
+https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",Sri Lanka W vs Pakistan W - WILLOW - ALT
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=70328959c4ac088a63bfe5778d130055:5aca5003d7a0a56e1cdcf140d8c9ff6c
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/tjkyrwyeic/out/v1/ee583f57283a4ffd86e2f315135908ce/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",New Zealand Women vs Bangladesh Women - PRIME VIDEO - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -86,29 +104,6 @@ https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Liv
 #EXTVLCOPT:http-referrer=https://fancode.com/
 https://in-mc-vod.fancode.com/mumbai/4251196_english_hls_1802b67a2f67910_1ta-di_h264/index.m3u8
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",Denver Nuggets vs Atlanta Hawks - AQ
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
-https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/3eb39dc9-8369-46d7-b551-b67557024ea5/master.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",Denver Nuggets vs Atlanta Hawks - Live TV Live
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=8aEEf3GU6dRw5oZpmREhnrfnW8_BI3ar75NyRJapJTsJCeFdxow4lXUwpcT5nzGhmdtL79XSksAKL5q7VAWsJ7pZoDnC4fQYJAHmxQ66-vI6ad250ifem3ySToj3b41Jj5uHnBDkOg9KHgYOJeggpqNXOkZYrFEHm3FAbos-aTzIlrZj3SAdZ5duKI8wk-ABRQ1qOptM7UdB2jrNV833hEmc_te65OXI8Kq_XpoBx6F_BGbqEWWdb7Uc6YmALBsu338rgtjp1DR5_mY3mSAouKdaC4IDgcDhrwPMk-03RRNF3rGdftTkDM4eXHWszenm_S1U-F7SULnBxkw0LItHi9wwPNDJQal16Br3fw2gxmCkoua6KXWeeetXr4XvKmgJbpmAcZo-E91afrf7ta5fyw.2SypwA3kizP8xKhdyJrkpz-5sXslNr7RNJhJrPL89Bk
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",Denver Nuggets vs Atlanta Hawks - FAST HD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel25/off-tvc?is_off_add=false
-https://live3979.zundrixmediapipeline.com/live/channel25.flv
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",Denver Nuggets vs Atlanta Hawks - SD STREAM
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=VVf2W6GQsMbHAhlvEXS5wgsFTe1RcbBMjyDAUs-3fdV-MrRQc2XpZkMKAMuEZkQ3ljG4mBvrsSQOYsrrgW35DRsO4H9SKFO7NQOVpt7hhGvo7g_jNq1gUFMpcAozsKq8p9yifs6UyhtqI6GoTOy99x-T_Jcg8NXoCvVVMIyEpB6D4DIe-g2-0GmJcY7APXqfOkl9WNgL2bninEn4YxPz178Q8IR5lKbZvvvhQSr8DqTRnkquYW07vqg-n-hGJHP-knZHDpRdQhmScksGKRXKjWdaTOMQECpfhHfxvs70GrDBcOHfKKo9xKZCfrGSMvQn8FGhYC5qvozfXK3qxc_fwrtCAT5Bh0UkQ-Itx7T9DoyxX_oHn9GYgIuigC77X27emgCT54FVh3CD-muYEXD2uw.ffkvFADQMoFZMg0zbOryOjfw1xSOtKBDGsIYmIZNXDw
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",Utah Mammoth vs Carolina Hurricanes - Live TV Live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
-https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/3ca92314-44ea-4cc1-b827-0ebd7a93a7fc/master.m3u8
-
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
 # ==========================================
@@ -117,9 +112,6 @@ https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/3ca923
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://flagcdn.com/w80/au.png",⏳ Australia vs England [CA • T20I Series] (02 Dec 2026 - 02:15 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",⏳ Sri Lanka W vs Pakistan W [ACC Women's U19 Asia Cup 2026] (18 Dec 2026 - 11:00 AM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",⏳ South Africa vs England [Basil D'Oliveira Trophy] (18 Dec 2026 - 02:00 PM BD)
