@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-18 08:50:24 UTC
+# Auto-Updated via Actions at: 2026-12-18 08:55:23 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -30,7 +30,7 @@ https://live.msnetworks.net/ten-sports/master.m3u8
 https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0zhunlyffm/out/v1/39f3dcf3783f482cbcc95a2d395915a1/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",Melbourne Stars vs Adelaide Strikers - SD STREAM
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=1K-6nVvcO-h7n3JWHi97_7XIHk3K9XySBkrqrWJr4tkDxM99H-IQN_E2RQPuF5DPsckzGnHW7BiqxrIccp40bXN4OF4KWOBqFCAt328YhrD2wmTzYxPS7cXpgZH6ZJ2UCpIoUsQ_FsItSoNOLJjIpRDUqchWVVOrdM2fjmI1YTdbDaUDQAuYSFXUlnRK07Q5kxCRljUE1jcGqioCUFU5glwkw__pmAbCcplhlOQlex0qy558Ar4agJWmTEaa58VFQ8dzq1fDlSK6MpC5gwyptL7Bj8DVoJrklNmh18EnIa9rJ1buE17ClF5BAHwWq-Tvj9h6nvuyaadmAx4QQ-fZ-Vy99sOatzchrZVMn5mB8nyNj0LVw3nF3Lr35B757_l_DaV2JsFuMexYKj1Td9f7YQ.xuS2fgy7UmXOpd5vdrYnjW5GGboO8IM3gSgDR2Ol77M
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=hFqqRNbQdwgLlRokgmG9fHSdAu3fDjFCAMOcqB9gXd_2h0ssdpNZCHxqH3RyfmgDl1P2KpNAHy_uGEJ5CvOG0Ofc8dxxkx-hrL7V8y3NbMssDtqHgdEgRqpVd6N04GLEHZ81BOsPKoKOphO5BzFsRoe0ljGTixzjO0LwoadT9qr5BeSZF_HEb44aVWFAPeOg7BPfCkaf19uy-tsJA99z8FFYkSMigB7XyKyhod5dbmYW1o8nOxGi4oR5AbCqNYtI3w3iaPvsHwqozkDs2sKMmS0A0Bl1Kx4iqeyzr8QbXf1GI7pfSULl0iZY9LbPwfzBkeFqdL0-CHonhw5J3ROBMZExdxgmK26J8_-I_nEz_WMMDcSEDZv_OS7vUi-6PKE59VPe_blSKWQMAPwbXCdeVg.VlrER1Pb6-5Tp-9UG_rGb1WFf7DvO_naH2EzfZTCUCA
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",Melbourne Stars vs Adelaide Strikers - FANCODE [IND]
 #EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
@@ -66,23 +66,7 @@ https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea
 https://in-mc-vod.fancode.com/mumbai/4251128_english_hls_8c2b8e42e692856_1ta-di_h264/index.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",South Africa vs England - SD STREAM
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=s0L47j12CWKb3qZdFp1TQezWDsAdqwpYw5ZWkDF9LUTD8N2L6z5vARB-k5w6y_TBBBSPpWrhvsZNDVx16zv2ipC6z0zePjI4PChLId3m5BV8rgvqN2jOgQBUlLO5V58CsJgNeE167goTbRP9PAyT2_W2hH9Kc5EhtuBpOXrJenLVy3zQSy5_m0SBOQRojVLvNUAJkVzMR0cF3pdGYwkBByww85PsRE8_W-BRh71YCRCo8Mypy3y3VmZykuZQcMPeDD3qM1Btj8S3N2nR1rSrMg3psgNWqrCPXrTFTul5qJ2mNK0GQHvdyz0aQyyKdBFLlVPkOwLgbbY6sK6qyKEAVqqzRxbwl5Aefq1lEqC2U7B17Tro4NbUNYa5eccDFQKsSQ7pwjYNYYsEpXV2pKI4_g.BwvwRizJf5OOA3q3CGqns7nvjR2VoKrTAVSxF209qGs
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",Sri Lanka Women vs Australia Women - FANCODE [IND]
-#EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
-#EXTVLCOPT:http-referrer=https://fancode.com/
-https://in-mc-vod.fancode.com/mumbai/4251663_english_hls_07d9a9cc5173554_1ta-di_h264/index.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/39831/image/dark",Uganda vs United Arab Emirates - ICC TV - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=39bd302cdeed3710a89fb004d232ab67:9869f804ba18d7e508cbff781829221c
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36
-https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-07)/hdntl=exp=1797601840~acl=*%2fchannel(vcg-01-ch-hd-07)%2f*~data=hdntl,QjtJTg%3d%3d~hmac=d2f5c8bd26b1c227b51e6eec8ac8ccd9829d2a969c13df2feb0463a07d4a2424/manifest.mpd?vcfilter=54b97764-7de2-46b3-af57-7976b4267c3e
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/39831/image/dark",Uganda vs United Arab Emirates - FANCODE [IND]
-#EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
-#EXTVLCOPT:http-referrer=https://fancode.com/
-https://in-mc-vod.fancode.com/mumbai/4251197_english_hls_fc408818a845847_1ta-di_h264/index.m3u8
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=XYPH42nYEOOxuEFTfuXlMVKHdmsLwY7ZEiifnr2n-3ifXg69hmtJBUthtOQzRLUJZQLVSrDIz7Crt0EXipxiE4loIekL-aQ6_AqVIR_jGY_JrLFVmu7qYKA_LCeYvR_We8MBM4fIUveaSpvd7e0AydPG_hlAglQJv_c3v4xIoB76DTJ0m7uUK6W3wGBwdhhI23waQgCtu4zcYBeR8NO-eBkajV6JbfcbYK-woCV9ZhCjGs_cocdJAAG9nZvF34e5Lz8q5Pz6JaWsSfy9rPHqqECgj8mrAxreNWCLMKB8fwT5tu_k4Kcmujs785Lai5fmH5RfrY9PdzyDsv4YE48ASDroRRJHEEkVuNMbsAb0WoyBQHI5iqT7k6eLZCh7Tf57-iFFIL4C5B3btZYcYfO3bw.7FCPdNDGN-a15omOTahG24VoCX8Vhj30oCqgVgrdU_Q
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/39831/image/dark",Nepal vs Namibia - ICC TV - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -197,6 +181,9 @@ https://viralclub.top/upcoming.m3u8
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b5/Misfits_Boxing_logo.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",⏳ MISFITS (19 Dec 2026 - 06:00 AM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",⏳ Australia vs New Zealand [Trans-Tasman Trophy] (19 Dec 2026 - 06:30 AM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/242/image/dark",⏳ Vancouver Whitecaps vs New England Revolution [MLS] (19 Dec 2026 - 08:00 AM BD)
