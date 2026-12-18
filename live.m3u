@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-18 04:25:16 UTC
+# Auto-Updated via Actions at: 2026-12-18 04:30:49 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -36,7 +36,12 @@ https://live.msnetworks.net/ten-sports/master.m3u8
 https://live.msnetworks.net/ptv-sports/master.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",Australia vs New Zealand - SD STREAM
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=9mYGAekoi4Hhj8XPNDsgoH8ZML2L_cN-BOFgujAofV4b4aS8Rrx12-qHMW6j5gVSmvWgjcn9CdQNMUFJ5Py1p1PlotvXm9gNJeQj0hE9MhnnsZoNfI5JosyGfXEDSbFuthSUxD8wRPabJ0VtfVFF5LvVzCd-0K_vufRpDCSLufFs6zexixBhPmMEwpzUdpEGjurMlwS9-SWzr0y2MBf3IfFoJz5ZLR30ljXoXtIuHuUs149jkzWBOYjXFfdo7s3z0sHLhMIQRSMl1VEn7v55W_MDvJMTzwexNmIOIpomF_1tHuTU39TFo_Ptz-cpuDCLYevHnPcUJh4mB7Ze2Rn7AJcJpGAU4TERbTAEGaG8fIznMdg6Yv2ak-y9iJzTugYlxjHlvaXsf6l4pVjtyp1o0w.ice3N-C0QCezPIsn7XkHfYWPE9AFBGEYwkT5W-fdjws
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=BuQLM7vexDIilrYwLDpXWLiwDvbpD4xJ6ZCBmVO1whkcISkUi0GGELH_Nu7s876BSiCdTdJwVvwuCU5j2c66geQi6QXydgsMDi0ISr2QCclPaqHCK9JtWn6UOC1IUlp5IRY8VC49-7ViQp9qi8h6-hMj6ocgFn7VEGUmvWtPNCfMW7q9O5K6rPCDojnBVnI8ESErnLPGMTKZsiZqSvEpfhimjzPL9hcWWz1Nzjp-ZpBrcwPIoXAn47FAM6eydpNcWsQvJNxXcHupA5CJ-rjH89tTzDSNHgXQG8T2CbH8L_mVsufTryx5bpuL-MI1vA4tKntgsYM6goPJYT0rE-T1a138RJCRgLPQRMP--10zSLGg7YuTRehD5XVUc3Tmywh-DDbUgWSH_of6xUxYeDFLGg.dfGo6aNbu_D7YRg8gQVUV2_VeNk7HigI9dhHwgNvchw
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",New Zealand Women vs Bangladesh Women - PRIME VIDEO - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=777ad30d13c686df928959d8ddb43bec:95a1dc7e7b3fac80d5a85b8078a58e41
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/dlacdoyvs3/out/v1/620bd7b7c08f48d3a257c23b46572d8c/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",New Zealand Women vs Bangladesh Women - TNT SPORTS - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -76,7 +81,7 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w8kwdfmlgs/out/v1
 https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/3eb39dc9-8369-46d7-b551-b67557024ea5/master.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",Denver Nuggets vs Atlanta Hawks - Live TV Live
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=XRBmKwXc62BckPRiwUjmrmkU8W9HnQaIu5P-M_-J1tBQ35u5M41xMsMPSk5a1RZPz9GveZLQYDg3v23nbhVyfcRhDB7dOKpFAS3FW0cF4TzqLu1SI0NK4pTku-bLrixB6ExHtqnyZwd-27I_TrgLbpQ894DqTUvGMddhMcHsm_QymxdsYAiwXzSQpWzQ8eIYW9dn-jAtTCv7Tr1pAboH9ZMO6IHI_9SZ1Uuz2CoLwBnVyeNLMZo1PhFYqiUez10JCSi0cQmL_MuS1CyIubRypijKkPkKWci8Fu_b7VvY3NCPNZxs__ZcQSgusFYG2FZ1PX9TgXXLo6BpuVht27RWfqrZOFLpAogPNwoXW93pky-sf0Wje8p5g4FroWyI9P8pqKKQt3zrvo9Ni6r53fXF9Q.OlV_0NeGt_0xDQX0F-KBuuGc-3940JVgdAC08_PBy7M
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=OEoVKH9mjVKd-N4WKlcQo9PkAlh7Q5bWoUCQOZ6Kw8_p3u13jHC38FH4iKJ78mm9iQMg-QXkrKd5W7AOou0OAICN0-YE3-KWbYWqtGDzIpKSOiDrE7Obg76SeaKM_Blpq3n5d7AHV-ugGpthkVE4TwkvwwmqA9kI4TbsYE30074jYuzt-2ULDzUnVBvJVJLp-hVVSFK3IXWhlqlPimEvUF0xqXmc5a3lILTydQ9LEjeKGtbRSchtpdOEpGUtYvEMDiKMhe7KQgKmnHKu1f0dC4gqaytCyFGIojSmdAgpgvsPPXxYsHtOAxVqjgSJMcGNZAvC8KhgkRnV2gShe01BlqUZiE0zFp9fsV7CvGB4nfIiJQwN5uRQR1I5jvClUw5q2RQkssjYUUWj3pCKJSZUvw.fGi0MByKtYGVzuxRRi1hghec1WHPRMDBKHBoMZfT4To
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",Denver Nuggets vs Atlanta Hawks - FAST HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -84,7 +89,7 @@ https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=XRBmKwXc62BckPRiwUjmrmkU8W
 https://live3979.zundrixmediapipeline.com/live/channel25.flv
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",Denver Nuggets vs Atlanta Hawks - SD STREAM
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=N6ZD1lvIhE2JaF31IUFRUNMlnKscgadEYCe__sO6QUQxWrBuMNwXP1uaq1_PUJTvJz1zWYwv1Ty1hOtn5FpTs3Sjzrp8r20BBZk-ShHsPxA_GOwsQ7rk6GzyxuxYIuQHtliJNaQx23NQHkp1TB7aoy8ri-z4e83SSYjP5aC565S-Alqder-12mAQlSXnXs8V_iO3MjfQ4-VdHwkv1vTmnAhkG-BJPrQqGk5Nki-NEPx8HEutQE0o5N1ZdvLqrO39MXhpExH8jDPXWmPNfxrI33jG9t5DjLYPCd_p8GuGVX82IRLW2Ov9QyNhsc5u8KMuQCO2h6g3-fhyItWkRd24HuO5UqGP3yXem8ajvsFTTEl9imV1Ayav75JoLuNJ31jpWX0JQ2NWwWbjZ2JzSQdQeg.okEjJAOggx0IT7YP9YcAA40KCsdjLU6-ZpJDSMP0848
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=VKHBwLdROtlsgP1HlCEMwH2p6G0AZyIdgK-7z4lsRWCVvFKyHeNIyNRp1V3Vtq_2d42Y1Lg1lk8bggXDEMMhpmTILr59ZB4zWbjrtBu0jkET8K5W6GwgO01otfmnOwoC_MCjpMnGzeUrcznOG7U76vfa6w3PwTHjEnakEeRgHnjvZ2TB5P5nMS4fFBFFhkZ1jcsrTdNz8bsccgQk7jnZ4cZcuV1xfLSRR9qjWZe5mkL34cwtrJs4tvsqLLzckJF3hKFVwr8idqOkKOTMijKL2_XY5jnvQUOY_TM684z95TJImPbzk5hiBdCuW42piY_8gyRSz2NcpMORRrjQ2b5RqV1AZ9I7mQ6nIHL5EGQrKTtDuixgWZDiEf86FDbUdVO2S9ZyqH2KoXIwxlNjppLkBA.E-_QAhH9_0XetseQjCj-QFuMgxrRDgkmrDetFFZV9LI
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",Utah Mammoth vs Carolina Hurricanes - Live TV Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
@@ -100,9 +105,6 @@ https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/3ca923
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://flagcdn.com/w80/au.png",⏳ Australia vs England [CA • T20I Series] (02 Dec 2026 - 02:15 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",⏳ Sri Lanka Women vs Australia Women [One Day International Women] (18 Dec 2026 - 10:30 AM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",⏳ Sri Lanka W vs Pakistan W [ACC Women's U19 Asia Cup 2026] (18 Dec 2026 - 11:00 AM BD)
