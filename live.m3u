@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-18 01:55:18 UTC
+# Auto-Updated via Actions at: 2026-12-18 02:00:34 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -36,7 +36,7 @@ https://live.msnetworks.net/ten-sports/master.m3u8
 https://live.msnetworks.net/ptv-sports/master.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",Australia vs New Zealand - SD STREAM
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=lUZ7sZxYsTxzbaFNfOdHr8vOAajJ23Kng-blalXFDvcEJRu6njxrT7FPWpq3DGJ3nX1ssJ4mh5WdIawh0RAZVP7H4MG21qjKFWxojinJYjW-D4YJwWKx91dJDmZR8P6IwDiOFOLrGxmBScparmnQgfgsyeEdUXNH-Hm2yt32ZbXIzIm-ocvIajLdeTIhw321cnVQk8-gRoupjznvQ4QgrXKG_sXJSuIrK61CmjKKjXK740cPfIIeZWVLQuRubyXKW5B8kHZG_jkycKnIWx-sde8u6SwtVJb9BSz2UVe9_tKSy-Nxvl2TBaJpIlSCUD0BXPFhXKQnXuy9YSsZfOantry7epcJ1Gg7plZJ21FrutyX36Oyn_kYjQLQIIBbAJAWPUMIJOznR8qPTec7SFBwSA.E6Xcc_yGgpviGRvcBGVAuLPdq-EwFLzmsXGHYNk2po8
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=vEis0W8hJmYyB9ypq05novT_7jS_W6NCqlGTmVyDgX6FOHNCtZgiSLXOCCRAINuExM_jNZXKpEP36w9U0cRjQXhzjj1-9NFRCA1EnosUUw3pgo8GEjnjgfxcn2SdfK19759XQKzVMSBOpns3Tapyt3opZNR8CJcvQ47iou0N7h4M3MsL7O9Clb-f5WUd3UgWT4ujziLbKVgbXbDJSPJ8Ue3Fhk7FGyVlzvbrZOanhcuPiFDCGg632N6ADqXeJD7sUtH9XdApmWGncPYaS5zqno2rE6OTtlb3g9cAwfsrLo1c0Idsq-Oc2aEq-jegsuQiIuZA4sy2K-YbKCjYWL492OtkOuqDwfZTjjfxy3YikkCxmZ07NJ3UMAXigFTCLtbkK8L0YvkIo1ESAGmJCyqTzw.QMD0qtGOYXWqHC7yBe19Sf34sWIiMYw3T7bzui0x8qM
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",New Zealand Women vs Bangladesh Women - TNT SPORTS - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -66,6 +66,9 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w8kwdfmlgs/out/v1/3aa321e477504937a439b602e078eb18/cenc.mpd
 
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",Indiana Pacers vs Portland Trail Blazers - Live TV Live
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=hVgND7HRXMhmsQ_ebHi0TBSxJpSalRw-B2X0nxAW3nW8fnQCKshW4ZtU3QzuQiDkkR11cxtE_oSth801DtIDtez5gvuAAt7cJv7QdVVBd1mUEt7RWuxsA63UB2BUBegOYlim5SS_OAS4Mkf71eIFBK-G6RWf0LAPmCqO9ivnZeghRhuK0qSdrPF13WUGelpQsRmBVhXucaoWgtBhdpL0QkJJDLN81hsZAEN3KQXLcwWbxpJ7J84G6jthJeskTBM2CWr49kQ5ND5U0x_MBe8y5lsxDDlRMvLsLOYCNKIfVJ5L26vkf9iJ2r6s4dsn0vhiRxsV2vkxkVIjRznup31pgdldH9hyx2U6dasmL3kjkhnv9NhKXFZzAygJURU2W90yLJbxS96seChEQgI-2dmn1A.i4RVRtM336wQHRIFrh-08I0_gC5bQaHEeTDeLAHsQjs
+
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",Indiana Pacers vs Portland Trail Blazers - FAST HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel29/off-tvc?is_off_add=false
@@ -76,10 +79,21 @@ https://live3979.zundrixmediapipeline.com/live/channel29.flv
 #KODIPROP:inputstream.adaptive.license_key=85b277daf5aae05833fe43a68f587968:d52d7e9bc0bcd98787efd547ac91eca0
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd
 
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",Philadelphia 76ers vs Dallas Mavericks - Live TV Live
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=uVlbwaXiHVttAcNHJG4P3lvvM7gDBCBuhy2gqm8VZmx-_GtkHrFGS2_dg4saJ1Y52BrbfFFPQpc5Fpq2e7JNqYmiJrMb3jLMOn8Hxtrz0JuVWB79A6_l3W--rrfUlp0OSYmxmHRiprJfMHxEzCjORjBCszstWvjqKBkMceZYa5_KSb60P1koYwr2kk3aPwg3tJ6qtd1ltKrh2Yffpr_0xuSgeHZ8V2U1JqaCIc7W9kxJQU8cvJfc5mc5BebJkMYZDHxPzabJm-r39KNtuW-kOgfcppJz38V1fijAuPxxbGZysH6dt8eP7o_PB0f3CIRxDIMM1BOpyVOwwL9oJnDHgTnLLa08xlbMGCRKg_PdqG9US5SjpM1s00tg-eW9hnO6orEZWFq4GCK331Ssx51_1g.1kAKWKTW-tC425c0kEfV54pXlRC5Iu9Pfn9LOG_5-kw
+
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",Philadelphia 76ers vs Dallas Mavericks - FAST HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel27/off-tvc?is_off_add=false
 https://live3979.zundrixmediapipeline.com/live/channel27.flv
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",Denver Nuggets vs Atlanta Hawks - Live TV Live
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=KMSyAP9VYXugLkDqhUfeUO3XFJ1M_6YT0Mksdep_DjBwkH_F8tRjlrdcd1KoL5tPdZk_e7f2fkKz5BGRtWWAm0m868d2MNNFG_9UxOoqXS5S3f9i9GkOJhetIHHEbMYRJ4w0XiLgFY5Cmrze70MgQFfr82TfLl9nHXycdzOhdVXl9UX_TNcI2S-OoYsM26w5ge7K8-coJYnDx9pF8ckzDLfr0FkNzhSpZd6hEW6gRhwSheyJeA5FtSgNDopfNmyilMA-Brm4tBP3dj5gkcWZx6yX5RrItk01Nc1pbJr8WS95HWBFgK4DVLRa-AH_AsCDJsooB4iEQgvQa16wFgNuFh3F3Z0L-MYDMcIvFTF9MX80fv16TNsEIKnu3wI0iGZr23dI6Whq4LMBsMMXy9FQPw.0BpU56WEB67wHocmMawVoTLO_TsIfsD_xPBjq7ZRMxI
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",Denver Nuggets vs Atlanta Hawks - FAST HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel25/off-tvc?is_off_add=false
+https://live3979.zundrixmediapipeline.com/live/channel25.flv
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",Pittsburgh Penguins vs Los Angeles Kings - Live TV Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
@@ -115,12 +129,6 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1
 #EXTHTTP:{"Origin": "http://www.fawanews.sc"}
 https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/b12b7b94-a4c2-4f02-8e25-b74814f52ab3/master.m3u8
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",Tampa Bay Lightning vs Calgary Flames - Live TV Live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
-https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/8353299f-ffa8-4ffe-804b-3ee5a2750cdb/master.m3u8
-
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",Edmonton Oilers vs Dallas Stars - PREMIER SPORTS - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
@@ -138,12 +146,6 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1
 #EXTHTTP:{"Origin": "http://www.fawanews.sc"}
 https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/b5dd66d5-187f-4540-8257-04d880785d80/master.m3u8
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",Washington Capitals vs Detroit Red Wings - Live TV Live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
-https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/680cdff4-4671-47c4-9ffa-5de56501627f/master.m3u8
-
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
 # ==========================================
@@ -152,12 +154,6 @@ https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/680cdf
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://flagcdn.com/w80/au.png",⏳ Australia vs England [CA • T20I Series] (02 Dec 2026 - 02:15 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",⏳ Denver Nuggets vs Atlanta Hawks [NBA] (18 Dec 2026 - 08:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",⏳ Utah Mammoth vs Carolina Hurricanes [NHL] (18 Dec 2026 - 08:00 AM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",⏳ Sri Lanka Women vs Australia Women [One Day International Women] (18 Dec 2026 - 10:30 AM BD)
