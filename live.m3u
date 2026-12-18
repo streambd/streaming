@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-18 04:40:21 UTC
+# Auto-Updated via Actions at: 2026-12-18 04:45:22 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -36,7 +36,7 @@ https://live.msnetworks.net/ten-sports/master.m3u8
 https://live.msnetworks.net/ptv-sports/master.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",Australia vs New Zealand - SD STREAM
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=UVM2cCW4cXUDKPU7dcBZspHbzxw_9M5yTOXwVUghbBM-ayIg3T_tlsGFek-kew38GYcOrwlkaxdQwJwl8s26nUqSMnsXPNr90H8VqPqUE4fVoENefL--iKOS7RDla3p-snjyRWAkEdLBY3UxSjQGyPPZM7tTR1jaiEn7yXhgPzvtuSqsX9NkkbVpo9oo3c2l8iWpiFxKtddDGCmVmpma_YbG7jHWMVVO3LtM0y86dqjuX7k6nx_rRTCIwGCWO6XUS1bD79WwEhi8yLCV9Qj11ETjj4IhAbuNWdKgL172mp6iqne70CdWuh4hxXuRBmNdwbIj97giDzJoyT_qqigRRsZ94i-2SuzUBjSAsze0rihIcwvRjZAM8yUkPE1tGRh-oFLO231x2QS5nMI6pzXlLw.nrGYYIL5zJfNY6LfGNALDaVLIA5SREp47cvPndp366I
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=m0d7S9O816z-InDm_MNw8U977rfeFFl_HN1AjG_aNUcwGcnbYHgCEStT3eTO8sPp_f7nIPOaOkwDE7ElQxGQ-gSDUfXqC6tWzZb7atQeG70nDETHo6v78ccPNcsetHB1z11wa78LGWSFCAEUquFF8cSbC5bWjrUGiE6-AzXBXtpPfiOai5g3-8PVr5ORdTNsK-yfcrPNIZG79wHz88a36Feb_qleijnAtKbqh6unrq_TNu4-3n2sm3b3wyZpcole_pIKFSCVx71wdJ7_EZyeYRoUauM8HQd_b8DFKKzz8nRDqOJoinKy1fBCoZkiY4J40N0syMfidH9qu2M8y8Gy6C4f0ctg_Sn-ro5mYH0FFyBaSgFLq1cUaq_KTAVlMHLxhFvvIDZdFmG_lf4vuvJ-vA.awxNANmWQexhGAI2e6j3ML5JzpFBwKXkoboVJ442Wyg
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",New Zealand Women vs Bangladesh Women - PRIME VIDEO - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -51,6 +51,11 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",New Zealand Women vs Bangladesh Women - SONYLIV ENG - AQ
 https://sonyeventsglobal.akamaized.net/hls/live/2037143/Criclive1712/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797609900~acl=/*~id=25450849235878602115281063956667~hmac=36e4f5eff07bdedebbfc2b60421032cc4c9742ecf903d2e02974d839e9260428
 
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",Sri Lanka Women vs Australia Women - FANCODE [IND]
+#EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
+#EXTVLCOPT:http-referrer=https://fancode.com/
+https://in-mc-vod.fancode.com/mumbai/4251663_english_hls_07d9a9cc5173554_1ta-di_h264/index.m3u8
+
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/39831/image/dark",Uganda vs United Arab Emirates - ICC TV - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=39bd302cdeed3710a89fb004d232ab67:9869f804ba18d7e508cbff781829221c
@@ -64,28 +69,22 @@ https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Liv
 #EXTVLCOPT:http-referrer=https://fancode.com/
 https://in-mc-vod.fancode.com/mumbai/4251197_english_hls_fc408818a845847_1ta-di_h264/index.m3u8
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",Los Angeles Chargers vs San Francisco 49ers - TSN SPORTS - AQ
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/39831/image/dark",Nepal vs Namibia - ICC TV - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=39bd302cdeed3710a89fb004d232ab67:9869f804ba18d7e508cbff781829221c
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36
+https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-06)/hdntl=exp=1797591656~acl=*%2fchannel(vcg-01-ch-hd-06)%2f*~data=hdntl,QjtJTixOUA%3d%3d~hmac=270b0e54b54fe44448724d4e84156d29b3c2db7db4379d859771aed2d9aba7a1/manifest.mpd?vcfilter=e6f21404-1f59-4762-a791-f1dc328d6bfa
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",Los Angeles Chargers vs San Francisco 49ers - Sky Top Event- AQ
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/39831/image/dark",Nepal vs Namibia - ICC TV NEPALI - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=39bd302cdeed3710a89fb004d232ab67:9869f804ba18d7e508cbff781829221c
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36
+https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-09)/hdntl=exp=1797591658~acl=*%2fchannel(vcg-01-ch-hd-09)%2f*~data=hdntl,QjtJTixOUA%3d%3d~hmac=cc7d0393eb6a72cb7203faae4a430e76712e01055ed535d3f9ad8c80916a59bc/manifest.mpd?vcfilter=c435dd4f-7a59-4f2a-b144-4dffac152330
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",Los Angeles Chargers vs San Francisco 49ers - TSN SPORTS 3 - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",Los Angeles Chargers vs San Francisco 49ers - SporTV BR - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=51c0ef23b17297e5c01cd7f36dd0a6ce:8823f713ba6fdb9bbe0a2ad82d309a4b
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w8kwdfmlgs/out/v1/3aa321e477504937a439b602e078eb18/cenc.mpd
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/39831/image/dark",Nepal vs Namibia - FANCODE [IND]
+#EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
+#EXTVLCOPT:http-referrer=https://fancode.com/
+https://in-mc-vod.fancode.com/mumbai/4251196_english_hls_1802b67a2f67910_1ta-di_h264/index.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",Denver Nuggets vs Atlanta Hawks - AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
@@ -94,7 +93,7 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w8kwdfmlgs/out/v1
 https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/3eb39dc9-8369-46d7-b551-b67557024ea5/master.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",Denver Nuggets vs Atlanta Hawks - Live TV Live
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=RW6ixSnE8KyIGNUNUn40ixtS2I3fzPW2tpOVnWhgCnD5ogKqgLLxjvaIEn6UxnLiZQHpFNCHFeIMpirLrErS8ypcCmYlg3vX85SnC9CLY7bo9FAB7xJMjyj0wH6y8iSEV76V3OIOJY4I23WAYU50xNIUZ-fWM-jMyYu9O9UajX5yP9JsFwXbyZloX0pOJmJwLC19xkXhxKANppq2XzlBnPV5Z0FisshXLae7-u-GIaXlcTzeN6RBAsXMXqqE01WMRxZWMVwCehO46sqPvVpe76-5FpUmFqnefle_q6A83xWdiMENPzo8qQ8TQHNz6eHUVsDU1fqVjsF5IbJfeh0P0CuvW0isnlxerVgTpF9NX2xVErXGhN81zz1JMDN-W_o5z8hOyYVlme4ofEQyn1Ge3A.0B6j3UtOUTBOSPgI3sh3AtCN638u7SJirPW73xOs1tM
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=iezrFmR1nYJOLVYZ3t4A0yk-jDmZvcH7Z4nLfJSwXGXDzZWxMiul2m2hAjpeRP5bSNWczr4d26XCsbgYNKRqY_vNuLl4xksItfggi0ashPIDjjdur-CqejkOk8OjoH8AsNz1dBCU1K9fRK4mIciycBHF78WPbjqN04cru_I6RsqMgXQ334a-96TAFoAG6OJzC31lXH_QmxKhIaZJnlWBBghHm_IZ1dBlxMSxXwp3ADXjdV6-T4iryIxxp3d2hHYu-aaH8HEk3q1n9llHlpZho8O51T1srGCkVIUAmfBA6GvFnXDhSky-L67FrdjlOjLUtbVt20HDUfqFbYS0bL5qosl1D1fpQTqAIZ8Jjfb-HJuQG8NJPOZP8Yxq-sCuNHLxxim1SDz5qLPUD-wN_RocQA.yvRBzIx4rEjnP0TC61fcmKGgnNiN_JeWa4pUY9JXBnU
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",Denver Nuggets vs Atlanta Hawks - FAST HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -102,7 +101,7 @@ https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=RW6ixSnE8KyIGNUNUn40ixtS2I
 https://live3979.zundrixmediapipeline.com/live/channel25.flv
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",Denver Nuggets vs Atlanta Hawks - SD STREAM
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=1ZqpG6EG9JjwHtNKbpD3i7cF9X2ykdi_BUiOq64OXlG_8ZCGxJHHAoOO6ATy4_Zvg5YTH2p2-X91K4G4fzo6asTIFplqAwRWQsHkAxe2m0RPbHH2EFYpL2re1yRqlkOV-3Or_tarFJ4Y4A3V7XuWhlOnGpj1RTPZTVDo5pv2xcdbckfSxoRL7TVKzDjNN0omYFg8VIfuontnCfza78fLQie_iBSmHrN1KUPrJodOCpuwu6SC5U8p1ypuUV0OXW9Gy2roBkdysYq3YP0LMUtuBksRbXV6kLCJFEUsNBM-ekmH9WtuVI8fmcpHF3p5hcUpVK8yUo_SKZIz5xssa4l4miuCxQo-5uVtRP1ZzhMqFM3g35eLnQWR6yDfFTtEJQZKK7XGUmSor46CwNl8ljtugA.FGYVlSdm6y2ey2zD2edVkjBnl_-TgkHxFZdc7Uqe1tY
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=O32L2GVEmDR8EYeKhH8pBN915e6rYxGyWduUhKsziDxZbbapShvlPI94S1LPMwm0nMgxa4tmVnpqpOqh3cIFwrbrQDq9nFS28kTFtdkg1nBgnuDkbtO2j9zyFWhvKfnFfSGEuU4eGp9IDMo9EItXRnfKFK8dbrBgtzH7tU5VnfnK4Fn5vjYpOoOE8eapOh3xy6KASLNQDY9mz1Kl2VbvKCXWKsQBCuQzd7ci6zAdlugl0ghua71vMEwLiikk16-g4Dj0t7nG5HfrKkxjbUjErCp44eO8X9LfKn_e1YOsWbDrSyu46JD4GZtGqRUOHX5-Ew4ckEuxuYrHx9IQBYfJ10rzHLGrYNl2jGRQFL6S-T62mPZAkpWFXMbGXQ8iFCiihVnkFmB91OZlQr9Hh-2kkQ.pQL__f4exXtQe9XNI2vT5IkDKqVC2pm0pOXuZWi1IIg
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",Utah Mammoth vs Carolina Hurricanes - Live TV Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
