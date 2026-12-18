@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-18 04:15:32 UTC
+# Auto-Updated via Actions at: 2026-12-18 04:20:20 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -36,12 +36,15 @@ https://live.msnetworks.net/ten-sports/master.m3u8
 https://live.msnetworks.net/ptv-sports/master.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",Australia vs New Zealand - SD STREAM
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=SXrN8fIHW318mZb3a7kHySKeGFPmwLABfcq6GktKbm_Mml-rRBqbruq0Vs6xKp63p4lW6mHD7IFgbAofm0jcGT9ov3ff28xbferJEHZ19FTupuAKgItB0tE-R5xsdS6hngrXkvlK5tH_jTOTcqns53wH1n0zZeODqqTXn92E9cKjVoDZwd5jrSbJj8ockkQAPGtlFq09AvRS-yqyi5aM_FMMxCLsiM37D7uxSdzOxDVhqFzDKzezIa8oYsDBzoNxQQ0ezspbGyHg-J8NKU9_HUJJmVOQQhwF05yok9cEkB0VAuj2h5kFb0KbsRqBN8VWCQha91Yj3Rz_neMIEa-ktCXHExbHBhXMTcqwRlF6rftpGF3DpOQjrG5fK28KAyfu87glGtKwQ1nJm_WqYuKwjA.BwXz3gMUhyzgzDXeRmnT9rplt27r8Itc9Iz5LfugXdU
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=nxAxYp7bQ2TycQtyH_3LlkGTPV-Uo9IPR5_clBlSrehyKS-E8iee0amE_ufaZJb3iBHKAEjR-SZyCzh80-czMIGjrB6GSS_0vxRTZ21aesD_6o8MQaE_AymAI-BaYzR5Wy5p6I6vBNRAlq2bFOQhTAOjgyI7GCGvvVf53GPCOkLRHpkXvkqJKno5OhS-Wp-3xcCphREUtQgGi0P5GVe__g8EhJc9mrKJKT3G6HOx7RlfLiyVmPW_hkyeHZmt_d2gVxPArt4lPbBh6A1CG__zIRxvehg3vHVubxN7BsBJ_TMLThQ5xpt_KrC_p3-2Y0XTFWtTPjXpib8JVnvZu_AumCJLFFrBQBJN4kfHjt8WrE5UKzbjUBU3N-mfSF5oNi49WRxCg2FSZPvzK7BTxkAMCg.ascr5omK_dHI0YOiK3Gp0shmuljibm-uthi7-QLcSac
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",New Zealand Women vs Bangladesh Women - TNT SPORTS - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",New Zealand Women vs Bangladesh Women - SONYLIV ENG - AQ
+https://sonyeventsglobal.akamaized.net/hls/live/2037143/Criclive1712/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797609900~acl=/*~id=25450849235878602115281063956667~hmac=36e4f5eff07bdedebbfc2b60421032cc4c9742ecf903d2e02974d839e9260428
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",Los Angeles Chargers vs San Francisco 49ers - TSN SPORTS - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -67,7 +70,7 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w8kwdfmlgs/out/v1/3aa321e477504937a439b602e078eb18/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",Denver Nuggets vs Atlanta Hawks - Live TV Live
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=RzEc6HmuR1CrRSYlZXqAu7Y0mMas0mi16TRTbAF9JfR0xzevfYWVyOD4ND0HG47mErXRacmour17xtBW75sBLzB0pkVfhj4jfyH776wS3_rkY1KS-C3LWqUm3h3MSXsOrJjXn87lRY6JibUnBzu4a6pGP1B6yG_sVAKXPXeabxEIw9AEA0hC8atQnsF6OMIMUG5KvGjl7yLDYlKfIbcVpAP2IzK179qYjzUXRLkvNH9O6hUjJKEbu1xYPdvNjorTJQ5LEm9eJnGpa7Xi5gPx5Y3gyQu3VD60x4_9JGta3-6bEkS4pXf7SvRUlFNEGIfmQyb_VLaRiou_zUv1yqZKHRgtavVeqCTbULCRW3P52lHkf0dwTgHEjvYrHy175NVy2AEkcPcDCdkkjO8UaqDTlg.jGmhJ_X89XdW39BY2wFuA-Fj-fFPiVVzRGQnaU1ZJaI
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=gXVp2hTf3gIF3_yhRUI8o0breUc01p0yv4OZO9b1TBRTxw_KOZ_VLPAN31bKj0glOQpQ24fjEwr2fzAQDTOZKdl1qhYheFIm3qT1nDZbI96mhZwfbkQiOzTCfeK_QT9k5W2Vi9X2DhosPHqeOAEPKWBAEclMnUpAtjlDrHaMmt7-f9vK86U28Csd7Wj21DgIOBMPVpv7rsux7TAum-dspY8BDyglkvIYKXPyXSMJHwQgDPzxfCHf3aIcgSPR1eVNtu11KcUAtC_I32SpgUHjPT6X5wERzqxSuAMTgvSAB9nSaORj1696pWFzppezNYuAcTN0JIIrqROQb_GOQL5IJCEI1Xf_EGSwIiFzWkclJCmEzJqC7Sqhx21C9VZzNGMP96xVfskBWrIxt-oK4WkpUQ.X8zpQJWEbSmg2Hy-goTMZzTbGjqw6PdaNUPv1jrcTiI
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",Denver Nuggets vs Atlanta Hawks - FAST HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
