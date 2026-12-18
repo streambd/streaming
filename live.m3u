@@ -1,33 +1,81 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-18 19:15:28 UTC
+# Auto-Updated via Actions at: 2026-12-18 19:20:23 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",1. FC Nürnberg vs VfL Osnabrück - SKY BUNDESLIGA
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=V_K9kzjKEFl6-mDoKZzGNEFRaWyhvLWa5MiJDvRGBiTViirjUrFspN_ZOVn9cFIS8djYjFpQ6H2XnB1aSRPsLvBz1J8yBbsUwyjavaRANp1CJ3APwP3SvXfw69k3I3Ru_IaCg-0jqsBGU0LNAefGm8c7WEyM0s4mGyj0a60zVTdannnH16jUJIZkRMcl7qVk-IZga7pEK8iPH2bgtvCIImaocJirnV4RsdiUxE5QJnHUQPyl5XtI2ke0A9qGHUur.iSsq0oSXqeCzc7CtmtusmL3V1J4jIGgZgCAJfVc2PVo
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=vOkXw6k1Ivs0xriTFBGnLiSiIcg2NnWy4-CZP871nyYleraTJhLpJLMOMt81FAih5kIvhF1tLjqiaMnpgjOyJDNV3e4ltjOF848BEsO0FX8Z10YPOG9lN82wFPfd3FydRpogcfyGOWk8cqttYFYGDOsJfrXjNOcPR9B_nb1-xABOWeQP0tirTLRLBlFeCL-tNmFT1PdsxtOzseytR4bmSqR90waaOYhlSq5tsa7buZ3kxPK2of9h_MXcqwYOeiNz.3ucNJEjMo72qbMf4_cGWHdDQ3INghbR1gmr8lC3mdQo
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",Energie Cottbus vs Holstein Kiel - SKY BUNDESLIGA
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=XhEuMPGv8kfRtk-oDIPUDcS86QLwaF_oJDwyalyngqLKm_b-eJt_GGxI4JjykFmxpKMUATcF-nlAiS9YviEpGy2QhUriSG6y7eoOA6fV9xsay8-si--CtWLK-sgBcnUpPdAJDFVhXJn0uLYMaU7RfH33G8yy0aqIPy-9DvyoUkkC7sxnmXl8p1wXApXM9VASX9eNKYNS5XI86CXd1Dl-1iAeV8RiYGGOydZ_1IVwbP5W4xztlyGCmIw90wedBtQH.x-pDitd7x-jXm3iykPu9oTKKN2VFrGeSN7KBz3YRx_E
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=bMrClIi8elzSKjbhTcEMYd7stX8f7j1pe8a4pGIYXVdEAMUFimDhXc5-p520YylVdAfnjVz9vkZVwNbBZc7KFZ8qoMWDyBDh6rmaNPJBBxs7n_-4E8HapZg-2LF4RXAGFDWOcbMWq7KbvW2DsLr7QbIEKL6T4Q5twplP0r6fia5nna2FQJuS-DQIRKYwyEkeDoTORXBYrEPS4JwrLnuBzfacE8DoXWvtVNyqIyOypiQJ9Emiyt04ZCavFDzryrwR.3dIlWIqNYkbUc6mE3KCyCJuyrbGbht5tFicE0mp6syg
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",Frosinone vs Lazio - DAZN SPORTS
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=Udgs5bTsVGOAC-7sd0BvVqvAw7wfTkE0R2gSYzxb3OOLjB-WI4yJMysGdEJf-GnJq_3LAgW_AhpMELL-Ca5beIKIpBWVdF8jQCGGKqCsVFBEKGYYH2CGbZS99D0GnZAQn1YqJjFQDGBbyLYTKvaiWguCPCR1jh7AULxFSICLSKbDMpiDlRa-3G4XOnQxzWqIsS6x9vV2_q7OWcr3etvqNifHpBofoEIsxVIIqu6fsPQY4ecrdgusOtKyshnQyamU.iwfymWbnlIhDXDkiZgY10a9880E-TJryn4h4-EQHTo0
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",Frosinone vs Lazio - DAZN SPORTS - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=83d85f5dc82b24f21048a402d96b35c4:fd9ab5e05f3568e359a259d3928113de
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/2ndtga1njq/out/v1/bae7a423143f4ab993b74d5624fb6165/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",Frosinone vs Lazio - PARAMOUNT+ - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=744b9b0c131e33164fb3deca3dee8c05:83f68cb31d2fb4c00443358b42a308f4
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/d6luyoq7f6/out/v1/8a4e7d29f6024f45b1f35ee1e30ea64d/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",Frosinone vs Lazio - FUBO SPORTS - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4zomejgnew/out/v1/aaaab12c95924d80a77f87f7c745782a/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",Frosinone vs Lazio - DAZN ITALIA - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=84636b8007ce910fa92392b857aad4dd:d0c68500952d561c35c20157c0952361
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/banbjfehju/out/v1/fbf2260ed8e84c03b543359d5ac82e73/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",Frosinone vs Lazio - CBS SPORTS - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
+#EXTHTTP:{"Origin": "https://amazon.com"}
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",Frosinone vs Lazio - SPORT 1 CZ - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
+https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",Frosinone vs Lazio - Arabic HD
+#EXTVLCOPT:http-referrer=https://66666superkpra.blogspot.com/
+#EXTHTTP:{"Origin": "https://66666superkpra.blogspot.com"}
+https://hfthertjhrtjhrtjhrt.sir-tv.buzz/my/6/index.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",Frosinone vs Lazio - FAST HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel5/off-tvc?is_off_add=false
+https://live1.quickscoreboardz.com/live/channel5.flv?wsSecret=303893d7bc886e2f1983bae892e9a769&wsABSTime=1797655729
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",Frosinone vs Lazio - LOW SERVER
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=wkvlVTVx62czNNK11v7d8UYX1aVtU1_ibGhCxSMtQJA-JLskq2Ezm2BnNVTD7zdJcxGpluNqp4qAq6W7aK3lWRZygIKD8CVRqW_pKvRcvrn3aSGXwp4LmRWKgJlhJRamJ3nZTrEZotjSy5Ej9gm-Yh7Sw8UYyBJDRk4daGpgDxeu-GI7BZKOSmVVA2Fr-fJbXueqaofL08q4zedroB5NnUE2chBZ1yTDS_fSflweOiup2QNyiIpTA-QUAthtHo3D6wQGBpI2Em_wZLryM4K7w6rY79-3rfLo3ZLe0M2jwAecFmxYJj5NlwtGIZNUPxol8UNXguTxRJPXOJsJ2Rw3rKawYmcMqD-PdwWXWyaSfeVXsAfX2wkIVP6S9w0fDOb-Nz8lPpnO_bjKm4gBEJYazw.097vEcZ40fKnMU7lTb5sYEyZ3Frb8QFVkfF3kTT_HBQ
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://imgs.fubo.tv/s/gracenote/assets/assets/GNLZZGG002P23FQ.png?dpr=2&trim=alpha&auto=format&fit=max&w=3840",Florida Atlantic vs Connecticut - TSN SPORTS
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=4Qzk3AAUsWRZYvPEzbE9CcIKpsSQlAX30Vx64cgcY9ycp2NCQrKG4ssUzi-03qCI18nDbBump9QRpa9hUvIT7gCNtJTEN2Pxu3n-JFosuz9VSvD3MlE4XzNGWiRz6-W8vB2Qb8cc0CPffSLLdMlEn88EfWsWGP6QbJOGDDF6DlYGXJK3fkcT27vlPwqP0SFE24XkFr7tzmNbbGidWpSHLCVSomHDm0XM0l9ScViCrcKQWmfIDRqq-KG0vCSq4Eb4Avo7H8ezrMVWbvjq0u4nS-L2NEbr5wTm41JuJjnvXr7rOCvN3e_Gh-eipAKXl8V13PmWlMb4WXeIJBPtCwYprs_6t7nSHA9F6XhEzMbChzRmiSM-iK3RqVyVOkLZUsUebO8H4fJQrhdX6zFIcSzd-6ExMT_9cj0NDAjdDz0097k.AT0BG5XdrYZl7qu24Hiys8xnC2xBVU-Z7kQOsP5Rv1c
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=ILxPSgFG8FkGguBsS3ylJuX-NF5U6yAHg9rNVEYODM_cjk3jhGzZ0Eqbv3E159jRKnKrQJEdtxejVrnjmxXzgMpCI8P66YWeHxdCrD2xHxl8EgwPiz94XeEBV4wZL2sxjuFQwCF0GtHUXbS-YZ798pqItS7iLykIiDo6O57JfLHILz_vcNEsh9OZcPnwuQoo-GYsySSX9bYo7g305C_wYjDyeupXVzYBqxsCBFbs7HyMMGlA9WB9TjXwFwcdh93EAwOVYchIFA4To0XT6N7YTCEskvThvKcr-esMJaLbdQltT1TYruzHxHssKeQ2dOECyN3qwDVDJj8kd6tDEyyjjX2Whrifxbd23WtcxEPowQoN7ZGwr8QloJPQowJ6iqM25ijkB0Ldc7drOm_BVNcJNqEygA78xZwnKm5Jx_4mB_I.QNOIfoPqjchwVE87m0grlgFol5mE34dzpI-AnXgtWuY
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.fotmob.com/image_resources/logo/leaguelogo/134.png",Nice vs Toulouse - SERVER 1
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=3zqrcE1ha84fh2ER4eeK8rSAXI78t5pNhX15Ib1QMQ7BjopwajTbwd3zOcbpV2tMM6OSKPWUtVet2RiMVJp7KsCVBYC2nQWOovmPXWOR0QkIsnTd34TAriaJx0wh-lEqH--o2ZFRrH_jcnDpxagSQgXZjjPHQHiGqaX20joAuM33DdtnbcXlbwC8krNM5_-3iE44rxshJNPy7IuXAFOCWJWtS8R3By6AweF05zKBY6nJdU8JDNX4t5Xb-RtKlLkPBjkxYFMSLmcu-yFWGyLVStGszLaGTjq_FDHJeHKq9PE.KbreVq3ovaDkNhkhAtlGVM_IO1ISO_rA1fglPuutAIE
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.fotmob.com/image_resources/logo/leaguelogo/134.png",Nimes vs Cannes - SERVER 1
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=ufCXwXCxYoLQJ04JkG2TbyYLOcoKop34Uonc4ZqmcHGofmax6TR8IoR1CtBKmDyDhSDfdYzBf2yrjeXMT1qRjGXVcoX7Dv5N5j4cVvYV34IelN4I3nZuyYVIPpflmn7hfJr4_pBowTwa5gWIq66-RHE_oMkMEm3rb9XE1KBlXDJOgvljVTLXkc8mRhBr4Aa4T4gb1_jakUz1oSZv0diZ4RxCQCHPuDeeQNIQoaZ-rrGxitBdxFWktT28dRH2yp8-5Y-A7CW34q0U3XYXMzP3imYq6Cry0J-wuAhB7-87XUk.hcOXb2K1oqSaFS7HNgmP3QZS4pX4w31bQmV6OZEn3dY
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=CR29iDYLrI1hI7OyE5gbNeNZDzuXRlEAsA33n0eCiyZj91B1UilMyuzVGVfqWhhosNxQ2XofLPIGsozs4RpEG7I1AB_h556lHFCiX-xmLpcli8-0heIRaN9W6e1dBhJHt1xXtHO7ybHBb4diPs4dQzg8Cc3KyuC1WcKdF9woRxOcxdXo5I9EcNs4FLoGUKVeJuTbQk0hAJLodcCa6f1DZCWXfeP1rUdoly90mWWjcaoi8TmVTl7ijtm9JxpM_MPMF4O4xhrdox9mZ-wyLMv0Swvsepg6AR8enxUONMFU4Ts.qcZMSJJr9Oh3ByqOt2-DpGB5dzXboaY7KDL9nPFkp28
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.fotmob.com/image_resources/logo/leaguelogo/134.png",Reims vs Rouen - SERVER 1
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=lU8C-UA7q2qpnGY6TJy7yFAPCeK9LfVCQab5AeMAPUaf0xjQ2ruoBxb0FXybKYCNVxhi6FMpvnyCbbpcXPIQBJw7WaBDsth_llbO6pv15GRQVDjqt3yAPYlqzjw1R--jeT6o7htIGKvDOKmeoEBWASqGkWwd48Y4cIMDV2ZVZ3q8rlK9hEfXbohMif6An83JcHDGbZX4lcoTs5aoPRhmbjwsyJl3FnCaenIMLMkL-HLsDmQ8mm07JjNxDIz8vp3UR8-GuTj1Sc0vltaz09YvIcavpuMreoy7Qv-68M9TIYA.Fst__6mzeOYQAq6yHH2iGRvkbC5HCBxAXxCy8dl2DBE
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=EfqEyouwhWW7rh-UCWg30Iw01LhvOnJXunAG-dSbHp6CmSLX4h5iJPAY_OKqbNKmWJdcP7MewfOAzlsFluw4NOEofDHhA8SnsPtKEL53ye7dS6XIL-n38JIsLVmSf4O5wjIEPpad14cuOXz4RL7o4xIqD4O8gILynW58djTm26z55ffEK02MjvipOyP2bHcL0R4WOuvEi2U5dAaC2SbgJ4RWlCSKxpKTrqvA_vEbTsWdRpG9pDISayXiB8oIjhWwYgr7lB053WKvq9U0dFqdQSJy8l48W7AvyB7EvC2UIKY.URrccmcGN8S1tgP4eabW5m4kzH_L5epFF4Z-7MXLz-I
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://assets.football-logos.cc/logos/croatia/700x700/croatian-football-league.9da7d14b.png",Istra 1961 vs NK Osijek - SERVER 1
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=o6XIaSigxHjbtClwzBtwr0Gisai0GTi6SJlWp0MF-nU3A9E1yLQrUSWvobp2BkqkglkZ8CN9pPogFzY9rsHPg5BlHYw5jdZ9CPkViDAlFlTHtcGP40Wb0D3uOeRh0pJc3JUud8bgJwD2u-AYWNoWVB2I60Skef9ctzSezpNS4H42j0giDDJqLU-3S-9_gC1ljD9GaT9ab0TtTKFTI_FSAUMuf87fKFaWxzY_rQt0pHx5Vd4xOaLCr883LVxpQXuKJKsRSpeItkzuRFXz3yPD42Llf7s_fL3IQwNO3eK4-zE.s85QJV6wqLeT14qozxf2Ts_7TnxcPx-i1h8SbQcLNEc
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=BUyMS1qDJdlv5jPtQI_927gMwV4aDISO1lObn3mEgA0SeLf76XsIuK5qSb6PK7Hj3MxonQ7M2LHHkB2V5SJ0UHEe6BadFn1bmkvwbYB-PX2juJr37sSlVjPAMy01o0Yk3jesYyCG1Z4eCRQi20otrZSd21q5MXxp9aIVIPtcv7fHu-nunQJcc3XJDWLRxMcPmMgJH_75nKxtqtvkL1-SWzOhoe_xpohHK5r0x-FBJmQhv4QqxbR8Z4BKKoJGSNnisUvUnkz2R27hCnoK8HsV3x6ggXKhNjhIcUtWULaXwE8.skQvF3y0gkVM5lVLboHkrCjfC7d_Lq14o-0Ilume64I
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://media.api-sports.io/football/leagues/82.png",Eintracht Frankfurt W vs SC Freiburg W - SERVER 1
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=MmDchBFFsWJHam5ERORIHaP2t5Z4bMLMndnEqzTwSEEIrkCfExV1Kd56VBQUu0pLZnfCi2M5c3X3QaFMhPyG983e4LLy-FCGRA9aRw--ifQTmhUnXqDf1sbPyQU1DH6RfhLFLNHx6VtlReB8mcD1E5uq3oF3cFBX03fR22fz8uONP2MsyXohcw3kIWVO5c6gCcFmhk4N1Q2WVOLuYK3-fK78ioDssRhIeCnhzIoueeugb0Mx8Ht4TAOF4e2ctANaWXdLGsUfKTZbzHkSXqtm3qbW5AmcB_RYsJAl6hpGkBs.Wr7qbXH6gmPvYMv7l-p0899mrLDUsu9mJFoD-m8HWXo
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://cdn.footystats.org/img/competitions/turkey-1-lig.png",Bursaspor vs Ümraniyespor - SERVER 1
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=r3Db1JEYvsj2t3_KQg3HOgAAzHLdbCS5ExUYSKAJTrRA_ixNa4IxIdtL_acvY-Hsz7GHVLJCqWkdJV0hYll4lScaCA-cQAu21bI3BJjryKJHjvJdYqja7qSieOjwm8b4Gej6w8MG9U8NIaCoGiwCDYT9V8L0cG93xw8v_dyMx4Uf0dcBffhSwjTEIf4OKc36418KpNbWWbFnpyMcNVog71BPmFzA7yJH3ck55zn_copFEkdcD_MLLFL7wGiMiGtPcYj9eJUampVVpFYIlunIQApRoo13C1OyRp67ssA_e8E.uToiElojvYIK15us-Xko8kopr1fu6KfF9sbkpiLg5ZA
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.fotmob.com/image_resources/logo/leaguelogo/71.png",Kasımpaşa vs Fenerbahçe - BeIN SPORTS
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=EZa6Xm_iYhcrurtn41fvlQQhHuvr-s8RcmOAuko2JGnqAhOTwUwyU_CFt06kbyUT8gnsN52r_FwBNt_CoGVisrM1GYoOTpD_nyeOv4aHyhmQVtOERDxYYJO39YCbq0GvumgMAGGXsRqSjT2UO3MMa2a5cKRYMdxn3SkspmXZ-1zia2_2CK2OyIpd8KjGdORPaOGRClMy_4R-8jgkzDkq_-8KWju_pazsH7_ZKtOhwpKVOQuHqcCIk4uugC5geSp7.8OfV7aH9WnPxYACXrOYUg06TBvNlCU-6RiUYV4J0Qog
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",Scottish Open 2026 - TNT SPORTS 1 - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -51,19 +99,16 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/dash/enc/48ywi9f1xa/out/v1/32245ff
 https://dash2.antik.sk/stream/nvidia_eurosport1/playlist_cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",Scottish Open 2026 - TABLE 1 SD
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=ILkH8_8ozL87M_i1Bu5ZQt9ywjnYiGwV4E_u59iGyJNYVMnppdmkdZ8kUHLAHDwpKhnIBv3eTPSV8ErfkbV8V7sdZhlODqe1BosmkRmw4cp2LBdhWQjSTkJ_OQaFcOIU1W79bXc2r_m4mHbgHgG8lbrmMdwLbLL2WKC8nRqJDxqd61eIYN0bjzGGBcJiZ1Or7B3fj3EY8EViuV2unhQlVvFu6iGRzRdlQOkt4touqnEqwMyHJxkGiXdvQFIQvRx4zJM9VdYo5GQKlrik8pSTbtExHAkZm4k3Iw7OAgrjiyoDAf8bgpldfDq3sJEfG3qand9pK7Dx8k8uRHnTU_IdyvmaHMZ6mMojkXpmuw36ICMORuAKIOJNXuE6_hVGEDyYS_NTAG0CQkcktQ12mU35lQ.GC0PQs74QnU0Xrae5qwEOVimc8J9fWRvMxA9PSdwqRM
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=gwO5VJpr8Ad5I2LZG8oHv8xdI2wmRleZ5d3PCGmQoyiCcGLGtMFDDc4oSCHGrDv-M8IpXKqT9H--eCsN0JzzoPhoysbQtq0mXe5O_U_OrFI6tZGpT7HrlybVS6HOe1ksvIlm9YvGQRvQTvoLaakOAPjpopwjwHeLN8Wzdl5wU5Av9Vl6IO7ZUQMJ1rFjmDwj2AwYxNVVXc2236JzcjD7-pwZ9nL5rXepGsTyQGy_Pl2iOzf-GLPRIzGtef2SGNSSteojSr6N--9CvoggLVJS49A5NSyBI_GFfAOPNZWcRxM9yGWFIUFqLG_4b8yjLmMYIYS2QtZ3_lCbFcoa6UYKjDZWnIWSj0rJMDOS7lkKMtKjZGxSfAJc08lOYyVd_wDjx_N3zgiU61TqzVS_bGv0zg.mdLa5cZj9R9xsB9nMeidQsKL6jb01ejv2IOxum0M0CU
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",Scottish Open 2026 - TABLE 2 SD
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=CMaEq3EipjEUeFIIxr8BmSak3alk18RwpGXAA0DsCLmXFrQmuqLNER2BGdRQ77O76RwYrjG9MuFH-cCu1w7czp6RHkOsBATTUaaOh7PAs5EVjJxNQ1j3xIof71JnR5LfR824fdutowHT661PWd1KlXAjNbAHlO_XBdsWnou41Xunz5HTggWdCYWgJYmu1yEfj71MxFDhTEFfCNA0ijHV3g4rsCNgJLre0LU1NCJwWfD68t7gJSS3Vq5Y4tQnWOvrL4DDyUbU0GS8HN2YmEtxyeZ2wMYtxDkD4Y-5Q4xa2ziXBzndlI0t4NMpbE_SLj_o5VkBcTsrg_nGvn0vcLv0UOT7dwb_rj8P0tJBL20gMhCSFsM2YIuawMVGT7_TWm7aulXw-CPURRGmyHa0iSEcwA.HB_Dfc438cp8W82uf9OX91Ngtdq1ruB578vhLBAfbOs
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",Ottawa Senators vs Chicago Blackhawks - TSN SPORTS
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=wSjLaova5RPGh0WWlMxrEQx19rwwnvsMBgWYKTkjW8oK8SejmZgGLb7q7TH-L2It4vM64K_2OgqaWYuuevTcAc_12hz1uNurHNulIZl935KvWCbnGnad8uvAOAJIysy77_yLlmL365R_4-gf8lRmAvlDXvFkQqdYN140c5iEcRtJSGdDQVG75njFsBkgDIVJP7-7fmLccvQ-2G3pCc35XpCuPjcCLHAbwPZWjwS7l0h8PBd-ITFYX45Zs9o3FPM0V633BBA0NuLVrE-Rj54VWtRpmPGiH6xMIo7rUD-RPVPCqvh7dpySJxc0XFFPtPprfe_6j0iNoe4oJbokQUjVbVCyeRLZ3jJbMehxCDcU5uaP4rxUUZkMHGpTAp811U9bGXncCSTPIfhkrk99TLsg8xKKYMPxyLMPbfjaMtWv12g.Pq5-r_jV1-lmTbyqOfwZj7dySQVXZcFgxAE3GZ8Unzo
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=Um7tSxLMIBxfp3Kf4zmpww5h8Thf6lBTgwZ3hDTeTU_ZLBDuaI33zNES_H5HjhTcNZVkj3z6yolDAZ6n2HqiW9OoOzPAeNTIznudyl4NOHGCQy_0zYwufG92ZOOja1xFNf1dBNX4rTRFJKEcWhKLiwKIJVhSLrDDpIb3QgZzRqrFdd-TdMN1umCZUFyxQTOnEcNTheMR-36MhzkzAmcdDij7Q7Tw3M9kDOWo-9_oiK5y0GwZHaoroaoSoEwoFn2sN3VgpsS8FgOZFrdu_d6WQBsRAP-pjkcO2ZhjfeZNLg2mSvlLs4qW-Iu-7IfE3LAZ1rBbelPt6MACrfT1peozJJkE-SgeWa29NxD_HPS0Rw0hicGTHwzIdz3AjGSYV53j72hrjIdZ402L64ZLJPVJjw.i3GLL6sxFaCeb53kTnW4GZ82a6sxpICMjijqWu2Lk9M
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://cdn.onefc.com/wp-content/uploads/2026/09/261218-BKK-OFF183_TIC43-1800x1200px-1.jpg",ONE FRIDAY FIGHTS 183 - ONE FIGHT
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=_veAeqIBhbXgDAvc_I3MwBzOG-n5EMO6l_TMvNU3ZeZ2BopKJ69SOW1eQRkYor7p-efxVqFYREKtTy89zdkwySm4QrCnV3y5j6cF8ufIC85ueQ6o79lEme6avTadjZBzJ4H7y9uonIwMn_b4N8p0eaHY2XBnXGzFrUP6R5IbiQ7K3X0dD2c_2h4AQjirocmnHZKqTo9B9SuMnVDsG9iNsgOhdZ6KUR-axRltYLr7QbBjaWebYbVRR4_R7Prc_NYXyRgB591C8wvOsz1d-E4PN3yrWXFjVdcmvJIgMFcCeDzcNTI1wkILGUnLTnd_29YW9i2yuHVUsZRm_aXGzhcK7p8NFtch_ekXsYoeGKh6vhiUDR5hezMtJYmPHakReGwwNwKzFzI0uwfpdAK6CKxtBshC_IvIGMJkltMiBGM2VjTqaBjK6rnW1-2RAY05oY2SJbmfjOm5vBRutjb3veg4FqeNnGfpXQfYV-_5jjIexDA.G81gNB-a4sw6O-thfmk4r46pK8ngDDVfZhwOVGaZ8Rc
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=m0qN0y5ygzO5EFZUKHDM1BLiK5XyPwxI-phvJNO8wJyCJc8QkVDrxhSBi90WQrhgXC8mzk-iVPJFup_r7tv1B6dOuM8roQOw9HpDhvRtG2UuB-3XEiLWit9SF_mXaTKrfdPPnVSwkpsUj7v9CoAz7Gja91XpgVFAeWIRWKj8BTBkteyVqQc6Dy_kapHFQTGj66_Zn21Hpkq4nFFk7OB3nqNMPYdiHn9LFGL3982bWBYZQnHh55fcJa_Bzhm64-m6ZGQqE4yx5REaM8APDG0xQN7mTFXQjaYeVfIprsLkWExyqJiJT-ib_UkvqlpgS5faXdfTfBONKUlSazviwx2UHhFolNOmWxAITGVnA5OibY9n0n-F6Wq-X3mCmtsUpchip7FOFWlL7WCVZGsSQZw7YEvQvvWdlVRqlyoRVO7sGmILhQZZQ0RGrPqWotOIkcKHFiJ-6X10heIHZydW4FzH0oL__yAhaxAx09Uu8CEYejI.9bdsDV_oWanhEZGuPHjuevxQLOa6XhKfYMAiK4zDFF4
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://static.flashscore.com/res/image/data/2FKQ78ld-jRkCGqt8.png",IK Oskarshamn vs Leksand - SERVER 1
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=KyTKYzAlzyLJlyoBOwh8NgVQKEX53SgVRT0Q6BcbhWWjJpIYOPe7G_0OeMLPPgK8TDiL97f0vHlWvNCe-g7ZgO30R7Xa1xauTXUe1rpj6h8g8DQqTmByL10S9ohHBQtYy_C5M_PpsORNj7Rcm46enydpe1BbIcf-vqTXkaRxsZZFCvRUhlODQSk-rhnrT1J-.fwkXxdin7yTZoEfVq5g-ibcNIVr20SSTBIE6myO4rco
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=XjrC6CxFX69mLJhzYjZrleYUCuELhuQ6BbEMaTyIVoGjAkn5n70Ufx6adWxjAqjIK_ZnMnGTd-i8nw2os3-SOfvLQEMfka27J2mgEm3Q3h17f5bzTpFSFSdAxJ93tikoNbC5c_Olo8fkT8RvrsC1RE62kyks7AitPhq5djeVgQeo1zE95PT3IMCRtUISisrl.-Hek7n_gtjEryheZ9xPLAthx1_A2AWll365SG-FpY1k
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
