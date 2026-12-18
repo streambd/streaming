@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-18 04:20:20 UTC
+# Auto-Updated via Actions at: 2026-12-18 04:25:16 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -36,7 +36,7 @@ https://live.msnetworks.net/ten-sports/master.m3u8
 https://live.msnetworks.net/ptv-sports/master.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",Australia vs New Zealand - SD STREAM
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=nxAxYp7bQ2TycQtyH_3LlkGTPV-Uo9IPR5_clBlSrehyKS-E8iee0amE_ufaZJb3iBHKAEjR-SZyCzh80-czMIGjrB6GSS_0vxRTZ21aesD_6o8MQaE_AymAI-BaYzR5Wy5p6I6vBNRAlq2bFOQhTAOjgyI7GCGvvVf53GPCOkLRHpkXvkqJKno5OhS-Wp-3xcCphREUtQgGi0P5GVe__g8EhJc9mrKJKT3G6HOx7RlfLiyVmPW_hkyeHZmt_d2gVxPArt4lPbBh6A1CG__zIRxvehg3vHVubxN7BsBJ_TMLThQ5xpt_KrC_p3-2Y0XTFWtTPjXpib8JVnvZu_AumCJLFFrBQBJN4kfHjt8WrE5UKzbjUBU3N-mfSF5oNi49WRxCg2FSZPvzK7BTxkAMCg.ascr5omK_dHI0YOiK3Gp0shmuljibm-uthi7-QLcSac
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=9mYGAekoi4Hhj8XPNDsgoH8ZML2L_cN-BOFgujAofV4b4aS8Rrx12-qHMW6j5gVSmvWgjcn9CdQNMUFJ5Py1p1PlotvXm9gNJeQj0hE9MhnnsZoNfI5JosyGfXEDSbFuthSUxD8wRPabJ0VtfVFF5LvVzCd-0K_vufRpDCSLufFs6zexixBhPmMEwpzUdpEGjurMlwS9-SWzr0y2MBf3IfFoJz5ZLR30ljXoXtIuHuUs149jkzWBOYjXFfdo7s3z0sHLhMIQRSMl1VEn7v55W_MDvJMTzwexNmIOIpomF_1tHuTU39TFo_Ptz-cpuDCLYevHnPcUJh4mB7Ze2Rn7AJcJpGAU4TERbTAEGaG8fIznMdg6Yv2ak-y9iJzTugYlxjHlvaXsf6l4pVjtyp1o0w.ice3N-C0QCezPIsn7XkHfYWPE9AFBGEYwkT5W-fdjws
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",New Zealand Women vs Bangladesh Women - TNT SPORTS - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -69,13 +69,22 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w8kwdfmlgs/out/v1/3aa321e477504937a439b602e078eb18/cenc.mpd
 
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",Denver Nuggets vs Atlanta Hawks - AQ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
+https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/3eb39dc9-8369-46d7-b551-b67557024ea5/master.m3u8
+
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",Denver Nuggets vs Atlanta Hawks - Live TV Live
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=gXVp2hTf3gIF3_yhRUI8o0breUc01p0yv4OZO9b1TBRTxw_KOZ_VLPAN31bKj0glOQpQ24fjEwr2fzAQDTOZKdl1qhYheFIm3qT1nDZbI96mhZwfbkQiOzTCfeK_QT9k5W2Vi9X2DhosPHqeOAEPKWBAEclMnUpAtjlDrHaMmt7-f9vK86U28Csd7Wj21DgIOBMPVpv7rsux7TAum-dspY8BDyglkvIYKXPyXSMJHwQgDPzxfCHf3aIcgSPR1eVNtu11KcUAtC_I32SpgUHjPT6X5wERzqxSuAMTgvSAB9nSaORj1696pWFzppezNYuAcTN0JIIrqROQb_GOQL5IJCEI1Xf_EGSwIiFzWkclJCmEzJqC7Sqhx21C9VZzNGMP96xVfskBWrIxt-oK4WkpUQ.X8zpQJWEbSmg2Hy-goTMZzTbGjqw6PdaNUPv1jrcTiI
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=XRBmKwXc62BckPRiwUjmrmkU8W9HnQaIu5P-M_-J1tBQ35u5M41xMsMPSk5a1RZPz9GveZLQYDg3v23nbhVyfcRhDB7dOKpFAS3FW0cF4TzqLu1SI0NK4pTku-bLrixB6ExHtqnyZwd-27I_TrgLbpQ894DqTUvGMddhMcHsm_QymxdsYAiwXzSQpWzQ8eIYW9dn-jAtTCv7Tr1pAboH9ZMO6IHI_9SZ1Uuz2CoLwBnVyeNLMZo1PhFYqiUez10JCSi0cQmL_MuS1CyIubRypijKkPkKWci8Fu_b7VvY3NCPNZxs__ZcQSgusFYG2FZ1PX9TgXXLo6BpuVht27RWfqrZOFLpAogPNwoXW93pky-sf0Wje8p5g4FroWyI9P8pqKKQt3zrvo9Ni6r53fXF9Q.OlV_0NeGt_0xDQX0F-KBuuGc-3940JVgdAC08_PBy7M
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",Denver Nuggets vs Atlanta Hawks - FAST HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel25/off-tvc?is_off_add=false
 https://live3979.zundrixmediapipeline.com/live/channel25.flv
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",Denver Nuggets vs Atlanta Hawks - SD STREAM
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=N6ZD1lvIhE2JaF31IUFRUNMlnKscgadEYCe__sO6QUQxWrBuMNwXP1uaq1_PUJTvJz1zWYwv1Ty1hOtn5FpTs3Sjzrp8r20BBZk-ShHsPxA_GOwsQ7rk6GzyxuxYIuQHtliJNaQx23NQHkp1TB7aoy8ri-z4e83SSYjP5aC565S-Alqder-12mAQlSXnXs8V_iO3MjfQ4-VdHwkv1vTmnAhkG-BJPrQqGk5Nki-NEPx8HEutQE0o5N1ZdvLqrO39MXhpExH8jDPXWmPNfxrI33jG9t5DjLYPCd_p8GuGVX82IRLW2Ov9QyNhsc5u8KMuQCO2h6g3-fhyItWkRd24HuO5UqGP3yXem8ajvsFTTEl9imV1Ayav75JoLuNJ31jpWX0JQ2NWwWbjZ2JzSQdQeg.okEjJAOggx0IT7YP9YcAA40KCsdjLU6-ZpJDSMP0848
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",Utah Mammoth vs Carolina Hurricanes - Live TV Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
