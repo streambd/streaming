@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-18 06:15:41 UTC
+# Auto-Updated via Actions at: 2026-12-18 06:20:25 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -36,7 +36,7 @@ https://live.msnetworks.net/ten-sports/master.m3u8
 https://live.msnetworks.net/ptv-sports/master.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",Australia vs New Zealand - SD STREAM
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=ivrHTd1iBFmSzRxWWjgNZZNuzeosKqdgO-DJobkDr2or-fXGwxG9m0pzZrMWFbZ--dnGCF5CGHYNeEkgzzAWn0RwMEyc78v38QciijCS1sPW8lTCduYPLrkexl-joNrvwEW2qmtUB1rG1kBJoN35p84Xgp89zGcgfMA5JNzW9dxxId3VmjwapN40Sw_mUGrI4h04YJpdMvHmalQ0A89tyuz-MxqFvKESGtuEB92wl49p9JFaC5VuRU4CqfbqsLJHCCISDtjr95ywzeADAC0pXfZCydYI9qJ4c_rx97ZvX4DnNsatVmvBffOfayDMF0zpbrGk5ut2G-4so5_DG59eEPSubBuASiotQI3RYd0dK7988zSlVGhJO9Cjcg9gyuL4gOx2PzSk62Ap5E-P5lqUeg.OQS6BAQxZAnsLWpwwWmP9y9YEPuzGPRPu7ENqY97yeM
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=je18JErteQlvX7LwbQOLx0E6ywi8oZaEPSIT77zIVu6kX-TEMZ3QO5ETd01fwtMOQlGgPizyAcBAXLCbaBPB1M6INM-cDDMzlsJtlVdgjHoBmKs1OaEKwsB6xqARUocILlnwIeqoRwG9nAGNgtNA_cg-uOrfdZAFbHrpRotiVV2xA0rpSyEczsp4GvI3fsvMFveTo5iGUoCOL16WgktFKI_VezfjNmGEGw8SM0aYPz8nm_o7FuBjeR33V0GU_E2mjNGsGd6LE568FpymT3odZgSCoDNTBcNmptJofgrtSKWgFgj3EadmMpu0pWPX5j_2vVUDCZFtBxIU52kkNf7cGSpUNSarKw18C1Fd8jC8fJVbweTnu4-m7YStn71PmaqSSPVCPtaYHIhYMFO3kzH4hw.f5sodKrV6h6z1NxE7BuV89pfdso2MfP30cPNWl9s5e8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",Sri Lanka W vs Pakistan W - WILLOW - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -64,10 +64,8 @@ https://in-mc-vod.fancode.com/mumbai/4251663_english_hls_07d9a9cc5173554_1ta-di_
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/39831/image/dark",Uganda vs United Arab Emirates - ICC TV - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=39bd302cdeed3710a89fb004d232ab67:9869f804ba18d7e508cbff781829221c
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0
-#EXTVLCOPT:http-referrer=https://www.icc-cricket.com/
-#EXTHTTP:{"Origin": "https://www.icc-cricket.com"}
-https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-07)/hdntl=exp=1797591871~acl=*%2fchannel(vcg-01-ch-hd-07)%2f*~id=2ac03f6e-df86-481e-a05f-ec1015c944ac~data=hdntl,QjtJTg%3d%3d~hmac=09f2f0745c07f010af1bcad4159475a69fb909a632e8074c950eaa09b1281031/manifest.mpd?vcfilter=4d9a5701-d859-4b77-b277-819191d09870&
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36
+https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-07)/hdntl=exp=1797601840~acl=*%2fchannel(vcg-01-ch-hd-07)%2f*~data=hdntl,QjtJTg%3d%3d~hmac=d2f5c8bd26b1c227b51e6eec8ac8ccd9829d2a969c13df2feb0463a07d4a2424/manifest.mpd?vcfilter=54b97764-7de2-46b3-af57-7976b4267c3e
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/39831/image/dark",Uganda vs United Arab Emirates - FANCODE [IND]
 #EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
