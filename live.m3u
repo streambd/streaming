@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-18 07:40:24 UTC
+# Auto-Updated via Actions at: 2026-12-18 07:45:24 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -36,12 +36,18 @@ https://live.msnetworks.net/ten-sports/master.m3u8
 https://live.msnetworks.net/ptv-sports/master.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",Australia vs New Zealand - SD STREAM
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=1BJmEeznUCw3NSLZX1FYmeflHIpbX8uLftfHs8ZM57DwRinJk1cUXzalkUYrmpA7WpB46dle_3Ukz4bl6eb8FeZ3W0ruSiSuEHfVmacoCPU_4vxyOnv6933do6C0WVdTUnTEiwvvaJXKSxgdVZNiSHoZ2faEuCVXV3Am13P4iA2SMEvzmzeEQJKTVNU3Eqansxq91camD5_m3n88UROadxEF6fKWMiJgQ7i-KZA5ky0viT-7b8Q4g3g5-t8eh562c0d-EVE4j_kjEw9hhtNfvauVEZkn1SVSpxiiXfgZBaYpCwPUGnjB8_ysPBPKF-4tVYmRXWtmUbMtn-2Kkj6fI7UYjVXm3-xXKT79Z9g-ORJhGwbyr9h8RBpRSo9kbqfznvIEHdYZ1kFbrFJHfHillQ.BA98e_eQSxXDe3-uMGBfv_nIansHEhB5BHamudTGGVU
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=GGShYbgaW0erVZrg3-HfAx9knLrvdiklYgmgsF1icILKEqE82NLS_D8CU2zAYWs3YYDQ5zt8wo_IdFQC4mMUr0Mf4C-IA7lMkb-kPyqN2kNPq39Jo1EHN5ziEtxXFEUXMpYn-mQeMrHZx0w4_0etYq2jxcqJZOVXdBWhwCa19KXAw_mlwSGobFwfpxe_1S5trsE97GaPPR1xls6KvD2Ht9_12iIkAMcF94zmURFGuIqCua4-ujdwmzAVizLZ8xo2epWZRjdYFcH3eXNYF3aw3onYTPyWx0Ab3UhQtvxv8st3_iQ8gpxCzIoDrbKZIqCVNnF544zYtDxmaibk54NN7ZoSmuBlyTw3JUJh_v8VZvD5QzmMStfcQc_s5avYXKvpIwHDExtyt1wxtfd0fKu6eg.bSlezKWJ2ksHIAcSjYJ2Ow0vOqLu3gAgCbpPsbEnOVg
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",Sri Lanka W vs Pakistan W - WILLOW - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=cb9a18b0dba2a871afd861b42f03e7f4:b4d3623359b55b3d16800490da97d8da
 https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/f5nxg7liet/out/v1/8bcbefdf88de4194b2c83bd552b66603/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",Sri Lanka W vs Pakistan W - SONYLIV PPV AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=8cc668ebd6b3d8c1350d57e41c1c0c7b:e419f6f72e13bceeb890fef3a4bd8072
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; CPH2631 Build/BP2A.250605.015; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/157.0.8103.50 Mobile Safari/537.36
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bxqg11g0so/out/v1/b88cbd8ef29d4330b17673bec2a12fe6/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",Sri Lanka W vs Pakistan W - SONYLIV ENG - AQ
 https://sonyeventsglobal.akamaized.net/hls/live/2105080/criclive1812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797611719~acl=/*~id=24573395030641357870648515309396~hmac=0dde13601a1631171200811e5789f76bee20de18ebdf9d77953e1c7834476d24
