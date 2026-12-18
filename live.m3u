@@ -1,41 +1,14 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-18 08:45:24 UTC
+# Auto-Updated via Actions at: 2026-12-18 08:50:24 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",Sri Lanka W vs Pakistan W - WILLOW - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=cb9a18b0dba2a871afd861b42f03e7f4:b4d3623359b55b3d16800490da97d8da
-https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/f5nxg7liet/out/v1/8bcbefdf88de4194b2c83bd552b66603/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",Sri Lanka W vs Pakistan W - SONYLIV PPV AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=8cc668ebd6b3d8c1350d57e41c1c0c7b:e419f6f72e13bceeb890fef3a4bd8072
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; CPH2631 Build/BP2A.250605.015; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/157.0.8103.50 Mobile Safari/537.36
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bxqg11g0so/out/v1/b88cbd8ef29d4330b17673bec2a12fe6/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",Sri Lanka W vs Pakistan W - SONYLIV ENG - AQ
-https://sonyeventsglobal.akamaized.net/hls/live/2105080/criclive1812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797611719~acl=/*~id=24573395030641357870648515309396~hmac=0dde13601a1631171200811e5789f76bee20de18ebdf9d77953e1c7834476d24
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",Sri Lanka W vs Pakistan W - STARZPLAY - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9
-https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",Sri Lanka W vs Pakistan W - WILLOW - ALT
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=70328959c4ac088a63bfe5778d130055:5aca5003d7a0a56e1cdcf140d8c9ff6c
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/tjkyrwyeic/out/v1/ee583f57283a4ffd86e2f315135908ce/cenc.mpd
-
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",Melbourne Stars vs Adelaide Strikers - WILLOW - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=c8b0d490b13aa90e5f317e74fcdd6c74:e570f606b1839bf1e4a746d729114c74
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0zhunlyffm/out/v1/39f3dcf3783f482cbcc95a2d395915a1/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",Melbourne Stars vs Adelaide Strikers - SKY CRICKET - AQ
-https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=7bnkGmSODWhSvD7xUkjZYw&e=2075749396&scheme=https
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",Melbourne Stars vs Adelaide Strikers - FANCODE - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -57,7 +30,7 @@ https://live.msnetworks.net/ten-sports/master.m3u8
 https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0zhunlyffm/out/v1/39f3dcf3783f482cbcc95a2d395915a1/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",Melbourne Stars vs Adelaide Strikers - SD STREAM
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=yzSbW0uwKv7_fJhgcpmy94Ml1XcC6aIFM2VttZ-Oepay9LY2E5eLP0ZhttltErF8827X7215S9jyvCYbde3jBc7eyDgcq2zZvZxMAYB9Ezvg9U2ld03TWr56fRHTOwAtAVotlKn0u0CmAJ92p-j-xFMSjVgbEs4mPQgnZRz5tHSt0auXgKrskN7R6X2tx-SmzcrcmQCFhkgfTGSrU6dtF2LQ-WPpp4xSw7bIKZxjz0ynssr3jzqSJy-pClQdPFlal6pmLjXzeVM2tPHNlUE3gO6lFSrgRdHcUeUYhXzkVIocziew1sRZ1TM6DLl4SPePsvjmHYscrf5YwTwIEMDAeFgB3yaIAh3FKyyxXKcxbTQIKd5DfxkPPr0Bc1Y7lZEV2P1pEg62c5I9E20PFDtmlA.RuSjhO8xyjH3BB0fYUi2wwDQSOIPZIhjHovlhHyUaRA
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=1K-6nVvcO-h7n3JWHi97_7XIHk3K9XySBkrqrWJr4tkDxM99H-IQN_E2RQPuF5DPsckzGnHW7BiqxrIccp40bXN4OF4KWOBqFCAt328YhrD2wmTzYxPS7cXpgZH6ZJ2UCpIoUsQ_FsItSoNOLJjIpRDUqchWVVOrdM2fjmI1YTdbDaUDQAuYSFXUlnRK07Q5kxCRljUE1jcGqioCUFU5glwkw__pmAbCcplhlOQlex0qy558Ar4agJWmTEaa58VFQ8dzq1fDlSK6MpC5gwyptL7Bj8DVoJrklNmh18EnIa9rJ1buE17ClF5BAHwWq-Tvj9h6nvuyaadmAx4QQ-fZ-Vy99sOatzchrZVMn5mB8nyNj0LVw3nF3Lr35B757_l_DaV2JsFuMexYKj1Td9f7YQ.xuS2fgy7UmXOpd5vdrYnjW5GGboO8IM3gSgDR2Ol77M
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",Melbourne Stars vs Adelaide Strikers - FANCODE [IND]
 #EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
@@ -93,7 +66,7 @@ https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea
 https://in-mc-vod.fancode.com/mumbai/4251128_english_hls_8c2b8e42e692856_1ta-di_h264/index.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",South Africa vs England - SD STREAM
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=a7IWJF5VzdvnX9QYW7WC-QzxYUQKz_1-g3LZSuooiXJKHAyd2PtGhS6v4qKDjEPUxHoa06qnXU8HOLR8PleQu3-vcvg8XsmbVWuHRxtD7Zl4tPQbJ9m77dZ4cxeXlIOkYVcPah6oF7HnxMAgRrF5626uXGBYmxLqt7dQBdv1rWlBMAb4_hBGZrH36MRrtsz06extXkvGHj5y_2qNWlAnTNMAZz3KuFrUvhDN9RF4tHJuXhv5rZ6KK3zxSY0CqgwLebK3TwX858XQL2eVF6VQMvXD3sdEoL9BtcsuqC49TmSu_QkwzW7TxpY4TFMXs9fKpgx6zgOq5OSMqygyhGdgFQhADItfBTpYJnO_zebQUVxtspvLJeo_Hj4NxTZeEEq-w6J6CWRZ8j9WIJLhz-5ooQ.SaGPE5y8GNYIaDdl8KEr65njqke8gMbcivY5aC2PjQY
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=s0L47j12CWKb3qZdFp1TQezWDsAdqwpYw5ZWkDF9LUTD8N2L6z5vARB-k5w6y_TBBBSPpWrhvsZNDVx16zv2ipC6z0zePjI4PChLId3m5BV8rgvqN2jOgQBUlLO5V58CsJgNeE167goTbRP9PAyT2_W2hH9Kc5EhtuBpOXrJenLVy3zQSy5_m0SBOQRojVLvNUAJkVzMR0cF3pdGYwkBByww85PsRE8_W-BRh71YCRCo8Mypy3y3VmZykuZQcMPeDD3qM1Btj8S3N2nR1rSrMg3psgNWqrCPXrTFTul5qJ2mNK0GQHvdyz0aQyyKdBFLlVPkOwLgbbY6sK6qyKEAVqqzRxbwl5Aefq1lEqC2U7B17Tro4NbUNYa5eccDFQKsSQ7pwjYNYYsEpXV2pKI4_g.BwvwRizJf5OOA3q3CGqns7nvjR2VoKrTAVSxF209qGs
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",Sri Lanka Women vs Australia Women - FANCODE [IND]
 #EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
