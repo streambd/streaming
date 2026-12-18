@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-17 23:55:20 UTC
+# Auto-Updated via Actions at: 2026-12-18 00:00:37 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -10,6 +10,62 @@
 #KODIPROP:inputstream.adaptive.license_key=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd
 
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",Indiana Pacers vs Portland Trail Blazers - Live TV Live
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=AXOAf7FZ_Lw3o4piwjXMB4-iZguPmgVHmnjZTpCn0_7FwY9_dd_qKf5VvUoB7PTMnqbJ1eKhj6qYWi8QvLg6w5AyQjOwXwCTRHAEVcd5bVPqM9gLNN5Pl9x7JQcboHuKDp7XN9rN3nxZSOX92OrMJl8Ruk9Mo-BIQYfbyncyvznIdn3VR-KcwUCAnyGnruhG-uawTF12_OBtETzjnQwH79vwPS3eJcjmlMsX9pzsCEfgf990zXUGDYqptTEcbfykynlvdyb_OoruzMrvSb6e-yrlY5oRAKUhIPCY6PKiDQql3bVigoQ1meOMfa7x_fMTawSmL2wrNcFSgBojjqLKfBPe5fgdUeN9AuZDfXJg8medRU8PgdQmJ3dlhOYgD5P-A-_89DlVVQLzy0ALBQfB9w.0ULCRUERg1FsvCoYRKU7hdbyT5OMHLpWYEbilja_nLs
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",Indiana Pacers vs Portland Trail Blazers - FAST HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel29/off-tvc?is_off_add=false
+https://live3979.zundrixmediapipeline.com/live/channel29.flv
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",Philadelphia 76ers vs Dallas Mavericks - TSN SPORTS - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=85b277daf5aae05833fe43a68f587968:d52d7e9bc0bcd98787efd547ac91eca0
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",Philadelphia 76ers vs Dallas Mavericks - Live TV Live
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=BshGCsUl8SzffMXj16o4H7mCzSx6dqLWiKgcmcmKbwGyVHQrDkrUu3TJjklp1uBtJrpB-7hO4Rh4eg6qbvqh3F-mYQWJ4IxJyXl2ENSF3QPxRunGbg8jzx8rHOl7GfzSOUYU5t9u4Dccu5OmtQePWArVbsrYuSv-09M-iDMlvi59DPDaHnVkHY4Sa7SINeQOewAJoQcYzEOHRuWZcpznSj2efre23YEgqmXOzZWCxcHsg4uUYHdYV7WIh2j736PHHhDdRgSSp0OMvWIJEQM7rkYshLeV84exHzr83nSrwyXjeqXAq7B7IeEFVAKv3bV1oW5pv9SJWnIIJAq2Bphnu8lTKq8Ej8yEyuOm3_w1sl0DM8BROvu5tOLCtfGeN90SBhsXmZLgJgzUFqrcTL-LTg.oqRzwHxU7zFU90CHEIl1m28AfqjR2LPDDveYHmYitGQ
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",Philadelphia 76ers vs Dallas Mavericks - FAST HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel27/off-tvc?is_off_add=false
+https://live3979.zundrixmediapipeline.com/live/channel27.flv
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",Pittsburgh Penguins vs Los Angeles Kings - Live TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
+https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/5030d067-8769-4d1d-97c6-df99cc7200a5/master.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",Columbus Blue Jackets vs Seattle Kraken - Live TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
+https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/742ef223-03e5-4512-81ac-0980d5a75fe6/master.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",Boston Bruins vs St. Louis Blues - PREMIER SPORTS - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",Boston Bruins vs St. Louis Blues - Live TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
+https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/31356017-9831-451a-b4b6-439f968011ca/master.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",Tampa Bay Lightning vs Calgary Flames - Live TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
+https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/8353299f-ffa8-4ffe-804b-3ee5a2750cdb/master.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",Washington Capitals vs Detroit Red Wings - Live TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
+https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/680cdff4-4671-47c4-9ffa-5de56501627f/master.m3u8
+
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
 # ==========================================
@@ -18,27 +74,6 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://flagcdn.com/w80/au.png",⏳ Australia vs England [CA • T20I Series] (02 Dec 2026 - 02:15 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",⏳ Indiana Pacers vs Portland Trail Blazers [NBA] (18 Dec 2026 - 06:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",⏳ Philadelphia 76ers vs Dallas Mavericks [NBA] (18 Dec 2026 - 06:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",⏳ Pittsburgh Penguins vs Los Angeles Kings [NHL] (18 Dec 2026 - 06:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",⏳ Columbus Blue Jackets vs Seattle Kraken [NHL] (18 Dec 2026 - 06:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",⏳ Boston Bruins vs St. Louis Blues [NHL] (18 Dec 2026 - 06:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",⏳ Tampa Bay Lightning vs Calgary Flames [NHL] (18 Dec 2026 - 06:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",⏳ Washington Capitals vs Detroit Red Wings [NHL] (18 Dec 2026 - 06:00 AM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",⏳ Australia vs New Zealand [Trans-Tasman Trophy] (18 Dec 2026 - 06:30 AM BD)
