@@ -1,15 +1,31 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-18 19:35:26 UTC
+# Auto-Updated via Actions at: 2026-12-18 19:40:28 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
 
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/53/image/dark",Hellas Verona vs Cremonese - LAB IT AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1b40ce99adf58bb5ac41d193e23b5d89:662697bbcbb8236d2290b16b2567b8f4
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/ndety23spm/out/v1/b51df00ca8d64090a53703fdf8d6056e/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/53/image/dark",Hellas Verona vs Cremonese - FOX SOCCER PLUS EN HD
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=EKnpgnbnV4B8Atkc1s1X0x3YLsAscU26-UfGPEqr1EVC0kHaqo12zR21MiFQrKsEO1hdnZtBgp5u_jepotIbnj5S3wd9HEnJJ8BT4Q4_nhnBmhAEVcC07CCPHXm9SRY2JfpLD15SJCzH6t0X0nhAUDDmU_WWhic7rB_DyQ6LZe4.7hpt-uLUT1sPIuq-xvI4Kdy_CR36aYFxiJ4e2SzlXRs
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/53/image/dark",Hellas Verona vs Cremonese - FAST HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel1/off-tvc?is_off_add=false
+https://live1.quickscoreboardz.com/live/channel1.flv?wsSecret=874880a29cb7aff8d00f65c846169e0b&wsABSTime=1797662094
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/53/image/dark",Hellas Verona vs Cremonese - SD STREAM
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=gH0y5NedvQ1n65noHllA3lVv4gsBFQ7gv1M_wbJPBylJJOLNXmsJv1pzkZOjJrqKnZzJzwI5npFSrgO1rnDqFXFsN0VEvMoB4ONOELHhjnX66oJAFzTawqjApC07yyXok-UqrS0-KTZeV6cQgCUk0GrSGb-mNfwCKoUssxCLMvre7S45u_3kjojIrn9BNYD4T5CdfuFDV1jctdFNSTtgrgIyB0mtp-kfOW9XUdkot8___s8LBJJVQQ7MsErZsq2t6qQFdUQ-ZK7NDbbyo_mzj0T0WqrkY1X8F1J3nfQbgssH_taabcbMOkw2AEjzuJysCGDXupe6X755WoSkKsbDkSRfww0rhVZGtUQx4cWJG2V15y8iS9e66zZnwYf7YWJ_ttY8Q-VIlu_Wl-pRzU7TOw.Oq5LmjurrmovfsGy6N6R1xYMBtbhlCjNFNXNFr9xZUY
+
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.fotmob.com/image_resources/logo/leaguelogo/134.png",Nimes vs Cannes - SERVER 1
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=0IK3atgDbp4aMFC5-f6tMJXhVT8m97GOtKoBvO98lchCAMqfEc5XJyCeNDLSl32s6vrkDQLpAn6hiDe2WWJO049aUAf2mt4BwYfS2oDm3EUMiNKb7pZb6N5YtFj8szowPB8qYFHQRsLijdQMV1o1pq4FbIaI2LoRHx3xiDWxI7jbSjIrwGz8ST73yTkkDVSf9GaOHBaYcQ3pekYX9YGL3-fmPShrfc2pOQD3G_a7N_DF71W2gO04n5sc2fYGUUl01FU4HC_KxfBdxUvwJxG99YLa02tx0WGaotizwMJ6O7k.S23SNLpU--C2AekLoOHp3Wo0cyeZ85-VD4Hm2773rlo
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=Z77zGc0UgWaCwdxhKkT3fha2v3n8-QlsfU1jD0PVO_hxjsZhJ2yt2MbBD_K7of2pn2wVa5yIbEVxlXfRZKLEgJw0vgx9QQF7kX6Ohsr65KxyQOkzflSdpvkl9z3styb5MtB4qb99OGCwcijiGASBOnw7tzGs8CJSGk5qIKBlYBl4Zduo-j3sjgPhwUSj5tI7wTFbuIXnwA8WRm2yryRwkDqo0KPVyPlH-N8vzIc-Wm1MiG8qzCMGVVJTFBDXKa_a2xKaGq01u1y_POuEHMRzJD-Jv5OZ56GO4Gl0569-pQg.l_ugHW83b7AWbDYphxSUB5ibJN_PUKia2sN1RwjDfvQ
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.fotmob.com/image_resources/logo/leaguelogo/134.png",Reims vs Rouen - SERVER 1
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=lTVmwt9VWGaCRcX3d31VAqtXOgL6W2tLB4ujdruPRQKZ4k1TgO69q2Slg_HpLgXze2HnMgfQynVOF7DUtVMjjveESV-med2MjFZVwiyniwYsQFAjCgu55js1CI23mlYSpDVgmbCkK7tvxX54qmgAqMsvzP_aEhYykhiohOtce6lRSClQ0RJJKpiO9o5xPJ8HEGtxzc0lAWKFfSzvpWN-WUEIF3Hd_PHn8nSJJhPCNQNNFXdcTAwgLXK0lL9NCzROmYlkVErtiGQGGlkj1SqZ5Jasqnjr4R51q38oGVvZlnc.mo70Mxn4LV8dSU4xoeX_4F5wXTugUgdlxmZGvpbHRiM
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=YbqpoJAAyMt2fYXl3pcFAKXEQyC-8J0YcrRJWLMgaiBPdrCh_PAe-9zmTm0lcD2YeZzEySjLxumNMH4Nt8B0-Rfs9X0su7hurLQlRXzWlcRu6XPKIsWXziSXGQBAZ10a_pCd-IJdDbVpS_pMC8MtcV8ZnSNNR_andqrkH09dL2n7GnsuW5gamlba0mr7xrDZFXT85Dttj8jStcnsGnF2KjhyzeEZz5V6wSVwl1tsWat9gYtdr2Q3ktBi2FrLX-RDA9h2_6KqJtpEssXPlCZ3NBG-KMyg5Ejy9oNW3A_JFqY.muIYZCjPo-ZMFmKdLBQ6pvYG10o4rKqvAAT2PC24GHY
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",Scottish Open 2026 - TNT SPORTS 1 - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -33,16 +49,16 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/dash/enc/48ywi9f1xa/out/v1/32245ff
 https://dash2.antik.sk/stream/nvidia_eurosport1/playlist_cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",Scottish Open 2026 - TABLE 1 SD
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=NZ2jEKC6R2cdxtSbQALXU-itd51XF0SXgUb2U0TG8uHwJQttbAyYXX5YhrAZ26wrxCCTYuuTVkD5pwaC6k85CJDJ7CvCLsqpaIoUwr3fckCchP8un6YqrRXckKreoIGRae812sItKqJaItFCZURaTjA08qqhgsDgqhBf8sPGs-ffSlzRMonDSxbGIb0Dkw45iVv4KIZjW5FANgPEM1exNfPznlECTI5DTjNk5fTGAwTS74j8krxx3A2-RggRmH3GkPYdY0BHv9sn034jlui8MOCxFUjGSuiB79WLoibYDg5xBF53AL2SYpPk-N6tgL6bfMNr5VZMaMDFQnQNH6S7lr-jdXmVcwVwdMcNXRwvjzQOFQwz9--6HbZsPo4YVRGZnGPKBKWKfDCtYID28uveSQ.bg6hnL1RW-AsFVe5KNCtvjrYBfrlQSKezUnyP-XCVKQ
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=IfbP5D_obUvPsv5-PuJiO7MWIzeMzN3YmGb9FiQ5MatjijdXAH0MCz1aulEpN5xSKocrY4QbfQYFIcFFrV_m-jK4eszMfLgkYdehagRymBR38X0ioNnnbWoXHcGUwc-Ovc3ueUqxhI8c7UyWI2svzbKn7pobdO2jQmGBww3aYb2SfvNRbVV6LHY710EF9SQI3HchEq7NwSRsHCe3mx-BXSTOd5hz4Oysky-gRKsibcQg89VNvV1_GqMV25GOJ4wF2EC5oxWL4WJWG-DRrlFLi0cgTlmY8vS42lclg5LenDbvtkrgI14OSmepb1emx11fYipkBUUh2qXPNcZ_DXf1eF0Cd-ClZUPC-B_AU6WZgz-xAXsuQx7ApbYpEkuvYSZnVbW7srwVWDTgINag9SvNqw.YUHizT9ULRll31Ur9MvLD0MGzQIrQwq4PbP7YunPuPg
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",Scottish Open 2026 - TABLE 2 SD
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=swScChWTjbza57R3JrIEJMpwicBjrd6rmyfpOcGWpC0XICTbOeTAkvASHnSqjGqlTEL9nchebRi_I4MIgx5asf2CacuVSIcJ4b8bhkjCMlJSst9WDerVIz6Y1zaKfa5i6hYQvPeutncvMxmGuNH04ep-HPzaswRC2htZSYySs6uaOE0o714g7KC9L4MY7_rqDxtgEayhstplex398PW6cC9T9eGu77rNdSpxWlFRHjtK7PB42cDswByyiyQE8FzMQCWeFpXY1oXHyx5_ND4Zy555EqQYXN95lCOu9-OtZyTLYLkWP8b9kHlwhE2SjxhJ6rWt9wdb3150eIgHhqfTkMuhxRIy8GoFs2-4-Rzs1OPVOjcjx13c2SqjpMpdbW9MkzJYyqFCl6y5hIKiMq4-EQ.VMl0NamvtKKH06tUuHJUdRL8q3fd5iu94nLXCgZNb2E
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=4uEUiHjAOV3NISTfgBek3JkfzT6a5hHgYvkiX462OTK-Kj1GimkEYmkoKOEewe3XFq9_a3ny2GlIZCqPbni0HQyWrqM65RGkY9ZJPZ_S8bBVtkjxud1Okt8cJLUYkGw3XRkfU106XlxF8XJWgMXWa873Zl2DcfL7o0VNgD1RCKzZAvwDOjDGwAoP0p3WMrisMXGhVGpBsLmBz6_eYJkylY_MkqcF_c4J7f78UetXIF0twoaQIgF8T_iurBV2qTk-0oyn69gHpKwsQPtI68Q_YziZAwq2QM21jjBpytxxbkFxg2Pg62kPkhEIn80eBQ-JAb_weQAzQ_TLF0dfBqnzjt2oGpdCFfrZuqOWPo8ZsSajPcdb13e3FDetjnmoaSo3PxUn7JqBnTy3BbAaVIrvFw.zVfq-G6JELae-olb_XtJwqsW3_Sg1GFl3o5_lRZI7uY
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://cdn.onefc.com/wp-content/uploads/2026/09/261218-BKK-OFF183_TIC43-1800x1200px-1.jpg",ONE FRIDAY FIGHTS 183 - ONE FIGHT
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=LdK8xkLizakvWLtKJMOTwJtso0WvK1Dbm5iG4ximnF96zXnbAEG7piAwWP7fuzzOqbdWY1IapO5t3P4W_yWfHBnBuaN2wchGpMypxOXz_3BqjiZ_Uyx6ghkEapvnvN8Ty5vJh7SFg8utkJ9LqnXN62aMJwQqQE-Cx_2ffHi4c6OxL1rNQZkKaMfY-fiBrtZpoUusBW7eMiJZLvHJjnAeWgWUt111qYirOSqJVfWYYoFfzb6kA0AlkEp5UcbXAHVwYjzBhuUbCDEvz5Lhh8N3SYgXNyA--cOOivnG7M_YBwJ_zB1OufMjoR2sUvcQeRkTEyWBS0YrFpVYdVb1wwricXAGU_dKjLiJhBlC9sp0pLPBR8tG7b5dP34TGdRhSvxtrK5xDIne3LBy_h1NDojXqVfL7-pclY4UC2QTDYk0n8_XDvSgfJZna_p-ey_HcGS71oHX4dF3YudsuL1oznHbgIaaAGshCJ-Zmq30HP5ykOI.ITxs0Iw2J5AbW6VKCnIiRXSi7sneYsMzcjXrcHgM_sE
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=s7xlXHxG1Pywcj91PyUrzcn-U4cYkuryOhSezKZ4Rx2aqp5ZTabbhDcXgYxgEgH_7uyAmLkBZVENcytLW3OKi9mGi-KHjNU7eFA0lHmUEK54T-98lqhGdE9WSCTkgCUP1JE5jx2tWKzcj6OqD5B1LaGbu12uyMCFPWbf-2N9J2yykfzOS0x9aF-1_mVu4g800vzaiSpcjQKSeBIyW7bdXJXmsMYCZAv7TRxkmislIApg1cWNzwUPeAd5LpgeYdo7X_6cA2GO1LgbglNr2kvPNbZRaaUnP0DulwQlLdxluyL-T9XgcbFJ8CnXgeoaM0Z5omF_doBmaapXjO9v_t9jgyA8uhB2prIYVMCuJ2V1id4XgXABgQvDiw-tpPxGGzRpcbwvQQIU5YIxtlJ0aIPB1sTEBcFopRIo5wJYr_2b5usg_tkuxUeCiQ-OrjeKpH8gkL0mT_djeLNICxScUT3O3_gxkibxeiDPv7WrNt0iYig.SMDiABlXA9JdXvk4_-dk7AxqJjhGFEjRDVdnT3rEu6o
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://static.flashscore.com/res/image/data/2FKQ78ld-jRkCGqt8.png",IK Oskarshamn vs Leksand - SERVER 1
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=NpJhJu8wu5Y60JFaiZ3Ygxd66wO8Na4kZJPIDaLah8zUd5E-5bY8hvbjv24stLtZyPL3wrXGZjWiICi256b49vsUiAAZCATer9SuuAOwL2_82FT_XK4arQ0BNoLmSCiXl0oeo_58wIJdnAMehJLMppVc6a2yuCmKpPtctsaDIh1eM6N9H2Laoci_IwASV6eF.gtHOirYZpCLD0xt1TyI8JnqxLDZd5mZzVARI8zueQxg
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=xNP-JuxQgPJQDxovGTVnA7yP_r333LGiRbE-g9yyWw_hDePImHwOmpACuR73MLyu4sUN9lrGYLYzmD9pY5Tru12362xTSW-oCLLbOUID4PNrGtOqUpjKoY7WjSWuVFc2ZmQuZB43bqW7yvzqJLHEZpFB5p_S1YatMMtpOg2ICm8UxrZFuWusmcp8wM28shvQ.WhFxBKQjoG9zYFaPvD5jM-oeFdeiK884HRsPlHp3Y24
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
