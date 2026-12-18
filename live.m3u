@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-18 05:55:16 UTC
+# Auto-Updated via Actions at: 2026-12-18 06:00:40 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -36,7 +36,7 @@ https://live.msnetworks.net/ten-sports/master.m3u8
 https://live.msnetworks.net/ptv-sports/master.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",Australia vs New Zealand - SD STREAM
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=JxH2uHS1HQY_OyPKf_I43xSkCatDYzm07UehiD-GnT5mtVqMST2iELVrsrv5eHoOzZYIzD_Tot4m35QPf6kZC1xVKg0sXDbwugv_Atu6fJgufQV7tFszmGi6ePeOqRpxCGe1a7n3nXhAfVFxZInpYj9nnMHSfPEuhunxYxkDrLc1rMu2Gp3_K_ViUUd0Na75SG85bjeSTfdRbB-58_qMalxzqZ-Kn9TJTtY1ptge7QfEYefrRcgm6CUIMtyVJr21nzBisuVPK6ThQmCLqcv3ZWhhvHqLfR-RGI2CIQ8i2Nq4BbDpQM41D2a_lm0xrGBs5Maicy4THNnJtmttWqemOT0StBicYDi9tBj-4o5kD3UIm-egzauADpqr-5RIy7tO82cy38gSq_0IwQ_YOhannQ.pSe0_BCihC1Rb6do_AvDY2C0RxOWslp1WOzA3q8llxM
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=y34hrQQNYMbXZ_mdwCrLgMlkFBWcWHfX9Mk6wwyAJ8KIB3OuGsl02N91OUnc-pQCVuKjWYxKU85QmbC3DmzOK_wsB6Xl0nrj0uLF2wISe1taSWXNGe4tAhGhwaksrCymvf0jQueTAmNMHFQQeyr7MiJgSja4IkkR_4T3DbkL5PI6FJ_hJ57VKISzaIrulRzPIlWp63CFyOTTEr_laVtDiFLvSFQexsM7s1TgtJdmOYhHMgz7Cn13tziNz_xsjK2RJcgRu5lR9eSSnHS-43NLeB7lvkicxmhumQDJRk6Cz445tF0BUCu4dBghGr9Tf7iLZP_1U_Fuh4IusWmIjXVhn6G5GhglAGPrqRGtMZGVvIHKQNE52JGDnDfb9fnq4bBYAu8c1ozZ3lPKkyy6sN1wBA.Bg9yrSV2Y4KorKXLb5giehsnd1VBo1HyzDVd9MArS_c
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",Sri Lanka W vs Pakistan W - WILLOW - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -55,19 +55,6 @@ https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/in
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=70328959c4ac088a63bfe5778d130055:5aca5003d7a0a56e1cdcf140d8c9ff6c
 https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/tjkyrwyeic/out/v1/ee583f57283a4ffd86e2f315135908ce/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",New Zealand Women vs Bangladesh Women - PRIME VIDEO - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=777ad30d13c686df928959d8ddb43bec:95a1dc7e7b3fac80d5a85b8078a58e41
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/dlacdoyvs3/out/v1/620bd7b7c08f48d3a257c23b46572d8c/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",New Zealand Women vs Bangladesh Women - TNT SPORTS - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",New Zealand Women vs Bangladesh Women - SONYLIV ENG - AQ
-https://sonyeventsglobal.akamaized.net/hls/live/2037143/Criclive1712/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797609900~acl=/*~id=25450849235878602115281063956667~hmac=36e4f5eff07bdedebbfc2b60421032cc4c9742ecf903d2e02974d839e9260428
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",Sri Lanka Women vs Australia Women - FANCODE [IND]
 #EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
