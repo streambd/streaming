@@ -13,6 +13,8 @@ M3U_FILE = "live.m3u"
 UPCOMING_PLACEHOLDER_URL = "https://viralclub.top/upcoming.m3u8"
 
 # 1. Primary Worker API Configuration
+ENABLE_API_LIVE = True       # Set True to show {DYNAMIC_API_LIVE}, False to hide it
+ENABLE_API_UPCOMING = True   # Set True to show {DYNAMIC_UPCOMING_MATCHES}, False to hide it
 API_PRIMARY_URL = "https://masfi-tanha.adriyanmimu.workers.dev/api/v1/user.json?username=DEMO1"
 API_ALT_URL = "https://masfi-tanha.adriyanmimu.workers.dev/api/v1/user?username=DEMO1"
 API_KEY = os.environ.get("STREAM_API_KEY", "").strip()
@@ -20,6 +22,7 @@ API_AUTH_TOKEN = os.environ.get("STREAM_API_TOKEN", "").strip()
 API_CATEGORY_IDS = []
 
 # 2. Secondary GitHub Sports M3U Playlist
+ENABLE_SPORTS_M3U = False  # Set True to show Sports_data.m3u, False to hide it
 SPORTS_M3U_URL = "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.m3u"
 
 # Set to True if you want all Sports_data.m3u channels placed under group-title="Sports Live",
@@ -40,6 +43,8 @@ PLAYLIST_TEMPLATE = """#EXTM3U
 # ==========================================
 
 {DYNAMIC_API_LIVE}
+
+{DYNAMIC_SPORTS_M3U}
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
@@ -318,19 +323,16 @@ https://mumt05.tangotv.in/87NeALx2SANGEETBANGLA/index.m3u8
 # 📺 Movies Channel
 # ==========================================
 
-#EXTINF:-1  group-title="Movies" tvg-name="Movies Now" tvg-logo="https://i.ibb.co.com/QvKnybgx/images-5.jpg",Movies Now
+#EXTINF:-1 group-title="Movies" tvg-name="Movies Now" tvg-logo="https://i.ibb.co.com/QvKnybgx/images-5.jpg",Movies Now
 http://27.124.71.27/Movies_Now/index.m3u8
 
-#EXTINF:-1 group-title="Movies" tvg-name="Sony Movies" tvg-logo="https://i.ibb.co.com/zkFHw9d/download-2.jpg" ,Sony Movies
+#EXTINF:-1 group-title="Movies" tvg-name="Sony Movies" tvg-logo="https://i.ibb.co.com/zkFHw9d/download-2.jpg",Sony Movies
 https://a-cdn.klowdtv.com/live1/smc_720p/chunks.m3u8
-
-#EXTINF:-1 group-title="Movies" tvg-logo="https://i.ibb.co.com/QvKnybgx/images-5.jpg",Movies Now
-http://27.124.71.27/Movies_Now/index.m3u8
 
 #EXTINF:-1 group-title="Movies" tvg-logo="https://i.ibb.co.com/XZw1Qbbx/download-1.png",Action Hollywood Movies
 https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/playlist/amg01076-lightningintern-actionhollywood-samsungnz/playlist.m3u8
 
-#EXTINF:-1 group-title="Movies" tvg-logo="https://i.ibb.co.com/cMPnd53/download-3.jpg" group-title="Hindi",Hindi Movie Club
+#EXTINF:-1 group-title="Hindi" tvg-logo="https://i.ibb.co.com/cMPnd53/download-3.jpg",Hindi Movie Club
 https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-mp2ar4ca425xo.m3u8
 
 #EXTINF:-1 group-title="Movies" tvg-logo="https://imgur.com/79g2kMA.png",Goldmines Bollywood
@@ -341,7 +343,6 @@ https://vods2.aynaott.com/hindimovies/index.m3u8
 
 #EXTINF:-1 group-title="Movies" tvg-logo="https://pub-dbd59bcc344f405ab5a1f9697b81831f.r2.dev/channel-73.webp",Bangla Dubbed Movies
 https://183.giatvcdn.com/giatvplayout7/giatv-210419/tracks-v1a1/mono.ts.m3u8
-
 
 
 # ==========================================
@@ -363,10 +364,8 @@ https://d1rc86nwwc9fag.cloudfront.net/260723/smil:rishteycineplexukdev.smil/chun
 # #EXTINF:-1 tvg-name="Sony Max 2" tvg-logo="https://i.ibb.co.com/23pJ9NM8/download-1.jpg" group-title="Hindi",Sony Max 2
 # https://drk6xq0vhn.gpcdn.net/live/max_2_abr/index.m3u8
 
-
-#EXTINF:-1 tvg-name="Sony Movies" tvg-logo="https://thumbs.dreamstime.com/b/bollywood-cinema-vintage-indian-movie-cinematography-theater-poster-welcome-neon-retro-d-classic-film-posters-board-gold-logo-118624129.jpg?w=768" group-title="Hindi",Bollywood Old
+#EXTINF:-1 tvg-name="Bollywood Old" tvg-logo="https://thumbs.dreamstime.com/b/bollywood-cinema-vintage-indian-movie-cinematography-theater-poster-welcome-neon-retro-d-classic-film-posters-board-gold-logo-118624129.jpg?w=768" group-title="Hindi",Bollywood Old
 https://vods2.aynaott.com/hindimovies/tracks-v1a1/mono.ts.m3u8
-
 
 #EXTINF:-1 tvg-name="Sony SAB" tvg-logo="https://img.favpng.com/14/9/13/sony-sab-logo-sony-sab-logo-in-orange-and-black-Fhr0xfHf_t.jpg" group-title="Hindi",Sony SAB
 https://drk6xq0vhn.gpcdn.net/hls/sony_sab_b3rt8lp1kx9fm6y.m3u8
@@ -380,7 +379,7 @@ https://drk6xq0vhn.gpcdn.net/hls/sony_pix_t8pz2vb6gd4ry1m.m3u8
 # #EXTINF:-1 tvg-id="SonyEntertainmentTelevision" tvg-name="Sony Entertainment TV" tvg-logo="https://assets-prod.services.toffeelive.com/f_png,w_300,q_85/-y50-JQBv9knK3AHLzSn/posters/0ab48ac0-ec84-4ca2-9601-746ff3cb809e.webp" tvg-chno="307" group-title="Indian Entertainment",Sony Entertainment TV
 # https://stream.ottplus.live/live/sony_ent_hd_abr/index.m3u8
 
-#EXTINF:-1 group-title="Hindi" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/zee-action.png" ,Zee Action
+#EXTINF:-1 group-title="Hindi" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/zee-action.png",Zee Action
 https://drk6xq0vhn.gpcdn.net/hls/zee_action_y1kb7mn3xd8vr5w_720/index.m3u8
 
 #EXTINF:-1 group-title="Hindi" tvg-id="B4UMovies.in" tvg-name="B4U Movies" tvg-logo="https://dtil.tmsimg.com/assets/s140063_ld_h9_aa.png?lock=720x540" tvg-chno="176",B4U Movies
@@ -408,7 +407,7 @@ https://g4wlkwx8l23a-hls-live.5centscdn.com/HUM/271ddf829afeece44d8732757fba1a66
 # 📺 Pakistani Channel
 # ==========================================
 
-#EXTINF:-1 group-title="Pakistani" tvg-id="HumTV.pk" tvg-name="HUM TV" tvg-logo="https://yt3.ggpht.com/a/AATXAJxoVpGct1foR5mXifBQfUwKDEOfGFQESSBYEHg5=s900-c-k-c0xffffffff-no-rj-mo",HUM Masala
+#EXTINF:-1 group-title="Pakistani" tvg-name="HUM Masala" tvg-logo="https://yt3.ggpht.com/a/AATXAJxoVpGct1foR5mXifBQfUwKDEOfGFQESSBYEHg5=s900-c-k-c0xffffffff-no-rj-mo",HUM Masala
 http://38.101.217.46/HumMasala/index.m3u8
 
 #EXTINF:-1 group-title="Pakistani" tvg-logo="https://ev-img-cdn-lb.shoq.com.pk/prd-peg-data/default/images/logos/live/ary-digital.png",Ary Digital
@@ -489,7 +488,7 @@ https://bamusa-naturetime-emea-eng-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Pogo.in" tvg-name="Pogo" tvg-logo="https://i.postimg.cc/C1s5Hf5P/20240823_021444.png" tvg-chno="479" group-title="Kids",Pogo
 https://stream.ottplus.live/live/pogo_sd_abr/index.m3u8
 
-#EXTINF:-1 tvg-id="Pogo.in" tvg-name="Pogo" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Disney_Channel.png" group-title="Kids",Disney
+#EXTINF:-1 tvg-name="Disney" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Disney_Channel.png" group-title="Kids",Disney
 http://181.119.215.61:8000/play/a0g1/index.m3u8
 
 #EXTINF:-1 tvg-id="DiscoveryKids.in" tvg-name="Discovery Kids" tvg-logo="https://i.postimg.cc/C1s5Hf5P/20240823_021444.png" tvg-chno="480" group-title="Kids",Discovery Kids
@@ -529,14 +528,19 @@ def build_auth_headers():
 
 
 def format_bd_time(raw_time_str):
-    """Converts '2026/12/17 08:15:00 +0000' -> '17 Dec 2026 - 02:15 PM BD' (no comma)."""
+    """Converts UTC timestamp strings ('2026/12/17 08:15:00 +0000' or ISO) -> '17 Dec 2026 - 02:15 PM BD'."""
     if not raw_time_str:
         return "Time TBA"
     try:
-        clean_str = raw_time_str.replace("+0000", "").strip()
-        dt_utc = datetime.strptime(clean_str, "%Y/%m/%d %H:%M:%S").replace(tzinfo=timezone.utc)
-        dt_bd = dt_utc.astimezone(timezone(timedelta(hours=6)))
-        return dt_bd.strftime("%d %b %Y - %I:%M %p BD")
+        clean_str = raw_time_str.replace("+0000", "").replace("Z", "").replace("T", " ").strip()
+        for fmt in ("%Y/%m/%d %H:%M:%S", "%Y-%m-%d %H:%M:%S", "%Y-%m-%d %H:%M:%S.%f"):
+            try:
+                dt_utc = datetime.strptime(clean_str, fmt).replace(tzinfo=timezone.utc)
+                dt_bd = dt_utc.astimezone(timezone(timedelta(hours=6)))
+                return dt_bd.strftime("%d %b %Y - %I:%M %p BD")
+            except ValueError:
+                continue
+        return raw_time_str.replace(",", " ")
     except Exception:
         return raw_time_str.replace(",", " ")
 
@@ -757,8 +761,18 @@ def fetch_and_parse_m3u(url, target_group_title=None, seen_urls=None, skip_first
 def generate_m3u():
     seen_sports_urls = set()
 
-    print("1. Fetching Live & Upcoming from Worker API...")
-    api_live_data, upcoming_data = fetch_worker_api_live_and_upcoming(seen_sports_urls, "Sports Live")
+    if ENABLE_API_LIVE or ENABLE_API_UPCOMING:
+        print("1. Fetching Live & Upcoming from Worker API...")
+        api_live_data, upcoming_data = fetch_worker_api_live_and_upcoming(seen_sports_urls, "Sports Live")
+        if not ENABLE_API_LIVE:
+            print("   -> Skipping {DYNAMIC_API_LIVE} (disabled).")
+            api_live_data = ""
+        if not ENABLE_API_UPCOMING:
+            print("   -> Skipping {DYNAMIC_UPCOMING_MATCHES} (disabled).")
+            upcoming_data = ""
+    else:
+        print("1. Skipping Worker API (both live and upcoming disabled).")
+        api_live_data, upcoming_data = "", ""
 
     # Add a visible heading row inside Sports Live when upcoming matches exist
     if upcoming_data:
@@ -768,9 +782,13 @@ def generate_m3u():
         )
         upcoming_data = upcoming_heading + upcoming_data
 
-    print("2. Fetching Live streams from Sports_data.m3u...")
-    sports_group = "Sports Live" if OVERRIDE_SPORTS_M3U_GROUP else None
-    sports_m3u_data = fetch_and_parse_m3u(SPORTS_M3U_URL, target_group_title=sports_group, seen_urls=seen_sports_urls)
+    if ENABLE_SPORTS_M3U:
+        print("2. Fetching Live streams from Sports_data.m3u...")
+        sports_group = "Sports Live" if OVERRIDE_SPORTS_M3U_GROUP else None
+        sports_m3u_data = fetch_and_parse_m3u(SPORTS_M3U_URL, target_group_title=sports_group, seen_urls=seen_sports_urls)
+    else:
+        print("2. Skipping Sports_data.m3u (disabled).")
+        sports_m3u_data = ""
 
     print("3. Fetching Hindi Movies...")
     movies_data = fetch_and_parse_m3u(HINDI_MOVIES_URL, "Hindi Movies")
