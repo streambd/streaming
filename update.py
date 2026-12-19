@@ -53,7 +53,7 @@ PLAYLIST_TEMPLATE = """#EXTM3U
 {DYNAMIC_UPCOMING_MATCHES}
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://iili.io/CjUgT6G.th.jpg",T Sports
-http://103.114.11.37:8081/T-Sports-FHD/index.m3u8?token=sbox
+https://tvsen5.aynaott.com/TndtrtnuAfsdg/tracks-v1a1/mono.ts.m3u8
 
 # #EXTINF:-1 tvg-name="Willow TV" tvg-logo="https://i.ibb.co.com/KpXz60d6/images-17.jpg" group-title="Sports Live",Cricbuzz Live
 # http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/22.m3u8
@@ -100,9 +100,8 @@ http://103.114.11.37:8081/Sony-sports-3/tracks-v1a1/mono.m3u8?token=sbox
 # #EXTINF:-1 group-title="Sports Live" tvg-logo="https://abusaeeidx.github.io/Tv-Channel-Logo/CricHD/runded/12-by-xfireflix.png" tvg-name="A Sports",A Sports
 # https://playztv-apps.pages.dev/a-sports/index.m3u8
 
-#EXTINF:-1 group-title="Sports Live" tvg-id="DDSports.in@HD" tvg-logo="https://dtil.tmsimg.com/assets/s158255_ld_h15_aa.png?lock=720x540",DD Sports (720p)
-https://mumbai-edge.smartplaytv.in/DDSportsHD/index.m3u8
-
+#EXTINF:-1 group-title="Sports Live" tvg-id="DDSports.in@HD" tvg-logo="https://i.ibb.co.com/YBKF3Z50/images.png",WWE Superstar
+https://dpv6ceilvhyrw.cloudfront.net/en-sub-cc1/index.m3u8
 
 # ==========================================
 # 📺 BD TV
