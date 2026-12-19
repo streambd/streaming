@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-19 08:55:32 UTC
+# Auto-Updated via Actions at: 2026-12-19 09:00:33 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -17,11 +17,8 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",India vs Sri Lanka - WILLOW S2 - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=3630a97ffaca4d3c0583544bea59ceab:de1207365f0e033854e6320284c46436
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/lpma4bgdgw/out/v1/02cd0765d7ab4486a74a716836471b09/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",India vs Sri Lanka - TAPMAD - AQ
-https://multiregion-asia-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8
+#KODIPROP:inputstream.adaptive.license_key=ea624855d71fa25142c38707f3c84f6a:3949dce507866d6f6a90884828b3092f
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/f4pm4mh8bt/out/v1/1816160ed1f84e608959b848490b5e2e/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",India vs Sri Lanka - HOTSTAR EN - [IND]
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -86,14 +83,11 @@ https://jcevents.hotstar.com/bpk-tv/ee610073191492bdc18f85cafadf2751/JioHotstar/
 #EXTHTTP:{"Origin": "https://www.hotstar.com", "Cookie": "hdntl=exp=1797724814~acl=%2f*~id=87bbc45172a18becf08811e2d247f4fb~data=hdntl~hmac=c9790412542b666740d70efef9c8568a073616f36353cb33ce3e9dd449a9ead8"}
 https://jcevents.hotstar.com/bpk-tv/b4c84678b55d580d7a9037d265be102f/JioHotstar/b4c84678b55d580d7a9037d265be102f.m3u8
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",India vs Sri Lanka - FOX CRICKET
-https://rigiy.st/live-tv?ch=fox-sports-503
-
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",India vs Sri Lanka - WILLOW
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=XfvKQwwifi-_wwffiad6Jzl4xqsuCL1K9BhZ9VW9Lq4dJ92KyuTOs7CUsTTliP-pYIRsJCTbiKUk7YG1cAF2yjtnqgEke85ZFqUHEj72CVPX4L4poELGfrz03Slp8FEl-M0YTm36_IhBzY75ykDOJbg8MpiYjEKT2QFg79VKUgAFws7w6CQmAMpyBgKimfJlx0NoTAB4b9jTRutqBneOcs3DR2HDqzi8aJrHaSmVgB1zic8zBpa2LBkEt_NUzcM4d6okN_uU8BxHWqcxnaE9AQ.Qu_jga8kZinNewq0iIgVr-EPPtUgCRWCYuIuGqC7OXs
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=XMFgtXrgJ68M43VZA_o3Prna-GHoRlMvcjYbdoXPNsE82msx2DWkeOQXA7iy4Fd2n8ZW4_ucqyKDdlh2f00NZOwk_oPJPkKiO9xgsM-gewGA98jmIdqFjHLYZmBPqpddivj4WXuxxVsjk2y7KA9TneuuAKSJnoLgY-XE0p1W98NnkD3usVQli1q7J7rgm2DVintRllHYB6Oe6_fn2INk7u1r8RqJU6-KzrjXtdayW8ESUYoLbxyVt3j-Zq4kHojPi_Mdue2Q1kq4fpjYFxvRZA.d03i4QlefBH6clxsEtUiBUmjVuqZwY4eexUqtkYb7-0
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",India vs Sri Lanka - TAPMAD
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=RuX8P4yS1Jhu1ODkjj4b48tdbBcpif5FIMbjVD7iz8_HjbBNFKjQpcROW8hYMcU9qduc131Kviq_uz3TG-IWjng7hLa0bM_r9Fp-c4nbIychn3fc8w1vEc4t9cdBHtbJqc3PS1P_AVyrw1UOSloFEvnaU3hRwmav5EaLEP-7WhEYqdhu9azmTXkO6rX9OljafFAxf072fo0OL0A_8sk_ND7IWHObmjeXaruE6lLELDagm7mm4N_daraFw23yxTWT.kwfojL1aNUu4eiLMMQk7K9zWtfmk7TuHJK5ct-Ng9q8
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=geeXfH8g-nYIp5iILVO2YYJzhcdSzpZNERrnP3BThe0I7M7akV6RWyAhmXdqBVM17EWBB4gMKucdCoD8i9haZ4obU4HFNyChOnZ88auBg6iXyh9-uUeU5i1Ct2gD7cnEf_B6A1aWr89pEI7x7vHdt7hnzDWPrMxSsD9X1oq1uhx4WXRqC2nrL1S_1_nD4h91La9DpypxRQ-TXCIcufzyCP6ArxwUUbtUpdgKh3oQH5k2G29tK-PrrsjELgreNv9_.3QyCSfTQmgSyvLZm_cKvKAnopVfTQtCpKyNsIE4irtY
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",South Africa vs England - WILLOW - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -127,13 +121,13 @@ https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
 https://in-mc-vod.fancode.com/mumbai/4251128_english_hls_8c2b8e42e617881_1ta-di_h264/index.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",South Africa vs England - SD STREAM
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=8BtvoIROWDQiZR47MkMBaUFzOqGLdyVlBuE7zz2CNuZaqwz3B9juSJeLr16zoHnJL3JaPwKPnnT5bMfzFuRYCvsFX3459YUsrLo3eU32PGc1kUUxgmV7fTYkUCMLdCoYoaYafD_alflm2HxXSNErUdS4G2VK_oZeFc1lis8Adf7A6CDxmI3KIjEEYiRYKKyGl0oOPg6VH-W-OVvy4Anun3vTyVUZhtWPT1l3Ls2AIXimgIIi5VWfMofbjECk-ed4FA6VLDETGDLdgPropfNBM6ej0KfrCwZJiGog3VWuANZSC1UZgsepjfMCsbrCI54qWMLMpKjNw-mCxfGyIXUqfrMNHaqzxBa7GbbKgB93o8A8uha8zY2OfXGTbB010_82j4q4LKOXc0rjqyOa4H8Vww.E3ZsuTI1JNLe3SodkMCmMrYDDDhxg3dcAEm0nNENQ3U
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=EnAzNVH5sF6L53wZBZgyHWZFD4NNd4NoxdoPqyaNiAu_LQWHPaaun-sO-62w0nbNmPYbyIlnh3XCXz7bcaxXlgwJBYgW2pSx-RAaZqIO8MBhRFtCJ7jlJitJ7o6imMzPZypdxfDIqmNLTT3tnVJeG1QcsEavfpEpaSsBCAW0SEw5eecTQhcWVFQSwLHczmdfPJ1Y344S7p9Sxlfpw1a5ezEuEyo8UOgGLo3W2SbvJfT5yYnWa11-xaT77Q9a38X3tvIx2VfBL5VlgkLXTTPLBiV_xaI60OwUENjUqL-3sHTr3DdiD52hUw3_b6asu_TThPL6xvuoBsBZGUmND29ixpuBeG8kFNgJyBZjDKepVQDjzZ6j8-viKXEdVScE8IaetjraNRkDNk1lnFc9TqVhDQ.w7wS0cGnC8ovIFSS2wVZER672jsRIhZI7HYI1yPt3PE
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",South Africa vs England - SKY SPORTS
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=ll5sxKs-D-zW3MiT--_HfjOxp891cmCjlkpXi3W37AOStdIwOjmhooteKXGimsCwasrwRPi5avfPeBM8RMYga79etSXokQ2JVD2E2p9teeh2n0Hd6Uezx4QPzanxi1KCj137Ia2Y-l7wjjn0_uhYIF3Ucl56dJew598nSKuc8TSCE6bwgLUR1qDOkRVNXD3An2_Mvy7NqVc7QcIdaJEWduUHsMWkrlJ7ChUrbS_A-wH9ra8ahjW9Ji9LmirQVw_clm7kQpORUxNMea9yRkOz6cgyd-u75m1JEGAkFMAQcgg.bE31SpBhzFj0PTY91aDC_K59yW9BQnwY-SWgqfWuzl4
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=fWj4OKprAX_UQkduvCNeRfv74VRA85E4ggKvpfJ7nI92Z2l-DWhOivI3guhePaykEuuL6cnPqH-b2zuM_AXWkAoz87GpAnjETiTDKatDhVsEH62T1KWmAZI0zh5E7KTYlNa0I8lyLyBPBYtKlQQiu-V0vvI9sGsmGqWd3d8FIv6iZrvv_OxdbaPvoPm9QHiTjd43GWCLGcPBlxtKGmkjDnBsIlHVJkId3Y2S8VNGJcyPDdOPbc1e0B8vmOxX3KzAnvugGkcAfG8ltAcZunr8Er5HjCSuX8IbVvBe6yNDBEY.kiozNz3h1tGaVm3Pg6Ne1DxjUOH96Rq9e9c20ZHZ_S8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",South Africa vs England - WILLOW
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=js4UvXuvsFUhp9rCKq6qPXPjkIYBsX-iMh_jSZbbQIcQTDjDG5INJht57NNZSQWULXH9JUHMKYx7SkpvzuQT1Glo63oO_nknuZZ7m91t0oWSEMRmV0488DyI2pZrmHFglqQBcuzIczPbt5YibVfPAKanY1thGt_xyCURmLcSPzLAXI9zu_Fnf_5CN1nZlywZPtMYjRfzzFzQNBybfnSgwDk1pE16TvlmQN7zp1UbQ-Ir-v6uwsM1F4GR3oaLK5Ek8Pd8CxaFs08tPXzXd3a2kw.VR6nVMoqXlm41uLYNwWbW5G7EIbKSD579yO6huBW4aE
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=tAq21WYLIwySlZfRZwHfECI86OlfzjRMLLM_4wbj3KeLiXPls7PTO3bN4WRO5cufm3FW8cws1PmuEX9FSg63JDk6w5TUvNaetqzJseBZrkhc-nVC5tgoWcG5U3lsQhrNXgqJ6uanDyhO0nQ8boawRWOfJmssXQrLYGbG1ucjYyIlgqKtl5tMVOZVPXtHkXKm6VfL6vkNWAusEA0O8x75dV9J6SgC-kmJOIxn9MavU-tu_V01RK1wkqjtcCzCQN1RalnpvSBRGvbCEQWdSGmNVg.WZFok49234-toEAc9cHz7kuZfFCnGBjHgkvkV8Vj0KM
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",Sydney Thunder vs Sydney Sixers - WILLOW - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -147,10 +141,10 @@ https://live.msnetworks.net/ptv-sports/master.m3u8
 https://live.msnetworks.net/ten-sports/master.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",Sydney Thunder vs Sydney Sixers - WILLOW
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=fX-RqdHNr2x970GLNW-nb939LV_5byJJlDoUA2CV-p-0FTcKd1Z7JK5lbhJ1IN6G86EZcQnqIH8AO6XZSW9VfM0hYnCkg-MjPwJEGp3T8yEI3Mfc3CdRyrm9-_KP5TZCvxlMMlOGRcOoX6s7FcX63gVPzjUYCL_SLVLvi1SjcYoUjyfldP63FC1tzZUbE0pAarS0JkXev_tNLB48DFSkGUvJkcJeWfm-0DOx_kb29on_JoZg8aEZiYwmmnlhQIkJ6gevpQBHY5RwEQ10jADqFw.QVa-g3CV9Lzvw2gVQ44820jc2mk4U13OFjW2dl0vOYQ
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=zcoQDJ_J62jqdpodWWfk8HvOmFhF1csDg22Bw7e8fOwSxLIiEo4UZFXJFxyW-bjpX432dTEj4QEF9Gj9J7CpjA02s6NNQc23LTy_ZI153HqKQpHwux2ETwOBQcPyGdv0qOKZ78jYHvWwrZZMnnEpNy_DJ2lcJ7huoTOHHyeB4l03LCZR00mavIk2onP2D-v3-shkGQVT6PbGES68sHnw7yh0DOrgkRbTjkHuKm17VNa82Zv44K3RSiR9VTxWxit6JNUu1uo0IQZvlu6z1QkWcw.Cudvb0SUCpwaXvfHT2wvV_1sLtXvY3Ete07SSJoSGX8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",Sydney Thunder vs Sydney Sixers - TAPMAD
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=gQS5HOO6l7k-0efUD5cDoMOu13iriw5n8JN3KYRxNRztwj4WP5CHRVxLDNT-1Qph6roy9CAA4pVsHaRiUsSIBVYXfQAnoOnm8fUGWIjzJDhhltGX9Tjdj_NmaVv6OX1bHErivup-PupJ7FAGu3f9YZOoKJ971OpMSmjKiYFBK1PAp5QivTXGoZFD6UpiyfQ5y8giTEn3_DysLiUOXligtiXv7i7q6OyKEjrwaWPmRcg.We1AEvOFHdLac3gCrT3jD5o9S4AevA-sNFq-T-Ni1Ww
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=2xu1lK8drPeBeMDHloYDFW342AIWPfQmsDf93gTxZ_yFKowG061YCsSdbcwd_UgqdiCGQO7t6u17vBSq7LXnxo2PN9qKgRY0AQZvy3wqSvk3X1uwuW0Ip9cu3Q7LIk95YyWNl3QTXDuEtr6Afgf1l5mIoxRyV9doospNyqHbv8uCTvTSvle8LrqdZhWrxzoC4ToUIf1GvGX4DzD5p8ARl1V8QhTGEnf6-7qzjUEKseE.NHVIniXZ___QjrngviO8dxBU_egTfabG6wszs6lxJ4s
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",Melbourne City vs Melbourne Victory - TNT SPORTS - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -163,10 +157,10 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1
 https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",Melbourne City vs Melbourne Victory - TNT SPORTS
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=TT4vt1_kOk8u6jOMiAZGxS5Xe1fD0wgIBNeu0ejd_h0ZIPS8TKVJzxzjIeUToN7QqV-94SoTFU1yB9TWmfXGMRW3AB_z_GtcY3NBAk310zqR-fPWSlkq-7SW4b-Kxrvxkawe3qRejK-7ZnWKecTG5d4b1mtw3oRCKg2GD5DKpjXQffTP8m5Pei93bv-CsHhXxbmsiO8kPRulm--e48gZIaChTxUjRYZ1eNSwWsXJ65JY7AfGFQLzgzWUJSv7b7O7.CRJXQ4jxJLrRqpFsuKL5er2QbTfgMaxvvO8aayF3kr0
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=Lr4Tw1S3wvUsOrKyc7xavMcez3kPNyB0TOxM4_OpUlknidO1i1-6h9kL2z6QQvIrbTFyl7iUzfWEwaw2BNi6rrgHYbQ5SwIBNLAoEroYQFg57bMNFiliz46ZCKDVL0YZGzdBDqgZhs4zxv2bQol3aBImHts8dlFtkqtHoRiQ33QkUj_q-xpEmyw8v_GWH2_FuaiKbBgPMAGr-xxoP4nwvF_oSBpxq8Hrcd2hjkvMFyAocFM5YORFuKfv3jYqUHZP.G-__smVzrLjdPi1lv9O2eSBBuan2DodqoibG8jWm2KA
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",Melbourne City vs Melbourne Victory - SPORTDIGITAL
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=uV86qyZX3hD2Hd9_rSsGEIfQfHAeGTj3ICZLaGM34LVBR6w4bFw7mvJn45xqdyZhGNvfm55l_AGyy_7aa7ESRjZrt-FgFGhcYaqgC9I3YWQ3adbnS4A9oE6ns_C4rIEm5MSkWdSS_LfQC8kPSDQJxbC5BMeVlqf6EB12Xgb8VA2GRMzgvvq6vNHkWcucp0XkElZOK_Iuc6fen9tv5KCPg2mrdAVLNHdMuUQED3gVwfkJ0QJ_7IvunWzLGXF6aU27.jmWaIsPFTITzLK3V6gLRUwzTH_qDEEeNVdceBK_jGmk
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=znuYI4Rk1lFZVn_2IP-kJ_Eqc7xhc8zxtSqD7GH7mSG4gARoOf2KBAC_3QZVi9x3-Wc-wdgmQLbfEyj6Y2Fsl_dVO--SBHnKtU6r5rvfr6enSdtwIiW2xe4jZCPzMV9E-bLL9ADQgyumpJK1taBwTSv_yPNzHqect6xwkf3c6vjj2A814hQMVqCNyR4l-zxygPE-bDGMV5gRJocehLd-9N_VQ4SkQbIVVaBTE3ssvKUYT1XFVEt1adVUV44iHz2R.mfifvaR3s5OZtT03XscYrqyJ0wbQhR61GuooUwWURNw
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
