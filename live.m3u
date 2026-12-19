@@ -1,52 +1,99 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-19 08:25:22 UTC
+# Auto-Updated via Actions at: 2026-12-19 08:30:49 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",Australia vs New Zealand - WILLOW - AQ
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",India vs Sri Lanka - WILLOW - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=6b360918eed29645389669cf6ffc5605:5deeaa7960d3eb6f47f7d798ffdd0a52
-https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/vxax3rngwx/out/v1/279d16e81a0c4c6189e16643de4daf1c/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=3630a97ffaca4d3c0583544bea59ceab:de1207365f0e033854e6320284c46436
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lpma4bgdgw/out/v1/02cd0765d7ab4486a74a716836471b09/cenc.mpd
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",Australia vs New Zealand - TNT SPORTS - AQ
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",India vs Sri Lanka - TNT SPORTS - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",Australia vs New Zealand - FANCODE AQ
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",India vs Sri Lanka - WILLOW S2 - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=3630a97ffaca4d3c0583544bea59ceab:de1207365f0e033854e6320284c46436
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/lpma4bgdgw/out/v1/02cd0765d7ab4486a74a716836471b09/cenc.mpd
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",Australia vs New Zealand - TAPMAD - AQ [50 FPS]
-https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",India vs Sri Lanka - TAPMAD - AQ
+https://multiregion-asia-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",Australia vs New Zealand - WILLOW SPORTS AQ
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",India vs Sri Lanka - HOTSTAR EN - [IND]
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=14d0c8ee09944c32bafea44a987d0000:74d35f4034b14854bd3ca83dd3aa2fb1
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169%20(Android/15)
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#EXTHTTP:{"Origin": "https://www.hotstar.com", "Cookie": "hdntl=exp=1797720909~acl=%2f*~id=33a81cd1e6784e4a22ef75fe672751c3~data=hdntl~hmac=26cb0e4a48e7123a21e4d86f922230e259793dfaeed73bc3beb32da8c9418b45"}
+https://livetv.hotstar.com/mp1/gec-india-1540068250/1d0752e2f605404886fec4ab49cc3350/index.mpd
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",Australia vs New Zealand - TEN SPORTS HD
-https://live.msnetworks.net/ten-sports/master.m3u8
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",India vs Sri Lanka - HOTSTAR HINDI - [IND]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=effcadcbcc634296a6cf65e231f10000:569c794c69ea496e9ad1887f557ea4dc
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169SportsLovers(Android/15)
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#EXTHTTP:{"Origin": "https://www.hotstar.com", "Cookie": "hdntl=exp=1797750043~acl=%2f*~id=33247ba72a1cc8d25768a23d885e2d41~data=hdntl~hmac=74cddc9d24b1f662f5d7ee88892164823ae615ab91"}
+https://livetv.hotstar.com/mp2/gec-india-1540068298/9f99e1af0bdc465b8a3015e3a1a689d8/index.mpd
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",Australia vs New Zealand - PTV SPORTS HD
-https://live.msnetworks.net/ptv-sports/master.m3u8
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",India vs Sri Lanka - HOTSTAR KAN - [IND]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=ae315fa52d544372a525f8b947a50000:8224183f754244c09664e825535aea4e
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@Premium Plugx(Android/15)
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#EXTHTTP:{"Origin": "https://www.hotstar.com", "Cookie": "hdntl=exp=1797432817~acl=%2f*~id=8ec368a5eb424365938a9a614032d60d~data=hdntl~hmac=2e64ae11d330c91c80a974e84039205a2e5648270a2ee02943667d3e71e97136"}
+https://livetv.hotstar.com/mp2/gec-india-1540068325/822fe9161d924f25a8f14d9a4e6f1b34/index.mpd
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",Australia vs New Zealand - FANCODE [IND]
-#EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
-#EXTVLCOPT:http-referrer=https://fancode.com/
-https://in-mc-vod.fancode.com/mumbai/4250960_english_hls_f92c6d849d57300_2ta-di_h264/index.m3u8
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",India vs Sri Lanka - HOTSTAR TAM - [IND]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=8cecd7ec1ee04eecb49ddbdc8c420000:499ea72b59f14337a0acb057cd9dffc0
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@Premium Plugx(Android/15)
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#EXTHTTP:{"Origin": "https://www.hotstar.com", "Cookie": "hdntl=exp=1797432817~acl=%2f*~id=8ec368a5eb424365938a9a614032d60d~data=hdntl~hmac=2e64ae11d330c91c80a974e84039205a2e5648270a2ee02943667d3e71e97136"}
+https://livetv.hotstar.com/mp2/gec-india-1540068337/9e957d4aa8054fdfa75a02de6c38e8d0/index.mpd
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",Australia vs New Zealand - SD STREAM
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=xSZWyF7L4WCI6t_w4dbf9vu3KWBjKPr07FTJs5DbSYta-7LJIiNBBRMDN6JVAMUGYB62ZUtDqYnXxH-tpb5ZZzvF_GeyiKcDUXLxzBtldGxOO_tyyTQWyMkCqmIRqJ1OCX2NUmHI_bnqj2GkePkAaQOoJiBzZ1r_P86-HcIeZEASQvrPkfw40iuSOIQyta5OxXR2mHE1ExS7D2J5yb8LTgyY1_sBrzklFkiQjz3x9mdA0COjLP91_inIykyn2VQPlamugnO_B0tPZuxD3sWBZeUkuctqgf64tTa9bJwd5SWNXGfPzPDnySs3SYydy4HnfrOpPjNlDbpbPSiHgu6HY5jS6Mxu7_9V2pAWhMvYwBiCnhXa_xGtGFK-NbO5UZHuWwWATAqjuupK5wA2790HKQ.QJBxjKTRST6x33mfi20CvL9rRmxAGJHcf0GujUNrzt0
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",India vs Sri Lanka - HOTSTAR TEL - [IND]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=4de245d511444b37a263c1d86ce70000:b326780ffb3d4dcf8d30fbc0f3008a22
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@Premium Plugx(Android/15)
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#EXTHTTP:{"Origin": "https://www.hotstar.com", "Cookie": "hdntl=exp=1797432817~acl=%2f*~id=8ec368a5eb424365938a9a614032d60d~data=hdntl~hmac=2e64ae11d330c91c80a974e84039205a2e5648270a2ee02943667d3e71e97136"}
+https://livetv.hotstar.com/mp1/gec-india-1540068283/9fdb797729344658957bd7382590c557/index.mpd
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",Australia vs New Zealand - TNT SPORTS
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=XNEjecrfrnMgqyDQSCRbp7W3QMU7Y1jOavbCyldmCrH1htHtmwIe0GfnqLQzUaSRbYrXzeCAl8s4W6Q-2g7XCqUxP5Kc3bBeQKcBkvLmghB8ME5Vdp3n1umJP7mugD7IrIwqaQtnaNfAMhVaNI0IdFnwFkVdC8A4W3YUbRpJg13rBttvqjPK2DrWVscEvQ3ZFeVy0auXWlMODMjoPwl6Yk6RMfx3sTNtbtrcqRUROFFE7n3Jatp89UtrP00D93-hUxfeqb5VvxdOZa3Lxq2YNNz4u0HuXihxmvrAiTMNKLCMXIROxoCYh07k8ew1ViSFcfij6leHRRdeaUDoEJGA7FHf9C48RPjgUQGofQbwZVydI3rXFWLcXZqINgJsa4lfNKmfLx0prGuDbLjbzX1SSAjK3XdYBTpicapVdvnWeUM.wnaeuytxfWypf-gT-0qxs6wo7txfaytkayxP5nejGHE
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",India vs Sri Lanka - TAPMAD S2 - AQ
+https://serieAleague.akamaized.net/hls/live/2107107/A1@25853-tapmad/master.m3u8
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",Australia vs New Zealand - FANCODE
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=4SapP-NRXNEVPi2PrWkfgutYSYMDSExzbC51O-iupD9YrHX7C6z1V3DH7pimeCLjkPg2l7I843uoayh4T9rnW2CYEeHcePB9q5qvb6nsAk4Y804A2M3AFddm5eWTE_mdQQ5Ln0mH5pNkHXkgkffrR3EhbFpo-fRI3hZJGH8SngECMhHABscBbYGUH6PNmbA8Mua5LbaqOftO-eQpyE_TlE5M_LJc3UuAlWTXiL9LxImpbLp_2JLty5Rqr9TFu8Yu82wjt9xFagIiUEnXCWyuUkNO9VGuP2eV2oaiC18y_p_KCcPEVDoI9ew6rTFuMOVxa5brKk5OtV5DJClEzH_aWYTvWJUvtLmXnLmP9CLjtYMwHrq91EBoJFlsGbvF1a2mrqGxgnK0uO1fl8d33QqPzT0EmhsMDQHq5Qa25ZTce-0.q_0hgnkKDpM5pSLS-ctvayw1P2zy_Pa6wmNSzIvxKzc
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",India vs Sri Lanka - SS HINDI - IN
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#EXTHTTP:{"Origin": "https://www.hotstar.com", "Cookie": "hdntl=exp=1797724814~acl=%2f*~id=87bbc45172a18becf08811e2d247f4fb~data=hdntl~hmac=c9790412542b666740d70efef9c8568a073616f36353cb33ce3e9dd449a9ead8"}
+https://jcevents.hotstar.com/bpk-tv/3e2fc1dd48093e6be356a1120c941e84/JioHotstar/3e2fc1dd48093e6be356a1120c941e84.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",India vs Sri Lanka - SS HINDI HD - IN
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#EXTHTTP:{"Origin": "https://www.hotstar.com", "Cookie": "hdntl=exp=1797724814~acl=%2f*~id=87bbc45172a18becf08811e2d247f4fb~data=hdntl~hmac=c9790412542b666740d70efef9c8568a073616f36353cb33ce3e9dd449a9ead8"}
+https://jcevents.hotstar.com/bpk-tv/082c75fa2fec61647e9192140d488d30/JioHotstar/082c75fa2fec61647e9192140d488d30.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",India vs Sri Lanka - SS TAMIL - iN
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#EXTHTTP:{"Origin": "https://www.hotstar.com", "Cookie": "hdntl=exp=1797724814~acl=%2f*~id=87bbc45172a18becf08811e2d247f4fb~data=hdntl~hmac=c9790412542b666740d70efef9c8568a073616f36353cb33ce3e9dd449a9ead8"}
+https://jcevents.hotstar.com/bpk-tv/ee610073191492bdc18f85cafadf2751/JioHotstar/ee610073191492bdc18f85cafadf2751.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",India vs Sri Lanka - SS TELUGU - IN
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#EXTHTTP:{"Origin": "https://www.hotstar.com", "Cookie": "hdntl=exp=1797724814~acl=%2f*~id=87bbc45172a18becf08811e2d247f4fb~data=hdntl~hmac=c9790412542b666740d70efef9c8568a073616f36353cb33ce3e9dd449a9ead8"}
+https://jcevents.hotstar.com/bpk-tv/b4c84678b55d580d7a9037d265be102f/JioHotstar/b4c84678b55d580d7a9037d265be102f.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",India vs Sri Lanka - FANCODE IN
+https://in-mc-vod.fancode.com/mumbai/4251162_english_hls_7713744bb573888_1ta-di_h264/index.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",India vs Sri Lanka - WILLOW
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=9nzZXBp0Cfzcydv97l09CKy-hsoCq2tLYE7B7SCSU3cJeNtxwasyZVMLU6f1hIHJl1FvfXcwYuHfKdQwCzfLLGAIAkVRSf_XzO_5E8LB9TmyUdQCf3FjhGT_9x6luPsOKGEBQ9vCW-uCOWlDSyc6NjSIUGACxVXbKK73w-VBVXDcggqoSF6-r6u9g2a5oxxo7bniNo3V8GomepLMH00B81wyQtvloU9KKsfoe4-7n5uE-c9gSNX2avynBTO9BOGLc7bp8AiYI22GZUF6JOPAYg.EWv3u6sifWh-_R8UarMkcElj7BeCs2pBUZZPDij_8ag
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",India vs Sri Lanka - TAPMAD
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=Jhme2aVBtlROVcpbEHgEF9acWmxxNgL1dD6HZL49Uio9QjvdI8HNSs6UXIpFnOzUVoU-_qu38GqHOkoeh5btLCWijEbaG9Yr19ZycTxW8-KGzAXy5CHLLIgj3PgiHZQEpH9Et4wmzF5zuJvnR841tE8KwoWiNFiT5vtoxkv3hrJu_gS4jpZeUbDX8uO8XEzoYcIsAmfB4e8v107HP-fWZ7PVORFv6f_4531xu9hfLKpdGixjLaCchj3EQU9_bAXF.sMd7qfhYHp20KEVighYrwfkNMQ-YYsMqi_mdUW8FyTE
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",South Africa vs England - WILLOW - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -68,6 +115,9 @@ https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=ui
 #KODIPROP:inputstream.adaptive.license_key=764f0b6d1ca4f33451b5643147ab7dac:a0306cb521bdc21cf420326b8b005985
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/essdrccgsp/out/v1/ec34f31e848043da9b5ab4c48cbdf89f/cenc.mpd
 
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",South Africa vs England - TAPMAD - AQ
+https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
+
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",South Africa vs England - EUROSPORT EN AQ
 https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
 
@@ -77,33 +127,36 @@ https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
 https://in-mc-vod.fancode.com/mumbai/4251128_english_hls_8c2b8e42e617881_1ta-di_h264/index.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",South Africa vs England - SD STREAM
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=bLJCAcfsbXyJCY5C3sN85a29aopNqmvAtfIkujUhzKUE1ZHccIDW6hAT_InyIrSGSSGqYUueIg0QBwpJ_WkDQkRD9bNewG97z9mcmbrEQ4T1-qddlGqvx1RBtonABBNrW1xW7CbXHFvqjvbbucbbQ5BZUUKa59mdRmKUZoH7uV_-IOQ0LSwwRTGnFH_Cmv_m0IS_0Mqlsz94rPRBT4p945daZ-tpCjgr8GTH0x9BcBpVAG-gJltjmVyxyOSpNvQlHEK_2wDS5qDwNkko2Ursavn4md0NxkmH8d6vJQE5BHsFWR19tpnkDA5huzMXrlMyaraV2mrhqAj71ExZxex4uaab4ni-95hiY5RgDUqy5iHop2wAB-GUlp_wlWbUFwEC7t3Qj1k9afBUjfu9Y4O8Gw.9eYdq21NF3LnvxI-Hc-EFqIdXJCQpklFhHJJzOW4S7c
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",South Africa vs England - WILLOW
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=q9FchEtMimlH92rMXbfNS6CpzB8mpuO--75djBSYDVn1lqz0IcH9SL_myfrb_RljaiW0DxzM81a4ey_Z1l_QQhy-J-RmlMPbDAiEhBFQ5ok6eDCjaEuJH05eaPuobbVhscCDMFzFPxxMxFULgzDC2AaLdxdW_VtD3ZJ5e-ntbeH11O0xUQaa3UOc9bGnD7kLOGCj5sdtrTcpyDQUrZTHpz5eH3AfsF_tWEXFMMJkUBlxlJNg2k8MyzjXdjLql2Pc05DlT5jainYgQkMkxCAGGg.PF7JjqFyZCeNuhl9Iqgrdy6m5L7ersRpz8O3SzP-ZK4
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=PR9NpNVpzs0PjIf0qI-G00YDq7ND62arof0UHs2-ZgHe5CwJg5SGT4abzXEEt8iJkfyK6AaxrRu5El88bHPVcGP4m4i7-5UlXoEVKZtQWYk17p6LvZH-yrwNhl36aN9d5GL5W4AwGYEaFnFkoTekgdsNufWYR12npbHnsNF0onw1u8yNMRKptCQWFwmE1mASQW-kQMiacUU9MATJMBihdk2BZR2cY4NEH06tB2dyvcAjs0uiN2xKKFVpgNlK2AiXdvCur0deBtZTOWtkgssSuCWk7MvHlB7cASNV9HwmbDiPKGWuhedzP9-1pm4DTgjGFZpFuqaln_UAxWOsqzxTWDIBmyFr7tsWcB3TMllhhttChSpte8gI4BKhSUBnsvd2OBIBX3CyN25QLQ2XRUxNlw.9N2Sie5OcwWaJ_hqMcBZLuPpsGcxS-CWRfCo8tq_4b0
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",South Africa vs England - SKY SPORTS
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=374VA-u6UJq59spkjbQdVAnV-_pcgml3pYQ_ePAudLN5TZXMqZmb15mKc_0MfQ3UvUQMHWcC3BHNvyzRFRwpkhDd66gxh_8F8mSspRZaalw4HA8fniDmi5gBuHv1AP93y6L_9OJy1ZUyyfTq_2CvqtwvWYOpbfHtnhpirVQIz-IYV8nLwX0qQOPWdH0bTMy_qtkE_7zenpVs-aAFXmo0cDEV1LtdBe74b1UnX9Cp2mUZX7o7TqdUq41sRA0K1_-hutQ3bjrHAeECJg6V7AzRjYtLK3pjoegEasnNhQQ79Iw.3fowfhhIP8K13uDKE9mI_Gcaq_9yxhAcSTzmLWljk5A
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=HUAN-KGLmQt-luVe0kLpSG9N84cvNj5gUXQA_DeXXOHz4eMlamdJ8E7rGD2OkLd1eiMT02GsJO9UitoGbg2Uz8Fuf0EA75Ju81A6GUnI7kqpD9HpJJaZyoh7O4tkEJcArL_DSr6u-1TiJkbB1OxNoWNBgkG_qEKZ1NOz0I1cTpjHFlLq0o8jTTQ5hNQXXZCPFtk5tGZWEodjF7NzuqVaafYR5P0_A7QXbtxXwbWtwx_gZ3ap2NJ5dSnB-LGG5Y78yvBUVJtudvcunHWlA00Ub-CWmRxy-4MQoZRfynURdX0.PlaDAN_xy2FuIG-fjDVpc6znWbHlqynwUTdyOEykjWk
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",South Africa vs England - WILLOW
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=1-PcTCgAx_Fo7ZcyVnyfS9-EkBydxte9PW2_uqsyZ6h6AJVY8ZIUmJWlB2h8LYfU_FMCnNByG6HqRHoEja3tPwWwVGRG3lsKXxTGUR5eMSwqVuBFvNNX5nE6_2AWQyDxLBTCz16ULdgEzCmmnvg7Ifi0Gh4IbDMk4xV2MOFq4Q0N7tjL6bLRbTzW6FY2qr0wr8tMsPlsGd6Ad59wLxL7RdgSeShz1KaWNij5cJYN911JcIT_VqJYqokPO_ZuTzZ2L7gmWg1rV_4h8rfM4-YSVw.hKxNyoQPePSIdzsXRs-wA8hLmonz_sgpue-Ql3OaxU4
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",Sydney Thunder vs Sydney Sixers - WILLOW - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=cfbd989fbd676cdc3f677529ecdd6891:df96d77a048385d92920d35856bfaed0
 https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/ltxgrmamei/out/v1/04dbc98f37e6440ab0aa2129f7b8b1a0/cenc.mpd
 
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",Sydney Thunder vs Sydney Sixers - PTV SPORTS HD
+https://live.msnetworks.net/ptv-sports/master.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",Sydney Thunder vs Sydney Sixers - TEN SPORTS HD
+https://live.msnetworks.net/ten-sports/master.m3u8
+
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",Sydney Thunder vs Sydney Sixers - WILLOW
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=YP5DkFZnWyMK_u00UwTLApWrvXM-SFfP-DOb9a241Avy53Yo95GqoEzzRmd-ms6tML2voApCRShsRnffQbd5oFPj9sr4vlTQwmvJh793jeV4_fdTzAgUEp2ISdiDketS4AU_FJlM6F0cJC9BomGnRVfmImUh9Evh-DpXII3__S0SwJlxFfZD7xpaXuHLzBbLM2o130SiL5XzWyFsUEI7lw2JRz3EmNzbiU3FdCrDbk8Qv2w_duk-jh_5cQuGGvn408kMTmovDtTcbzB5l6g-AQ.wSsaX0L0iQY4FaL9e_y-il2pWxXCZ7SVmv74PQxVqLM
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=CgzpwyX_JLUdz5H36jciFidYyYdpHPVE7WE7nDZoUOpHub95ff0K-oqOT0SSLsIXl7gEKWOmD4eRCi4-qL-2-GOMGsOGfdCqmaaiYWVgc5g-2wIsQS4l3MVl9-bZihy6d3vRqmmCpGRHXsdEnL8lXlLY6IGpDpsP8CDZJ8cjawiG_TtskbjoNoOXgYUIccSNI_W-lPzsw50PXB6wOTP71nWlVCnt61Urfg1tSAwSKI6msk5xUdAtmqGlxDi9Gc73AnHNDiCZ1gTiHQ8fxHyzWw._Vjz4juDx2hhQj16hg40THoXePCkclF5if1wvxwr39U
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",Sydney Thunder vs Sydney Sixers - TAPMAD
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=CIUUMV8ZKQtTNt5kVMbdre5oEO1e797FOf7Vbom-Lxjja7kAEWpiJG0gYrv0E5xa--oJMreLbNblwYcXUuDc5_EwL8hdt8JRIWdoUWlwJf-5fIFhGCuxGlHP3mR3HAjfjoRlKKediVOCJT__IZnApaLP4_Gdhf6OeC2Fig6WtstG_UkjJ-YTAOEfX1NTi1dacqyEmXm65bygW9EUzHrCRbbumtt6ohjyUWCzTgShX0k.r10FLTBNto_iNchMpUErLcNprUUXZ7vA8WNDhU0-IuE
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=bBKBWerMJeHDAaL8cmJaf2BMH0_evVd-GVOKuzX-_wNtfMxJgnF3UUzqoUIWMvS8mkRyAcYe-Y5b-P_Mw-3DOXkOllx2p0-O-2NW7G_DFSnKqtcy3ub20BtXK2KGmSmBZY6lPll8F0h26oR2V9pzJ0RR0k6npNebt-a1jjOr6WDs9utV6s3HebnWF4xWlpHR2XAz7bN5lPLY6_v372ufQdcDeX1F8gZFdGedI5wzqX8.eBgvuIFVT-hTNJKjAwV-Z_JsRHsur-igTh0kvH51npE
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
 # ==========================================
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="",--- UPCOMING MATCHES ---
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",⏳ India vs Sri Lanka [One Day International] (19 Dec 2026 - 02:30 PM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",⏳ Melbourne City vs Melbourne Victory [A-League Men] (19 Dec 2026 - 02:40 PM BD)
