@@ -22,7 +22,7 @@ API_AUTH_TOKEN = os.environ.get("STREAM_API_TOKEN", "").strip()
 API_CATEGORY_IDS = []
 
 # 2. Secondary GitHub Sports M3U Playlist
-ENABLE_SPORTS_M3U = False  # Set True to show Sports_data.m3u, False to hide it
+ENABLE_SPORTS_M3U = True  # Set True to show Sports_data.m3u, False to hide it
 SPORTS_M3U_URL = "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.m3u"
 
 # Set to True if you want all Sports_data.m3u channels placed under group-title="Sports Live",
