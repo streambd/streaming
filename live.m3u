@@ -1,9 +1,58 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-19 19:55:22 UTC
+# Auto-Updated via Actions at: 2026-12-19 20:00:38 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",FC Barcelona vs Real Sociedad - DAZN [Multi Audio]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d62152db364ec4273e691dfb30affa4a:d142cdc32ee88119f29cf1c78ae13450
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vnnzjuxdwz/out/v1/05569c1f950e4c739646653fbbf41535/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",FC Barcelona vs Real Sociedad - beIN SPORTS - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",FC Barcelona vs Real Sociedad - FANCODE - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",FC Barcelona vs Real Sociedad - ESPN DEPORTES - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7
+https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",FC Barcelona vs Real Sociedad - D Sports ES - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",FC Barcelona vs Real Sociedad - TAPMAD - AQ
+https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",FC Barcelona vs Real Sociedad - BeIN Arabic HD
+https://cdn.ylpkooralive.online/cdn/live3/master.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",FC Barcelona vs Real Sociedad - Arabic SD
+#EXTVLCOPT:http-referrer=https://1apsess.blogspot.com/
+#EXTHTTP:{"Origin": "https://1apsess.blogspot.com"}
+https://pprommaxssimo.publicvm.com/my/1/index.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",FC Barcelona vs Real Sociedad - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel1/off-tvc?is_off_add=false
+https://live3979.zundrixmediapipeline.com/live/channel1.flv
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",FC Barcelona vs Real Sociedad - LOW SERVER
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=a26L-pAPPf5G0fZkUtlHpJrBgX35ZvMTcYmc_ulWPbg-GBSiG4PqXJqbTgNnfYcyjJFJWW1SuaHPzd9batKzGDI3WNE9yLSdVme2__cp_udUwbCnuHnbIJCsNZYYbEIYnQpnky9FUC0YW7y4PzRHiLdPa_OS3IQcOdBnd7p5NmZ3C0CfxwcAs_e4jrGlR7ZgJ8V5AIS5VF0sZ12YDoyS2NhG5E1VCzMYNRIOQM2vWkqtcS4ZJSQV7D8kEfKhkDQ9De7kVVSrL79vPrMK47HBhEUkSaBLjGabNpjuRofKpquV6nNdFeoZrBoGe85YTuXs73jg6EQDQgYKKn9YA3FCj15fBPvm3Znv4ptS_p7nk794dDt_cWBHX609BNroYCtBwdy5-SmtvIRO2d8cA9Kkmw.zH4pZqmmTWnIj5L8V-Eoh_3I-G9nkQ5did9DiEV5-Pg
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",FC Barcelona vs Real Sociedad - BeIN SPORTS
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=e4M0P2yLCcyi3tXWxTqxoNnu2Iq9bp_mPxabzrTE_WESBIMsXjxaB1AfceN2Q4N_53gAlj1Lb8oghxx7Afvkh68plLX7ny2bV12-P2NLlqVj2gt1EPF7vWU6hBLr2R486_Ai1ZMGlhPzdYdbFdGVovwpbpjmR_F8Fy_lSfyYU_fFPCTX8saOX-Ypmiu8XDEqLKcIGEagNbl_ltTJFSy-C1pXde9R6dE25eFocRHIST5V4wJUj_dJIIUygCosoKLulYAss5yiH0zv4pwFnWRlXTATWjickRhoxBwQk3gyr5ST6b59Aal-ZHnlbZad3Jarx1M_CTYdQ6NboWSy-e2pZz1Ps6YB83o-28dySUmmloit7-nK3RAiZNpIAlyTJxNPXyZkcdh-myYK3-wBCmXmfSBHWR3afYqzLeVbbQDpd2W5d8QDOMbAXJPRlduUKVki.Dzp948IvDDeRy-zHcp7mTEiWuO-nQSTu8aoe3Dz-Jus
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",AS Roma vs Juventus - PARAMOUNT+ - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -48,13 +97,21 @@ https://chatgpt.hereisman.net/playlist/62944/load-playlist-multi
 https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4549249_gqzm.m3u8?auth_key=1797712640-0-0-6392733c0eee824cc0d81dd190a3873b&token=76294c745a1955d3&device=4&platform=rrty
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",AS Roma vs Juventus - LOW SERVER
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=3xCCsHMIXOiP_sbYiUo9vzAVVRGN2vpvk19M0qXWCv8hbX99d4TSpyZ4ATuqgqpX_L5qsxmBldZ_QEbKlhSLIReaBOyDIatFtVI55IZcIAwc1mLgNcsh3sRykTvPfuXRIaomlm2j39HS_PN1o05hfHzCOdOro8WwiypJ7YtKjiDsKZrdspldCJtLhKAAFJbC7tjsrWghticzImZhGbGFwzgjvg4VispWo3Wknu7m8GATFde0TUvTI_c0Qu9twYCmPyW467KoQB-uWzoGnfjNoInbwoh0DbsDGTa54IiB_CtYnGoI9m1Zz8whXGRwke4VMXt4UPvTpBRGop5g7KfHaHu3VoAd3CyNfZhskn7ineAdlv09uFr_dRy5g9ADPyX8uhOXsV2-x8XtKUTL5CUDPg.cWF0cHbxuIrxA1AOrdWfq9gCcn1qLq6otkJvov3RpaY
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=6YCB7ajnkDbt6ubhkT92TMobV91wMMXW5aZug3tP4qXApC3iZrPi7gr831MBfcIURSwL41kbf5_BkEoCZIbiFTU4jSPOu2JvAmEVvLDRn_qL5V2athbPGRwtyxYWBS8li01-MDg1caJgzNJWNHCp-87jrfiwko1EQDopOqUe6QSYYmioYyA0uzgOBg5PUQ6t2RQPfiYuKck7rtgF-64Zj9TWQ7wGG5II_PwY1EJbU4OL6CXpI6Vub9mvSoAHOAJqArbNMY28t79AVw9dGuDwn4W83BBDY0kCf-nZYkOrRaZvClFbDNOAvacoYsC3fmhDqlySAadw_zXTac6nietIjt9K3kuLXaYlDtjDfTLfuFC80ZaOSR-TEuRRXJpKzdEUM62LUEZzDdP5drOi7XwJ2w.sbJZHFcQTKMBrzC5xOpiuUpsnC2APrUDIj_iwyRnJVE
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",AS Roma vs Juventus - BeIN SPORTS
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=RB5kAS0PPbTxiaOHPhrmJMS6bOGSJghvn38bkTKfXUDRCqKnZzwVlOKG5GBRovpthcpC2CO6GztvdfatnTjdwbD3zABarGNAABugn2qgy0uZKm6rb4ZSwhAYFeeXe2_lTI3NNpPBTer528hCyul4z8H9eXGYR_W8Q97DhgcF7EiRoKhji8LgLPXj72KefXpM2NHeWpkC4VOfsXtBcBJF66Sik0VrZ7ARXX0SC2Nnh4uJpdsKhgKc6_JNMPI35GqPKnBzvLmOTkM_8dZMoS680BR-f6R-ObR27GIj3HBTEz21s6RZpIDTzxNMdpNqyMc-NV3sGBALU6UrpH3jsa7PgK1C4tS7Zdgvy_1Qt3IXY1xq9eetqjrwSmBVS4tTnS8iStpc9PCSf0fx4tXiBH5t_HtRxDIphPd_50INuxWwIYI.qhJgYw6TQl0_5YVSZBZbCfW_kviMSDY_582mCUHx7F4
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=FRVqkDPowNOR4K2z4jPylG-QnZ8aoAKZvOhGdV_Rp4I0z3G80FG0xmXkqLEhDvBUwXN1Q2QtJkxrJrbO8oeMWUeFD-PzWLWLy91ne7Ko5Ncwa7O0ce6uu7nS3TO7xeYbfW7YcJzPqMShoV106naofQc1MJOKERYCwdEP8FJq14DXeJXuJPgEBV10r33KvuQ9qRfN7nXqLlcY3PDFgPRUUbkW9vDSJ7mltp7LYcADvTB6VeGs2eXveKagVjkpg6WEh9be21tztFu8Za4h-Or13yYLKcx3o3rIupCup6wzQ1CoCFl38cHEQtKcfZEKDiJOTV1pOai6PUXoheP8DIuLv0nolzNqgTUEWurWzh3yvGMXkA7oZBXQ9UWMdk9m8n0DOsQxXxnnY8MDw3MqY-PAT52QvP7BjsypIKya9KVykqs.UodwdsQWURpHT9gLSgmfqPg32eXM0z1154WGlh9TKqM
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",AS Roma vs Juventus - SPORT CZ
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=JSMlgLhCAwUelMbCPQemWUsEYfIQwqxXHpvM9niIqZ6aC2vNNTFxzy1_CHC91aBAPySinkLBVmoTPmnMafp3p-f8zXoYh4BEWgPfuKJf6UKGZhi3y3pqtmM0oahz0OPyWxL1UlmCi30k-3ef06J2tfGbt4OtvQOzPTPuU8CLb-Faqg_cP9QFhmwc67BipMwSf-kSDCHNnsu6f8jwH1rafAXsX32nHbuuzUtIcN_0K4uhqYhBL_t2hPxxu37M8CKLpeaq_8aRpM7mKX3oSAtE4hvK4D63_VMHugl2-4SNosB6YmOFzfKbJpAGpn15f-x3OP3VrCjp_QOMllsmHburZM_lcnPk0cDA7dUX_UnMElo.a7a9EoYpbNAvMMKdve5jE57CYep0OZOb_lVfq81FNYk
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=NxSVNf7RCrjYE_kj-kl0ghasDyG9qvJDyuviDzNwcvjtd8SIOvAYCvsPEg_3KHuPAUJor2jaKg9-Fydz1FA464n4AzjUHS1EM9A2OnprJBW6fOUnk1BgkpRODX0A9sfNKEobXXaqmDVx8A_F7wbN82YP6m4JhqrRGYSiUTppLbUMkAgKyHwDRoS1Si1D80yJHfu_EyfSodHu1sXzOQ2msJKAj-WYC4tKbMvV_aaXCYy6XUs4ZmflcLptKG6yrdi9_ITHXD9HEbcIFrbtSHLf0egVHKEfq43bW9qIyIWsJl6dhQUGsHNtxNgfSDof-qrBV9_vi8w-ebY7fTloexc5ImIQuSbzMrmlXozPar1uYNQ.Ywy2RsaG3Oxgbc_-hUeyLTixQDLoD1P20TMmEzOJH8k
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",Saint-Pierre Milizac vs Paris Saint-Germain - beIN ENGLISH - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",Saint-Pierre Milizac vs Paris Saint-Germain - BeIN SPORTS
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=8eGotj8GzGcaO8JsUgWNEGD32JFORdEX5Blfn6Ph0NkMnyOIC0LYZQzQGIe6Z5Fzy1vV_kPsdEKlFKDRRoZR2fmRy931upfe-812aevbhRLvPFDVqN-nGIibiAihrvLmUQvUa-segEWOQr4nzWaFycidhGxZIx2Q6qR-sIsvhdwhzbp_hwL-9TdCLE8a7HzgQhveXXr432qJNfgzel7CFYhC1cz--oTnwiXj8mLro7TMogLxx-ijTp-dewMinSfBy8TmKmjL0EvEIRlkq6wNEUxa0ZZEFtXesiN2bGwvoiojm0R5Bi2E8r4BNLz7V9lWrAtqmAbBAd4iZb0OEcpxRptgDMoQE9LM7q1zg4BUqXSNI1fB9Uj4bFy6rWLl4J9C0KwPpMgOWhnhiD9qfNmc7N7b_yg1SovE-zwFBUxP_OApEXKbwFzWh8fRyoLK7Gsw.d1Z3V5zj_qvr5CySQS_gEU8Y_CHIZOmyttM525itX5c
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",VfL Bochum 1848 vs 1. FC Magdeburg - SKY BUNDESLIGA - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -73,13 +130,21 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/
 https://live3979.zundrixmediapipeline.com/live/channel19.flv
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",VfL Bochum 1848 vs 1. FC Magdeburg - LOW SERVER
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=flQd8OWo_2EmzZHdG5C_5yizc7qRYqK-7KD-JELzDTBRQsb8TpfAiPC1iod47eNf6DU7uE2wOdAT2MnbbKzKFdHF-y5-9Y4uwn4mxl-ogsRCaClB3pX4yHtIulK_gGRybFdofZTwWIV2XidgJO7Q25uE9btqOT_Mn8HIFVTYQI_AyKv0DMxb8alr7l1Ljt2u3LbC8lmEPuxGn8hRbY4qNay9Co0H9-InlbM4jaftnNBt9TZESZBmoon7K3kxPmaw-9HdcwWg3Xyl9yz4J0LYNF5LNKIMfDXAZxOskHckvCYBufSygfwIhRcG-YtF71QWrfpM_T5WsGBcWUxH-dYG8WOW0SBwfwU5j1-jc3aKsmpmgXATUWEVYVp7mLTbvw03MWHhKVGRhXMHG-1-SrPMdQ.F8WBYeZH19Fb_c54kWW4WjBrWB1u4zBB_o4fhKhsT0Q
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=4TuNeEpepi3aTHOjybsXWDq2NyNDp2X4KfMs1Xf0g7nr9HkH72OijepBYI3WLF1DAKc-iTaBhC3T8sTf1Tv8W-iDBgH24gYo59MT_7uYEuNtUTwPatpjBOoJncCWjVCWJWnyvyU9XAAMEwwl5Uy2lcWLdZNJhnV0l6MlaVhA-u_xvd5d80SBgE7ct-pkLCWzjvT8JOJeqQASwUJHhzUgBB4NN_Tiy9xgx0BJmdusEeNV2JQU9EgwbyIctS7-sb_4AT_6Nse7FC94EwOMbGNb49gOipaXOs9iNB5jbh3Xw--dRtkkQVtbBkU4iADW97WQvU4Uf2iuVeUaFIncyd7RLvRafcs_f_p8zk42dkkMU4F6BdKR_-EV9xT9blZyUwNepYwmPkD-__oXu-fDu3j1_A.80yXZbFtAzS9m4uAGtM6fRi8Xu63xSCOFS4kvWozxYA
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",VfL Bochum 1848 vs 1. FC Magdeburg - SKY BUNDESLIGA
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=nX4BbzaipZtoIklHusSKkcEwJB_yVU_F_HsiDPL-NMOSI4U947KOYLH-6CZ1C4YPIb-06_yL0qvLnpPVcmtUJy5M3V9ewU56bUZkqe4B3-eP8FffJB6ztYwJxqsGimelHsISsyaGmXqyaIMU0A0jbHVjL8V321u41EdMh10CCEX2aMTlaDirj0BaZg3FGdrzlplUPBvpQtO_2pfndEEv6-nhVAwFpravQ8Lii-fIeanNsjVUOOV8fHkYHnnxvB-x.mLj4b-USNBprWDYbyvGQkvm6UvU1W4tud1E6Mx4FMlA
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=gPxt7wsKCiZR-aj_di4qkXPzMoUEzlpkBG0KSL5qu5WZ2iJ1XNZDe4Rh0UFvuv6JYw6KtwgdNRlYbAyQYyk0KxhMv4aBz9erHVN3U0FuFWmc2RtYQny-i-NO_rE0NRuVWnWkHDTwVbLGXRCYCXJ46RqN-Hpexa44oLgCgn-3BZaXFUcGV3U2HOpjWdFpZqHOdsGs30gMtulotHT9DZK-tfk_eqU4TlfEZL9X8_rPvhnG-x_E3CZO4eF7Py7qOtcd.7lS3o2TM-UkawWW9WIAXY7CGlkT7jSvDgNnR8BzpXYw
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",VfL Bochum 1848 vs 1. FC Magdeburg - SKY BUNDESLIGA UHD
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=v769r0tJFzxW8TOCVnDZJ3G5kM7l-7gUqtAf1VRCzhnDBHEZUQJcdENP1NYNIlGf8FTtOISuIbWVdsB8tJj9xakYc67hU1lhA_i7J_6TyY1c3zDQ7IGeF4lB-QzY3MCOd3-g2cckbT5QaiM_WptZHUwOS0a080FqjaskcTvp3w8XHMgAst8ch7reLqXsAm2QKxoGD1-v4-h3Z8_eFdYNWaKnitUXpJB-4_W5RLryYNV0hgsv1CYrQsdTvZEQHFAf.5Q40whctVvHK1aax-QwujdU-mnARvOtxngy4yazvloA
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=lGmcfUJdrE7HCZO6UINo_QKbeGo5rcIf4DaQ_dNTB1G-1wYZO776gmymJXELPjeqwRLJGYoAsdQyutFNZ5X1MI4ctGP7alUCMPYaHlY_i_nrMBrZMA8tyVw3aOZTOhqqwkvy_voM99fD0HGQb6lBDqGQMps0L8zcX7zty8xqHFNxKTsiXp2pnJx1cNGZaJRNYlJBLOZ7W_V1x8pTd8e_-dMPL8NiCcokVSpMUpWE85-An6D1JoL_YzyBgHNiOfVr.AHp8xcTiZkQCyX5EYh7iLY8_ejPUL90fc1KbhvglNjs
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",Almería vs Real Valladolid - LaLiga Hypermotion
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a
+https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",Almería vs Real Valladolid - LALIGA HYPERMOTION
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=Wq-7POAbLGAfdahLS31ZN9lNOUwOLmVYYNeWPLYHScqiSG-3OBLnkQGm5kXwQtY64BxR4qgvlkEoVnGAxQuo9BGClBhb-eIRXYfAnLZsbI2mlxPNF7edIyddLz17hmxssNW8lcEXjhoqZfAZ5TqVsGO85DS5IRXoe1V7ThWknSwF8KOVCezdJy5f5w9ho0kdw2rnXF9MqJpaG0ni1mdnbXcpzSZ1hYjMvBicbtNEebuk8X6hUiInp9vyUIfojX0hJuuPdmnA7HDcHELB8OPr5jKPO1-dQd1IzZaNsOi8VujNQ-Jz30A8evA4yk_PPgifEPnZaZcIEN7nRr7jLOVq_Vo7C3t1igfz7mmZ89D3d_aOsKnLgP5RZ8GtHNnuPIGz.61OGbhkY39iF4uVzQi0LyyKuqLoN2Ai6FP1h7CEVFU4
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/19910/image/dark",LAPILUS vs McKEE - DAZN AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -135,7 +200,7 @@ https://chatgpt.hereisman.net/playlist/61248/load-playlist
 https://pl.playlist6.space/playlist/61248/simplefuturetower92/caxi
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://cat-logo.pages.dev/boxing-gloves-1-1.png",CACACE vs BALL - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=EvdzF8Y_cnT4bsITqDsoIKXkZvG-n4T9I682MMWdZpql4AuikDEC8Js85zK4Tl8XHk88Q4R4AJIlJUA_uJKo_ys8O3LUIB2h3-VEoVu5JdzL0wTlmEp8fL-4thVE0G1nNDgV_52cke0IJfkpKx5o_vELoVAwzMBxqS9kSz7ltvHwVIQ3jBTz4CNaBQg6AG3T38vkth7zJfBhRSGkflzr2ss5sQLp1E-Bp3rVnGQPvEYTlDlZEOW-rdqiIAXb_SKcxuo98-x8kX2fHb-tvSrdki5OGXwb8Q4aD0XdJo4KXiNwB5MOS0WFCUqJGj3-yi7ZPS3XBrTlQWMrWlPYKxu35qJSvp4IT8DiyvkaSpKa_APX3f22JGcAJ2tMls1kHldiP0djHJM89XVHo_agXxtbrA.drXaHqFu1A-eI40T6r3dL53bDeqE00p5IUfMnmTqKTw
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=tZLuNLMjZF_F8p82S0L06xaM3igPvi_FSdmqu9ghTb6QlaLNJ-pCGQVJs58S82LiN25B7ILsDEY-sFMut6jUWZobUg4_79T7gTjPTaREPd7zG2bBt2wlOnORp2_HgjJr12vBhQcJ_lb2VssVYgEI_zGu1Ae4lZ3QxPLy-EJlPZtVSJ0rfoDNYJ_W9_9X46fKy_cNWkaIWdT1Kxb4X9UOGtKaFc_p3okHYYRIc2PuFTekQVHpLaXWbYRUGzpKnq5IgnUYVzmsUZYVBof4hnjj0pvQ-vDwrXcxCnpU1HLN6DfyhHgF8kBRStCl3P0H_ZXjwsG4JdnzC3xKVerPcOU2lo4UkznmerfWmASogCiVn0ce2q_BFkjMqejz8-vdfWiRUP0W4pjite7uJdEz5I8V3w.MAOsQQyFiH-5OPDrr2sN3TJ0mNMDLet1_smysaQqvRE
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/419/image/dark",Connacht Rugby vs Edinburgh Rugby - PREMIER SPORTS AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -183,28 +248,13 @@ https://live.msnetworks.net/a-sports/master.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SA-W%20vs%20IND-W.jpg" group-title="Sports Live", SA-W vs IND-W - SD SERVER
 http://193.47.62.59/hls/AAAA.m3u8
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Almer%C3%ADa%20vs%20Valladolid.jpg" group-title="Sports Live", Almería vs Valladolid - Laliga Hipermotion
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a
-https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd
-
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Alverca%20vs%20Gil%20Vicente.jpg" group-title="Sports Live", Alverca vs Gil Vicente - SD SERVER
 http://193.47.62.59/hls/I333AAAQ.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Barcelona%20vs%20Real%20Sociedad.jpg" group-title="Sports Live", Barcelona vs Real Sociedad - beIN ENGLISH FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Barcelona%20vs%20Real%20Sociedad.jpg" group-title="Sports Live", Barcelona vs Real Sociedad - FANCODE FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Barcelona%20vs%20Real%20Sociedad.jpg" group-title="Sports Live", Barcelona vs Real Sociedad - ESPN DEPORTES FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7
-https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Fortuna%20vs%20Sparta.jpg" group-title="Sports Live", Fortuna vs Sparta - SD SERVER
 http://193.47.62.59/hls/I333AAA.m3u8
@@ -272,16 +322,6 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lrtso70cxv/
 #KODIPROP:inputstream.adaptive.license_key=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Osasuna%20vs%20Villarreal.jpg" group-title="Sports Live", Osasuna vs Villarreal - FANCODE FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Osasuna%20vs%20Villarreal.jpg" group-title="Sports Live", Osasuna vs Villarreal - D SPORTS FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd
-
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Osasuna%20vs%20Villarreal.jpg" group-title="Sports Live", Osasuna vs Villarreal - HD SERVER
 https://chatgpt.hereisman.net/playlist/62929/load-playlist-multi
 
@@ -297,11 +337,6 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lrtso70cxv/out/v1
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=5fc8da8b94c447468ffe392157f8c75e:333b934fdde4c1ee87e7f1c5dac4cb8f
 https://cache07.zapitv.com/live/eds_c2/HYPERMOTION2/dash_live_ez/HYPERMOTION2.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Saint-Pierre%20Milizac%20vs%20PSG.jpg" group-title="Sports Live", Saint-Pierre Milizac vs PSG - beIN ENGLISH FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Utrecht%20vs%20Heerenveen.jpg" group-title="Sports Live", Utrecht vs Heerenveen - Link 1
 https://no_link.m3u8
@@ -377,15 +412,6 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/voytp3p31f/out/v1
 # ==========================================
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="",--- UPCOMING MATCHES ---
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",⏳ FC Barcelona vs Real Sociedad [LaLiga] (20 Dec 2026 - 02:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",⏳ Saint-Pierre Milizac vs Paris Saint-Germain [Coupe de France] (20 Dec 2026 - 02:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",⏳ Almería vs Real Valladolid [LaLiga 2] (20 Dec 2026 - 02:00 AM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",⏳ FC Arouca vs Casa Pia [Liga Portugal Betclic] (20 Dec 2026 - 02:30 AM BD)
