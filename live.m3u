@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-19 15:15:22 UTC
+# Auto-Updated via Actions at: 2026-12-19 15:15:49 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -735,25 +735,25 @@ https://mumt05.tangotv.in/87NeALx2SANGEETBANGLA/index.m3u8
 # 📺 Movies Channel
 # ==========================================
 
-#EXTINF:-1 group-title="Movies" tvg-name="Movies Now" tvg-logo="https://i.ibb.co.com/QvKnybgx/images-5.jpg",Movies Now
+#EXTINF:-1 group-title="Movies Channel" tvg-name="Movies Now" tvg-logo="https://i.ibb.co.com/QvKnybgx/images-5.jpg",Movies Now
 http://27.124.71.27/Movies_Now/index.m3u8
 
-#EXTINF:-1 group-title="Movies" tvg-name="Sony Movies" tvg-logo="https://i.ibb.co.com/zkFHw9d/download-2.jpg",Sony Movies
+#EXTINF:-1 group-title="Movies Channel" tvg-name="Sony Movies" tvg-logo="https://i.ibb.co.com/zkFHw9d/download-2.jpg",Sony Movies
 https://a-cdn.klowdtv.com/live1/smc_720p/chunks.m3u8
 
-#EXTINF:-1 group-title="Movies" tvg-logo="https://i.ibb.co.com/XZw1Qbbx/download-1.png",Action Hollywood Movies
+#EXTINF:-1 group-title="Movies Channel"" tvg-logo="https://i.ibb.co.com/XZw1Qbbx/download-1.png",Action Hollywood Movies
 https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/playlist/amg01076-lightningintern-actionhollywood-samsungnz/playlist.m3u8
 
-#EXTINF:-1 group-title="Hindi" tvg-logo="https://i.ibb.co.com/cMPnd53/download-3.jpg",Hindi Movie Club
+#EXTINF:-1 group-title="Movies Channel" tvg-logo="https://i.ibb.co.com/cMPnd53/download-3.jpg",Hindi Movie Club
 https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-mp2ar4ca425xo.m3u8
 
-#EXTINF:-1 group-title="Movies" tvg-logo="https://imgur.com/79g2kMA.png",Goldmines Bollywood
+#EXTINF:-1 group-title="Movies Channel" tvg-logo="https://imgur.com/79g2kMA.png",Goldmines Bollywood
 https://vods2.aynaott.com/hindimovies/tracks-v1a1/mono.ts.m3u8
 
-#EXTINF:-1 group-title="Movies" tvg-logo="https://imgur.com/79g2kMA.png",Hindi Movies 3
+#EXTINF:-1 group-title="Movies Channel"" tvg-logo="https://imgur.com/79g2kMA.png",Hindi Movies 3
 https://vods2.aynaott.com/hindimovies/index.m3u8
 
-#EXTINF:-1 group-title="Movies" tvg-logo="https://pub-dbd59bcc344f405ab5a1f9697b81831f.r2.dev/channel-73.webp",Bangla Dubbed Movies
+#EXTINF:-1 group-title="Movies Channel" tvg-logo="https://pub-dbd59bcc344f405ab5a1f9697b81831f.r2.dev/channel-73.webp",Bangla Dubbed Movies
 https://183.giatvcdn.com/giatvplayout7/giatv-210419/tracks-v1a1/mono.ts.m3u8
 
 # ==========================================
