@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-19 22:55:28 UTC
+# Auto-Updated via Actions at: 2026-12-19 23:00:34 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -39,78 +39,6 @@ https://chatgpt.hereisman.net/playlist/62964/load-playlist
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
 https://chatgpt.hereisman.net/playlist/62965/load-playlist
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",Scottish Open 2026 - TNT SPORTS 1 - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",Scottish Open 2026 - TNT SPORTS 4 - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",Scottish Open 2026 - EUROSPORT EN - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=8c17752768447a2ff801b87f7a390781:90375b77c0f6d271caef3c8accd4f1ae
-https://otte.cache.aiv-cdn.net/bom-nitro/live/dash/enc/48ywi9f1xa/out/v1/32245ff0035b471fa7470acd23a0bb42/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",Scottish Open 2026 - EUROSPORT CZ - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://dash2.antik.sk/stream/nvidia_eurosport1/playlist_cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",Scottish Open 2026 - TABLE 1 SD
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=uvNZsBDik3PI5T6J76132Fa9CDL2_2t1DuVpNkE4NP0ji7-N1gZrv8v7jtHadX6WCnLFERQ17LNww9CAg2vyKJVVHMEMl0ZA-vbsKGfAlC8TpujmlhZ3Mc5HurrpdORc3nleVoEU1oCB40XlXuGiNGIa0uVqqE-NCb6tFOArCxPLGI4HsyWM0Dc0atT7neB3O88LcEPJ2YjMotvx2ABsaYG49VNT0Lc3nt6U5eC_w5VuK40VDbgier43rvRDY-QgLdNWjAXnjBH6HpfRAnziLE8Lk9BiqF_H8Wh8B5sRSx2a5VFBdBqVpfK8ljp9DxqQ-e_Pkkw40LIBGRc4HJl4i6iPYcGM_bCQSsNS3ZeSk1Iu7WAvH6y5GklOEIl5qgL13ukDMK4uo3kxOKm2pNQUUA.gKkRwbx2MrqXBzH8wJTDUsyElUFxV6q-Mcdow6N35wM
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",Scottish Open 2026 - TABLE 2 SD
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=is4bYdl_hVxvUgX86pM4oAkutcueG6bfvFr3qogj9W7wz9aa7-wo8bg-kWs8vRQ-MDkYf2lcilPVgKqAbMywJ_ByNgkDigQ9Zcwj5vtcqUs4qBA4_3Wa2fjcnC3YTwEG3EWRi-GHsKxkHW1iFYYXDJGn3hhz8AyypCwUEE6ALDpftdErBDYfNqUjzWf8i8J-L69_0P6BPdS_YIuV6dS4k2QiE7aQeBzUkJAUcXzUcUsIJnbX_-SXl46hI5p5wNjpR8MBFou6xKAiULJzUUnuOZU9aG33RVAiFD3ixD1sWcAjWByWfTIsmOKH3HLlWOiCtKxDgh64PO-gMWtS2gXGnd1ceY18WlFARrsibMhY2edJ_Cr8RhWsP-Vytfbcm2V4DiMv9cmWFNiM8qBw5ioGhg.7Igxt1yKoutkyRvOXx_U6J6PsEsbn5IaqZvmzfUByVs
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",Darts Live - WM - SPORT 1 DE AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=98f2ab49605f0469a4b97de40277fca0:7ed06b6908edc372f2cb8ef2df2615d0
-https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",Darts Live - WM - NOVA SPORT CZ AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
-https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",Darts Live - WM - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=c5_b2gz84JYGoSfWo6KsiVHlguSy_FDMQPx_YSXy0sZfW8Zi0LJbrTOEGiQZza_bnputWQ8JyU8kLKXOeeJ6KYpCB3vLlclhCfr6E4qwJRnNbm-xbhJDjgHWGp9iKM9wYQAOe1kmARGICcJsd0p8wm42_nJf6z7Ou8BeJJ8tVcWko7-LIB1H2vqDPDG7vOR8mQqfy6bIaNLbr8AVZ4QuG23DXEvFUjBXpM2D7-lJfTAfzqKZblan5gzcn96km8XDS87MtbUmyDxlRaOZdqjcziXAdFEhwDtyWftYwp87r1-w0QY_gHbLocwOoRIBNGfyegiLmXmgtOgrwqfaK3x73A6o7JQti_XmwrNXutEBs87_Mp7f1NvAZqpvXcD_q3yg5zUvImV9awhBC0D5Cp_W5g.9fOnhgSmewway0o_z4AOOFxKC6m9T5XPmsLS3W0bLMI
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/19910/image/dark",LAPILUS vs McKEE - DAZN AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=311d8ccef9bb25b5a907ec1506248a78:52fb791b59f54ada3d6c5e12937349e4
-https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/zywvfxxglk/out/v1/d22072d1eb754cf3bab56a1c1efb43e4/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/19910/image/dark",LAPILUS vs McKEE - AD SPORTS EN/AR - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=117c29396ec6fd295880013241a466e1:3dfb883251884e66d784111877c44b13
-#EXTVLCOPT:http-user-agent=(function(_0x268463,_0x4ce089){function _0x5835c9(_0x1c78aa,_0x3715e,_0x297530,_0xe6df6){return _0x3ae3(_0x37165e-0x1b2,_0x1c78aa)
-https://fawah.pukadis.workers.dev/sps3.starzplayarabia.com/out/v1/95528122fa434bcd948c9ed2e7afabee/index.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/19910/image/dark",LAPILUS vs McKEE - STAN SPORTS AQ (AUS)
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=fee515861cc63bd8b56c26db1636500f:249af28eb5b627cb6eb623947ba72679
-https://fastlylive.stan.video/out/v1/live/live-6320850B/CENCxALL/timeline.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/19910/image/dark",LAPILUS vs McKEE - TAPMAD - AQ
-#EXTVLCOPT:http-referrer=https://tapmad.com/
-https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/19910/image/dark",LAPILUS vs McKEE - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
-#EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
-https://chatgpt.hereisman.net/playlist/62386/load-playlist
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/19910/image/dark",LAPILUS vs McKEE - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
-#EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
-https://pl.playlist6.space/playlist/62386/simplefuturetower92/caxi
-
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://cat-logo.pages.dev/boxing-gloves-1-1.png",CACACE vs BALL - DAZN AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=dcfa62b5f935b7fe033a9e35a69750f7:667791f8b69dc065c70dc65126113891
@@ -134,7 +62,27 @@ https://chatgpt.hereisman.net/playlist/61248/load-playlist
 https://pl.playlist6.space/playlist/61248/simplefuturetower92/caxi
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://cat-logo.pages.dev/boxing-gloves-1-1.png",CACACE vs BALL - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=a4ewy9NZ1Byc-bBmv66yGhe6yBJJ3jHSGbsAP_uIEjpwqV9q3OdgaFtPXwEvyEKyKVI2Cci3lg-E9ArhajXecD3sHDWJGOvdHXkCYeN7SWO0LcuqgVH2cTBvEaY-ae8edolWBMOsgsVvSsv4l9cp2jk22iIsHP6jYXK5jSQTAy61kSMqXWCkOhs1OHbr3OMDHEvSwgVC2aoJDiwfFe0hIxKeRhPGMtoRYEv635Sgg2p0g6YIdy6qIcuL9RJQnRiGlfo5yhzTLOBMX04afC46sOMTLPcTQo0x5ig5Pi522Shdz3OZ5l9rRTK6XTBYOlVVaqIiamQ3z15rwyybZrJZlNWvxcPhLOe3ZGHKkZOEjsBPbSvWZTcmfO-V8gF4_oFylShmbMSMNhZcMdi32-5R3Q.K8c0Li0S7hvd-cCJkBrTTOuYm-qffBEyonov9MbDFmg
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=J2FqVbGuG16mMH1s3F7D9fT0JAZt68UNuOd4nWCzE_mN5-HZXzNNKxOW7IqULXStUMtRkAMx_QYMvCZZQEEdBlWGzEw4_OdNZNZ0SSs3W1WlkYX7_Szg2xjSurszVaccZ4HiyL6wOFxWP6vhtmDZcPZfAFVlWGDasrFaSpzUt96bKSjmO-l6fN-SKnXkYEN7uYbOHe8dEw4kkwksnPxd6Zahw_flRe5-WdNZDLJFDEV7f7T_2zu_Vl4YpjIi4LmHvSfY-ce1_4Nhi790khzWIbtC1v6Bh4i6AgpKHttS7luK5maiBrJDAsbarc0SADYaqWci_wkBqh9NvmkIrnAL3lWEN4x2iX-SLU8tavlrrihpnviku38-faCPC5dQBEWafDdCMQxwj1lR1vegS5Gb7g.0DIgzBUX42NsaiCY_K-R9FCXLCfmOLNG9wK06zxrkuE
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",Charlotte Hornets vs Portland Trail Blazers - Sky Sport Mix - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",Charlotte Hornets vs Portland Trail Blazers - Live TV Live
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=UgW_e0mb2IgRSUrahd1U_QsJfc9BcXhRw44hndrxKKVOUGRSWbhN-Gil39hyrHY6vDKbIMEKseTTPByZfPya3BLFig9Lxz2XtBqLIwm1Yz6x9Wybf5KZehXFCmhEvKJ0Oa4Qb5rHzIbPdDyXsO9c0uK-_S417rs-WvN1ZTKW2i6oq24rQtWhip9Cw5ZiZyLOPGV4PkCfMtpP5fURffCdXfJtjTSsLZXdjYYw9T19tqwtYN7u_A_PxksM5eZiGpeyMRKvYn878jY26G2gVmxyUPv37CikLTOf2ScoVwMXiuw8SucFpajlf1ZYVADzX8TjQw3vPJD7KeOM3wvB988VmJqkZ_RFP60FCyjuGGkbYQU7RhTSKv-2rLXD1knAeWn30BbBhG7_sG5Nh21QTSUHBA.pnVxhgGWtSJmmVLSaR30yuvd-oOEBHk5zOyXKaIpPQA
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",Charlotte Hornets vs Portland Trail Blazers - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel29/off-tvc?is_off_add=false
+https://live3979.zundrixmediapipeline.com/live/channel29.flv
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",Charlotte Hornets vs Portland Trail Blazers - SERVER 2
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=uTQkyXueZ_6KVJxlp79Q0ovjHCfD4hGF-ZxWQlDafQNevkHccDIOVdz_XqY31TsUxgr-eUzh9yUMoesZJVBDz5kd8r1qoYLC2hoNIwqF1l2bdOOnQ0JPKeV0QGDBBFbbWqXhhfvoJ769QXBw_4-4XXA4JCiFQifsbnah4rVz9BR7TDL2567Viaye8RbBdvqfpIv9xTw2nS-sl64Ybb4LphuVmo3ZKYTbLgazjitHU4XgGgapO_5BZB08XO1qSnRjrEFe8lP4wci2MuZaUb9WLn5r3wzcOor21DCyaru1XbM.J6REIHPpzwk0MHH_GreFQpO72_i_Wpx1Duc0iK9246w
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",Charlotte Hornets vs Portland Trail Blazers - SERVER 1
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=bHHahV0k1GP-7noy2WBdf10p4rfkvKCxm1ZPiW44qqvBc5VrzIiT4mJNAvE7WkuK4TH1CKldNqqtur9csVn-BjDs3zjsuphSnO7GQIju43auhZ04ealPmje56JSmmlTHv8iHld4Je2LN2KtB3W1BjyTQTxXY63-2wqLr7FWvn8meRJaiJ_DeBHKMs68JPp2v-yRlDMfc5nbS6Oqe5QNjDHw1tcfku8TAFcwGS2sfRddsOpDHVx4QnIRVApgq7JNOz5c8Y963zx84rGVlCq1zdBJMjso7rKjPVBp1_IdVw3Y.nKHVjlIZPEy1N1B4lODtYEpPdDwi9TpH_PR6sv3xY0E
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",Edmonton Oilers vs Utah Mammoth - SPORTSNET AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -145,12 +93,6 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/teuqbscmzh/out/v1
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
 https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",Edmonton Oilers vs Utah Mammoth - SKY SPORTS MIX DE AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",Edmonton Oilers vs Utah Mammoth - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
@@ -193,9 +135,6 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1
 # ==========================================
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="",--- UPCOMING MATCHES ---
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",⏳ Charlotte Hornets vs Portland Trail Blazers [NBA] (20 Dec 2026 - 05:00 AM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",⏳ Atlanta Hawks vs Orlando Magic [NBA] (20 Dec 2026 - 06:00 AM BD)
