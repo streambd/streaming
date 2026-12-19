@@ -1,9 +1,14 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-19 04:30:40 UTC
+# Auto-Updated via Actions at: 2026-12-19 04:35:19 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",Australia vs New Zealand - WILLOW - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=6b360918eed29645389669cf6ffc5605:5deeaa7960d3eb6f47f7d798ffdd0a52
+https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/vxax3rngwx/out/v1/279d16e81a0c4c6189e16643de4daf1c/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",Australia vs New Zealand - TNT SPORTS - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -16,8 +21,7 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",Australia vs New Zealand - TAPMAD - AQ [50 FPS]
-#EXTVLCOPT:http-referrer=https://tapmad.com/
-https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8
+https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",Australia vs New Zealand - WILLOW SPORTS AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -30,14 +34,19 @@ https://live.msnetworks.net/ten-sports/master.m3u8
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",Australia vs New Zealand - PTV SPORTS HD
 https://live.msnetworks.net/ptv-sports/master.m3u8
 
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",Australia vs New Zealand - FANCODE [IND]
+#EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
+#EXTVLCOPT:http-referrer=https://fancode.com/
+https://in-mc-vod.fancode.com/mumbai/4250960_english_hls_f92c6d849d57300_2ta-di_h264/index.m3u8
+
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",Australia vs New Zealand - SD STREAM
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=XriZsbDt9Iuk73PJvlStrILIIDIyeUe024OM1zWqik3-LmuXJmzSfLDc1keWDVjN0EMzjRRIPRkKcrHf2sRYbf39kLWKl1AqiJREGaHhThHvNEeKkaBKXjpXUTKXk-epfQHSOrTAdu6H6gidX-W-krvmlpkdEG46TQsHVc_0DhFJKQSCoQkYiazE-ADHBQzc87KcsaHQFZULFb3nvTlqmFcf_dFzTna7Mx5WzPuuMyCyGr_1fCxK8lrvHR_0KVANz81wgxFBHYa0zySlv5L-JElkU-n---rTeLNCHZhXMQI8hXJlItftCMNqjvKqHRgs6oG9_7KJ2zmw5YFI4X4_h1gaZKknWDEpvLXKQ4GgcWJiHwmJuOVkhquJrfTU6jq-HaQegfu94Arv1P0kipwHTQ.R4CDxP2-ZQWuSO4ZlBPpVutiFNtGzwgYiqiOrGlaIVY
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=rw6NyCyoKhH785Xneb5HdFssYdW6XoMdLs4t96fkGqnN1pXLiY2K6JoiO4UokgZdQ2crVQY_hlFPH8c8GY7Bece4CKrqsI9Qcaqi9idrGFqFHfbkp75odOcHxksfuN4vyQDKky9dSHSKbayyZ7tAPqPoHgIO5VbXmPpAPJQ489c9z2_Ub15eaYVwKAU1PvQFdzC9hmVMlCqpmJNIJzXYf_ukVt8K_kwNOpprUGQcTf_z0xSXL3A_K8wviE1lrHXP7rQgnAgZa49SvCDifkqqKItezxkOuPb0uPz0_AhcefpMUSpw-BXPYhngd2WSVnAv5ggHdI3WcqFIdHEFFgw3WrVH4zVAPyVjORyF2UXTxArZe1SbnCRhenBd67GefkwrT9nGkkT4K5lzW4nAKlJykQ.6A6UQ1uWijV6J9GdFo7pibh7SqFg15W0Zu7Pd9ISEsQ
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",Australia vs New Zealand - TNT SPORTS
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=Vsr1NwGtIZY5qf0vDKwMc4JYZomUq3sjWCVI0dVQurmLJykapHjsvfPJEyfdHsN-S0-DVOcfGNz1cARcfgElFXWZMjwtQpbU345pNZVvmOCbQ-3fLrUHeUFOmkCBtBLnAQadQWLhQDkOAazKbr6Tu_PIEF1bLMUjlCBvZNg7MwAY8AD_beTCMM3MYVtaVGtyYePNcWC56kZhaEg-KdQBXMuaTcuHrf8BQ5OwD_fls2jmnBIk7gVKLwvs7lfJ2krD1AaqSkmVSSkj1QNbUnlA3AscpMIp9o06NcUcF_H0nxd359patjQsVZRBsmsCS2PDTuMWFYLb_fFpcdx7W4ysZ_ZlaABReiKthgIn0oN1eymqhgh28mZmA-DHoYUU4PMWT84flb8n1h9bWn6rNoGgt4GJ3TkEiGcwLw-rpT76UWI.h0VMx09DqV_gYHspb16UPdVEozGRjBzcPS77rjC07Bg
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=7-e6wQzwroLX_px_jcqVDl-b45LEX-S2eYMnUEMBrjuDsnk9VckdXu5RC1iKC-piEl3_8IeL1q4xPaX6SjnKEm2MfXPIZFzUVzlFYP_u6JxpdV1vg_ue_rMm5ujAe6jaFhRq1cTwWm4QanWUhM9EVQ0UXFEYrXWD-d2aOA26vdbk4DNl1y2wF3f6z3GM9kUprpaWa-CETR5y_cmPOxHfAFUqho22R6SagXVa4nZC28BZbk5wH-vAWvq1o-7FPEE_qPIiT_65p085HF4z1nNueah5YgHSa5n1xm_f4RgTggkaLEJ0UhysRYW3Bnsh3vqYxqVkxMnfGKHv8fd4UwVS_slRd-II1GcFtDWABchDhq80P3BSisYNQDw27800sIaTT0oiPc3DDf8qg4crivX0SB1bcY4XV23jCa7VSPFCF10.jKFuytUFiK0MAg6JbQEZ0YTZng-0EJouGkuNAuaI-4E
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",Australia vs New Zealand - FANCODE
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=-ZNyJHYzl_jrRfDza7y0YBXmjTqp6imkas2a5NbR984DEqThtcrGhfAi9BKndyCA_cYHri8zhgy5_ddp0J-2kKx3IE-kXazuNy3UhVyBtoObEevzMH9muwFEDSuL_3k8_WsMgFMTIkhUCuUGZzEQZiQf9HC0gUdPfWkx1Lz9uAArtvbcfgn4TLINSTxt9khTqiCuyBUgfxJNLsl_sNPflYeMST0qk1j8FryXiRpVpZmA99PHxwzH_AOwK0V951ASlnSa-CwYh8gxkooVabIcOZTEULpbVK8C3gTwpUrspbTr70OfrNwaEWdQE6ZyQ9osd1u6dh5VvuZPChSqhVigOJ7J8PNbmvZsNam-WZu9BJsmpqSlJVVs9TcLrtEOzNtHT5xsd2TeIhSB-Ov5bzH0ZXYVmX037x7QYL_mj5cnXEM.siIeHY-WDsTAxG9ZN1kEd8HSY0lK_ow98He44pznpnk
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=NmPunq14oiqthwpgXhFgnqEMs26jPhquYAYA7aRxDSjbiPWKXa9GFECLe1HORi3VXjIYn7i6FZIGsPx8LyTwZtWHL_1mlyJwAfJ6xr2NVnyOqP4ZCZg9_XG5RX6pLG_dtdNjNQH0UPK7kdLyAA56l_bJiY-IUcs9XWgWO9CZMQ0PVUA6lhSN2QnV-o7LMXfGGOuMQXnsPuOJ-7VVf60VHhgHLCOV4VdQTLkMogEGu4DM3y3gjYJiRYLIoW8ZnSDdoJ4-1_NWRc_nie7jbK9b06gT-6WO1RMcsYLeSSApGvr2m7b-Y5dJwjafcxxVK-qAyIhlw8yKwqK42C2YS-qkz6ptlvqGxbcVh8W_hbgELnkyDly_Ozjk18x14aCaVHqmI9o3vlvLk1YPHD8Vg5Tk7r_du7l0ixwcVKSUV0nIAbM.i5v8Kg98tI_eKRCRLB9aohnc0Gtx0w3WOZ-Qs2AqAro
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",Wellington Phoenix vs Auckland FC - TNT SPORTS - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -45,10 +54,10 @@ https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=-ZNyJHYzl_jrRfDza7y0YBXmjT
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",Wellington Phoenix vs Auckland FC - TNT SPORTS
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=27hweIJ308mZqmKic5R16FnzLGDz0ihMXJa_OCZVlZ_bm6xokvgxjkxlAC7T03Ew1U3UsfMJJLtGfPfMqSMUtrfgDGEVdCB93BwW0DPt5e9gmUU54czWF18tXL5qY7Bf1fTv8iPe2I1B2yOxJBQoJqtt3OuRWgwFOlEjNhxU4lV3NAzfqy5l-EX0JSXK4MqnHQFkamUnAzHm5p5U2wB1dOpzKvGLTP1CAt795HZuBjVDtUA9e2_q9fW6w7Te1N5yb_63mts4kR3mi0g8PFntDMgGBYJGhBSymO6AEoNEK1BiewFPn9YrRgNAI9gf9AEUjevF22bEVPUiNVLpy9y78_m9G0G3fjgz28Q_X2-IKSj-uuJ-yVFAs4-j5tWfuf8OVTWQJ53oSnJs3t4bVsr8_jSclOC4Vcz4uhRpwNAG2rA.LGWkDFuO45BrlBO15ZSK2yvu9QwpwhRf8-6bB4a1ne4
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=-MqS_-ohyWrrXjY5QQTX2mqRjSTgB-f7il5luXr91_cSvDgJmuPXB6eoDvQYqlheX1Rt0gTS0q4Bg5zYR4zXT_5u_Y9yGLBPVxrZh6-TfzW3FqLsBwyhWoUONbd7qFb5aX83zto6ODKKvyMyHNUiWQGd_F8N6sedQpIp8B-ZcrWx5QNVIO_OgmTIg7erAc3zWMkN4RybAebmlNB7ATjnM3QNn7C2yaiC6HyT7Fv1FW1qEh5KVq7Tjm3MBo7VpJeLFOYqOQdabNYms2WQM9K2KbXp4uCCu34WRk8P1y8PdRcWjBlX1AMQXHvrPy2qQsqs7ITT2vTA0wHqzMB_iKaQ8tAF7YVF2AmdccREoc8bQCbWFz95JKwFcUmokpprsiK-t6U62GOsMbZwoYYXWcdVndQQD-5WYBgkECNiyPQxx-E.UHyobc99yWCMh7-GnNzMWvoYbczp7EGmhJU2GBA00Uo
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",Wellington Phoenix vs Auckland FC - SERVER 1
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=shuLlQJl-64zYk-OLUIoQy_cg6qadzy2LSKUSHfu-T-gd1_Vstt4b3lWzcjjOlvVBRG9oHIyIXrtSB9RpyToBZNq9Opy8xy7ap2txIMmz_X2x86piaxUvbcabcEvydN6-CA9xyy4hIEgimLb4iodnnv8Ed59xmYPFd_UY6TYzk032y-mZcK5Z9lxv1XQJ4IChlGjbFqXehaFt04PzvKMPh_UECxyRIy3PCoTQNRr3q9PO88weXroWYLnqMzVcJEo0p87_U1brvTzWUXr9WuQ9oHxf2Rokip_hX9Eiv6qgko.jhmtAewp0jQGqr1b_TA6ZZ3Gk5a5nSzXwZ4ZxOIjASg
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=ga8S_uZoko5MdCaLNXRsV-xcpvW_Qzo9ZRWZSIvpsfUSbYnFbZ7r94jFTKjnOw_-mrau5-xv2nCXytg3NapqfyPgej13M-qywPqT-olU1aK1Voj1zpxX4HxQkteUE_Xk_UYi9wniW_H8Dt_ivAL8Rp9JzeEZiDBK_FxyGnO5H1dCTKU3mVdkCRXaK14hbg8VTNtC89XIbj-5mCJ1cP6_FOKskQp3Sn8ZSnVLzLYzAf2Qi_JpOKPv9ZdNSFg2VqKWfYYAskbaoSCm97J_yk9GLBe4HBn317LdXkAONBABMoo.HFROVoZ1nie0_hEUp99nl2_YAWI03OnsuQ_0_GCrMhM
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b5/Misfits_Boxing_logo.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",MISFITS - DAZN AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -77,7 +86,7 @@ https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/54f03b
 https://taifood-blog.asia/embed/nhl/2026-12-18/car-col
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",Colorado Avalanche vs Carolina Hurricanes - NOVA SPORTS
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=iLJo97CqFQV1--bILF4bBFk469KhpRAxY4ipz-kFtg0OgeCWtViHZ9DTCpcyVvVRaJY536MJ2eR3gwFS1UtJK1CVirP74ekWWuzhCKQlnRCPRkIYSvNnywisteEl4ZJQeb33AhHFI9Ei9v2Rjrx0lNbp4Oy88nJKkvP8lP6vgStEZ_hqRl5Mfu7ZwWJl0IyqAZccNwCHtIYyWxYE7A-0I-lrXkm0JWKcRmciSD4jUsc_dxfg6bv2o6uUf0KRA1D5ZsiNMIKVL9zrCNoJSWXCzr-bdj-yZWLeEAlxOWljGsCFD6Y1ecTi_Sm8PC9pa2koY6iRV_PCy4xgzj3qgC255HneptZu4LdOvwQTQ7TkYdM.4o4Gpav35XHgC_EqvA9526iMBasEHatxC-alHaNhq8s
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=NSonQFBYV4XA1_XnkJHvn7WYDHrvjI1T6PDpkmQG1OtsVOCArzSL6RhzvrmphtdfhfTznlx7b-nD2MUbAiw0Z2GdFiXfR6sl7U1jy9OJCvuZM_dUSAsQ2cQmCo9zUH0Evo2Cy3iHSS813jLOXkRsyyIFCMsTBGC0BD2eN50ofPJPwYT4h3EwW-xf-iCi4aQd06NuJAyb7_OfleADOq0xSBm20fILoKrP31_nE4C0RTpwuThQ6WZ77t1idjO9LA9NnHP6yxD907heSU0j7XOARAXf5CSmqs_uzjH1qJy_Lf03dajo2fH-WaNRm5aFrGXUdhc0dIHviySOm9_sQO28zVB3D494HnnPUH0Hl9tV9FE.wOrAiVK-Y2gFJDoJk57wF3Shw_tqvxQq9aSvxNenTJs
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",Vegas Golden Knights vs New York Islanders - Live TV Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
@@ -95,7 +104,7 @@ https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/91fe43
 https://taifood-blog.asia/embed/nhl/2026-12-18/nyi-vgk
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",Vegas Golden Knights vs New York Islanders - SERVER 1
-https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=wAvsYTsxyYpfWR-nprwMAYBjMR7bdTPGXVEsxR_ulMaBmxxV84nZ3SLw8oYFVeTdNIgKAOKJW3PL01BMst49y7umphU5DXqO9yFx4K4pP378K4xX1Pj83bk5Txp8MTXdw45pQDONYu-Azkww0XOud_WLU_SUvrrXAXesz56UUTQ.s_9Rc-GaRKL6miAIaakN_mKsuP99zfuELHmP6_tk5uw
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=IIRyZhoPxW3Yl00YMVPnF9_KBKV3W2avIBT_ecL0j_GN74yeyeMqeusZI8JormQuZJDi7FBdw5svvQOlhT94o9bZuuYBTOHEbVe5hHQmoz9hhaIWXCN_UiEhlVK-90VLAC2uBRjR-DU2LZTWt4ALoJq8VPSgDhN2FpMlPPzGJxk.SB8b9DkoB74pE_Fz5hJGkEDjGBm7j0ga80gv65i4Xuw
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
