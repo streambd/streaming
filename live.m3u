@@ -1,13 +1,509 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-19 08:43:42 UTC
+# Auto-Updated via Actions at: 2026-12-19 08:45:27 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
 
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",India vs Sri Lanka - WILLOW - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=3630a97ffaca4d3c0583544bea59ceab:de1207365f0e033854e6320284c46436
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lpma4bgdgw/out/v1/02cd0765d7ab4486a74a716836471b09/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",India vs Sri Lanka - TNT SPORTS - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",India vs Sri Lanka - WILLOW S2 - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=3630a97ffaca4d3c0583544bea59ceab:de1207365f0e033854e6320284c46436
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/lpma4bgdgw/out/v1/02cd0765d7ab4486a74a716836471b09/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",India vs Sri Lanka - TAPMAD - AQ
+https://multiregion-asia-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",India vs Sri Lanka - HOTSTAR EN - [IND]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=14d0c8ee09944c32bafea44a987d0000:74d35f4034b14854bd3ca83dd3aa2fb1
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169%20(Android/15)
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#EXTHTTP:{"Origin": "https://www.hotstar.com", "Cookie": "hdntl=exp=1797720909~acl=%2f*~id=33a81cd1e6784e4a22ef75fe672751c3~data=hdntl~hmac=26cb0e4a48e7123a21e4d86f922230e259793dfaeed73bc3beb32da8c9418b45"}
+https://livetv.hotstar.com/mp1/gec-india-1540068250/1d0752e2f605404886fec4ab49cc3350/index.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",India vs Sri Lanka - HOTSTAR HINDI - [IND]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=effcadcbcc634296a6cf65e231f10000:569c794c69ea496e9ad1887f557ea4dc
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169SportsLovers(Android/15)
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#EXTHTTP:{"Origin": "https://www.hotstar.com", "Cookie": "hdntl=exp=1797720909~acl=%2f*~id=33a81cd1e6784e4a22ef75fe672751c3~data=hdntl~hmac=26cb0e4a48e7123a21e4d86f922230e259793dfaeed73bc3beb32da8c9418b45"}
+https://livetv.hotstar.com/mp2/gec-india-1540068298/9f99e1af0bdc465b8a3015e3a1a689d8/index.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",India vs Sri Lanka - HOTSTAR KAN - [IND]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=ae315fa52d544372a525f8b947a50000:8224183f754244c09664e825535aea4e
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@Premium Plugx(Android/15)
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#EXTHTTP:{"Origin": "https://www.hotstar.com", "Cookie": "hdntl=exp=1797720909~acl=%2f*~id=33a81cd1e6784e4a22ef75fe672751c3~data=hdntl~hmac=26cb0e4a48e7123a21e4d86f922230e259793dfaeed73bc3beb32da8c9418b45"}
+https://livetv.hotstar.com/mp2/gec-india-1540068325/822fe9161d924f25a8f14d9a4e6f1b34/index.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",India vs Sri Lanka - HOTSTAR TAM - [IND]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=8cecd7ec1ee04eecb49ddbdc8c420000:499ea72b59f14337a0acb057cd9dffc0
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@Premium Plugx(Android/15)
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#EXTHTTP:{"Origin": "https://www.hotstar.com", "Cookie": "hdntl=exp=1797720909~acl=%2f*~id=33a81cd1e6784e4a22ef75fe672751c3~data=hdntl~hmac=26cb0e4a48e7123a21e4d86f922230e259793dfaeed73bc3beb32da8c9418b45"}
+https://livetv.hotstar.com/mp2/gec-india-1540068337/9e957d4aa8054fdfa75a02de6c38e8d0/index.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",India vs Sri Lanka - HOTSTAR TEL - [IND]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=4de245d511444b37a263c1d86ce70000:b326780ffb3d4dcf8d30fbc0f3008a22
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@Premium Plugx(Android/15)
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#EXTHTTP:{"Origin": "https://www.hotstar.com", "Cookie": "hdntl=exp=1797720909~acl=%2f*~id=33a81cd1e6784e4a22ef75fe672751c3~data=hdntl~hmac=26cb0e4a48e7123a21e4d86f922230e259793dfaeed73bc3beb32da8c9418b45"}
+https://livetv.hotstar.com/mp1/gec-india-1540068283/9fdb797729344658957bd7382590c557/index.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",India vs Sri Lanka - TAPMAD S2 - AQ
+https://serieAleague.akamaized.net/hls/live/2107107/A1@25853-tapmad/master.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",India vs Sri Lanka - SS HINDI - IN
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#EXTHTTP:{"Origin": "https://www.hotstar.com", "Cookie": "hdntl=exp=1797724814~acl=%2f*~id=87bbc45172a18becf08811e2d247f4fb~data=hdntl~hmac=c9790412542b666740d70efef9c8568a073616f36353cb33ce3e9dd449a9ead8"}
+https://jcevents.hotstar.com/bpk-tv/3e2fc1dd48093e6be356a1120c941e84/JioHotstar/3e2fc1dd48093e6be356a1120c941e84.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",India vs Sri Lanka - SS HINDI HD - IN
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#EXTHTTP:{"Origin": "https://www.hotstar.com", "Cookie": "hdntl=exp=1797724814~acl=%2f*~id=87bbc45172a18becf08811e2d247f4fb~data=hdntl~hmac=c9790412542b666740d70efef9c8568a073616f36353cb33ce3e9dd449a9ead8"}
+https://jcevents.hotstar.com/bpk-tv/082c75fa2fec61647e9192140d488d30/JioHotstar/082c75fa2fec61647e9192140d488d30.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",India vs Sri Lanka - SS TAMIL - iN
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#EXTHTTP:{"Origin": "https://www.hotstar.com", "Cookie": "hdntl=exp=1797724814~acl=%2f*~id=87bbc45172a18becf08811e2d247f4fb~data=hdntl~hmac=c9790412542b666740d70efef9c8568a073616f36353cb33ce3e9dd449a9ead8"}
+https://jcevents.hotstar.com/bpk-tv/ee610073191492bdc18f85cafadf2751/JioHotstar/ee610073191492bdc18f85cafadf2751.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",India vs Sri Lanka - SS TELUGU - IN
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#EXTHTTP:{"Origin": "https://www.hotstar.com", "Cookie": "hdntl=exp=1797724814~acl=%2f*~id=87bbc45172a18becf08811e2d247f4fb~data=hdntl~hmac=c9790412542b666740d70efef9c8568a073616f36353cb33ce3e9dd449a9ead8"}
+https://jcevents.hotstar.com/bpk-tv/b4c84678b55d580d7a9037d265be102f/JioHotstar/b4c84678b55d580d7a9037d265be102f.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",India vs Sri Lanka - FOX CRICKET
+https://rigiy.st/live-tv?ch=fox-sports-503
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",India vs Sri Lanka - WILLOW
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=qpmMBbYa4TZSHXjM41r6m-Vs6eZ95DaqyvKDccwipKffbcg3Fz-B02cdbvjH2OmxJqabuGkDGI-_2c6q3nag1XrMNEMhYie8SMSeaiySUatosqIk1bu7eisn9twSOFKssi45Che8dGgzgxOPmRD1TqaWhwsCRg2LOC9pY_I_9puozvQOwQGswGtzVh4VWP9IMR3y-fwvEkBg1Of2yKwHFZSDvdLUBPRFV0SXinHt-JXdooPMywe4aSPhSqqAMR-SRMwrX2Rl5pFAsjMyC2KMbw.9XlyEaEIS2K62TiJl7XK5VXycg8bJCQVz-irFVp04og
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark",India vs Sri Lanka - TAPMAD
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=xStEC56cX693j_umXJPq2_C5FaiC6LfGKcqRAFOCN_gD3emo691t-byQCi4juKJ7GGWb-Ig-yEdEdoJWSw9MqtSpxOReG5ayfhWdtqFpS24rAibw8fuWL-p2pL7XVMPQW50SByMW9Pr_0aJYlFSicIVbBFb5Snvivkz-LCIkl-Ye5ggdi4125r6lQicVe8uuaP_t-rbmgKfcNP-_YH40b-QRJxWzBBj5ZQkl6RZSoXREqRF9J_VftZLdPSinQwKL.p4KiZjl7klW_H_t5rtGgid-x84Nwg5CnDmy_G8RnwUE
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",South Africa vs England - WILLOW - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=764f0b6d1ca4f33451b5643147ab7dac:a0306cb521bdc21cf420326b8b005985
+https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/essdrccgsp/out/v1/ec34f31e848043da9b5ab4c48cbdf89f/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",South Africa vs England - FANCODE - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",South Africa vs England - SKY CRICKET - AQ
+#EXTVLCOPT:http-user-agent=Mozilla
+https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",South Africa vs England - WILLOW S2 - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=764f0b6d1ca4f33451b5643147ab7dac:a0306cb521bdc21cf420326b8b005985
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/essdrccgsp/out/v1/ec34f31e848043da9b5ab4c48cbdf89f/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",South Africa vs England - TAPMAD - AQ
+https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",South Africa vs England - EUROSPORT EN AQ
+https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",South Africa vs England - FANCODE [IND]
+#EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
+#EXTVLCOPT:http-referrer=https://fancode.com/
+https://in-mc-vod.fancode.com/mumbai/4251128_english_hls_8c2b8e42e617881_1ta-di_h264/index.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",South Africa vs England - SD STREAM
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=AGrgRCnFf_snlJPoxYtdKNCxsqMarpB_-Cam6ftbyKSomrnWImIIVWRkayicotR3Gh0mSk-Fvi3WGeCAt5jOtaFgOL0liyMPQ372LSYQA_6eGxO0xcm7oeB5ShMcnUbnPkd3boOyfbqOvowoh8sZca3JweU7htHIuedCcKoy-Hk0qUzjg-RnOP1GbGLwmMJTQPMB08fOTvf7zmW41OMzNa9yBD-VjaqWXE_0CjnNURbGytU4SMEr4AqaaaAQB8ZMHwPB4t2H9Jrbc7PfRM-UEHMHk0SvsLHLa8BQEHXnG7BIa4_OI15XtfYsr71fcxHBfkDM6y1qw2Vw3tX4vzsSW5pxu3qhsvrBpJMuffJO587NWJku0GmnooqVpx5ZqmVgM-sGCSMGraHYFnrHR6lCfA.1T7OA43V2rZ0f8WFGPU6jOUusofTw7tlljCCdklWw1o
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",South Africa vs England - WILLOW
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=_QdbczDdhKSxL2MxAIxWk8DR90IASgokJeuIwNE0SJ6Yofv5-OlvoDCo965jAu6TBbErbFuMbs44Vb-K8HCKRH-a-QvyMFa4FvJP4kT0oY40XmhQoviv2igK1eO8PLm06VX_Ps4S5TDDCQmlPBILWYuD_yYWcF3bYsNgiSwGp4RNSFKUrX6crFN8cQlxru-s8irf9Y9zyX7o3zEcEa1QwtObWizaCUbE6ATzBezvRFxxLZx3MgAKTxGcWBp5kd-znBJAS29HmJdHvYo-XUXMNA.unPbT6x418uMitmdEhNfTS7md35V39TacxP7bMdDnyo
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",South Africa vs England - SKY SPORTS
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=0Ah_ABXfto3uvaBR_et_f2OXdm86BIWpzktG-cAYSb-SNX1DQcOHX898vL3qXV8b9hHy6nLx0IR49PS7nFxYKFjJLjrXwYr26HVAVvdJpNN2Ikdq2eWqumbCjtt0cjrRKsTuQv6vW7ivpjOKDNwFJ2PQX58OpryWiJeXyL4EPjoZX931yYZi2T3wr0vUa6DDumtyemMuG75G5nTTLtosnsQp7CPz6APP6FLwWx18iHhbbIVGAcNW-SU7_kwToyczj6UNYxbg70UJ1eyae0f8SoP71zhjFT9SpzwWw6esukw.PFcVrGGYCGEAB6r1Gnp4Fq9tkTtTv0_N2QEF5OKpZHE
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",Sydney Thunder vs Sydney Sixers - WILLOW - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=cfbd989fbd676cdc3f677529ecdd6891:df96d77a048385d92920d35856bfaed0
+https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/ltxgrmamei/out/v1/04dbc98f37e6440ab0aa2129f7b8b1a0/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",Sydney Thunder vs Sydney Sixers - PTV SPORTS HD
+https://live.msnetworks.net/ptv-sports/master.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",Sydney Thunder vs Sydney Sixers - TEN SPORTS HD
+https://live.msnetworks.net/ten-sports/master.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",Sydney Thunder vs Sydney Sixers - WILLOW
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=8nF3Pzi4_DtDa0RWY4adwqqng-ZlJBpkEsuIgvZDsmLqZgT59WDkbWNARIE-6CLwJOC2ge3TF5kB8_01b6kpB2-blu3LnEv35ATZ7spn_vCEL8-ISBgdW5SUsSQ4iBBFEuLNWn1PtBXjzQPwwSHILf3eiBq2qPK5NkRyETDwGChlM5m-CByWjqktRruZznWa9D70iCVvODeuq89mB-40KuGFIabvylbKlwLN_3MOoNTwBJioC2bAyEFpLQgBB87FwXC0Hs1eSXP8IRa91AFDxQ.iVFpx4Tzx_pbxay3sfFsOLOSXIQVnn38CbJBJZR-qM4
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",Sydney Thunder vs Sydney Sixers - TAPMAD
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=dnm7VmKxb6mvhTkarixkTuutn2S1a4qY2XBfDiU7S8MrLQeyc1uKNnrqZU2-y0qppIMV9kmITKadNouT3njWX2UkzcswZ1wzWDnQwtKYzrh7c8GLydhck3ck7TnBRQAmwQHQMdnbLy2F5BW8tClrnHei4b_T7k_bkzf_AJpJCZkTRCC7NWKt3Q08BHMs-9s9y4PPiRIaEcuXhf_5ZqNyX1R-3WhVIAmTlcEqYRsA750.Gl8-H43o-aYcrN9dJ6e9YCRHnMmELm0QU234EzqUiR0
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",Melbourne City vs Melbourne Victory - TNT SPORTS - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",Melbourne City vs Melbourne Victory - SPORTDIGITAL FUSSBALL - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
+https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",Melbourne City vs Melbourne Victory - TNT SPORTS
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=cxnY3ovJmlCZTpbXXCcF1fnLURSVqlEOmvlHH4qGtsXzpYpNdTe6HhBmh2zsVrrPROlIimXTPNxOnqUVcBnOM6Fm6qcTlYCz6gj7yeMn_5uk_69LdImiOqfkttPu2JpPryBOk1KEKJtKq7vOvL1O3U6pMrm9DNQOEuIUWN1W7BfULyA41mX2owDl55aiDwsxX0NkhWOyysjwMAROrETrv10I6uJTOLnP69WghJeE_QF3OJXG3JYcM8-cC2vc9Z0u.XCBqc6F9Nc-vpI_PuxLpztWtHU8PS_IXjvbVHNNmfhY
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",Melbourne City vs Melbourne Victory - SPORTDIGITAL
+https://masfi-tanha.adriyanmimu.workers.dev/v1/play?t=XO0AIJ6nKHC_N1DdnUwzJqrYkUPCN_dJk2w5qsyeO1UNRTHL-UDANdi1BuGF07K37oI_qYiOXo_BEHdr5R5tPG_3DSpI0fp8c9hKaYA3GpjLYbmA4Jemn9k-JH4lUMIlAWAPt3ClrqxO3v0X6ygpsTaMBorvZtkU88WBnjcYWxTl7v9MXwO5u_4aLWlYI8-dZ_C8Z207Mr_1ss--g06q59ylbrKz6WlagBcIF71EeEZqVeQJ5I5Uxh_OUBAGx3MJ.2jOtGyhTC3LPUdSYrDKIl_POHJiDUD6zWLKdH-VW1pc
+
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
 # ==========================================
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="",--- UPCOMING MATCHES ---
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",⏳ South Africa Women vs India Women [ONE Day International Women] (19 Dec 2026 - 06:00 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",⏳ FC St. Pauli vs Hertha BSC [2. Bundesliga] (19 Dec 2026 - 06:00 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",⏳ VfL Wolfsburg vs Arminia Bielefeld [2. Bundesliga] (19 Dec 2026 - 06:00 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",⏳ Karlsruher SC vs SG Dynamo Dresden [2. Bundesliga] (19 Dec 2026 - 06:00 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",⏳ Brentford vs Newcastle United [Premier League] (19 Dec 2026 - 06:30 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",⏳ Bristol City vs Cardiff City [Championship] (19 Dec 2026 - 06:30 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",⏳ Birmingham City vs West Ham United [Championship] (19 Dec 2026 - 06:30 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",⏳ Watford vs Bolton Wanderers [Championship] (19 Dec 2026 - 06:30 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",⏳ Swansea City vs Preston North End [Championship] (19 Dec 2026 - 06:30 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",⏳ Millwall vs Charlton Athletic [Championship] (19 Dec 2026 - 06:30 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1044/image/dark",⏳ Brighton vs Chelsea FC [Women's Super League] (19 Dec 2026 - 06:45 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1044/image/dark",⏳ Aston Villa vs London City Lionesses [Women's Super League] (19 Dec 2026 - 06:45 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",⏳ Başakşehir FK vs Erzurumspor FK [Trendyol Süper Lig] (19 Dec 2026 - 07:00 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",⏳ CE Sabadell vs UD Las Palmas [LaLiga 2] (19 Dec 2026 - 07:00 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",⏳ Sevilla vs Real Racing Club [LaLiga] (19 Dec 2026 - 07:00 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/419/image/dark",⏳ Zebre Rugby vs Benetton Treviso [United Rugby Championship] (19 Dec 2026 - 07:30 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",⏳ Sassuolo vs Parma [Serie A] (19 Dec 2026 - 08:00 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/419/image/dark",⏳ Stormers vs Fidelity ADT Lions [United Rugby Championship] (19 Dec 2026 - 08:00 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",⏳ FC Chambly Oise vs SAS Épinal [Coupe de France] (19 Dec 2026 - 08:30 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",⏳ St Pryvé St Hilaire FC vs US Orléans [Coupe de France] (19 Dec 2026 - 08:30 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",⏳ SV 07 Elversberg vs Hamburger SV [Bundesliga] (19 Dec 2026 - 08:30 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",⏳ ES Thaon vs Quevilly - Rouen Métropole [Coupe de France] (19 Dec 2026 - 08:30 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",⏳ 1. FSV Mainz 05 vs 1. FC Köln [Bundesliga] (19 Dec 2026 - 08:30 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",⏳ FC Augsburg vs SC Paderborn 07 [Bundesliga] (19 Dec 2026 - 08:30 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",⏳ Limonest FC vs Annecy FC [Coupe de France] (19 Dec 2026 - 08:30 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",⏳ Bayer 04 Leverkusen vs Eintracht Frankfurt [Bundesliga] (19 Dec 2026 - 08:30 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",⏳ Montpellier vs La Tamponnaise [Coupe de France] (19 Dec 2026 - 08:30 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",⏳ Southampton vs Blackburn Rovers [Championship] (19 Dec 2026 - 09:00 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",⏳ Wrexham vs Queens Park Rangers [Championship] (19 Dec 2026 - 09:00 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/36/image/dark",⏳ St. Mirren vs Falkirk FC [Scottish Premiership] (19 Dec 2026 - 09:00 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",⏳ Burnley vs Stoke City [Championship] (19 Dec 2026 - 09:00 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/36/image/dark",⏳ Hibernian vs St. Johnstone [Scottish Premiership] (19 Dec 2026 - 09:00 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",⏳ Bournemouth vs Coventry City [Premier League] (19 Dec 2026 - 09:00 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",⏳ Manchester City vs Hull City [Premier League] (19 Dec 2026 - 09:00 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",⏳ Leeds United vs Fulham [Premier League] (19 Dec 2026 - 09:00 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/36/image/dark",⏳ Dundee United vs Kilmarnock [Scottish Premiership] (19 Dec 2026 - 09:00 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",⏳ Middlesbrough vs Portsmouth [Championship] (19 Dec 2026 - 09:00 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",⏳ Derby County vs Lincoln City [Championship] (19 Dec 2026 - 09:00 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/36/image/dark",⏳ Motherwell vs Dundee FC [Scottish Premiership] (19 Dec 2026 - 09:00 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",⏳ Norwich City vs Wolverhampton [Championship] (19 Dec 2026 - 09:00 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/419/image/dark",⏳ Cardiff Rugby vs Dragons [United Rugby Championship] (19 Dec 2026 - 09:00 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/424/image/dark",⏳ Gloucester Rugby vs Saracens [Prem Rugby] (19 Dec 2026 - 09:00 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/424/image/dark",⏳ Leicester Tigers vs Sale Sharks [Prem Rugby] (19 Dec 2026 - 09:05 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",⏳ Valencia vs Espanyol [LaLiga] (19 Dec 2026 - 09:15 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",⏳ AD Ceuta vs Eibar [LaLiga 2] (19 Dec 2026 - 09:15 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",⏳ Excelsior vs AZ Alkmaar [VriendenLoterij Eredivisie] (19 Dec 2026 - 09:30 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/19910/image/dark",⏳ LAPILUS vs McKEE [PFL LYON] (19 Dec 2026 - 10:00 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",⏳ Galatasaray vs Alanyaspor [Trendyol Süper Lig] (19 Dec 2026 - 10:00 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/2119/image/dark",⏳ Al-Qadsiah vs Al-Ahli [Saudi Super Cup] (19 Dec 2026 - 10:00 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/419/image/dark",⏳ Sharks vs Vodacom Bulls XV [United Rugby Championship] (19 Dec 2026 - 10:30 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",⏳ US Cosne vs AJ Auxerre [Coupe de France] (19 Dec 2026 - 11:00 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",⏳ FC St Paul en Jarez vs Troyes [Coupe de France] (19 Dec 2026 - 11:00 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",⏳ Chateaubriant vs Stade Brestois [Coupe de France] (19 Dec 2026 - 11:00 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",⏳ Racing Club de France vs Le Havre [Coupe de France] (19 Dec 2026 - 11:00 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",⏳ AC Milan vs Como [Serie A] (19 Dec 2026 - 11:00 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",⏳ Lannion vs Le Mans [Coupe de France] (19 Dec 2026 - 11:00 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",⏳ Burgos Club de Fútbol vs Girona FC [LaLiga 2] (19 Dec 2026 - 11:30 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",⏳ Osasuna vs Villarreal [LaLiga] (19 Dec 2026 - 11:30 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",⏳ RB Leipzig vs Borussia Dortmund [Bundesliga] (19 Dec 2026 - 11:30 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",⏳ Real Sociedad B vs Córdoba [LaLiga 2] (19 Dec 2026 - 11:30 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",⏳ Liverpool FC vs Tottenham Hotspur [Premier League] (19 Dec 2026 - 11:30 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/419/image/dark",⏳ Leinster Rugby vs Glasgow Warriors [United Rugby Championship] (19 Dec 2026 - 11:30 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/424/image/dark",⏳ Northampton Saints vs Exeter Chiefs [Prem Rugby] (19 Dec 2026 - 11:30 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",⏳ Fortuna Sittard vs Sparta Rotterdam [VriendenLoterij Eredivisie] (19 Dec 2026 - 11:45 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",⏳ FC Alverca vs Gil Vicente [Liga Portugal Betclic] (20 Dec 2026 - 12:00 AM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",⏳ VfL Bochum 1848 vs 1. FC Magdeburg [2. Bundesliga] (20 Dec 2026 - 01:30 AM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",⏳ AS Roma vs Juventus [Serie A] (20 Dec 2026 - 01:45 AM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/419/image/dark",⏳ Connacht Rugby vs Edinburgh Rugby [United Rugby Championship] (20 Dec 2026 - 01:45 AM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",⏳ FC Barcelona vs Real Sociedad [LaLiga] (20 Dec 2026 - 02:00 AM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",⏳ Saint-Pierre Milizac vs Paris Saint-Germain [Coupe de France] (20 Dec 2026 - 02:00 AM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",⏳ Almería vs Real Valladolid [LaLiga 2] (20 Dec 2026 - 02:00 AM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",⏳ FC Arouca vs Casa Pia [Liga Portugal Betclic] (20 Dec 2026 - 02:30 AM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",⏳ Philadelphia Eagles vs Seattle Seahawks [NFL] (20 Dec 2026 - 04:00 AM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",⏳ Australia vs New Zealand [Trans-Tasman Trophy] (20 Dec 2026 - 06:30 AM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",⏳ Buffalo Bills vs Chicago Bears [NFL] (20 Dec 2026 - 07:20 AM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",⏳ Adelaide United vs Newcastle Jets [A-League Men] (20 Dec 2026 - 02:00 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",⏳ India W vs Sri Lanka W [ACC Women's U19 Asia Cup 2026] (20 Dec 2026 - 03:00 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",⏳ NEC Nijmegen vs ADO Den Haag [VriendenLoterij Eredivisie] (20 Dec 2026 - 05:15 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1900/image/dark",⏳ Sporting Delhi vs Churchill Brothers SC [Indian Super League] (20 Dec 2026 - 05:30 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",⏳ Fiorentina vs Bologna [Serie A] (20 Dec 2026 - 05:30 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1044/image/dark",⏳ Charlton Athletic WFC vs Arsenal [Women's Super League] (20 Dec 2026 - 06:00 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1044/image/dark",⏳ Manchester City vs Everton [Women's Super League] (20 Dec 2026 - 06:00 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/36/image/dark",⏳ Aberdeen vs Celtic [Scottish Premiership] (20 Dec 2026 - 06:00 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",⏳ 1. FC Heidenheim vs Eintracht Braunschweig [2. Bundesliga] (20 Dec 2026 - 06:30 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",⏳ Hannover 96 vs 1. FC Kaiserslautern [2. Bundesliga] (20 Dec 2026 - 06:30 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",⏳ Darmstadt 98 vs SpVgg Greuther Fürth [2. Bundesliga] (20 Dec 2026 - 06:30 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",⏳ Rayo Vallecano vs Málaga CF [LaLiga] (20 Dec 2026 - 07:00 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",⏳ Albacete Balompié vs Mallorca [LaLiga 2] (20 Dec 2026 - 07:00 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",⏳ Samsunspor vs Gaziantep FK [Trendyol Süper Lig] (20 Dec 2026 - 07:00 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",⏳ Feyenoord vs FC Twente [VriendenLoterij Eredivisie] (20 Dec 2026 - 07:30 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",⏳ US Castanet vs Olympique de Marseille [Coupe de France] (20 Dec 2026 - 07:45 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",⏳ Sable Sur Sarthe vs Stade Rennais [Coupe de France] (20 Dec 2026 - 07:45 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",⏳ Paris FC vs Sochaux [Coupe de France] (20 Dec 2026 - 07:45 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",⏳ Valenciennes vs LOSC Lille [Coupe de France] (20 Dec 2026 - 07:45 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",⏳ Olympique Lyonnais vs Nancy [Coupe de France] (20 Dec 2026 - 07:45 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",⏳ International League T20 (20 Dec 2026 - 08:30 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://cat-logo.pages.dev/boxing-gloves-1-1.png",⏳ Jose Aldo vs Lazy Boy [HYPE] (20 Dec 2026 - 10:00 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHmypeO5XWuJbdw7uCVQWyBncqGn5jiSO7opbwt6myqoBrO7FDPQe_Rw&s=10",⏳ Jarrell Miller vs Tony Yoka [MatchRoom Boxing] (21 Dec 2026 - 01:00 AM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://pbs.twimg.com/profile_images/1383079031805972485/3sWoMX-R_400x400.jpg",⏳ WWE Monday Night RAW (22 Dec 2026 - 07:00 AM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://media.rolex.com/image/upload/q_auto/f_auto/c_limit,w_1920/v1795082945/rolexcom/rolex-events/sports/yachting/hong-kong-sail-grand-prix/rolex-events-sports-yaching-sail-gp-hong-kong-sail-grand-prix-logo",⏳ Rolex SailGP Championship (22 Dec 2026 - 10:30 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://pbs.twimg.com/profile_images/1383079031805972485/3sWoMX-R_400x400.jpg",⏳ NXT (23 Dec 2026 - 07:00 AM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB88iK4_VDCc8OWqAQ-UzYdZLl4hPmZSxXRaHiHwyf-g&s=10",⏳ AEW Dynamite (24 Dec 2026 - 07:00 AM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://cat-logo.pages.dev/boxing-gloves-1-1.png",⏳ Jack Paul vs Cedric Doumbe [MVP] (24 Dec 2026 - 08:00 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/20269/image/dark",⏳ ONE FRIDAY FIGHTS 184 (25 Dec 2026 - 07:30 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://s3.eu-central-1.amazonaws.com/rausgegangen/StdikrrxRqCvjj0YFms5_oktoktagon-symbolfullcolorbila.png",⏳ JOTKO vs MURADOV [OKTAGON 100] (29 Dec 2026 - 11:00 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://upload.wikimedia.org/wikipedia/en/3/3a/Glory_Logo.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",⏳ Smaili vs Afakir [GLORY RIVALS 7] (16 Jan 2027 - 11:00 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/19906/image/dark",⏳ Yair Rodriguez vs Steve Garcia [UFC] (17 Jan 2027 - 06:00 AM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDSrCV3GrmHUXSGDmU8Tr8RxNOSDnAYcHW6L7rHDYYNbScc9A7xDP-qEvG&s=10",⏳ BKFSEA BRUISE CRUISE (24 Jan 2027 - 08:00 AM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://wwwimage-us.pplusstatic.com/thumbnails/photos/w400-q80/pplcrn/2026/07/29/2431ec09-cb89-43e6-a665-f621345b8e5c.png?format=webp",⏳ McKenna vs Aleksejevs [Zuffa Boxing 15] (30 Jan 2027 - 08:00 AM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://cat-logo.pages.dev/boxing-gloves-1-1.png",⏳ DUBOIS vs PARKER [QUEENSBERRY] (31 Jan 2027 - 02:00 AM BD)
+https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://iili.io/CjUgT6G.th.jpg",T Sports
 http://103.114.11.37:8081/T-Sports-FHD/index.m3u8?token=sbox
