@@ -12,11 +12,11 @@ M3U_FILE = "live.m3u"
 # (Most M3U parsers skip entries that don't have a URL line below #EXTINF)
 UPCOMING_PLACEHOLDER_URL = "https://viralclub.top/upcoming.m3u8"
 
-# 1. Primary Worker API Configuration
+# 1. Primary Worker API Configuration (Live & Upcoming)
 ENABLE_API_LIVE = True       # Set True to show {DYNAMIC_API_LIVE}, False to hide it
 ENABLE_API_UPCOMING = True   # Set True to show {DYNAMIC_UPCOMING_MATCHES}, False to hide it
-API_PRIMARY_URL = "https://masfi-tanha.adriyanmimu.workers.dev/api/v1/user.json?username=DEMO1"
-API_ALT_URL = "https://masfi-tanha.adriyanmimu.workers.dev/api/v1/user?username=DEMO1"
+API_PRIMARY_URL = "https://masfi-tanha.la9730137.workers.dev/api/v1/user.json?username=ROBIN"
+API_ALT_URL = "https://masfi-tanha.la9730137.workers.dev/api/v1/user?username=ROBIN"
 API_KEY = os.environ.get("STREAM_API_KEY", "").strip()
 API_AUTH_TOKEN = os.environ.get("STREAM_API_TOKEN", "").strip()
 API_CATEGORY_IDS = []
@@ -328,7 +328,7 @@ http://27.124.71.27/Movies_Now/index.m3u8
 #EXTINF:-1 group-title="Movies Channel" tvg-name="Sony Movies" tvg-logo="https://i.ibb.co.com/zkFHw9d/download-2.jpg",Sony Movies
 https://a-cdn.klowdtv.com/live1/smc_720p/chunks.m3u8
 
-#EXTINF:-1 group-title="Movies Channel"" tvg-logo="https://i.ibb.co.com/XZw1Qbbx/download-1.png",Action Hollywood Movies
+#EXTINF:-1 group-title="Movies Channel" tvg-logo="https://i.ibb.co.com/XZw1Qbbx/download-1.png",Action Hollywood Movies
 https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/playlist/amg01076-lightningintern-actionhollywood-samsungnz/playlist.m3u8
 
 #EXTINF:-1 group-title="Movies Channel" tvg-logo="https://i.ibb.co.com/cMPnd53/download-3.jpg",Hindi Movie Club
@@ -337,7 +337,7 @@ https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-mp2ar4ca425xo.m3u8
 #EXTINF:-1 group-title="Movies Channel" tvg-logo="https://imgur.com/79g2kMA.png",Goldmines Bollywood
 https://vods2.aynaott.com/hindimovies/tracks-v1a1/mono.ts.m3u8
 
-#EXTINF:-1 group-title="Movies Channel"" tvg-logo="https://imgur.com/79g2kMA.png",Hindi Movies 3
+#EXTINF:-1 group-title="Movies Channel" tvg-logo="https://imgur.com/79g2kMA.png",Hindi Movies 3
 https://vods2.aynaott.com/hindimovies/index.m3u8
 
 #EXTINF:-1 group-title="Movies Channel" tvg-logo="https://pub-dbd59bcc344f405ab5a1f9697b81831f.r2.dev/channel-73.webp",Bangla Dubbed Movies
