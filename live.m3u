@@ -1,71 +1,60 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-19 19:40:25 UTC
+# Auto-Updated via Actions at: 2026-12-19 19:45:25 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",Liverpool FC vs Tottenham Hotspur - FUBO SPORTS - AQ
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",AS Roma vs Juventus - PARAMOUNT+ - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=594d39417928630c13797dd096333b94:638a0c713e9c281b5d4079b8baea521d
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/6boqtolda9/out/v1/959c0e797f864fd5a2acfbf924cca5c2/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=2e1ca3ae2b0e26ddb43f56a96a7919c1:52a543a6ab9ec5c09c48e81b7f213e1d
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/jlcnzncwlp/out/v1/92b3992a56434d7b89ef73811e410338/cenc.mpd
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",Liverpool FC vs Tottenham Hotspur - PEACOCK AQ
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",AS Roma vs Juventus - FUBO SPORTS - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=7365622ad0ba9f5cda07d62bcb3d57fe:8590f7960da71db18d08f9e1f8c0612b
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/obpqhhuv72/out/v1/4baf6c4a5839443088e2e9be68f72fbb/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cj9ylmqsf0/out/v1/0ee8b60f8f9f4da2a4ef153a1c5df21b/cenc.mpd
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",Liverpool FC vs Tottenham Hotspur - NBC SPORTS AQ
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",AS Roma vs Juventus - beIN SPORTS - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=36a385124dcdfb2f0969935065e03afa:ccecd65514dff22eae493b975ccf9a9e
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dx5hfbpk7u/out/v1/c14185a397544650b9761d43ad2e8e91/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",Liverpool FC vs Tottenham Hotspur - SKY SPORT PL - AQ
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",AS Roma vs Juventus - DAZN ITALIA - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=12e2238e34553fb9ea9588243c1c7867:0e76872dbced2ac186bf242b913f9914
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qrzny9okc9/out/v1/2fcf99e6b478405c928734f0668819f2/cenc.mpd
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",Liverpool FC vs Tottenham Hotspur - SKY SPORTS PL EN
-https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=eXsDq9RXXLqUQkamaHEreA&e=2075749056&scheme=https
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",Liverpool FC vs Tottenham Hotspur - STAN SPORTS AQ (AUS)
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",AS Roma vs Juventus - Sport CZ - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=eccc7c49df42397eb2d738c2e325b18b:bac083d09a0be34265730d3dad3d04e3
-https://akalive.stan.video/out/v1/live/live-8572597C/CENCxHD/timeline.mpd
+#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
+https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",Liverpool FC vs Tottenham Hotspur - STAN SPORTS 4K (AUS)
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",AS Roma vs Juventus - CBS SPORTS - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=675c322a88c435b095140fbcdbee3cd1:a7e00785730aa3662c2ceff2916d671a
-https://fastlylive.stan.video/out/v1/live/live-8572601B/CENCxHD/timeline.mpd
+#KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",Liverpool FC vs Tottenham Hotspur - MYCO - AQ
-#EXTVLCOPT:http-referrer=https://myco.io/
-https://ml-pull-rtmp-pk1.myco.io/EPLBONGO5/hls/index.m3u8
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",AS Roma vs Juventus - Live TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/62944/load-playlist-multi
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",Liverpool FC vs Tottenham Hotspur - BeIN Arabic HD
-https://cdn.ylpkooralive.online/cdn/live3/master.m3u8
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",AS Roma vs Juventus - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4549249_gqzm.m3u8?auth_key=1797712640-0-0-6392733c0eee824cc0d81dd190a3873b&token=76294c745a1955d3&device=4&platform=rrty
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",Liverpool FC vs Tottenham Hotspur - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel1/off-tvc?is_off_add=false
-https://live3979.zundrixmediapipeline.com/live/channel1.flv
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",AS Roma vs Juventus - LOW SERVER
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=aiV9IAaTeWaAXQa9rEYZGrs92cqYxCII_ef8GIvO1t9ue4I2Hg6M9IEmY-bA0b2_CKqFb3UzZQZWYdTM49RGnLj9HJKEja_NpZC-F-QnosWBpwR8ogleIvKBJ69HM9ZwszVAQPPmZVAV0F5pfkJjZBsOzBF1siW1n1qjIHFoDLIdCkUuIQ14NAKSDCXtZ77NewdKJiNpqzk7R0vvqVs8ASjhx6eAtDdu2jB42J8PgrmwCgWL0kC6w34QYVZxzHGR2eJ2bCgVy0jtUIU4dXzOPrEBo6s3xiKYN_4bodZ9-Fpipdv9mcG54FT39b6vfWdzgsK0x2YUaXoL3JduwhQ9rr2yLk1hjOZvHCSh4Y8oK3mxn-582I71aW3dEh5Ya1JuhpdBIk_B-YHYGnWrl4lYhg.HhWvPf5b0_ag0K1PRR6wQZzS6V910LcCTjimGhN6UPA
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",Liverpool FC vs Tottenham Hotspur - FHD STREAM
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoilua/playlist.m3u8
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",AS Roma vs Juventus - BeIN SPORTS
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=dCjYr80Kx5wpJ3KSW2SMgxcidwJ91NUUZZK9In_MjNouJuNuq0Ah-svYUM9Q0VwZ7iRm6wZVHpD6VwNtzgQ0grNYfoQRJWGhgwgk8p42viXstLy1YqzwkzA_UYFYut6P1BjDjLXHojDa2U-P_H1JS1sXHBY5q_EJaTUaTK3i-w9qDGZ91wyQ7lD0e4pyRc-1ah1Hnl2M9c-2GhCR0edopHQ6fJGNIt-SL4WhaS5-caVBa8ezNpP7NLif8M-vGY-FyZB7GwupNhxDGJam_nt5YDf6RxIhLpecXzAyK0f4lgPU7ljTL31ALEtJivZDBOY14WTvQQbCk5oJKVXYapRsB1jhOGnPscnV6SnY2HrQ7UKfzSyH3dO5yY0Ql-707idUyCcx24zJPCdfqmupz4YjALiVyoCt1BPxVNcJPGNkF8w.JVMDvbFHIKPA0_9yqOS7KMHmZ9FVdueYOvH1SH9G-GQ
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",Liverpool FC vs Tottenham Hotspur - SD STREAM
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
-https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558677_gqzm.m3u8?auth_key=1797704562-0-0-1b5a06666ad2e984b6e6b4037df05c6d&token=b534e046424d079e&device=4&platform=rrty
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",Liverpool FC vs Tottenham Hotspur - FUBO SPORTS
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=YBtVpmBeh4jbG9FQeBeFhdcovLeeHz4QtXlmX8ysGA1hzDYF2-JqZTTfsRp7QCYCaAH1FJMTqzsbbWgqG1L_FbiSuthQGouxRdOnqRWTwVNngQZBiHjI84-iy_Sz03QnuzXJnCXv1AyvI2P9CH1fVx-PIM7rO0T5pWzm4T_lTCHiZYK0dDg4IpzzExs2dIWOHGTsu91aRZ6bE82o66mX-OWpekJHyYCSj9mJBq5P4pgN0S_0zHTPb-rbJZZE1HSd.tCfkS16UNggsOdHsWRQogqKCQKkbCh7nAi1sooQ4MPQ
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",Liverpool FC vs Tottenham Hotspur - SKY SPORT PL
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=-BMHsfhmBSkDfdub8YSXbN2BMzvYqiC5dC3--OAgLTy1Eq8PQ5OkLt-XqgDZBcMo9PnyP2CU25gIi1aMUVmKn1dj3ZlocpbPQOu3XfYiV1HLG8PKOg5vvbqtUr8BPl6NcLqVrw-iWjWdMFPXhqkX_9As2IN_d7m8e7KM9fi-4afCspZM1U5tuNwpbbWD8knzvhZogsBKnrOdzqr8x5AMmOJOZ2rfeTW32NMvAOakDClZ2_KdR8GhLR0-XsgllIY4YiEkr8WKRGyWvoXX4sxqZLPimDRqM52ICOK8NjoA74q1YfanWYlxcceqkx28Mo3n8pw1XDwb13FLxHA5cOP1WcWTILSvai_r6eevzRNlIvlt9XqgmNxNz2lzyvBFr8Trr2ebV9dnzrzrh7xZYtEl8Oe1TrTY0TUm2GMTNg3JENA.t9FKzh6GeiPfrXwaUHccfsOyYXdLIvn9MaYhki3lj28
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",AS Roma vs Juventus - SPORT CZ
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=0D2ojLm0FMb5WQ9n8D6ApDI2rAZL1mvVKxKI3ZWjnsEjblY8pCiFwGu1i0OFpjxT8nALVnUz0wRdr9KGeEQen_jcC0ruPN4Akwv8P51yQhBpXzBJwyVm8E-D-S-SS1aBGTQCsTq7ujPBF0NlMXiehc8kvy-PWPmCXXewczMcXTy6K8MhIQx33UXR6c_VX_da0aSmiGGNfaiGH5LEJLXhqhQ5yYcT9h__vIZy0dBRtkqfWmiYRRK4xo6FZqAl1-R35awnPioMlhaFi1yphnUIiqz-S-omoGb5wMDmw2T74Y-Ef9RR643AkPnX6KQT2Skeb7HSaik0Q2cAcTai8FsOQ_W0jmQEWCcMbGmbuFanfXs.XQ7pN0j1Gj94x7kI1suzuvkGm5-zGUVtuCTvPoOuB-Y
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",VfL Bochum 1848 vs 1. FC Magdeburg - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -73,10 +62,10 @@ https://masfi-tanha.la9730137.workers.dev/v1/play?t=-BMHsfhmBSkDfdub8YSXbN2BMzvY
 https://live3979.zundrixmediapipeline.com/live/channel19.flv
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",VfL Bochum 1848 vs 1. FC Magdeburg - SKY BUNDESLIGA
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=rSNWVqVHaubu4w7DjDAbKjkc-7iC9jV1Bn1MOPzxzBJpo_f3Y3XLZtxny8EcAVl6cTKOQSzLdyEX9pM_lkR52o6Jv11nGbgzACh7LOV9vKjuwFVaefVkfMb88Cw_jSx5Io0Dgj7Lbb_-WFd5zSCEW8F8-L_KfyxKPUEI3lBYvE_IXGgjJ2yJLxPvDosiAbK1IZVY6E61rpWUdaPZpKLVwCWhyFYy1Su_AxJK_bRfr4jR4wlUqhj_z2B24YwFVOzT.O50Wpm1ZWLqmJx73atxLnGIdI8nKyLDHg-EVLaWXGfU
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=tXn1X86FBYLdKDrp9SCZJbL_u3w3A-a0y-SCiehT1UER0HL60QPaRfeuwWVmEvTEZkJxhlXEJK4aAMOaRiA2qseWQHl78V-n0MnEO03QFV2iljNFNdbTTYQkPbRQgFIq4UjagDPWemeuy0EPJdeU324YMVSOdde-p96dgnrXS98RFXYNayrrp5tXn5Sx5bZpGolTZcdT0ygl1yBaJt_hm3KUusVD-UeyGZnJbvjRUi5INsP8Ewvaf62-q6nsW7LU.2vBrWKAMWWt-u8ixzBdzBo_wP2h_9hHe7ns70CmOvt4
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",VfL Bochum 1848 vs 1. FC Magdeburg - SKY BUNDESLIGA UHD
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=RLzY54caVidSu-GTDjIVRRuq5-D3F8hRS6euxjQfEOCggzpEgC8_JBlsGjav7pa9YgU9wCKi5Nurd8K2z1TgRHhSAXLTcjT0MB3rCTdUIwI7pWPtQLQNUk0x3hYpb9EHUsqNOWNnA4HrzOV5fxdlCOGFGeE-rQVLZ1Mr3gAPeqUNLRah0RcQwQKOKavFYe7O_Z5DrhmM1Yv3Ck6WX6MeVPIxEVk9YBVd6ZWqyd7yar7hlo1SQHvaMGNCoaxdSYR2.46WcB_uqBixqfWhX9DdTWcHOd9M_0VfsEeb55x3pBDI
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=3CtO2JOLuJW13WggrCFSz1dj2IJq2aWdIhwM0PE2CSI7edtv4NbOgtYDSUvVjJxqeT-T1K8IBFQetEFJzWu0pURQ_pAtqu8xvkR1i4eqtaif5zvzfU-VsweCdKeRBc6YNj_eNAJhniZogHWmpRCN3F00MDnUKFn52rkJTJNT0SvjVu7rTo8WHiaiyWlDwjuR1oOu_9Lk_RfkkwfjygotnlpLAM9R5LdfJx1Lto_gkO4Kk2JfeRRdKwM6mLP0tvCe.4TNODfNNfgiinqtpieZ82BVlFo3mhnLHF1zYlXD6eJU
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/19910/image/dark",LAPILUS vs McKEE - DAZN AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -132,7 +121,12 @@ https://chatgpt.hereisman.net/playlist/61248/load-playlist
 https://pl.playlist6.space/playlist/61248/simplefuturetower92/caxi
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://cat-logo.pages.dev/boxing-gloves-1-1.png",CACACE vs BALL - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=EOctv-frH2xc9jBf2HoEvcFCbCG9AOeAI5WHipl3QTdbEH3ApuxyvKy6KsmHx4mfmPP4cDmBu10zLRtRuOjkV9HLDx_i1bhzMbP5MdDB3oIy3MVghPMnj7WOXb0yWvOX_SqrbnzUSL9FjIFupKHtosWbfrByuQD2xt-IB7CB0e0kTO4-uh9WsyoBDCgVkdUBXAby-2BEU53jG6FNiuo1xhfdFBSv1A1XyqOFNQSx7U8zq_QJlSkItrWNMpl81Gorwdp6R6Y5AzFkHBIpxKjpOhgEJZ5ZKgVKy8WdC0C5t_rxS1ePXb8hf5CLq7AFZbP7qRRJi3MZb8KR5YmrdFn5EO_0E9oHOiMSs_sDBKIwEqLxa6QGBwH3FKkXGmwWkPFjuWGdLnOxs992anDlQRwpEA.zNXE9ed8aJ4Kpf2iGwt4tG7ljkXGkFB5efH6xQ6nF-8
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=LhIhAcLLbzdx2uf2YEGmScWKmWTzUY2i5RlhaEj72Hi6CLMlxaKUVu6lNCZHbx_qjia4KfF3i5w6tsXrP45Wi-EI6PWZwRED_sx4xbCllDoStCOmq_7f_uvl2WBIbcnGm0QDhJeWLvcDr9ygXAbTJCC3JVe-aW4oo79hD2RE--g-1bh8oBdpGik638Xz4D_bJ5ZfntyhOn8JDu-4ftwuTotVdJIlkQdoygiDx7nCsSfOvWv5a05d73wV5N9dzEjzXfYFb62dbcpSiY2EAn8tYxGIGiMqC9lvPEURqJZqge3DJ7IkCqQFFkSYF-t-npavigzK-jkweVFpOqRLSVPqtocFQV_ttDVlC02hXCAVubFhNLw4vFXr9HGHVVwsmfJVtdaAbovQSvFUFmhBF04HpA.lC1AMTobc-ajNVVZRWS2SqtnAPoaCjaKIM4uPiA3MGI
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/419/image/dark",Connacht Rugby vs Edinburgh Rugby - PREMIER SPORTS AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",Florida Panthers vs Calgary Flames - SPORTSNET AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -253,11 +247,6 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/y2isxunkp7/
 #KODIPROP:inputstream.adaptive.license_key=cc23aa02cc5895dee55d1782b207bfa6:19e0255071b97a4ac4b577d5c4cbc5e0
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bbpdvk636f/out/v1/b59284953fcd4c93a6977856612840ae/cenc.mpd
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Milan%20vs%20Como.jpg" group-title="Sports Live", Milan vs Como - SPORT1 CZ FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
-https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd
-
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Milan%20vs%20Como.jpg" group-title="Sports Live", Milan vs Como - HD SERVER
 https://chatgpt.hereisman.net/playlist/62923/load-playlist-multi
 
@@ -304,11 +293,6 @@ https://cache07.zapitv.com/live/eds_c2/HYPERMOTION2/dash_live_ez/HYPERMOTION2.mp
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Saint-Pierre%20Milizac%20vs%20PSG.jpg" group-title="Sports Live", Saint-Pierre Milizac vs PSG - beIN SPORTS FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Utrecht%20vs%20Heerenveen.jpg" group-title="Sports Live", Utrecht vs Heerenveen - Link 1
 https://no_link.m3u8
@@ -359,6 +343,16 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/y2isxunkp7/out/v1
 #KODIPROP:inputstream.adaptive.license_key=cc23aa02cc5895dee55d1782b207bfa6:19e0255071b97a4ac4b577d5c4cbc5e0
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bbpdvk636f/out/v1/b59284953fcd4c93a6977856612840ae/cenc.mpd
 
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Liverpool%20FC%20Vs%20Tottenham%20Hotspur.jpg" group-title="Sports Live", Liverpool FC Vs Tottenham Hotspur - FUBO SPORTS - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=594d39417928630c13797dd096333b94:638a0c713e9c281b5d4079b8baea521d
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/6boqtolda9/out/v1/959c0e797f864fd5a2acfbf924cca5c2/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Liverpool%20FC%20Vs%20Tottenham%20Hotspur.jpg" group-title="Sports Live", Liverpool FC Vs Tottenham Hotspur - SKY SPORT PL - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd
+
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/RB%20Leipzig%20Vs%20Borussia%20Dortmund.jpg" group-title="Sports Live", RB Leipzig Vs Borussia Dortmund - DAZN SPORTS - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=d59f0b12bf9756b117e9abcdaadfb1f2:9af6a1d42fe7a93b994da85db6af0932
@@ -374,12 +368,6 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/voytp3p31f/out/v1
 # ==========================================
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="",--- UPCOMING MATCHES ---
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",⏳ AS Roma vs Juventus [Serie A] (20 Dec 2026 - 01:45 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/419/image/dark",⏳ Connacht Rugby vs Edinburgh Rugby [United Rugby Championship] (20 Dec 2026 - 01:45 AM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",⏳ FC Barcelona vs Real Sociedad [LaLiga] (20 Dec 2026 - 02:00 AM BD)
