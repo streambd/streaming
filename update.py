@@ -64,11 +64,11 @@ https://tvsen5.aynaott.com/TndtrtnuAfsdg/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://i.ibb.co.com/Z6Y14TZ9/images-3.jpg",PTV Sports
 http://103.114.11.37:8081/PTV/tracks-v1a1/mono.m3u8?token=sbox
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://dtil.tmsimg.com/assets/s143807_ld_h15_ac.png?lock=720x540",Star Sports 2
-http://103.114.11.37:8081/Star-sports-2/index.m3u8?token=sbox
+##EXTINF:-1 group-title="Sports Live" tvg-logo="https://dtil.tmsimg.com/assets/s143807_ld_h15_ac.png?lock=720x540",Star Sports 2
+#http://103.114.11.37:8081/Star-sports-2/index.m3u8?token=sbox
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://i.ibb.co.com/YJtbyFB/images-18.jpg",Star Sports Select 1
-http://103.114.11.37:8081/Star-select-1/index.m3u8?token=sbox
+##EXTINF:-1 group-title="Sports Live" tvg-logo="https://i.ibb.co.com/YJtbyFB/images-18.jpg",Star Sports Select 1
+#http://103.114.11.37:8081/Star-select-1/index.m3u8?token=sbox
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://i.ibb.co.com/TFkR87R/images-1.png",Ten Cricket
 https://drk6xq0vhn.gpcdn.net/hls/ten_cricket_hd_720/index.m3u8
