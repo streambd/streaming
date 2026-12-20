@@ -1,9 +1,22 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-20 08:10:43 UTC
+# Auto-Updated via Actions at: 2026-12-20 08:15:30 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Perth Scorchers vs Hobart Hurricanes - WILLOW - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=a5a4fc93eeea1d33d848b54adafd8b6b:78e0c4ff5d3ebe8b5aab9272a20d6a9c
+https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/nrrlpuacik/out/v1/528b47eeccbd43439b7d7b407fabcef2/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Perth Scorchers vs Hobart Hurricanes - WILLOW S2
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=a5a4fc93eeea1d33d848b54adafd8b6b:78e0c4ff5d3ebe8b5aab9272a20d6a9c
+https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/nrrlpuacik/out/v1/528b47eeccbd43439b7d7b407fabcef2/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Perth Scorchers vs Hobart Hurricanes - SD STREAM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=ffMvFY1IddMH_G6rbSfAY3rsuiz7SAHUf3AKiAV3u5OoRlWVMw90xfzWJsV0-vT-ctqGCsa7HGiIgUpMCidbQk2LUnMVZ4f7dq70Afac9typAeHc3OKR74BSUsDy9tn4YlRSAgVC5Au2QBjLt1ltlTftOPt1IgkwauPtBglxasOV7iRTk4A9q04hrfLV4e9AwnlqgOL4K8JNjKYmAfN-NJF3tAI_JBzAeGQfFAaJj2GYT8nlkge2P6gd4Ow8-gM0wBA2H1CvtR6zqa3DqL2tBYKQ7EcUN337DT1hkyeDbOY0nz-GqB99V6fvV1ebJAHxXIeX6eXIhtZVM1hh1fq16Q-R-0naWzGctjITT0yvsdGBlEB2dKxoXRynzlZRDROiV7eAcpP9ZY4-a4aLKL3uRg.6QY7zwz3lyVWHW9quUdiYzVdduA9ZB9gY7ukmrBfiAA
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",🔥 South Africa vs England - WILLOW - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -42,7 +55,7 @@ https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
 https://in-mc-vod.fancode.com/mumbai/4251128_english_hls_8c2b8e42e617881_1ta-di_h264/index.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",🔥 South Africa vs England - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=0wx_Qwui4yVnplSNztJcnpSGaqjxEDe5U39_LG_vYEaiyZQloE8JE5hefQPQvPtKgX-8T4yiNX_zcSEo5FJRt2V2eFofi18EyaB3j4fOISxkA-ckbWDRNsAZoZOsCA8zGoU_0MLYxOf4UXR0imRjeafCl0-wXxfUuIe_Vf7QYzvmIZEYpJ1ne_lOH1csBTBmQyiWvv4C4mwK4opWG6ysi0ugpU9brKq40JUoycMRbzcHpKUbJtpSzye3OSm2teMk3fVk6iPrIlkacP73t3dk3NuzlhIIPoovaMGsvSbR5HGAz7U7utl6ocPGEu1gOJNJ4WCMktRwL50tV14zUBahJN0PlBwq6KfFpYV-chO8eK_ktU8nozjP3DRKoMk7dwsOiIR8itt-4kHHebjBmq1OWA.tAwwqYMFkNrdOVd2BH46qYBcvoen1_Sx5AbH5_5HAis
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=mM8B6S5hSbD99wvXUfJivzyzCBs79G5cNc75E_DphgJRtep8Zw2DE2ihqf9Z9G9yuoibOXUm_kNO0BbczoIc-126L6r8Zlctw4jG-gSSv8omiSNLlTl3HsyBQK1nK3mgnDLy_aa8247me1GrlO2tsf0EKBzmQpkB_evoD0Z39tUqxqEobkmMvbW6r11bt7yZQuSqjmgfGnBopSUhyDX7_RQXs7ge-XNKEnnKN5gsg6qMwIl4EC_eZPkfIIJnPJWdgpuCgAj1JItXeWyN1bjSIOKgEIMMJnyQkPYf6-a7zqov0m6GuTi0jMVcDCBSX3M4yO9XyJMSUS9u8h2LPEF8F7VJqsfWDqSNoEIEDgkRLXb5Ewv47f43O_3P6tQHO-zS6sWzNl5YL6k5DfQkoXhAiw.mu-H_jm2pBYc_2h7WLo03DatYKy5xEkwKuxpwjfu5GE
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",🔥 Adelaide United vs Newcastle Jets - TNT SPORTS - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -92,16 +105,13 @@ https://live.msnetworks.net/ten-sports/master.m3u8
 https://live.msnetworks.net/ptv-sports/master.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",🔥 Australia vs New Zealand - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=B8SiIOJRQhW0gqlf0-L34ZlNFu1vfDZ3qggZJtIBAPjy5j-sYn3bDtvHYt_y50tJD_yl6br5ANNVbAlqN-JmqrFXIiK33fT7JVz0pHUSOcWMLLIkg85mLBbz5XUqOB-646BAQRQqF83e2-Oe9Jt7pqs7xEQWBjzS2dV0pmDlNXbwvFrhKdu6rfngo0h7-xdRBoGJvF4I7PR8_5BRJbfqHjY9p_0F_jOGdrCHWPzSSh3zZKP7h_vDcfXyWp4-l5T3P2fqxUdOphorHjNQ-ihQlSmp70WQ0Mo-Bvhn6YfRd24PL2uj8xKrkJ4IdmkH-BAaqsE48fIWakpt_x11_Xvdq2x-AHw4svvV1ToxwwEUEeDr1K_zZU06anZbj_ErRq90BPwuR24smDmmQU0QRT5_sw.T48zE7x9WaptZLXu3OPsUM0bHEIyRChE8OLKesIm6mg
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=_b4FgO4OerfGg6_bUCHe9HmpxHDPViaYDIV1Y8v2l0O3e5ctTFeV-Ueu3EYMkbOCNXkrSmJyumF0NwuAgAJV2UW1vm9Yj7RFubdVNrPBJTQTxdy6BgAsIiIVVTh7LEp3eBWcbiF6BUn7C90ibyvfoGpWyb2pvXkCnKzGBjWGFTyZcmemi_of0RHrYrk_Nju9IIeKiDGvQES3j223glM39U6M-1kl5Ne9vMUld7rhiF0z2V2ni8GW4GK4wkwp0mq9DomRgy5ZH7Z6aXyfoI6tqXUTI97V4BUpYPIoxGz70PFXTGNyrNuwr90S6M_7CVa4OgyYk8tFel0d7Rf5NMr18SfUKSFgdizMgUZ8tIEFv_DtwXg_ZvgK2fl9PRoIuf7IdOGFnn2QZwwXiHUiQVUpsQ.SPGAjY4TbWDvJDaP24ucCo0DwETlJR0ah74XGYvhTg8
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
 # ==========================================
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="",--- UPCOMING MATCHES ---
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",⏳ Perth Scorchers vs Hobart Hurricanes [Big Bash League] (20 Dec 2026 - 02:15 PM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",⏳ India W vs Sri Lanka W [ACC Women's U19 Asia Cup 2026] (20 Dec 2026 - 03:00 PM BD)
