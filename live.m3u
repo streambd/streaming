@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-20 14:30:29 UTC
+# Auto-Updated via Actions at: 2026-12-20 14:35:24 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -7,8 +7,8 @@
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",🔥 International League T20 - WILLOW AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=6f321a3b081ee22fcf0a99f876aa00fc:20a39ac17e72a85c8a14808c0a77cb04
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/km144hhlhb/out/v1/320be19429a34b2a86f9d43d754af99d/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=7e8e77d0aacddcd39fcc320e3a45fe1a:6de8579521b15d545b7a01c43e2a9175
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/upcoidmnmj/out/v1/9c946613df9a4ed8b5d3eefe1321ffb3/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",🔥 International League T20 - FANCODE - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -17,8 +17,8 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/enc/ns4tpxmwt9/out/v1/1084d5c9a97
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",🔥 International League T20 - WILLOW S2 - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=8ba0967cefe433f067505edb6319126d:97cbbfb28eb068cd206f806ae590a044
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/doyw7j0gba/out/v1/48aab73e44be4710816184b55b3b6962/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=7e8e77d0aacddcd39fcc320e3a45fe1a:6de8579521b15d545b7a01c43e2a9175
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/upcoidmnmj/out/v1/9c946613df9a4ed8b5d3eefe1321ffb3/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",🔥 International League T20 - TAMASHA PRO AQ
 https://cdn03lhr-n.tamashaweb.com:8087/appcast/ILT-S05-SVOD-abr/playlist.m3u8
@@ -30,12 +30,15 @@ https://dai.u0k.workers.dev/cmaf/live/2109038/ILT20S5-M01-141226_HIN/master.m3u8
 https://live.msnetworks.net/ten-sports/master.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",🔥 International League T20 - UNITE8 HIN HD
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=IlAdQ8F6v-EGWBVu9SA5utQlujU-KKZR0eZdtRH2TvXy7ySYX-XpHRiqmT22NuYoVD9MOA0-Zo9gN5UU8-3mROvu4M9IAlZ_ctCRvExuYu14Wr1H0AyDke_aNN583VZaBdILi_HGxjqFEsQOodDYDZmrEFaqHztZiLeRFlPo1eo.T6CRFe1jXwBO87c4_uVsGt7rJqOSRpX7M24Z7HinbdA
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=DnsVPDHTtd9HIrfVeRacVpUskjgcGJo_0MlDmxpoPkx1pGo1YBXhGnhdBXzN9fO7X9jPA5PPrhH2aUpBY7v-JFGBjaPy3HPrWSw45PaULGPM45P9k-3e-StTNMXEIYH3bQXjTwMzviytgCGWS2pV62WAycLCeRvR5Du5QBmzxrg.sVhtWvffz4YDOR26u7OKFjh_PNCg95dbzg2TbwRAgbs
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",🔥 International League T20 - UNITE8 SPORTS IN
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=a6a3ca35ffab4461a3aad236c95cf672:01b547c2ef92a51b724d532d587dbafe
 https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_Sports_1_HD.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",🔥 International League T20 - ZEE5 HINDI - AQ
+https://falconstream.zee5.com/cmaf/live/2109038/ILT20S5-M01-181226_HIN/master.m3u8?hdntl=exp=1797689307~acl=%2f*~id=0-1-6z51111267_DF060DB4-0033-4A5F-A1B0-A060E2AF87F3~data=hdntl,2109038,ILT20S5-M01-181226,HIN,5276fce618cf90502e2542f0a69f75dfd88b9782177da8c3bee0a20661d5524d~hmac=0e35a1c7201f6d6d9e65415e4a63d66b210809c9fa4cc9244bc67c460a0021a0
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",🔥 International League T20 - FANCODE [IND]
 #EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
@@ -64,10 +67,13 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/dash/enc/48ywi9f1xa/out/v1/32245ff
 https://dash2.antik.sk/stream/nvidia_eurosport1/playlist_cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",🔥 Scottish Open 2026 - TABLE 1 SD
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=wv3sFistkFkp_ogs1amc-vvWu_ojhq2fGhKbvXVCizvoB05UlpqFu0SD-C3iWCzsGQ4pGratRlrMtIb-szwa_YPWInx7gdaYabXMDWLiaHStvj-9ep96T35EHDYgqupf9QrphzCZ7MbPSztm9vrMTnQaN42oAid-_SWllU8oP_8FP17E3HCL6Apu1ZhKRXKQdVHeH_P3bjWLNDI4_TcaRwFBA0TPc-RK2UUPbhkiCo58WpnpO6Or-fQqroVP3T2Sr14E3BkBcTMstWDCGMLjh96jS7jI1qjssk9O44irYrTYcjVi_lmZZ5D81Ws0gEUNT5GvNVej19GbR8Xkr8oO9U60Xydhly2uvZod1WTq1V3w9rA49cz4SbDnBlBo0MbjHklLFhSciJgxCmHb106CMA.qsuMvNctii2-zdds8lcmaFOC8X_-ra1Yd7CQVSyZCyY
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=-HRSh-CwUnsB9_CDEIstNpptbUCGWPwBWtQy5XHSs8JKAg-C86fzU-KGy9MubBmBusIbTdezWHtGgQSEKr0L95Rl4i4_Jy6Qr1faYNMmcA74siJtSEVIhzNRoF8z6vh7-u_hr6Qy3Y1GmXAYgwN5LsscKYdpXMTFKrWusvWoelWvXhchkTxRAC2cjbf8s2ousqKbozZWYRjg-xfpe8KEJS8V3TQlo7JJ5tyJwF4NEp-WIpcqxKYPSFKf1INpYOja_uzW-pu_ZK0QGxokBkO3uN4KFNl9q1ZnqtPLk_mUd378HgtTY71udHQFptFpFzrpKVSsSO9Ns50CnGtthbaAJE4Nn-IQfgZ5ZCNtm0SUVjKlwcFcnW4Dk83BE-pCvIHRrGKy1N_fDXOmTdbmjoCv2Q.M-YAUFuoY6yhNk8HIRJ8uWl3ncmAXRjJGgWzdv3c_aQ
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",🔥 Scottish Open 2026 - TABLE 2 SD
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=n8K7fNQxs-87hW90u9b65urEWyO8RfMGA5yndTEpsjYRZShweQTchD5LQfXHoBuRLU87VavrD1Vf9MVf6VBDlFASH0-7dmorKcuZeb8-MrEPsacbImCyKjBSW0YYAgEa8xvNAVwNHbgbT3aQZfNMT62WCBROgzAkAmt5IWf4xwXj368eYl3vzym29mE_P4t8Bo95Veez1fMNu9mWF_kMeL-DoCNekmGhNPsLN6fm1paKiCW3mvdXdG-uNNRuPJp7efioPpLB1S27jIeqYpdObG6FLhXLT9GziGnEilLCsOF_cLD92kCDQUaI-ToboAEdFBBJPcw_VGKRqeexQpisxoPkz8pOxZCbBIng-drDCO3VZvtcMoxgvWwPAomqs2ri8G1WDeJ7klkAKqgv677lQw.k6rEGP5wdbH6UnY1ty_c-nG9dFbnlMEXHkRJNDnh_io
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=pJAynvm_3prHqjykhuwj2hnZEzKbbN831LVdDRs8rHl87Jqv73EQBSbSxiPmvoebOI5lulBwuRpwTVHDGo9xhnU4fl5Jh7Es8FtjhnMTo73OMBDBI083a6ub1WRQCJp1fkFdrws8zStzS46w9bOeUYjHwYFdqJ9WDMqTTAvERQu-pqPe6Ivh9Jqkyh4Yn7sTcgYsHahMx7hsXLA0zELNEcmsOykEQFtpBMv8iR8BdeYol11aCXz2Vf0nFSun_dV5iu_woxG203pDYVe9NFS7-8qD5HUtFyVCFTBicMmODlFiocxdkrH7WUwo1FaY0sQ36wVXU9ZSlWUqdSI44aVAZVGkY7dDsBYbq9jKUrVO8tV9QLcpKXrNFtA2Hapde1w7FZx7AEY4LUuUPY5yWoyu7g.9QKX_rbnXXZ-yicfJVnICldrGEWQcHhiHtH_RHvO-Kw
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",🔥 US Castanet vs Olympique de Marseille - SD STREAM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=PRTYsfzbWFwBu8N0Pb3xu6JjKt8mlZahNryb0dpPqn7e2vbfx1B7OQXuZyahxdkbYYlEA7RHEXTXtH_S6fsUCabMVmRR0pSHFZmfUuyHm4i07BCZnmlnl9OUSMDWR5FRbrU8dg4oDiNdr3iYXBSl2pCLGHsTCztzucSOfCl662CLIzjptKrFJ2YZUVTbbErODjFZ-sSVyQ2uHbK7T1l9YN0qL4Vels5mJvq7El1GGbGFkW-LP5_5smuLq2wFYOZqW46JCrLFkOzMBgm718lD_pRHUr72f0-D8zlk8TUJR3LXV9kXfhxroXBl9fsuXz4gO4XZuC26KhhTofI8F1FmhCE-8G7wEer4-Noktsq6cMST60EhyXDXK2vGC86sH2AqghftIwxcDXoTbkZgcU4OIg.jLI-0IGPD0YVFdgKBrEOBjWB7jnVO5dHsg3K6QV0Ib0
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
