@@ -1,9 +1,53 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-20 07:55:23 UTC
+# Auto-Updated via Actions at: 2026-12-20 08:00:33 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",🔥 South Africa vs England - WILLOW - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=7374732aa0dee3cd66789d0ffa442b4c:88191fb5e58cebbfde1e64c1de7a39a7
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/is2xrpisgr/out/v1/fb453c7d9e25465791a84d125dcb5d65/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",🔥 South Africa vs England - WILLOW - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=764f0b6d1ca4f33451b5643147ab7dac:a0306cb521bdc21cf420326b8b005985
+https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/essdrccgsp/out/v1/ec34f31e848043da9b5ab4c48cbdf89f/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",🔥 South Africa vs England - FANCODE - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",🔥 South Africa vs England - SKY CRICKET - AQ
+#EXTVLCOPT:http-user-agent=Mozilla
+https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",🔥 South Africa vs England - WILLOW S2 - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=7374732aa0dee3cd66789d0ffa442b4c:88191fb5e58cebbfde1e64c1de7a39a7
+https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/is2xrpisgr/out/v1/fb453c7d9e25465791a84d125dcb5d65/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",🔥 South Africa vs England - TAPMAD - AQ
+https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",🔥 South Africa vs England - EUROSPORT EN AQ
+https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",🔥 South Africa vs England - FANCODE [IND]
+#EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
+#EXTVLCOPT:http-referrer=https://fancode.com/
+https://in-mc-vod.fancode.com/mumbai/4251128_english_hls_8c2b8e42e617881_1ta-di_h264/index.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",🔥 South Africa vs England - SD STREAM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=0xDLobILPZQTo4jFgYveZ6mUSs9UaacUGG13MRYaoI325oHM_qfPBnbTO4h-qz6D4YU_lA06cIFY0k52E28iNiqN0eQo-jBpcsWZQLgMANNV_biLdC26rB3GGDrpSvPsojPXjOu70nNVK_1r09rW3_Og9wKg6oT6hNhe5htwDV4rRJGf4Fvgs6NV9O9Blpebz3ZZZQmuup9OhqWuFsgynVLMRHWF0XWtaUXoJvZkv04oToTQit_N3LG_vNI5J1QKxNfKIQL1VduwdArI0TQy0_WTvLtpXXPuC2WAOLe9Uh7aks0NpAKLu1OidL6cv1MGDigH9isgxfL3FUpvZPdZVneyOL4CuCfiXgWRcM0HzlE3aVtwCgqAx4_Mje4HrEjZpfhsMjQAIYDe6rWKwHDXJg.i6xMTeleyFv46VOu6nU6kBLqBdPMqlLz0O3cAit4lNk
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",🔥 Adelaide United vs Newcastle Jets - TNT SPORTS - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/39831/image/dark",🔥 Namibia vs United Arab Emirates - ICC TV AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -48,19 +92,13 @@ https://live.msnetworks.net/ten-sports/master.m3u8
 https://live.msnetworks.net/ptv-sports/master.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",🔥 Australia vs New Zealand - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=k4DAzluB0dMNkBzJZ9bU9tA8vvOdcuLk7vq_wCgIlFg6mcQUZ5j52Pc6EFIlHPwUgVtSIcIuPQ9GtTtOOJ6k6m9hCuitDWsb3popx9nwnykW2rXTGhLDPESJ6h3qNkrdK6wRxfpDQ7yeFJ0ryd6dHTr6YqWj9vm4wh8U2h_zYrM6pf0wAOtvvntPCMMPmK3ovnNeV3iTI3mgSZ5F4pb29B1riFIhyWwfZmswc4Nz9WlWI-Ls2UVYk6GCq-y0mz_IKhzqv3ZOFEHqlGb7QHogT8l2kBHOioCXUC4WX6TDG1ssfwEJc3Gf3Hu2Qxsnp_CnK4UK1XAMSCEipPOsgwn1VNN_nEauoOwUostsnpIhSgpf2d2f54AjzD7XEHNRCiUldn0qjJ40VB51NGOgoCukfg.4YpzmuM0aLMm9Vdg7dBFt_N8KTym-kAItHsQ67cFHm4
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=eNmjfmFrsS1fnA4aEoWtK5E6guwcu311WpUNSmlzdDFlxlx3hSXkFt2I-o_-Do0V3lhUBLJGdLsIgj9nfB4O_HHbx03F9-wj0rPZGtANqp7vh-pd6tY5G0dFC6RRwp2eYlmMJlgd3Djjk4lfy0IKh1N4N4d6Fv71o1memQsukcOoZvsiPuYfDxm-G4yO7GGQZBjiAFTYUSGet8nylyFarXz_12UGoCTIbLbaycWVv45UK-t_iegJiZs0nIKWQsECjVg7AAcPMZkApHxr-EvQiWhxaughmV_NMZ1mJWy1ZxCrtt_folg0S3iRep8ERy0K6pGXnXfoop3vgX7m7Y5sg1V155W9kElBCpZjCFv9SK-bR386xtAWhzqry1L6_WXcsfft53zBRbvym42ixy9NSQ.wPNUGOTcktG_shZsz3R09txKsEzJXkR5YpKywUU24qo
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
 # ==========================================
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="",--- UPCOMING MATCHES ---
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",⏳ South Africa vs England [Basil D'Oliveira Trophy] (20 Dec 2026 - 02:00 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",⏳ Adelaide United vs Newcastle Jets [A-League Men] (20 Dec 2026 - 02:00 PM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",⏳ Perth Scorchers vs Hobart Hurricanes [Big Bash League] (20 Dec 2026 - 02:15 PM BD)
