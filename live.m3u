@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-20 23:45:24 UTC
+# Auto-Updated via Actions at: 2026-12-20 23:50:25 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -34,7 +34,7 @@ https://ppv.ppprb.workers.dev/?q=Q2xldmVsYW5kJTIwQ2F2YWxpZXJzJTIwdnMlMjBVdGFoJTI
 https://streamer.st/embed/nba/2026-12-20/utah-cle
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Cleveland Cavaliers vs Utah Jazz - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=HWw8h0bwpJ5WnSDO2qUUL2XGYwifWbaLEHE9OzWPb0ktpf16PJ10X-ECncQ1TAJV0J_95jEVMMYXvMS-rQ80TK0qPV75uQeYZ0FBLCh4_wWBJ9XjTMGhTCaXbFD9CL_6oKhhnc9_IAFl7Qc6KkKarJoU1tDVeHxUQTGM0Ao7EZfbnwkKOe5WI1EDdERnuaim1fCNzFUpuhZgdmfI4TlDroTtGPZErP4IoFAS8B7ZVZResggwC-a3E57G4i9oxeX9zuNsluHkju9PQE79rdi7tHt4BKaYHH-joWopPrJl33ImPhovaBXmk36pmzaiSNmjERCX0eOthrHV0dXbkltInHN0GgjprynpjevgZ4POKFP1AuCaa9XqPJGYeLiMZAVYKL7eU0FQ2xJI7GhAMnjKtA.H_ufw8m0xLRz4gu31rwkyIfsbJ__pXdmgAvO_xQcZJU
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=yEi3HWbHuQl_TRHp8QXWThrtkc3_CKipI-tt5xJSC6aC6DPmg4XjsPplQF06L2Sp5VYmdW1IB1ZgZT2_DwQLaBwG9U84ZEpEs9-v9dCNMcar-vfUqv5gcHuLlLPOvS2gLdCR63_UAqmW--PaitFfK9fQLJJBxlbdVqFZwrJJb_xl_IV5ZlDyX85RHa1wEMDbwDKSNeyscWx9fnUp1P0vtmm9nVprkJXEQiVKCuINpW3Xku_ZIhjVR7s-ix-UNLJ8rn307few7oOmmYsrTBhKMQXHHIilCks5NrcMb7txop7e7sovadMHGTDIywXf1dfq5SCl1RqeUcgzfsuTMlPiiYczdxYqUpxZyxvk04VgGrS7LnsnDg-Z-sKuqetbSJgmJqdxrwPm3TCswdnnR0lbwA.DkIOJpCE4IySPnSl5WdwzD9fO_5a3_yxL3Kq9tnt9Ic
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Cleveland Cavaliers vs Utah Jazz - SD STREAM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
@@ -96,6 +96,35 @@ https://chatgpt.hereisman.net/playlist/63111/load-playlist
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTHTTP:{"Origin": "http://www.fawanews.sc"}
 https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/db45123a-9631-42d7-b437-9d2152544c9d/master.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Memphis Grizzlies vs Phoenix Suns - NBA SUN AQ
+https://digitalstream.nba.com/s/q/iq__WkC5CTufmKT842YnnM3XjRCzCLW/rep/playout/default/hls-clear/playlist.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Memphis Grizzlies vs Phoenix Suns - NBA GRIZZLIES AQ
+https://digitalstream.nba.com/s/q/iq__YA7EsPYX1JR2Q3HgzrC5inizJuQ/rep/playout/default/hls-clear/playlist.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Memphis Grizzlies vs Phoenix Suns - Live TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
+#EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
+https://chatgpt.hereisman.net/playlist/63100/load-playlist
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Memphis Grizzlies vs Phoenix Suns - SPORTCAST - AQ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
+https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/e1569009-e205-450e-8348-cd0b39d0b45e/master.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Memphis Grizzlies vs Phoenix Suns - Live TV Live [FHD]
+https://streamer.st/embed/nba/2026-12-20/phx-mem
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Memphis Grizzlies vs Phoenix Suns - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel29/off-tvc?is_off_add=false
+https://live200.kravonstreamdelivery.com/live/channel29.flv
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Memphis Grizzlies vs Phoenix Suns - SD STREAM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=EbB6ctfac9Ako0gLtiWV8troY4pWXexPJuixMtsySIffHd_iYdUrDW46Q3mMptuAFksbS1VeNUZPwusWnqtUtMv3S_sExuL8QltRlmoeV_XVXYyQi_JM4ljiW6t1dgmycPEgEMAUfHeaUMG5id2217AFFi9hzHbTOrWI13pB_y-1IcU2i39764HwwndW6_540UXPLGeddK3TZEnd6AUD2EFNjh8boAjiS_5cD3WwlaRIEy_UjTTjLXjjg3zMGf9Z4tGzeAH5EwTIqhSXkkWUBmup70SkLXtoBEJIoPlhhF6UkXGKaFCLu-SbSqbRPrxmROZvaSEOvIUBhyZIuOFaG8RbBBIFz0qf_mgNRkDB6EkO8kmFEd_T9Si10joj3p9F7Wb5_M_1DYamsF4gS-qdOQ.92d3Deadq7lfdI1b6NbVoaML0_xrTA0Qt9oQPEyw-o8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Las Vegas Raiders vs Denver Broncos - NFL GAMEPASS AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -264,7 +293,7 @@ https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/fuqq11fxdp/out/v1
 https://chatgpt.hereisman.net/playlist/63069/load-playlist
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHmypeO5XWuJbdw7uCVQWyBncqGn5jiSO7opbwt6myqoBrO7FDPQe_Rw&s=10",🔥 Jarrell Miller vs Tony Yoka - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=WyNsX7nMOiZ71X8poZjBmqOe86f_3EXdVaC6m7bwlbgOdq8OkdFO5OJZQ9xPjCyllUcfTtoNwxdncYFDcXx-JDMikSjZU106k1TZYydaSC6HyP_6nJ6olyqecIsI2T0_cTgNuvDJAktuoXxXICmbaBozgYfIHs1jYwQo_rpdifSDq5mvqnvjQS08merjpH3tFNUHHHX0PdAm5T4Ws0ci_pS2T82nxvZ-76mlaHIwvVg3WGycsgqrcI-HcwBBV4SRPnnBTDtgXJdbMs9KKREXFD-v_toGZWX486EdFzb6dBuWuhnyqB91SAAhT__IbEfXvY--dXpIzQLNmq0izVIxGT1KlGNKugyWo7VdlA0g_HtSZhTgi1CSDxJ6wJq2naFucFkGkr0poaBcy1ep9-clSA.rIDt-p8EvCxF2HynsSSV1NedQTaLpMYcE3uFGhLfQMU
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=zvvlbbTK4CSDQGvsFxfqBVK49WvL4U1TL0IzNXrX9d3XrmdDqicl4m0DxDl7PlNtyVFjUEHwqos-WVQvVGhgPtl_tWJbCXopEBMa4DPv828q9EZlpF6bPqFrEhW1FwQwk02peWs-EzNTRGo5XYgLavJj2HW9ghOEWbdpU5S7aO41iieEUyUx5qfyQdJ8PPbMS9mrH3mMcZSPMoDoAHbWmtzFHFZo1iPiBdK_SnBBKEbYHRXCm0P8J2UaLe4i8WGihfMXyjW7fU9P3ISHIZcYoLhBxSQnRrvaIcN5H1rGZXMsKyoh8F5bPzzlzoU1BtDzCuRMkO6-GA7JMokxv3z6qgx90LnwjBqTzT-hMHlHq4O45bzXndV0e0ER9EVPEZxMP2iVHoe0-uJpbndyrrGsgA.7iST_jnUwnfXqvtwKyl_VKDTee-_h_ERkc-EerQKgjI
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://cat-logo.pages.dev/boxing-gloves-1-1.png",🔥 Bahamondes vs Covington - DAZN AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
