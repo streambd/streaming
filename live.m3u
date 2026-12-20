@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-20 11:40:24 UTC
+# Auto-Updated via Actions at: 2026-12-20 11:45:27 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -41,8 +41,22 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ai3ht1lqur/out/v1
 #KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
 https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",🔥 Fiorentina vs Bologna - LOW SERVER
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=JuqZ-CvioJ9JfyYwLtxQi2gzFzIPsxyLFkitOX2niqLbAUeqLTJSRfqZmBlt3TtwFCymCcoc_blPS2cecox5DT2tIEOLbeTbNTnkfbVQguSECGUGcYgGsvfQc1nkzUDuOAsK_qgBLVTBf6FJpez5lmGWa1600qImJY6Fvh7SMq4EckNih8MLnZOOP-jaPxNsBnMwWX54bWyIaZMaI37o4NQSqZcPQfxXUFwZ9Mu8sRE228BdTeLAsk5qUk9Fj_p1TnGki5MV7BX-gasle2Pk2Aip_8oY_P76HRBEgVjT2mWO41hIRM4W571mMGH_Hq96tchJky5Ovzv-okdh-Qiwmm274iK9h6ntogPqrhY5Bx6DSPpHYW7PL5yuiwBY-M2SuiGGBmXIjK-2CzHhpJxjSt3kzC_Pf60KHMf6Qdfa51g.C6ob0ZZgpzDXF-1NIng5jUmnJFr2KkaimLjt0Q2rLo8
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",🔥 Fiorentina vs Bologna - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
+#EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
+https://chatgpt.hereisman.net/playlist/63020/load-playlist
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",🔥 Fiorentina vs Bologna - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel15/off-tvc?is_off_add=false
+https://live3979.zundrixmediapipeline.com/live/channel15.flv
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",🔥 Fiorentina vs Bologna - Live TV Live [FHD]
+https://p16-common-sign.tiktokcdn-eu.st/embed/seriea/2026-12-20/fio-bol
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",🔥 Fiorentina vs Bologna - SD STREAM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=yiCaw-prS1RLsO-UiQzBr4qvE2ozEKeNl0pToLfbTJ6yVDJ7vfmY50fYFsDWPFNvOZa5OjhDcChiCyWD3jC4ZRqFyrNwNZHUpeGeNsEcQXROHkyx7DhrhgVzi-LqHe67M1_fYd003AJqYcw5mg6KPFllEtcT0l57Dt4PBptDSekMkDdLfShLi04iHT72EZfJmF3cWRSdTbXWxjMq9Xk0g5UFEbothLSlAZG8w8-cUlAMtJVMPpPX_bb8cKZXgcTiAhYr8ARcQkJzePoOr7LodOBNe11oeQg4EZhMSCvggJfjEejLY4YGbLqQ03TAf46nY3VyrUvptGRq3lCZk46dbGkCh-1kPLbHZBPvOxADLy9ySr8CC1quWmQOpB-ry-izNF6hIUKerahK6zPsZH5XhkhWPQFLYAGKH1xNGJ7W1-A.vCSNRS1TbiXsX-SYaI2QVZeW5zTk99q4drxs17gm4RY
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",🔥 South Africa vs England - WILLOW - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -92,7 +106,7 @@ https://live.msnetworks.net/ptv-sports/master.m3u8
 https://live.msnetworks.net/ten-sports/master.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Perth Scorchers vs Hobart Hurricanes - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=RhH_JRUq1uPwdk8vknXMoBM5Z6IvFJQG9aoLwKj9Q4ANuKV3A-C4FHfwxeqwiHLIouxrluzd_uUFoPbnYmeZ0-qzDplDeu358n4icayqNcvOXtzt2BQigYCgz-zWW8eYwA3JWsXYKx69UxCxNjp8h764MAeRi8nlAmD8zMusr4wFrMNeeXmKcihf-CIgnjBWywSHi-FMv1IsUfWnvwpfyEDFUmtM6pGG4hUkEbazRfNNSlnw5BZHtyNcjhrGAgB2VGLM1jxyCT-y8IOZMKtFdp2N2vBfldykn9vrp7VpqA4MfbFwZqA9AqP6Vg4QpVl5HDV1IIucYGssrsH-JeAINfnWdRt6upgI1Y1kccsTdvI4c5xYzWFEZ2m_P15pjdAky6AmZqxUHy8yYMWNiekyRA.FmUpoF99OzVW7KrZOWsaN310T6LqsFY0dGOq_jx0eiE
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=5WgobyjBuAWo7iW-7KRmdmEoCmJ5itYjQZk3vcyajwG-v00vP9pxWqPIEN_f4W9c1xhSj6fWUkpVPXCFHnZ32Md8zDaS1jc3m1mMdkMpUHe6LSNuoJujOeU_6dMeuh3Loz0hiBEHaGED1YP2oLJlr_UfALY72GbsUi3gAOBbywypE_ZjpQ8t8yc668f6F7xLcH84nNzOJ4TpP9e7jVATPcI_vuEAUlthjzvn22ks0oDSbnUzbl5G3r3jcd6g8YwWw-NlK-hPYZDQwb8EbIb3ydy2yYbo1z45Pq4JPKs56cTao2hOmPM8hJHL11Zqiq5Rv0Dqvi3t_YPUAPqO7CK0KQx-v8pRY3C1EftfUoKtS6NaUI_DN89aaURRei9JHpP6sWlPRc8RbsuZVd_28Y22uw._KG_aaEFUsTNj2BguFMqyxCrqWt23mb3uta515MX7Fw
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",🔥 India W vs Sri Lanka W - WILLOW - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -113,7 +127,7 @@ https://sonyeventsglobal.akamaized.net/hls/live/2022322/DAI18ME-ACC/master.m3u8?
 https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/1fwtuo10tc/out/v1/8089af4bfab143539991efe82710068a/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGddPz1ExjjQKeFpt3jtGCFmsk2c2-Yaf5N-tC8PW_A&s=10",🔥 India W vs Sri Lanka W - T SPORTS
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=L-gMNsKV-SEVaf7Fm1ZrukANp3XJRuNTpMOlh3Q4_7vpbK8wiSM7ifFNyOSNGcgqEzzD-S6xO8I0kmwpuIX1_HtH3Rd8WWKH6fSNM0kV9VgTT87P97yVYoYjj1E3xayhjRLw1WdsrWcDfTJOGJ43Mm3NSv620agcdEqWNONW89k.7IRbL31TJ-P_g4m-3LFMUXsUq2VHQ78Cb2yWcBg91Kc
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=uv0E8NI5MGjCjugKktl8a3TDOlgja_bLaUft8WfbkP3h7f8NHsWgN2EU9_h6X5TcwnL2075VRC25Jy512qHoEXLzRb0bbJ0TvtWv6jzvLTJ80vgAxiSmJHBTZCdgqspV7nlH9Fhs87zbLKV654mIZ56G_qfcPNIJ051coIckh3Y.jTvyVIgrTsD7BVIRQsS6Lk6BrpTgfZdDWtCwVY4Ek2Y
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",🔥 NEC Nijmegen vs ADO Den Haag - HD stream
 https://taifood-blog.asia/embed/eredivisie/2026-12-20/nec-ado
@@ -122,7 +136,7 @@ https://taifood-blog.asia/embed/eredivisie/2026-12-20/nec-ado
 https://p16-common-sign.tiktokcdn-eu.st/embed/eredivisie/2026-12-20/nec-ado
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",🔥 NEC Nijmegen vs ADO Den Haag - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=lXthJm8XoBITq74BUYWFvi3mM5wtAt-vgYQKuPpX1x6rulfvV1Xu93K7nFgZkFj82QaLbRgXL6QURDiWvR-J5mEP5nA1NDifY4nS_JGPNFRmZLWBLF5OhxP43lMG6G_GgHOr3LWvvbqYJesuPIh7gKj4g8rTurTOy2k7Lhf9Ri3HeUQ2U9slUG3POOi--oZGwOYAz0OvGqks1HLrx8Mq80LD7bDKSbAgwLbR8qCwq9Nq04Pqh4I_Lgv-pYlb5o8HFQqr3tnU5lwifkODQ95hOwxtnQxFcNzIRS36QehXNJMBKikIc6xaHKsHgLmgKeA3b6TwkFnOibkqZq8AqkD2IMTc33lIrlG8ilc7SQY0UpIdquxUvrUJQs2_MGRUeZgi7I4vQMni0JWILmnqiMXF20-lukkQh5fsQLvFVm6RT4g.i4tjE4sg-6IDEHBv5gf67C-SbPxr5H1YzDBtw2RYg80
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=SpncNNUETUbG5M7a63v8Jbsa79EeGUYZ-Mde1f9cDdHqyVfmbsLEbFA80T-tG4Db0uEomwDd3bzvgzIGAPpSwBOaHMP_m-XBJC84wa0trhIctm0ePYhmUq0Zm1Sw9VxM8VE4NFROx24VLDq7VVFdtw7VA2yj3eEKrbn7NXhS5B6VC_hbjHOUlGZGLSKT5e3XJtmHPu2xFl5heAJWyJob9rSxYo6B5Bnn8tAnO2LvR9FYUzv77drH2vJjiiqUvi0OkR0laD2LWhBtDa14biMLDidaXeX06iy7KCK_1yL7RR5OThWwk5zP5PtuvfggMpEVwkwgK9uyvtR3vv-YuC0nmp3onOhX46WPsfeq3Y00TLs-b2JpqI2RwjTQaUiT8RTYi_zLzYws8oay6Oe3pwahd54Bemxw4cVSE_lS6CcPb-M.dRxKtCPfZ3pbqJJthK4pZU-xxjUo_PJ6KmXF2zstAno
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1900/image/dark",🔥 Sporting Delhi vs Churchill Brothers SC - SONYLIV ENG - AQ
 https://sonyeventsglobal.akamaized.net/hls/live/2120303/Footlive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797807334~acl=/*~id=09659953781603011684373086564681~hmac=3ce60cd6d67ddddeb856eae0242953a97967c8a9c2d2e0ff297d5ad767253ccf
