@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-20 12:40:23 UTC
+# Auto-Updated via Actions at: 2026-12-20 12:45:26 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -56,7 +56,7 @@ https://live3979.zundrixmediapipeline.com/live/channel15.flv
 https://p16-common-sign.tiktokcdn-eu.st/embed/seriea/2026-12-20/fio-bol
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",🔥 Fiorentina vs Bologna - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=12OSDNoSmD2VYL_iVNjeS8cfzYJCjoD1BmegOvLtQh8Ma8RqQlRQHSYzkg-HsE3K5rQISSqcN6r586eOiJWtUWmIcpl9qEFyH9-vZP1xPNcfYno2bq-ugQu9EulvBRWSgD0oGJ8BBn4_R72PQdjPxh2pRHimo6Nuz--f6ZZn__RTK3l7ZeVOiWPJ4bdXJbYwVzQUViw6zhj581iC1ovm8YpNJP0OFj2LZ302uB20V9C_nYPu6ATXxx_yow-5u2dbCPgGWrLFvI57RpbIZ9D79DA72LihoIJajOLs0XQmlm57ZZaJybJWrnvCZqLYf-za1Lapg1oXQ8zHCKOvkKDgasaJiBLU6V5K1vgjkWnxcaZNBn-GlyoM_-9VGZ1pjFttyWKudTgJs9QVKW-IpBU5i8cq8qAbC1r32Lw43oIt5Ss.7WzBGwAWEbFEo7PSa4hTB8Orlzciwy1fSKTBCWhX5dM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=693jOBckOGlYEsvCIw2cGoZpBeWTkTP86mKHmBjP91o_GOyHGXsbatuArYpEquovLEEljQRL-6jMfEOth0c_Ap0VBDzRpap6lCzOdVNNC-b5Xsvt_-zNbxXvZz2PVWfI21rauKhhUVrtgD_z60Lvnd_Xs-2WdiGxZosEVZcTvkxIMyxEdK0PF5nyf1CYldVEXWMu9UYlYspezm5b5GmFCle04493G5TNgFICZZBhUPIkMt4o573TmZTQLw-aAqIMlXvSZr7SW4KdC1SL0cOvfUXSooB-4gmKgMA8ZdJbu0zZqR6HOas02gn3eiH1VtMunkXGrmA-XV-xZ5zu0syBztgMhQCNy0sjF_0FkXfUIYaO877wSUIyzw1bKQWh-bJwXpONwQL5WJpjimSOx0yFMRGPgCI34y9WwDyBVRy1bCM.Qsk_axHrX-pYmkzj3aL_sD4JybnsEysmUXP_goIa7s8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",🔥 South Africa vs England - WILLOW - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -89,6 +89,19 @@ https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",🔥 South Africa vs England - TAPMAD - AQ
 https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
 
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - SPORT 1 DE AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=98f2ab49605f0469a4b97de40277fca0:7ed06b6908edc372f2cb8ef2df2615d0
+https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - NOVA SPORT CZ AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
+https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - SD STREAM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=TwffoDDDnpLvs0-VH8sprRn76o-609QuY2Bfpe8qHgYj1doY8WjoZJ5_LelKdrrSsswc9-gW8tfbq2_BVkY2oHNMf66iVVRgPZ0HIc_KlJRRQwzrIi9-KAy2dFamEER7WDkc9Xl2r3yuY2RBhPiG3Q_emJGvyDq-YOp2D8QbbPIipu2C7gfHe2qdbhaqynYnnZ2gwAyg_iknZt-QR45oxSSA46xAnNrCR6w2FvbVof1lb9bp_Tn3nmu94AqcN5OMFHJ-yFKsfqufwkqOGrz6uXpE3dDXVyLF1SJVlSXctwbq3ollqXKB-edxcLTf-K0Lg1iP6L0eWyvJNhrZZqrIZ4eEYdCeAf37PK0voI4HTFI16DtNpGOVdb9wOnwj4PnAgrjpOAerREQqI21QByUSuA.X-0tP1fwsbytJaFb0gdF6SSxXjbkNOeVkeUbR_qQ0gs
+
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1044/image/dark",🔥 Manchester City vs Everton - PARAMOUNT+ FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=11378cab8595edc8fde895e4fbb5307a:6b8a0d9334f9f022e42f86bf52e3672c
@@ -112,7 +125,7 @@ https://taifood-blog.asia/embed/eredivisie/2026-12-20/nec-ado
 https://p16-common-sign.tiktokcdn-eu.st/embed/eredivisie/2026-12-20/nec-ado
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",🔥 NEC Nijmegen vs ADO Den Haag - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=CpoUyJhT_4r6nE7XiSBctLKKPh5c30tHRq816f4_AE6iozi4dBscycppoXPHUYmjxYHVrcHbq84oIc7Tg2DPtZkMUyEO89k6HxUdhvZmUMbog4iMpgkZxvoaxvcD4zbHDn_xocKnEn7Bag4TXoCy61CSjh_OFJkcbiIB1sCXRdge8zqlA0_rdk7HveRciJ9NCXmYWkum6kvIuwS-Eyxli8qa1Ahk2qpnWHqk6zl00h94GNaN1_3RMYRZbhMLrHjJzI3AM45TKxH2FZ7tsar0nmE2iED6AmzCH5juIaW8zSJ0I6u0AiNHrLWO_opgL2rZzizU-atKKeUq_cEbNaKgOdPObErhHF8mTqvarFqKz3NIzSpBxMAwDIkQIA4VeUdMNtVaxQ2tFNSRDgdeCNHc4VMWm8v5Ark_pUS6-EOV9PE.RQBcBNH9DofbeFqwkttckH4pZ2f87X60LxsBPFANEfY
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=RR-A-Bxi2pq1T_gjdPw0mVhJ4HXO8SFrmzZMIbPL_BmGpTQRagk7SDmFDz8zo85HrlL2TU7g8JQOW1g9LT7L0NdpSQIYUEzW9UuKjoJG_PRv8Uc_3dCobfhy-yyNdX5e0u9_L5lpOCucqF-kMzcMbSMG1_FM9R71qOgFQf569MSU-306ZoHUA_W8XaNtQtNXyJSDRpcdcn8NMlte-SXYNYb7ak2Y6cLwDjv0fxb-B9bswLTeshRYimMUk7aual8VHWNC1syV8GAdLNvONwKcO_AVOcITZotnH6di8UVbjlfBc_BOSGLd5h3o1WWvDhPT2qzuJsrZ5vZ3TFVPi3vdGiMkJLWrBepFzErGerd8Z3kij-OqhE5x9DoS9QMR-ArdPOvaVVlDohS8hjlX3IzY1ZIeG4eA7ImALDqZo1LslPo.UPos2yfYw2U0flNmwfBQdgG2lPNMJHxMGFMoFK8F7DE
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1044/image/dark",🔥 Charlton Athletic WFC vs Arsenal - PARAMOUNT+ FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -160,9 +173,6 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ptdju8yfot/out/v1
 # ==========================================
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="",--- UPCOMING MATCHES ---
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",⏳ Darts Live - WM (20 Dec 2026 - 06:45 PM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",⏳ Scottish Open 2026 (20 Dec 2026 - 07:00 PM BD)
