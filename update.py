@@ -29,7 +29,14 @@ SPORTS_M3U_URL = "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and
 # or False to keep their original group-title ("Cricket", "Football", "Others", etc.)
 OVERRIDE_SPORTS_M3U_GROUP = True
 
-# 3. External Movie Playlist URLs
+# 3. External Dynamic Playlist URLs
+BD_TV_URL = "https://raw.githubusercontent.com/streambd/streaming/refs/heads/main/bdtv.m3u"
+INDIAN_BANGLA_URL = "https://raw.githubusercontent.com/streambd/streaming/refs/heads/main/indianbangla.m3u"
+MUSIC_TV_URL = "https://raw.githubusercontent.com/streambd/streaming/refs/heads/main/music.m3u"
+INDIAN_ENTERTAINMENT_URL = "https://raw.githubusercontent.com/streambd/streaming/refs/heads/main/indianentertainment"
+PAKISTANI_URL = "https://raw.githubusercontent.com/streambd/streaming/refs/heads/main/pakistani"
+ISLAMIC_URL = "https://raw.githubusercontent.com/streambd/streaming/refs/heads/main/islamic.m3u"
+INFOTAINMENT_URL = "https://raw.githubusercontent.com/streambd/streaming/refs/heads/main/infotainment"
 HINDI_MOVIES_URL = "https://raw.githubusercontent.com/streambd/streaming/refs/heads/main/hindimovies.m3u"
 BENGALI_MOVIES_URL = "https://raw.githubusercontent.com/streambd/streaming/refs/heads/main/banglamovies.m3u"
 ENGLISH_MOVIES_URL = "https://raw.githubusercontent.com/streambd/streaming/refs/heads/main/englishmovies.m3u"
@@ -107,216 +114,19 @@ https://dpv6ceilvhyrw.cloudfront.net/en-sub-cc1/index.m3u8
 # 📺 BD TV
 # ==========================================
 
-#EXTINF:-1 group-title="BD TV" tvg-logo="https://iili.io/CjUVOHG.th.jpg",Bangla Vision
-https://tvsen5.aynaott.com/tgUzrtunAFgd/index.m3u8
-
-# EXTINF:-1 group-title="BD TV" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/asian-tv.png",Asian TV
-https://tvsen6.aynaott.com/pKb5kxftjhdfhAf/index.m3u8
-
-#EXTINF:-1 tvg-id="019de785-3978-7f99-9708-4a0d34e53511" tvg-name="Boishakhi TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_8a69251df11b66c4e85e7a2fe6d89286_playmist_boishakhi_tv_400x400.jpg" group-title="BD TV",Boishakhi TV
-https://tvsen6.aynaott.com/AfafgAdoetRtWZM57/index.m3u8
-
-#EXTINF:-1 group-title="BD TV" tvg-logo="https://i.postimg.cc/Zqgx8hm1/20260430-184013.png?ref=skym3u.dev",Channel 1
-https://drk6xq0vhn.gpcdn.net/hls/channel_1_hd_720/index.m3u8
-
-#EXTINF:-1 group-title="BD TV" tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1735556516924.png",Channel 24
-http://premiumtvs.space/live/YqXTywueEV/damp2purchase/391.ts
-
-# #EXTINF:-1 group-title="BD TV" tvg-logo="https://www.jagobd.com/wp-content/uploads/2024/11/news21.jpg",News 21
-#http://103.190.133.68:1935/news21live/live/playlist.m3u8
-
-# #EXTINF:-1 tvg-id="NagorikTV.bd" tvg-logo="https://i.postimg.cc/Z54fVGww/20240822_230947.png" tvg-chno="90" group-title="BD TV",Nagorik TV
-
-#EXTINF:-1 tvg-id="local.264717e2eb106e90" tvg-name="SRK" tvg-logo="https://asset.bioscopelive.com/uploads/images/2025/08/11/thumbnails_58ebcef1efcc65837557de15952d2643_goplay_srk_tv_landscape.jpg" tvg-chno="108" group-title="BD TV",SRK
-https://srknowapp.ncare.live/srktvhlswodrm/srktv.stream/playlist.m3u8
-
-#EXTINF:-1 group-title="BD TV" tvg-logo="https://iili.io/CeMZ8fs.th.png",ATN News
-https://tvsen6.aynaott.com/da6WMXAksrtyhFg/index.m3u8
-
-#EXTINF:-1 group-title="BD TV" tvg-logo="https://i.ibb.co.com/fV9sQ582/images-16.jpg",Rana Cable TV
-https://ranacable.duckdns.org/RanaMovie/tracks-v1a1/mono.m3u8
-
-#EXTINF:-1 group-title="BD TV" tvg-logo="https://iili.io/CjUEHuV.th.jpg",Somoy TV
-https://tvsen6.aynaott.com/4XcqdofghuAsdsdfS/index.m3u8
-
-#EXTINF:-1 group-title="BD TV" tvg-logo="https://iili.io/CjUX1CN.th.png",News 24
-https://tvsen6.aynaott.com/dsrhshRAfAvfsde/index.m3u8
-
-#EXTINF:-1 group-title="BD TV" tvg-logo="https://iili.io/CjUTzjj.th.jpg",DBC News
-https://tvsen6.aynaott.com/pF66TkzxfnunSFSdS/index.m3u8
-
-#EXTINF:-1 group-title="BD TV" tvg-logo="https://iili.io/C5XhmFV.png",NTV
-https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/ntvuk00332211.stream/playlist.m3u8
-
-#EXTINF:-1 group-title="BD TV" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/09/images_42c7bce47c64da73636596cb922d4ff3_goplay_channel_9.png",Channel 9
-https://drk6xq0vhn.gpcdn.net/hls/channel_9.m3u8
-
-#EXTINF:-1 group-title="BD TV" tvg-name="Deepto" tvg-logo="https://i.postimg.cc/bYSFJHG9/20240822-230812.png?ref=skym3u.dev",Deepto
-https://byphdgllyk.gpcdn.net/hls/deeptotv/index.m3u8
-
-#EXTINF:-1 group-title="BD TV" tvg-logo="https://i.ibb.co.com/TxDnNNC9/1000109104.png",Ayna TV
-https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ayna.stream/tracks-v1a1/mono.m3u8
-
-#EXTINF:-1 tvg-logo="https://iili.io/CeM6ooG.th.jpg" group-title="BD TV",RTV
-https://tvsen6.aynaott.com/rtv/tracks-v1a1/mono.ts.m3u8
-
-#EXTINF:-1 group-title="BD TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-01/images_99c9ba1977777337bdc037f79ed921ea_playmist_channel_i_500x296.jpg",Channel I
-https://tvsen6.aynaott.com/FNHpYdAfsdrhgAdfsw/index.m3u8
-
-#EXTINF:-1 group-title="BD TV" tvg-logo="https://iili.io/CjpNgix.th.jpg",Ekhon TV
-https://tvsen6.aynaott.com/fbgZdfyjudjdj/index.m3u8
-
-#EXTINF:-1 group-title="BD TV" tvg-logo="https://iili.io/CwNc0IS.th.jpg",Desh TV
-https://tvsen6.aynaott.com/ryFkXfhmSFDfggA/index.m3u8
-
-#EXTINF:-1 group-title="BD TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/d/d7/Duronto_TV_Logo.png",DURONTO TV
-http://103.114.11.37:8081/Duronto/tracks-v1a1/mono.m3u8?token=sbox
-
-#EXTINF:-1 group-title="BD TV" tvg-logo="https://i.ibb.co/jhPSkLR/Picsart-23-06-07-10-30-19-289.png",SA TV
-https://nkafmbewiff.gpcdn.net/tile_3/1080p.m3u8
-
-#EXTINF:-1 group-title="BD TV" tvg-logo="https://i.ibb.co/LnTmZLD/Picsart-23-06-07-10-15-30-064.png",Bangla Tv
-https://drk6xq0vhn.gpcdn.net/hls/bangla_tv_hd_720/index.m3u8
-
-#EXTINF:-1 group-title="BD TV" tvg-logo="https://i.ibb.co.com/cKwm7GSD/download-3.png",Deshe Tv
-https://deshitv.deshitv24.net/live/myStream/playlist.m3u8
-
-#EXTINF:-1 group-title="BD TV" tvg-logo="https://i.ibb.co.com/rRjBxb5R/download-5.jpg",Independent TV
-https://drk6xq0vhn.gpcdn.net/hls/independent_tv_720/index.m3u8
-
-#EXTINF:-1 group-title="BD TV" tvg-id="019de785-397a-7df0-b523-b00c861be256" tvg-name="Mohona TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_1c2c83a36e990c46964ce6ef25528d84_playmist_mohona_tv400x400.jpg",Mohona TV
-https://tvsen6.aynaott.com/tnuxfnunffynyunudn/index.m3u8
-
-#EXTINF:-1 group-title="BD TV" tvg-logo="https://s4.gifyu.com/images/image534fa27d7683f33d.png",Ekushey TV
-https://tvsen6.aynaott.com/y4mEVZNAAGbbZX/index.m3u8
-
-#EXTINF:-1 group-title="BD TV" tvg-logo="https://iili.io/C5X9K1j.md.png",Ekattor TV
-https://nkafmbewiff.gpcdn.net/tile_1/1080p.m3u8
-
-#EXTINF:-1 group-title="BD TV" tvg-logo="https://iili.io/C74OoNa.th.png",Jamuna TV
-https://tvsen6.aynaott.com/KGdZEdA7qzsdtjAd/index.m3u8
-
-# #EXTINF:-1 group-title="BD TV" tvg-logo="https://i.ibb.co.com/zD6f8mT/images-3.png",Channel 9
-# https://nkafmbewiff.gpcdn.net/tile_7/master.m3u8
-
-#EXTINF:-1 group-title="BD TV" tvg-logo="https://i.ibb.co.com/zh8zDdmp/5.jpg",Thikana Tv
-https://5dd3981940faa.streamlock.net/thikanatv/thikanatv/playlist.m3u8
-
-#EXTINF:-1 group-title="BD TV" tvg-logo="https://i.ibb.co.com/21Jj6JyF/sanonda.jpg",Sanonda TV
-http://27.124.71.27/Sun_Bangla/index.m3u8
-
-#EXTINF:-1 group-title="BD TV" tvg-logo="https://iili.io/ClcgnwX.th.jpg",Bangla Natok
-https://vods2.aynaott.com/gseriesDrama/tracks-v1a1/mono.ts.m3u8
-
-#EXTINF:-1 group-title="BD TV" tvg-logo="https://imglink.cc/cdn/B1Dn0E5UKs.png",Movie Bangla
-https://m.mxonlive.xyz/proxy-5441/auto_proxy.php?url=http://alvetv.com/moviebanglatv/8080/index.m3u8
+{DYNAMIC_BD_TV}
 
 # ==========================================
 # 📺 INDIAN BANGLA TV
 # ==========================================
 
-#EXTINF:-1 group-title="Indian Bangla" tvg-logo="https://iili.io/CEtU2af.th.jpg",ZEE Bangla
-https://d1rc86nwwc9fag.cloudfront.net/260723/smil:zeebangla.smil/chunklist_b896000.m3u8
-
-#EXTINF:-1 group-title="Indian Bangla" tvg-logo="https://iili.io/CEtU2af.th.jpg",ZEE Bangla [Backup]
-https://raw.githubusercontent.com/ahan443/vibe-tv/refs/heads/main/ZeeBanglaHD.m3u8
-
-#EXTINF:-1 group-title="Indian Bangla" tvg-logo="https://i.imgur.com/lLhY3yS.jpeg",Jalsha Movies
-http://live.balajibroadband.com:3500/live/457.m3u8
-
-#EXTINF:-1 group-title="Indian Bangla" tvg-logo="https://i.imgur.com/lLhY3yS.jpeg",Jalsha Movies [Backup]
-http://103.114.11.37:8081/Jalsha-Movies/index.m3u8?token=sbox
-
-#EXTINF:-1 group-title="Indian Bangla" tvg-logo="https://iili.io/CEtU2af.th.jpg",Colors Bangla Cinema
-http://live.balajibroadband.com:3500/live/756.m3u8
-
-#EXTINF:-1 group-title="Indian Bangla" tvg-logo="https://iili.io/CE2C1G2.th.jpg",Star Jalsa
-https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b1928000.m3u8
-
-#EXTINF:-1 group-title="Indian Bangla" tvg-logo="https://iili.io/CwNMSCN.th.jpg",ZEE Bangla Sonar
-https://drk6xq0vhn.gpcdn.net/hls/zee_bangla_cinema_e7kn3tv8qp5lx2z.m3u8
-
-#EXTINF:-1 tvg-id="019de785-399f-7d6a-9f41-dc7f834b3300" tvg-name="TV9 Bangla" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_4c08302f7fbe506a998e74c89fcf08ac_playmist_tv9_bangla_400x400.jpg" group-title="Indian Bangla",TV9 Bangla
-https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9banaen8yq/liveabr/playlist.m3u8
-
-#EXTINF:-1 group-title="Indian Bangla" tvg-logo="https://iili.io/Ckk5qiv.th.jpg",ZB Cinema
-https://server.zillarbarta.com/ZBCINEMA/index.m3u8
-
-#EXTINF:-1 group-title="Indian Bangla" tvg-logo="https://iili.io/CwN1YYJ.th.jpg",Enter 10
-https://live-bangla.akamaized.net/liveabr/pub-iobanglakp3sff/live_240p/chunks.m3u8
-
-#EXTINF:-1 group-title="Indian Bangla" tvg-logo="https://iili.io/CjpIwzb.th.jpg",COLORS Bangla
-https://yupptvcatchupire.yuppcdn.net/preview/colorsbanglahd/800.m3u8
-
-#EXTINF:-1 group-title="Indian Bangla" tvg-logo="https://iili.io/CjL1Wnj.th.png",Rongeen TV
-https://server.thelegitpro.in/rongeentv/rongeentv/index.m3u8
-
-# #EXTINF:-1 group-title="Indian Bangla" tvg-logo="https://iili.io/CjLENsf.th.jpg",Akash Ath
-# https://allinonereborn2.online/livtest3/stream_proxy.php?url=https%3A%2F%2Fallinonereborn2.online%2Fsony-new%2Fplaylists%2Fsony_aath.m3u8
-
-#EXTINF:-1 group-title="Indian Bangla" tvg-logo="https://iili.io/Ce1euqu.th.jpg",Sun Bangla
-http://27.124.71.27/Sun_Bangla/index.m3u8
-
-#EXTINF:-1 tvg-id="019de785-39a3-74dd-8ef6-fbe0295e1222" tvg-name="kolkata TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_067234e427ca902620258631b762cea8_playmist_kolkata_tv_400x400.jpg" group-title="Indian Bangla",kolkata TV
-https://tvsen6.aynaott.com/kolkatatv/index.m3u8
-
-#EXTINF:-1 group-title="Indian Bangla" tvg-logo="https://iili.io/CwOJwUx.th.jpg",Sony Ath
-http://27.124.71.27/Sony_Aath/index.m3u8
-
-#EXTINF:-1 group-title="Indian Bangla" tvg-logo="https://iili.io/CwOJwUx.th.jpg",Sony Ath [Backup]
-http://103.114.11.37:8081/Sony-8/tracks-v1a1/mono.m3u8?token=sbox
-
-#EXTINF:-1 group-title="Indian Bangla" tvg-logo="https://iili.io/CwN0v0g.th.jpg",Bangla Plus
-https://live-stream.utkalbongo.com/hls/livebanglatvstream.m3u8
-
-#EXTINF:-1 group-title="Indian Bangla" tvg-logo="https://i.ibb.co/GyDcpFZ/Aaj-tak-logo.png",Aaj Tak Bangla
-https://aajtaklive-amd.akamaized.net/hls/live/2014416/aajtak/aajtaklive/live_720p/chunks.m3u8
+{DYNAMIC_INDIAN_BANGLA}
 
 # ==========================================
 # 📺 MUSIC TV
 # ==========================================
 
-#EXTINF:-1 group-title="Indian Music" tvg-logo="https://tubextra.b-cdn.net/images.png",YRF Music HD
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01412-xiaomiasia-yrfmusic-xiaomi/playlist.m3u8
-
-#EXTINF:-1 group-title="Indian Music" tvg-logo="https://pub-dbd59bcc344f405ab5a1f9697b81831f.r2.dev/zoom.webp",Zoom
-https://d2esfk1pb9cdob.cloudfront.net/chunklist_1.m3u8
-
-#EXTINF:-1 tvg-id="9XJalwa.in" tvg-name="9X Jalwa" tvg-logo="https://i.imgur.com/qubgOi5.png" tvg-chno="236" group-title="Indian Music",9X Jalwa
-https://d3kdywbtdfbp9z.cloudfront.net/v1/manifest/93ce20f0f52760bf38be911ff4c91ed02aa2fd92/dff423e0-3c82-46d6-9ecb-3baa96b5694a/70fca4d1-156e-4c03-baa4-9a4b602e33d5/0.m3u8
-
-#EXTINF:-1 group-title="Indian Music" tvg-id="9XJhakaas.in" tvg-name="9X Jhakaas" tvg-logo="https://dtil.tmsimg.com/assets/s90012_ld_h15_aa.png?lock=720x540" tvg-chno="239",9X Jhakaas
-https://wiselp.wiseplayout.com/9X_Jhakaas/master.m3u8
-
-#EXTINF:-1 tvg-id="9XM.in" tvg-name="9XM" tvg-logo="https://dtil.tmsimg.com/assets/s77447_ld_h15_aa.png?lock=720x540" tvg-chno="241" group-title="Indian Music",9XM
-https://streams.tangotv.in/9XM/ORIGIN/tracks-v1a1/mono.m3u8
-
-#EXTINF:-1 tvg-id="9XM.in" tvg-name="9XM" tvg-logo="https://dtil.tmsimg.com/assets/s77447_ld_h15_aa.png?lock=720x540" tvg-chno="241" group-title="Indian Music",9XM [Backup]
-https://cc-706183qeo55ez.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-706183qeo55ez/DIYC/PMSL/9X/9XMusic_IN/9XMusic_IN.m3u8
-
-#EXTINF:-1 tvg-name="Hindi Hits HD" group-title="Indian Music",Hindi Hits HD
-http://146.59.253.52:8080/hindihitshd/index.m3u8
-
-#EXTINF:-1 group-title="Indian Music" tvg-name="Joo Music",Joo Music
-https://livecdn.live247stream.com/joomusic/tv/playlist.m3u8
-
-#EXTINF:-1 group-title="Indian Music" tvg-name="Music India",Music India
-https://cdn.pishow.tv/ott/live/226/master.m3u8
-
-#EXTINF:-1 group-title="Indian Music" tvg-name="Music India",Music India [Backup]
-https://streams.tangotv.in/MUSICINDIA/ORIGIN/tracks-v1a1/mono.m3u8
-
-#EXTINF:-1 group-title="Indian Music" tvg-logo="https://imgur.com/79g2kMA.png",Music Masti
-https://live20.bozztv.com/giatvplayout7/giatv-209592/tracks-v1a1/mono.ts.m3u8
-
-#EXTINF:-1 group-title="Indian Music" tvg-logo="https://iili.io/Ck8EfSa.th.jpg",B4U Music
-https://streams.tangotv.in/B4UMUSIC/ORIGIN/tracks-v1a1/mono.m3u8
-
-#EXTINF:-1 group-title="Indian Music" tvg-logo="https://pub-dbd59bcc344f405ab5a1f9697b81831f.r2.dev/channel-149.webp",Sangeet Bhojpuri
-https://cdn.pishow.tv/ott/live/1293/master.m3u8
-
-#EXTINF:-1 group-title="Indian Music" tvg-logo="https://tubextra.b-cdn.net/download%20(14).jpg",Sangeet Bangla
-https://mumt05.tangotv.in/87NeALx2SANGEETBANGLA/index.m3u8
+{DYNAMIC_MUSIC_TV}
 
 # ==========================================
 # 📺 Movies Channel
@@ -343,124 +153,29 @@ https://vods2.aynaott.com/hindimovies/index.m3u8
 #EXTINF:-1 group-title="Movies Channel" tvg-logo="https://pub-dbd59bcc344f405ab5a1f9697b81831f.r2.dev/channel-73.webp",Bangla Dubbed Movies
 https://183.giatvcdn.com/giatvplayout7/giatv-210419/tracks-v1a1/mono.ts.m3u8
 
-
 # ==========================================
 # 📺 Indian Entertainment
 # ==========================================
 
-#EXTINF:-1 tvg-name="Sony Max" tvg-logo="https://iili.io/CeW7rwG.th.jpg" group-title="Hindi",Sony Max
-http://live.balajibroadband.com:3500/live/476.m3u8
-
-#EXTINF:-1 tvg-name="Colors Cineplex" tvg-logo="https://i.ibb.co.com/CKdjfpRG/download-2.png" group-title="Hindi",Colors Cineplex
-http://live.balajibroadband.com:3500/live/1763.m3u8
-
-#EXTINF:-1 tvg-name="Colors Cineplex" tvg-logo="https://i.ibb.co.com/CKdjfpRG/download-2.png" group-title="Hindi",Colors Cineplex [Backup]
-https://d1rc86nwwc9fag.cloudfront.net/260723/smil:rishteycineplexukdev.smil/chunklist_b1928000.m3u8
-
-# #EXTINF:-1 tvg-name="Sony Max 2" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/SonyWAH.png" group-title="Hindi",Sony Wah
-# http://live.balajibroadband.com:3500/live/1393.m3u8
-
-# #EXTINF:-1 tvg-name="Sony Max 2" tvg-logo="https://i.ibb.co.com/23pJ9NM8/download-1.jpg" group-title="Hindi",Sony Max 2
-# https://drk6xq0vhn.gpcdn.net/live/max_2_abr/index.m3u8
-
-#EXTINF:-1 tvg-name="Bollywood Old" tvg-logo="https://thumbs.dreamstime.com/b/bollywood-cinema-vintage-indian-movie-cinematography-theater-poster-welcome-neon-retro-d-classic-film-posters-board-gold-logo-118624129.jpg?w=768" group-title="Hindi",Bollywood Old
-https://vods2.aynaott.com/hindimovies/tracks-v1a1/mono.ts.m3u8
-
-#EXTINF:-1 tvg-name="Sony SAB" tvg-logo="https://img.favpng.com/14/9/13/sony-sab-logo-sony-sab-logo-in-orange-and-black-Fhr0xfHf_t.jpg" group-title="Hindi",Sony SAB
-https://drk6xq0vhn.gpcdn.net/hls/sony_sab_b3rt8lp1kx9fm6y.m3u8
-
-#EXTINF:-1 tvg-name="Sony SAB" tvg-logo="https://img.favpng.com/14/9/13/sony-sab-logo-sony-sab-logo-in-orange-and-black-Fhr0xfHf_t.jpg" group-title="Hindi",Sony SAB [Backup]
-http://live.balajibroadband.com:3500/live/471.m3u8
-
-#EXTINF:-1 group-title="Hindi" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/sony-pix-hd.png",Sony Pix HD
-https://drk6xq0vhn.gpcdn.net/hls/sony_pix_t8pz2vb6gd4ry1m.m3u8
-
-# #EXTINF:-1 tvg-id="SonyEntertainmentTelevision" tvg-name="Sony Entertainment TV" tvg-logo="https://assets-prod.services.toffeelive.com/f_png,w_300,q_85/-y50-JQBv9knK3AHLzSn/posters/0ab48ac0-ec84-4ca2-9601-746ff3cb809e.webp" tvg-chno="307" group-title="Indian Entertainment",Sony Entertainment TV
-# https://stream.ottplus.live/live/sony_ent_hd_abr/index.m3u8
-
-#EXTINF:-1 group-title="Hindi" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/zee-action.png",Zee Action
-https://drk6xq0vhn.gpcdn.net/hls/zee_action_y1kb7mn3xd8vr5w_720/index.m3u8
-
-#EXTINF:-1 group-title="Hindi" tvg-id="B4UMovies.in" tvg-name="B4U Movies" tvg-logo="https://dtil.tmsimg.com/assets/s140063_ld_h9_aa.png?lock=720x540" tvg-chno="176",B4U Movies
-https://cdn.pishow.tv/ott/live/419/master.m3u8
-
-#EXTINF:-1 tvg-id="AndTV.in" tvg-name="&TV [Backup 1]" tvg-logo="https://dvdh7g0f0hwck.cloudfront.net/assets/images/channel/%26TV_Transparent_c5cc189b-8493-48d2-b07c-3fa4f92d754a.png" tvg-chno="287" group-title="Indian Entertainment",&TV
-https://3f56f997.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9BbmRUVl9ITFM/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ColorsRishteyAmericas.in" tvg-name="Colors Rishtey Americas" tvg-logo="https://i.imgur.com/xkOunuW.png" tvg-chno="291" tvg-language="hin" tvg-country="IN" group-title="Indian Entertainment" nexus-score="100",Colors Rishtey Americas
-https://manatv.akamaized.net/090823/smil:ristheyamerica.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-id="DangalTV.in" tvg-name="Dangal" tvg-logo="https://dtil.tmsimg.com/assets/s142771_ld_h15_aa.png?lock=720x540" tvg-chno="292" group-title="Indian Entertainment",Dangal
-https://live-dangal.akamaized.net/liveabr/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co/KjjqnRH/Picsart-23-06-30-21-35-20-283.png" group-title="Hindi",SHEMAROO BOLLYWOOD
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00864-shemarooenterta-shemabollywood-ono/playlist.m3u8
-
-#EXTINF:-1 tvg-id="HumTV.pk" tvg-name="HUM TV" tvg-logo="https://i.postimg.cc/vT4DKmf3/20240925_075103.png" group-title="Entertainment",HUM TV
-https://cdn4.mjunoon.tv:8087/streamtest/82M/chunks.m3u8
-
-#EXTINF:-1 tvg-id="HumTV.pk" tvg-name="HUM TV" tvg-logo="https://i.postimg.cc/vT4DKmf3/20240925_075103.png" group-title="Entertainment",HUM TV [Backup]
-https://g4wlkwx8l23a-hls-live.5centscdn.com/HUM/271ddf829afeece44d8732757fba1a66.sdp/HUM/TV1/chunks_dvr.m3u8
+{DYNAMIC_INDIAN_ENTERTAINMENT}
 
 # ==========================================
 # 📺 Pakistani Channel
 # ==========================================
 
-#EXTINF:-1 group-title="Pakistani" tvg-name="HUM Masala" tvg-logo="https://yt3.ggpht.com/a/AATXAJxoVpGct1foR5mXifBQfUwKDEOfGFQESSBYEHg5=s900-c-k-c0xffffffff-no-rj-mo",HUM Masala
-http://38.101.217.46/HumMasala/index.m3u8
-
-#EXTINF:-1 group-title="Pakistani" tvg-logo="https://ev-img-cdn-lb.shoq.com.pk/prd-peg-data/default/images/logos/live/ary-digital.png",Ary Digital
-https://cdn4.mjunoon.tv:8087/streamtest/84M/chunks.m3u8
+{DYNAMIC_PAKISTANI}
 
 # ==========================================
 # 🏆 Islamic
 # ==========================================
 
-#EXTINF:-1 group-title="Islamic" tvg-logo="https://i.ibb.co.com/5gMzQmLm/Islamic.jpg",Islamic TV
-https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/islamictvbd.stream/index.m3u8
-
-#EXTINF:-1 group-title="Islamic" tvg-logo="https://i.ibb.co.com/ynGHYLH9/download.jpg",Peace TV Bangla
-https://dzkyvlfyge.erbvr.com/PeaceTvBangla/tracks-v1a1/mono.m3u8?sid=dyNhNcg1VEi3XupQTz4JtA
-
-#EXTINF:-1 group-title="Islamic" tvg-logo="https://i.ibb.co.com/hJ332kvz/Madani-Tv.jpg",Madani TV
-https://tvsen3.aynaott.com/z24qLsqV/index.m3u8
-
-#EXTINF:-1 group-title="Islamic" tvg-logo="https://i.ibb.co.com/84cYwzVL/Sunnah-Tv.png",Sunnah TV
-http://m.live.net.sa:1935/live/sunnah/chunklist.m3u8
+{DYNAMIC_ISLAMIC}
 
 # ==========================================
 # 🏆 Infotainment
 # ==========================================
 
-#EXTINF:-1 tvg-id="AnimalPlanet.in" tvg-name="Animal Planet" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png" tvg-chno="429" group-title="Documentary & Wildlife",Animal Planet
-https://drk6xq0vhn.gpcdn.net/hls/animal_plnet_sd_720/index.m3u8
-
-#EXTINF:-1 group-title="Documentary & Wildlife" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_eeb6d70d6636b0f7b2250ad2bf1f6358_goplay_discovery_hd.png",Discovery HD
-https://drk6xq0vhn.gpcdn.net/hls/discovery_hd.m3u8
-
-#EXTINF:-1 group-title="Documentary & Wildlife" tvg-logo="https://assets-prod.services.toffeelive.com/KS6x-JQBv9knK3AHwDZy/posters/6594d216-aaca-4eee-b6f5-bbc6b80feb15.webp",Discovery Pakistan
-https://livecdn.live247stream.com/discoverpakistan/web/playlist.m3u8
-
-#EXTINF:-1 group-title="Documentary & Wildlife" tvg-logo="https://i.ibb.co.com/yF8cbnXj/images-4.jpg",Wild Fox Hindi
-https://bamusa-naturetime-emea-eng-rakuten.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 group-title="Documentary & Wildlife" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4ZQWcPxt5kC7VHUHvcGN5is8XySLDC5RFpVKcctUgHw&s=10",Real Wild
-https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00426-littledotstudio-realwild-tcl/playlist.m3u8
-
-#EXTINF:-1 group-title="Science Fiction" tvg-logo="https://assets-prod.services.toffeelive.com/AS6s-JQBv9knK3AHDTZb/posters/eab8fd0f-9351-464c-b45e-332f38b49f4b.webp",Discovery Science
-https://drk6xq0vhn.gpcdn.net/hls/discovery_science_720/index.m3u8
-
-#EXTINF:-1 xui-id="142365" tvg-id="" tvg-name="NAT GEO WILD HD" tvg-logo="https://i.postimg.cc/qvhngJ1Z/National-Geography.jpg" group-title="Documentary & Wildlife",NAT GEO WILD HD
-http://dvltv.cc:80/play/JvsXz_cArojddiYVPA_CZU5hEmrO2wJbeGXGNSnXx78/ts
-
-#EXTINF:-1 tvg-id="BBCEarth.ca" tvg-name="BBC Earth" tvg-logo="https://bbcearth.ca/wp-content/uploads/2024/02/BBCEarth_Logo-1.png" tvg-chno="431" group-title="Documentary & Wildlife",BBC Earth [Backup 1]
-https://amg00793-amg00793c6-xumo-us-2669.playouts.now.amagi.tv/BBCStudios-BBCEarthA-hls/playlist.m3u8
-
-#EXTINF:-1 tvg-id="InvestigationDiscovery.in" tvg-name="Investigation Discovery" tvg-logo="https://dtil.tmsimg.com/assets/s157811_ld_h15_aa.png?lock=720x540" tvg-chno="439" group-title="Documentary & Wildlife",Investigation Discovery
-https://drk6xq0vhn.gpcdn.net/hls/id_hd_720/index.m3u8
-
-#EXTINF:-1 tvg-id="local.bc3ae4d983e661a3" tvg-name="Love Nature" tvg-logo="https://i.postimg.cc/MZR248Yw/20240823-024104.png" tvg-chno="440" group-title="Documentary & Wildlife",Love Nature
-https://bamusa-naturetime-emea-eng-rakuten.amagi.tv/playlist.m3u8
+{DYNAMIC_INFOTAINMENT}
 
 # ==========================================
 # 🎬 Hindi Movies
@@ -665,7 +380,11 @@ def fetch_worker_api_live_and_upcoming(seen_urls, default_group="Sports Live"):
             is_hot = str(info.get("isHot") or "0").strip() == "1"
             hot_rank = 0 if is_hot else 1
             start_ts = parse_utc_timestamp(str(info.get("startTime") or "").strip())
-            display_title = f"🔥 {match_title}" if is_hot else match_title
+            display_title = (
+                f"🔥 {match_title}"
+                if is_hot and not match_title.startswith("🔥")
+                else match_title
+            )
             channels_data = event.get("channels_data", [])
             channel_count = len(channels_data) if isinstance(channels_data, list) else 0
 
@@ -686,6 +405,7 @@ def fetch_worker_api_live_and_upcoming(seen_urls, default_group="Sports Live"):
         elif status == "upcoming":
             league = str(info.get("eventName") or "").replace(",", " ").strip()
             raw_start = str(info.get("startTime") or "").strip()
+            start_ts = parse_utc_timestamp(raw_start)
             bd_time = format_bd_time(raw_start)
 
             label = match_title
@@ -693,13 +413,13 @@ def fetch_worker_api_live_and_upcoming(seen_urls, default_group="Sports Live"):
                 label += f" [{league}]"
             label += f" ({bd_time})"
 
-            upcoming_items.append((raw_start, match_logo, label))
+            upcoming_items.append((start_ts if start_ts > 0 else float("inf"), match_logo, label))
 
     # Exact SportsBee sequence: most channels (desc) -> newest startTime (desc) -> isHot
     live_items.sort(key=lambda x: (x[0], x[1], x[2]))
     live_blocks = [block for _, _, _, block in live_items]
 
-    # Sort upcoming matches chronologically by startTime
+    # Sort upcoming matches chronologically by parsed UTC timestamp
     upcoming_items.sort(key=lambda x: x[0])
 
     upcoming_blocks = [
@@ -803,13 +523,34 @@ def generate_m3u():
         print("2. Skipping Sports_data.m3u (disabled).")
         sports_m3u_data = ""
 
-    print("3. Fetching Hindi Movies...")
+    print("3. Fetching BD TV...")
+    bd_tv_data = fetch_and_parse_m3u(BD_TV_URL, "BD TV")
+
+    print("4. Fetching Indian Bangla TV...")
+    indian_bangla_data = fetch_and_parse_m3u(INDIAN_BANGLA_URL, "Indian Bangla")
+
+    print("5. Fetching Music TV...")
+    music_tv_data = fetch_and_parse_m3u(MUSIC_TV_URL, "Indian Music")
+
+    print("6. Fetching Indian Entertainment...")
+    indian_entertainment_data = fetch_and_parse_m3u(INDIAN_ENTERTAINMENT_URL, "Indian Entertainment")
+
+    print("7. Fetching Pakistani Channel...")
+    pakistani_data = fetch_and_parse_m3u(PAKISTANI_URL, "Pakistani")
+
+    print("8. Fetching Islamic TV...")
+    islamic_data = fetch_and_parse_m3u(ISLAMIC_URL, "Islamic")
+
+    print("9. Fetching Infotainment...")
+    infotainment_data = fetch_and_parse_m3u(INFOTAINMENT_URL, "Documentary & Wildlife")
+
+    print("10. Fetching Hindi Movies...")
     movies_data = fetch_and_parse_m3u(HINDI_MOVIES_URL, "Hindi Movies")
 
-    print("4. Fetching Bengali Movies...")
+    print("11. Fetching Bengali Movies...")
     bengali_movies_data = fetch_and_parse_m3u(BENGALI_MOVIES_URL, "Bengali Movies")
 
-    print("5. Fetching English Movies...")
+    print("12. Fetching English Movies...")
     english_movies_data = fetch_and_parse_m3u(ENGLISH_MOVIES_URL, "English Movies")
 
     timestamp = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S UTC")
@@ -818,6 +559,13 @@ def generate_m3u():
     final_m3u = final_m3u.replace("{DYNAMIC_API_LIVE}", api_live_data)
     final_m3u = final_m3u.replace("{DYNAMIC_SPORTS_M3U}", sports_m3u_data)
     final_m3u = final_m3u.replace("{DYNAMIC_UPCOMING_MATCHES}", upcoming_data)
+    final_m3u = final_m3u.replace("{DYNAMIC_BD_TV}", bd_tv_data)
+    final_m3u = final_m3u.replace("{DYNAMIC_INDIAN_BANGLA}", indian_bangla_data)
+    final_m3u = final_m3u.replace("{DYNAMIC_MUSIC_TV}", music_tv_data)
+    final_m3u = final_m3u.replace("{DYNAMIC_INDIAN_ENTERTAINMENT}", indian_entertainment_data)
+    final_m3u = final_m3u.replace("{DYNAMIC_PAKISTANI}", pakistani_data)
+    final_m3u = final_m3u.replace("{DYNAMIC_ISLAMIC}", islamic_data)
+    final_m3u = final_m3u.replace("{DYNAMIC_INFOTAINMENT}", infotainment_data)
     final_m3u = final_m3u.replace("{DYNAMIC_HINDI_MOVIES}", movies_data)
     final_m3u = final_m3u.replace("{DYNAMIC_BENGALI_MOVIES}", bengali_movies_data)
     final_m3u = final_m3u.replace("{DYNAMIC_ENGLISH_MOVIES}", english_movies_data)
