@@ -1,9 +1,59 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-20 16:30:43 UTC
+# Auto-Updated via Actions at: 2026-12-20 16:35:20 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Arsenal vs Manchester United - FUBO SPORTS - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=166fd8c83362f4a2913b27305f2891e5:1563b4a77c145a7b5e386d76de6b4d1a
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ojjpmcvi0p/out/v1/42dd830cfc8140aea984c2c01166fd1c/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Arsenal vs Manchester United - Sky PL DE - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Arsenal vs Manchester United - FUBO SPORTS - ALT
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Arsenal vs Manchester United - SKY SPORTS PL - AQ
+https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=eXsDq9RXXLqUQkamaHEreA&e=2075749056&scheme=https
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Arsenal vs Manchester United - SETANTA SPORTS RU AQ
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=-SEhAegieV_0sVFV0GnO1FfOusbYg_MU56rBvbze6AAR87W3EBIndY4nElq7w78pnl1F3I6-CNM3D6AiX6ZT9Bfg0SktRoMDbtBt7YknAXkgdHXZFYE5uQEtpLtnsF6WAoVp6TQ4SSA4OvwqOgC9ILCUjsr1wU4ZAzuKque1MgM.N9_0FguEXLV57YCH6EAsdnsNSrmpeWN2cmr5x9_8DQY
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Arsenal vs Manchester United - Live TV Live [FHD]
+https://streamer.st/embed/pl/2026-12-20/ars-mun
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Arsenal vs Manchester United - Live TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
+#EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
+https://chatgpt.hereisman.net/playlist/63056/load-playlist-multi
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Arsenal vs Manchester United - BeIN Arabic HD
+https://cdn.ylpkooralive.online/cdn/live3/master.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Arsenal vs Manchester United - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel1/off-tvc?is_off_add=false
+https://live3979.zundrixmediapipeline.com/live/channel1.flv
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Arsenal vs Manchester United - HD Server
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/63040/load-playlist-multi
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Arsenal vs Manchester United - SD STREAM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558657_gqzm.m3u8?auth_key=1797787109-0-0-80d27d6049b477833f391dc566d4afe7&token=d30d52ce8c38933d&device=4&platform=rrty
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",🔥 International League T20 - WILLOW AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -35,7 +85,7 @@ https://dai.u0k.workers.dev/cmaf/live/2109038/ILT20S5-M01-141226_HIN/master.m3u8
 https://live.msnetworks.net/ten-sports/master.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",🔥 International League T20 - UNITE8 HIN HD
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=K1p29FZK6Xc4jRlLS43SQabc9GactKWJU2aVS9We-symHJUMuaf0vdazPb4YbaB_h2_bjB2ewBUp-zoVrVwPPCktw4-w_5Tb36-XUDHMeSj3NXJhaA2TlzNWYfvKSec-Z0Nnk0gGjV9xOM7-Q782KE_LPbpA_RUazp1gmX0nWhw.AM1uD28zV5qcTB3KVT__uMC6V5hxT_VDDxvF7rUtsgg
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=7G73Uw_x03Z6YW2Vf_FKH9S6d4JzqSZrJv8KtBp5dfneOdW9zELjuiRe98XTeJJxYiDKJaM1bgftT7D84DnocC_Ssoyw1a4LkGYLtDOV1BG0OBjA2cNA38fP5t7M9PIKl_4rNfd3ss0jsxcJnGsg89ETqUH6rowL--HvoQeVntA.zIiRYnmVk7GOThgxkMIsHqDLeWPunUme91L_v6s9Jaw
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",🔥 International League T20 - UNITE8 SPORTS IN
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -49,49 +99,6 @@ https://falconstream.zee5.com/cmaf/live/2109038/ILT20S5-M01-181226_HIN/master.m3
 #EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
 #EXTVLCOPT:http-referrer=https://fancode.com/
 https://in-mc-vod.fancode.com/mumbai/4251082_english_hls_fa11d404c820516_1ta-di_h264/index.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Arsenal vs Manchester United - FUBO SPORTS - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=166fd8c83362f4a2913b27305f2891e5:1563b4a77c145a7b5e386d76de6b4d1a
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ojjpmcvi0p/out/v1/42dd830cfc8140aea984c2c01166fd1c/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Arsenal vs Manchester United - Sky PL DE - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Arsenal vs Manchester United - FUBO SPORTS - ALT
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Arsenal vs Manchester United - SKY SPORTS PL - AQ
-https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=eXsDq9RXXLqUQkamaHEreA&e=2075749056&scheme=https
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Arsenal vs Manchester United - SETANTA SPORTS RU AQ
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=6rWGdcgKCXF0ERNTunsfAMVqrPwaQOV-1qjgd_mLSZ6I-J11WxK19cx0f16cyBRz4MS9QQuMCF_vf15cdyDbhEwe8sVLmQ9SeqfVdCZrlv2gTEj7A-gHeDiezFXxLgVVdH2VcNLgddvX0gTUca56VwX8kZDCD2N6I15oAYOA1Xg.RnC5-tBY2fUKJskBFgXoNyt5KsoYTu8dfBUA6P1pk-o
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Arsenal vs Manchester United - Live TV Live [FHD]
-https://streamer.st/embed/pl/2026-12-20/ars-mun
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Arsenal vs Manchester United - Live TV Live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
-#EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
-https://chatgpt.hereisman.net/playlist/63056/load-playlist-multi
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Arsenal vs Manchester United - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel1/off-tvc?is_off_add=false
-https://live3979.zundrixmediapipeline.com/live/channel1.flv
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Arsenal vs Manchester United - SD STREAM
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
-https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558657_gqzm.m3u8?auth_key=1797787109-0-0-80d27d6049b477833f391dc566d4afe7&token=d30d52ce8c38933d&device=4&platform=rrty
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",🔥 Celta Vigo vs Atlético Madrid - DAZN SPORTS - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -129,7 +136,26 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1
 https://chatgpt.hereisman.net/playlist/63029/load-playlist-multi
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",🔥 Celta Vigo vs Atlético Madrid - LOW SERVER
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=Ayl_SM9OY-gZyCUge2iiCCCjhOWZAS5BS4moZp61gFiZOhGuhZ1PLNiqtGoElyDH10ufVbld4jtkuxadGa9Qx-jIwwUtUAaxKF0PK7XOKjMafUtPc-A4TlsC6nisGD_x85soVBVbhBuvPvu1XSbCL2ZziZh1HiZZ_Wg7mZiBW1fFwJxc98QZy4PpbvNeoE1CrGUEWaAizoZ8ouXD-mR9rFOfodcT1-CRENVOPdGNRTvhjhSbTZAeQC6ZJme1koNdEGZTxYlzNP-sOX0fvlGyMM4-jg4CuQI9-W1UFaUeo9LMxO-1TZeTrVJTEKtA2vlO7TNih3r6f6VOHJS15IlYpWISmewdJ242NJmOxZ_NfdzKEV3cA1GL76AZhN0lng5_DdFLOEW4bxCUCs8dZVGwuA.4SYAcXovqr05dJM3Gs501vb7K6XQybIGnWkF-zUDv6c
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=Oc_kVHpVJCTK6pNc1oIuRe64x4TgTF71dZwX9gtspVppB3OnBxYs7u8XIlNz4C8m06xhFxtrHRsLjnAGZElGf2n5gzDyi8h5kDBJMLP1pGCzWfJSqlz6kG08nfeLQAEDajQ4Jb1YIELZDaTdeNAL31Re6JSo5vwFr7oce1Ogmc4lRDTGx78fcM_rYyCMqIxry2FGAdmR9YIm-CIrbP_b36xg0dUAgx5OpupW28hgAYZMHMdulfjoLYq_-d-rvw-ezyAjI8MRuOxX82c0JBbR66sNzZlxdr3pp7d5CXgFROvZ8irqpJG43iKiuYvSfUvMxXkLMlw3EgpsZRC728q8_AmsydBhgIwIGIeS4NapQDX5JiDdxChq9NGAv80vVYu-2hj6R9u5tTUmVKEL--7hzA.5wcXuImZPkppAAZOoAexRe51jwm3E_4kM0S5zd6Ogz4
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/53/image/dark",🔥 Palermo vs Virtus Entella - LAB AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=17c31e98c019d6db3aeeca35768db8ab:3b1272368cfae826cb5aac157d03fad0
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/farzotsgl7/out/v1/742084ae11bc4ea3ba30538b4b80eae8/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/53/image/dark",🔥 Palermo vs Virtus Entella - FOX SOCCER PLUS HD
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=1ah0_JSLzPWWhKGSHj474hWA6byCCa43JbjKYC4o0MXc8zG0D4-WlUWiMX-SCq-sFos4muquDN-NCitEukO6InKLFdT01B2g18WlXZLc8oIeJcXBj97fyYIT0JXWkxYNYMgQ61D6hqROvAo_w4P8BMO5Gl6jT4Sa0nVBJ9iDrU8.RRdWH9GGkTDdz8bMh4H8b_XQXnDRdC7YwVZn92dhzGg
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/53/image/dark",🔥 Palermo vs Virtus Entella - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel14/off-tvc?is_off_add=false
+https://live1.quickscoreboardz.com/live/channel14.flv?wsSecret=0d93d77ff1bc2737826065fab74f2ce4&wsABSTime=1797824210
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/53/image/dark",🔥 Palermo vs Virtus Entella - Live TV Live
+https://ppv.ppprb.workers.dev/?q=UGFsZXJtbyUyMHZzJTIwVmlydHVzJTIwRW50ZWxsYQ==
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/53/image/dark",🔥 Palermo vs Virtus Entella - SD STREAM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=kXfNeltBmdVSDBPFEtQqfq1cIUCuivButJxcTCBFsODUyf5cWByjvVHtYYMxAkfTs712eGby5iYsSFt8GWPN4AuDfpBBkYEIiBBR0qCznv_aO_D4z3xmOMl2atmrZDRbf5j5OxPgvIUETHfQPlMRcAFH2AEpvlw60IDk3PlDg3LDx5PrRZjqBo116MlEJ7B0DcmskiTuUvXMy5iSWqY6oDJdKIDFdqgtvqgaDUYEJuBa_p62REPLDEfRUbZ5DwSdr1-7IqoRcWj6cAss7wUoz1cF3ev5Xbr1Py7BybjYC2gEyf-rWJVkPQ4Nq52b4anqCjIYUVwpPEcqNTND2B0FZ2OfSaw2QUD_POJwnIwXzB5haxs73QpCPLcDVmmLKXsrebMfFAqLpcd_YlHhAVRIf_6nQk4TQBP4RbuKkGbdJuE.oNoPiRVYw5spriKVRnCzr4D8R8lIcG2tgLbCb83_xbk
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/2119/image/dark",🔥 Al-Nassr vs Al-Kholood - FOX SPORTS - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -168,20 +194,6 @@ https://sdn-global-live-streaming-packager-cache.3qsdn.com/102539/102539_264_liv
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",🔥 Riviera FC vs AS Monaco - Live TV Live
 https://ppv.ppprb.workers.dev/?q=Uml2aWVyYSUyMEZDJTIwdnMlMjBBUyUyME1vbmFjbw==
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/53/image/dark",🔥 Palermo vs Virtus Entella - FOX SOCCER PLUS HD
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=PweX1POV18zpB4lW29ydkkA2-xHLWF2n0pbqqIZ_AeY0f2CPeofEYnGDEw_uKGr_C6pCWP1V0hX5aHysOuzR84e5P935rX-kk_vpn8QCTB3EM8Rg4-PfAZN7SZ3xIVZhZ2Io3b-r1a4RTLru5GH0Urv9UybfuUERa28wC1f81Xw.jTbFs5m4b86UB6aH_lzp71316BD_n0JkcwON4MJnBpQ
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/53/image/dark",🔥 Palermo vs Virtus Entella - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel14/off-tvc?is_off_add=false
-https://live1.quickscoreboardz.com/live/channel14.flv?wsSecret=0d93d77ff1bc2737826065fab74f2ce4&wsABSTime=1797824210
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/53/image/dark",🔥 Palermo vs Virtus Entella - Live TV Live
-https://ppv.ppprb.workers.dev/?q=UGFsZXJtbyUyMHZzJTIwVmlydHVzJTIwRW50ZWxsYQ==
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/53/image/dark",🔥 Palermo vs Virtus Entella - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=mi7KSreuVAUswsZ1UVAP1d1Wq5P77ExRp5SdE9YySY1huFqR3yehs6ZhpPYwu2ooxoBSz4DO5d3aEN_SwN1IxI9ce1sU3siZw-U8qZgULmge0aTQPNz7XQyESFpM-04t7v6xfVG11UpLkkrQWYIQ-1Gh-WmI_6z9qCTut7eLR5rufBqvMLzB3K9xkFnLepZ6KT2Vb3kAvk4-2a1Kn3xpxeuljRS1rDs8W4-L-1syG9xIpcN4odTRsbyUl8kMki3dveRvv4oAcGh489MHpzfvrs5O-eKR9luieiudsItu0EK7BYGUc5w-36MdUfw0fj5X4XH2YaYqhKXWNoeexSHiGpMNZ5DCShjYwLx0TCwKXrB9wXuej8fOdBu4urCSBMPKLeY055HQiesuf5cGikYuWbuAbRYpYTl0X6WsXTj-j-0.4o0HFQmeWbQC0lZLXNyaJYw3ZMwA_LkT7eEk4tzi2as
-
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/424/image/dark",🔥 Bristol Bears vs Harlequin FC - TNT SPORTS AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
@@ -216,7 +228,7 @@ https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/c
 https://live3979.zundrixmediapipeline.com/live/channel13.flv
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",🔥 1. FC Union Berlin vs TSG Hoffenheim - SETANTA SPORTS RU AQ
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=2dhmRdYORlixkshGmmfIVq3tc5EgIQZj3qzK0Fw1_sjbAj-ioY1V_5nMyXJ7RZQe5o3-iB0rHWYfDfnRe5MIrCx9CHL1AAyN02lYEENltYUFSocj-1op3BgTiVfE5R3ohz43_7gL2seYtkySIwo812Qet8vTZgoPooBETSb_yC4.xJ9ur0km5tu45ywzpttQpKtP1sW0JzX-2in2O7gepBQ
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=4fBubHlVX_qrnL5xI6lhtaWTWSTKr42xJG9YIRLTAWUFCeqTNGH5OpxiFf3v0RZ7xJl7AbsVOaeT0c9BVLMi53YLZ7gC4brQWAjZ6qDmePU_tlem6QxWsRaL6dW4iCpsSJsZOuCYBeoD-G06M3qo0UH67lRY_6D5zjvzZwomdpo.EuiAWeU3bKWSciPCZYRD77pbXJ2cTu-7crWEav6Ik8Q
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",🔥 1. FC Union Berlin vs TSG Hoffenheim - Live TV Live
 https://ppv.ppprb.workers.dev/?q=MS4lMjBGQyUyMFVuaW9uJTIwQmVybGluJTIwdnMlMjBUU0clMjBIb2ZmZW5oZWlt
@@ -250,7 +262,7 @@ https://ppv.ppprb.workers.dev/?q=Q29sb21iZSUyMEZDJTIwdnMlMjBPcmxhbmRvJTIwUGlyYXR
 https://live3979.zundrixmediapipeline.com/live/channel8.flv
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",🔥 CD Nacional vs Moreirense - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=G1SiSud-F-KgJcPDPM8RFqFspY1uMozdaoOEQV7XEfxdfyZI8c_aANcdR9Oka4W506bOEX5PU8hosFGO2Q0rYzcga5hRCA49cxlUqP3G-2JyYnBb0E9elrLSX32o9J2X60noSxIGqCt-9YL1EjJ3UXFI3_ZfKJTUZ_t294DSObEr375x1jzCuOFd8PMX9660JRF3kEdy48TLReH1LFhzH7hODWlKNNIs9PP7QnKjx_5ffQKoQac-0L2CTGATTAnizDWPpA4CJ2puCUMxR4Br4Jwtjz0MZnsiWyDeTDElU8e2cUykChhWekVjLIQq3MyYsiAcdYyXq1BVCGkJhEvn6VD-FUvUXjXCH9J457M5h7ItVrbE18An3xugx8wCrTKL9x7BRmiI8ChtZZ_Yp2Nncg.GGVJ149JejJTdYR5ytBbO-ZPNgcvGU8_aIha8uvyt2w
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=ST-TVHpmJOLp8Qp--c4S4DV4ltY5jWShJxOPBjM-ASOomNQWi57sHZ66ktkoD8Qb3u688x90jqSfkCV1mkaYrZpFqu9BmV8owagnH9nRi5OgfajU6AyefzEgz_jimafTLK2Xr86sXhp48f-G5qK7Mt0gQJmZQpoDeTvPRgjnyafj348sD8Mzh7zo6h_f06ncL_pwcAcetVj6ntpJhxqcwiqr5b4argXAyNuRCPq7_sdyNgb8pvc3JLEjamZJVSJw6K_4tF67zOtjrrI2eiemd-aCkINVTFndjt35J64oc4LU0oMNzx8XBd9g51pdKTnShWvm1j1dr-_sg8XWFmxvpUNc2V83ZRtWrlu5HOqr4CBouOzeLUUdP35zKc3Fkm0yY7gNqKjrqh1SG44vS-J5ug.jxhficjuCUCSVfmKdcG4t-pwKioY680ugRW0NYQSqWE
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",🔥 CD Tenerife vs Real Oviedo - Live TV LIVE
 #KODIPROP:inputstream.adaptive.license_type=clearkey
