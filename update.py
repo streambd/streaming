@@ -22,7 +22,7 @@ API_AUTH_TOKEN = os.environ.get("STREAM_API_TOKEN", "").strip()
 API_CATEGORY_IDS = []
 
 # 2. Secondary GitHub Sports M3U Playlist
-ENABLE_SPORTS_M3U = True  # Set True to show Sports_data.m3u, False to hide it
+ENABLE_SPORTS_M3U = False  # Set True to show Sports_data.m3u, False to hide it
 SPORTS_M3U_URL = "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.m3u"
 
 # Set to True if you want all Sports_data.m3u channels placed under group-title="Sports Live",
@@ -526,6 +526,23 @@ def build_auth_headers():
     return headers
 
 
+def parse_utc_timestamp(raw_time_str):
+    """Converts API startTime into a Unix timestamp for sorting (0.0 if missing/invalid)."""
+    if not raw_time_str:
+        return 0.0
+    try:
+        clean_str = raw_time_str.replace("+0000", "").replace("Z", "").replace("T", " ").strip()
+        for fmt in ("%Y/%m/%d %H:%M:%S", "%Y-%m-%d %H:%M:%S", "%Y-%m-%d %H:%M:%S.%f"):
+            try:
+                dt_utc = datetime.strptime(clean_str, fmt).replace(tzinfo=timezone.utc)
+                return dt_utc.timestamp()
+            except ValueError:
+                continue
+    except Exception:
+        pass
+    return 0.0
+
+
 def format_bd_time(raw_time_str):
     """Converts UTC timestamp strings ('2026/12/17 08:15:00 +0000' or ISO) -> '17 Dec 2026 - 02:15 PM BD'."""
     if not raw_time_str:
@@ -609,7 +626,7 @@ def build_channel_entry(ch, match_title="", fallback_logo="", default_group="Spo
 
 
 def fetch_worker_api_live_and_upcoming(seen_urls, default_group="Sports Live"):
-    """Returns (live_m3u_str, upcoming_m3u_str) from the Worker API, sorting Cricket & Football to the top."""
+    """Returns (live_m3u_str, upcoming_m3u_str) from the Worker API, putting recent isHot matches on top."""
     headers = build_auth_headers()
     data = None
 
@@ -636,7 +653,7 @@ def fetch_worker_api_live_and_upcoming(seen_urls, default_group="Sports Live"):
     live_items = []
     upcoming_items = []
 
-    # Lower number = appears higher in the list
+    # Lower number = appears higher in tie-breaker
     def get_cat_priority(cat_name):
         c = cat_name.lower()
         if "cricket" in c:
@@ -655,11 +672,16 @@ def fetch_worker_api_live_and_upcoming(seen_urls, default_group="Sports Live"):
         cat = str(event.get("cat") or "").strip()
 
         if status == "live":
+            is_hot = str(info.get("isHot") or "0").strip() == "1"
+            hot_rank = 0 if is_hot else 1
+            start_ts = parse_utc_timestamp(str(info.get("startTime") or "").strip())
             priority = get_cat_priority(cat)
+            display_title = f"🔥 {match_title}" if is_hot else match_title
+
             for ch in event.get("channels_data", []):
                 parsed = build_channel_entry(
                     ch,
-                    match_title=match_title,
+                    match_title=display_title,
                     fallback_logo=match_logo,
                     default_group=default_group,
                 )
@@ -667,7 +689,8 @@ def fetch_worker_api_live_and_upcoming(seen_urls, default_group="Sports Live"):
                     clean_url, block = parsed
                     if clean_url not in seen_urls:
                         seen_urls.add(clean_url)
-                        live_items.append((priority, block))
+                        # Sort by: isHot first -> most recent startTime -> sport priority
+                        live_items.append((hot_rank, -start_ts, priority, block))
 
         elif status == "upcoming":
             league = str(info.get("eventName") or "").replace(",", " ").strip()
@@ -681,9 +704,9 @@ def fetch_worker_api_live_and_upcoming(seen_urls, default_group="Sports Live"):
 
             upcoming_items.append((raw_start, match_logo, label))
 
-    # Sort live matches: Cricket (0) -> Football (1) -> Everything else (2)
-    live_items.sort(key=lambda x: x[0])
-    live_blocks = [block for _, block in live_items]
+    # Sort live matches: isHot first -> Most recent startTime -> Cricket (0) / Football (1) / Others (2)
+    live_items.sort(key=lambda x: (x[0], x[1], x[2]))
+    live_blocks = [block for _, _, _, block in live_items]
 
     # Sort upcoming matches chronologically by startTime
     upcoming_items.sort(key=lambda x: x[0])
