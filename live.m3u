@@ -1,9 +1,40 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-20 14:20:43 UTC
+# Auto-Updated via Actions at: 2026-12-20 14:25:22 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",🔥 South Africa vs England - WILLOW - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=7374732aa0dee3cd66789d0ffa442b4c:88191fb5e58cebbfde1e64c1de7a39a7
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/is2xrpisgr/out/v1/fb453c7d9e25465791a84d125dcb5d65/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",🔥 South Africa vs England - WILLOW - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=764f0b6d1ca4f33451b5643147ab7dac:a0306cb521bdc21cf420326b8b005985
+https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/essdrccgsp/out/v1/ec34f31e848043da9b5ab4c48cbdf89f/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",🔥 South Africa vs England - FANCODE - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",🔥 South Africa vs England - SKY CRICKET - AQ
+#EXTVLCOPT:http-user-agent=Mozilla
+https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",🔥 South Africa vs England - WILLOW S2 - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=7374732aa0dee3cd66789d0ffa442b4c:88191fb5e58cebbfde1e64c1de7a39a7
+https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/is2xrpisgr/out/v1/fb453c7d9e25465791a84d125dcb5d65/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",🔥 South Africa vs England - EUROSPORT EN AQ
+https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",🔥 South Africa vs England - TAPMAD - AQ
+https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",🔥 Scottish Open 2026 - TNT SPORTS 1 - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -27,38 +58,13 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/dash/enc/48ywi9f1xa/out/v1/32245ff
 https://dash2.antik.sk/stream/nvidia_eurosport1/playlist_cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",🔥 Scottish Open 2026 - TABLE 1 SD
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=Ers_FsvtX0BOXyHLLYxRe8l3JVQtFZxf42HMwP2NAP37dSC7sFrRrdJt53FOJrUH1XMTEmYQxwbfFx48SjpsaIb3lDwzBkNDhTR7IjZiq2BAp5LJjQ_a8cuJss-zbIQY-tLHDTU9Hhri-hj2zmNpEWsHv5vaFkXW4SHsB7HPSVAYCgb3pBXcSi0eP_Sx2lCio7Tw4hUAJ1R8DTMe6meAzwEx96bmhJTNrUoUCmFLyEKR3p3UEL9EZMyo_-8Kydm2gBGCZwck2L-73VWOpXc-cc2yb-MDD9VAvn5DJRr7QXFqI2g28ctkymno0OqoGA7Mlz1Hrtzlnz03-Ek11V1fSinTBsKOdtTlDnohtzgBD9tgaaxJn1_5Z0A8V1nQv0s1J8w0GCVoOxxU3G-N5l3SJw.f8NKvHQQBxepaCZYYRzq6GoAaI7-AR1qnqw10MlDghs
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=Y4GYqBvDwBe48EswsOO_ZFHKCm2UyF1MKVVCZbgKid7b_oteIP1JITc96p0Tnd97CbZLwDC2cQnf5fLT1ihAWEyebKKEIf6Jx_R1LJCre5MA5hu13fl2rseGd8Or5vxihNMhXPD-71YL1370yF-rVf0hAVRwPtxgBRGwqCeUV-4d49349Gbx36yhWs8gvsD6Ad6QFOAjytnAVWULFuB1ILOd6RP4JYJkfB1sfBtUtjgbH2TwWps60GefbvL21pkYTisU6qEGMvg8guoZfwMktb44UD2uzEd-_57ONFiwxjiqU3Xv7NEKnkbahKbir1capaqal8YmFtDsHMiE1q2VkrHk-pBFDFZBMY9Nekf4o3GiNdpaCBURlIRskaJ972Dxcj950WqY90OiaSPZC8H0Eg.5Gnwz5PrHJ59GJFCf80jQo1BoYG1pNeE7XRhkkeAv4U
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",🔥 Scottish Open 2026 - TABLE 2 SD
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=TdNU5ReMIOtlsfopQ8iLTKvPVVKhr8Ao14ZQWzmnFQsRZlHHP4lzzzFMKB4i3pb7_YcSJSdii9x5NeH-XsfiYvS-ouv5lloDzlmMKAtleVDJH7AYxEJpuNbOT9hAyohKT8Ko2MrTXSHoPWLMVgBE_vG0dW3HcJG33p4rEY7n5cxP0lsWYTFb4aGpatph6OGdEZru_ig6gOuip6AoH_gDe35GTHlAbrIwjEaWcGNey0edMvy7d1Uz7R8hr7Tm2zYz3YZZIhRjKvyF8_m4If8oI7XLHWKR7Nt9a7ysWhFee5yLbrHAXy_1_jJ6hCfPU3p5yrgWbXMW6R23RoBa7GYKYhmykwEpkAzcoT0c98dwTFGhTilpyX-s9wlthPSx3dYB2dSJbKVUFp6kJmYuQBH9aA.zRzynw-vXEw-BCaIijGei8KLHJLr_YOuRDmC2Wh0U9U
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=GjDi4D_L77CiNNwKSHJFd34GU5EhghPlAA7pYvFJqgGPc_Hk3pC2kW3C0IBVpiUsoXmU2ItfFFHL_0AmGsC-cLDs4o05G3tJc5PAh_gPsZMCcEww6UcT3cMcrDmjwWAZWVc-42JKFe3Wu6RQhs7iFUNA5Ye88vLBlCRGI-IDtPE0h8YUZqzbrKGMbGob1BvfQ3SVdgchh-OZLycYhjddeO-qifzweUdo5bPE2kHTxznDaAbrr1Q3rgNzKXrLDldbyr-vypWq4WSWo4N8ErmfN8sKUsT5mybHdpz90btHcqw6p0KAdcpOp7CyRrsZ0oHu9J3BVjPZOC90gCEcd5cGDdw8Ayy_dIitQd2jnlW634YUlg1hSs9LcK-5dfP5Moo4UuVZx1-lemJ5GOsuGiKBTw.M5yW-dajqezuVwBvSHB1X0qWeiGSsaRjEUBEcivNYNk
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - DAZN EN AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=c4386516c71c4c1186dd15b7b230b1cc:788b3c874f67e662fb0c275057bd73b6
-https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/2bbraqnhqq/out/v1/89731f011efe4b37abe0d10a0dcc55ca/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - DAZN DE AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1ba93d9e2014a8a419ed58323375066e:0b87da1be39bfcf6075688327bcfc45f
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oh5x9dduux/out/v1/f63c847d9e9a488bb1a22cbe6ce58426/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - SPORT 1 DE AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=98f2ab49605f0469a4b97de40277fca0:7ed06b6908edc372f2cb8ef2df2615d0
-https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - NOVA SPORT CZ AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
-https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=Prm1FN2P-d4gs50mjICHNKrtVwntibyIoFT1G7JpmGRX8qM_bZZl6u3FitSYWDGWHTgqpcUbvwnHsL7RY40XfG-GckXtLDU0JqekENkGr-MtQfz05EiSp1r4AbrLpD5OlKexSow1OrxFGcpydxuK3xELtKJNju9O00zbo4ptYN9DcumMIhqcPQgI1isDmg1fKEkCzieDgkYddhg8_VgbHdZnZ774YJsFCnwVBBQs-LH8VRjTEUoSuyy188mPzNXe3VDK6_f7lknegGv7O62F32JVzUVtS0QJm6HwMirj9cglskZLO0SkFc-5S0FGn9w0a5wYKeH0FPpDF9pNeKrKwajK3r7Eym6hRu3ztF--uL4J27x1Y0fOtB7bNCEgpvCFiFRz9NIh0AAFvRonJGzr6w.hkV5exInSQJbBeltgSFSvnsLK1IpWUn5B0OF5wZpoT8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",🔥 Albacete Balompié vs Mallorca - Live TV LIVE
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a
-https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",🔥 US Castanet vs Olympique de Marseille - SD STREAM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=J3QysS283k14L8qNSTIKZgFa5CzWl5aHUJIW0gjxkxmzvSz2irPAtPx7eosAHTdeLyP2MXMxMY9BpwDawbxig-qcknt5txojJ99faAWDKqyv8CfjLXEFWnq3bIFFk6AzqZre3yU9CFxj3TEb7d3N-NuHKBoHi25qQr-IH742h4_n1MuzdLIOBu3cTh72yi0WAO5spiMmmW2DI-f_1xXWOwL7s3lbW5hYofykZpQiibX09UOadMrLxAjnMKtHNL4cwmRbddmEvaB24Weux2_aNqpkhbPGlAXTIZXV3zYP5lYjVu9-xBXccPNhEe3y831j-n6F5Bj3yZL1beTYULnZV32QcmMeqjbBKk93OTMNUDi5pv7ZwYecJpAHhK-Be87lqXQ2Mropnq_GXvGIAMTpEg.LXZvboMV94e0qWkNvArTO2mllGyypG3xB82O845zLl8
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
