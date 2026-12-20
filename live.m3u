@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-20 04:00:46 UTC
+# Auto-Updated via Actions at: 2026-12-20 04:05:19 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -36,7 +36,7 @@ https://live.msnetworks.net/ten-sports/master.m3u8
 https://live.msnetworks.net/ptv-sports/master.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",Australia vs New Zealand - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=1YJQvszBOmiteYlzBkUw57kAlrM8oy47OD5BBPXXGvSZVi1YZEdyp-GVVaxDRTxLKcHLVqYiXAy8NUjKI8CfkIZcvrC9FvxmwdtUnV4BsPHSE9p8NEygld4lcI_FImV4Ve83Fr2CNTmQ4SroqLwiSbYG5VxjXN6eLo0H6m4HtlcXYH4NEmsFWvFYVDaLGwkHjFwyBPyHBaF_VmaqKn1LaMBTBwqqszH9WWjuxRliBFlVwme9nsUPyGNdvmIDPI67l_sUjF0gUYFIJSLYQGWUrJ1im5PP17-aphhGA4WuFHdh47RBJO86mHWI9DnYYoCsQrsDWabR1cJDkmDLF_qxle_nZONemZ_2m6hMLK-jsLG5JQjAGaYWhtrxnmzi2sX05EkGBNQSs5Rs7tQH-VKu4g.LcXPKqughiKKgtIWePYc9miaJvB-PyX4uOo6-EK7spw
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=wDK43FrAEEWMA9m34tDG3ZLCMQQVN150K76bRtoBaPD3nYZuRrixwQsIqI2sxYFEZ4IfHq4FW27FtbQ-6NrjP0lHwxyY34S8wqMG_TVZwrPA97TUV9yLr_my6fRJZtL78d_l6kL_rpsPzV6vXPm2QTHWsIBYH355SDXqxssfJma7bxgN0lQdBOLC8raPdgc50Q0WJ6fbw9wP2Im7boU8luExDjByElBVNmVgQTJMwjgoUijsOmWxMIqwb-liKmWRrYeAovEvBtYfWCCgVT43wBsWp_jk6Md_0ZfLvg1GnZUFMLxvISCx-HZIt8lFOOE-EMDmFmqV5gp3zV9uol9EcU5zntS8_YimkuCe9Rt9oiMYc7-nGxtHqfgujKk5rSq-4b58_mjmz0vB59lEIBaqpw.vul3lGppgwFzQhUfSP0dAtEzUBWQ54GMo7CrOZcGJVk
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/39831/image/dark",Namibia vs United Arab Emirates - ICC TV AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -109,6 +109,15 @@ https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/1bdbf4
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=bd55173118fc8beea36ac69b96dfceb1:448eef72a4de9c7752c4f5b8e8668eef
 https://otte.cache.aiv-cdn.net/pdx-nitro/playback/m/1ouapczcbu/1ouapczcbu/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4a/Real_American_Freestyle_logo.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",Chimaev vs Evans - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
+#EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
+https://chatgpt.hereisman.net/playlist/62995/load-playlist
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4a/Real_American_Freestyle_logo.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",Chimaev vs Evans - SD STREAM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=EQiWMZ0cFiPryK48Gk7FWRfEHrQ4nUMJyeCdNXFTauE1RD_Gso4vVItzXRoP0LBrfvkQL98XfSNLYCFTsKRkpbMcb0iHhRzAS8eGqZIvaIweuh5pMKMf6-dgrqJB0W1zM2ZGk8d91aVDd_RxbFgqh6LQeXsxOJJqlpYdDXhIg8Bz7fwFV4NlGxNRnayenDZ3QwVOol6m_a2YRZAFaoZXiq1zyfV56PJH0_S5dIzcNKiz_E9ld1Bvbf2tuNHCtEhs2I_t9pPlIIsEPvQHNHVGQ4d0bAluwFO25sWn__RmI1LC8GJJ1gAg-40j-EkddW4tlPvESKvWHzJTi0jAMan94Pquddg-PDR9tgFlD4d6dDhm7Of2xTM8CcZdsQ7aoogT7-1xqV-1I5koQP5ryHIQzw.dWcZKw29HztQ52AWHgK-eClh84Ib8g5ibx4F-V1rSj0
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/AUS%20vs%20NZ.jpg" group-title="Sports Live", AUS vs NZ - WILLOW FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
