@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-20 21:10:24 UTC
+# Auto-Updated via Actions at: 2026-12-20 21:15:23 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -48,7 +48,7 @@ https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/so0cjrak5o/
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/3ynrpdanq2/out/v1/81fd4c26584044d2b1a1cc5b32fa9af0/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",🔥 Deportivo de A Coruña vs Real Madrid - SETANTA SPORTS RU AQ
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=MaquJp3o3vyZzPqDswZ8nWwsk71mgBjKDaVszdJ_ziMvGK460KNmiQiSyXqtyEDFX5EDHWiqRu2m3XTi8DR0q0z_0zdIt2NXeTgmvLT4812KBJ9JC7XE__keTyo4vv5vuHJxR_W3RMgWkxje0bUoCta9AhNRlCeOYAiqLQiodWA.8IVBzwuKE25GRfis9nFtHfBvd-J6tFHcNnTpFMoIi_8
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=xcGjs16rTDdLGHCrxoRDLcg2etj67NiZnmqeKrxVemKGoNbtMK3zzazXxqYbYGOEhnDkx16BsXfLm3sBqd-N2Cstew-Dr05tNlKCfHCMxG6y9XOsfdraKDQ0mr31_WnbCvsnrjLZpJJtBPt-NWD5vGtHf48uE3-MUnEXReuFvps.m5KqS-W2gZCkNhmOSouhAuJE5FaGiRgZQEYNInKcwUg
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",🔥 Deportivo de A Coruña vs Real Madrid - TAPMAD - AQ
 https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8
@@ -67,7 +67,45 @@ https://cp11.adabmedia.com/hls2/bein1.m3u8
 https://cdn.ylpkooralive.online/cdn/live3/master.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",🔥 Deportivo de A Coruña vs Real Madrid - LOW SERVER
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=xPdOF7Kh_7sT927aEui-jyr5mjjF4r8yJCmZPjI-dbcC-SKnOhHmvG5m5B35evd7daE9UdI1-EoHSnkGkYQNxczjyZ0jB7XDK-H7aKjux3S81oyGr2MdTHRbWS1WY_U3Lma9K10YO92xDV5Rdd_ANZXatyE4fjek_WJ4q7J8YOdm5PZQNM6ImaOIObKaqG7munQwAYh3oAvqS5zRKTUuNjyp_7YxdPonckcjfm3fSW_-kezc7BiGL1TcOKhBYket83BFRTdoHCiBl0FAqFv4rD2p-rWYiq-YM0U1MlPsp4le2cF3yFDcF7eaQKu-D6NJOSwsuwCd7eOxQ9VIIOsP35rxryiWy9-NeWjT0NV5SAlkQO1nfxh7FW58VVEtpxr1bYbIZnZv91yEklxdZoMyYA.pdXYA2ZVxV14bso6AMPJ0LF-yanotX-M-V0fnOT7pTI
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=GjRS0q3t3We6pEkKRyYu63wO_zC7YpKh4wcD4uf7xyvRZN_Hu4lAmpIbIJOBukyiCd-xU7yON8rfMY2BZzH2dafEfnwQrEBMdJ9ZWmSOyJF03CDpZcLTqId2typk6OIMRlRLmD7N7j2A2HKvaYK5F0SMbpiHavOicv0AkJgr1SlnQQI6C0PLDATe4dkarKsFWyuioePiLIlK-3Wy56WaZh1ebNgtXWbmB5CrTlNjJJGAOYTse_7lCqA4AQ9NjY9oj3xf9NEo2ccuzsc9pJ0a5jw734qH3l6IBTd2p_vroZIjz5QXEtXS3bpCZ3P9lecuosAZfBIJ-dc-DEC6cOjURaN6hwkNyDf4Ua5RxDyHQE_Y5DINTH5lk0NRBN5ungAWVLmk8yCuO-m7BCudAuYtkw.FpyhxnFBCg1_hHVnKq99cjLhK_PRiIxS1_HlxdMzuMo
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",🔥 Atalanta vs SSC Napoli - DAZN SPORTS - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be173377ce390f3018572aa529a512e1:aef5627da801345672281aa0c63b5d09
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ioxm1c83m9/out/v1/d3dcc20f4b144ab2ad1077256bef36dd/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",🔥 Atalanta vs SSC Napoli - PARAMOUNT+ - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=766f423d103ead27728ae22f8a3eea49:287de9a34b96831bed14b5546d36d6b3
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/s37ojwbf5e/out/v1/94e615b29bb94706a5e26d6cb46660a3/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",🔥 Atalanta vs SSC Napoli - FUBO SPORTS - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=503e7f828a8abf76a771cc5e20b1b190:966b4760a3964153da5d0cf5f7317b82
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/eygaomv4pa/out/v1/312cb5388cd94f7c9c257e86819368e0/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",🔥 Atalanta vs SSC Napoli - beIN SPORTS - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",🔥 Atalanta vs SSC Napoli - CBS SPORTS - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
+#EXTHTTP:{"Origin": "https://amazon.com"}
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",🔥 Atalanta vs SSC Napoli - Sport CZ - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
+https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",🔥 Atalanta vs SSC Napoli - HD SERVER
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4549216_gqzm.m3u8?auth_key=1797798285-0-0-08c412f16f158bab4408300a38eda026&token=ed3c967c7de8ae90&device=4&platform=rrty
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",🔥 Atalanta vs SSC Napoli - LOW SERVER
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=-o_l2C5UrUTP6pErXtuv5gUxPqAKoCHWP1xQ1Z7MFb2c0_-BePW401zOWTOrwnha17mZ6HKquklAUEVh3zPNegfIyU9c50iSQxvy7GMaBlja9YW4mvE2MGnEmhM_dM-DQjoDFidc83mc6cAy-_uJTEFUWQzKxaYrQq3Tgi6q9_GywkqERekxukjGmxlBL5INpU-M3IoaXnIHRC7k9sD6AGhUkM5s6Dl-7izUVNsShMYvsIIFYkF57VHOT8sKGknkTfJNqhzCujCjxI-Wo3gR6LujGh4GzeA14pP6nGR_FAbC24D79tMfu1uPXJzwdSsXryiqsQSwUwOGFtIbDmX-HE_EXPYWFSz9UdUY01vl7VlLUhhg_0D7pgGscOt8VVtCuvjFEcf2kxsT4_0mZ2aMSg.00UcFZNtLbKetBMNhdrj2PVom6CRBejBS0x3ZTFxwyM
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Green Bay Packers vs Miami Dolphins - FOX NFL AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -127,41 +165,35 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/dash/enc/48ywi9f1xa/out/v1/32245ff
 https://dash2.antik.sk/stream/nvidia_eurosport1/playlist_cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",🔥 Scottish Open 2026 - TABLE 1 SD
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=0_7ivaEktcwiF8zvxqQQFX61Xahe2muj7w6poDy2o6fkhZv3yDNFhiDLJirc3BqvRBal7z6-euzgE2xrkkhZw0wZRn6NXRZrlrSBTR8PuK_apVsduccGQoJEAtQTOZr6JqWmBpIm3Hcj6YbrQvUU-JGQvUXESfuvJRBhMgg0W_zqoTnaI53IG5zdhnd4jbBJxJsMvQMrwOpFxcDH6LixHK5Igv6xaDuXGXY0EQ3yaPITndlYZvLO8cGBOHWNH2sTs0br7B4ZPJ-5maiffDgAUrAcgQBZw2lRo9E0YJFksemOzkZoT6V7QILvobg1vTkD5DuKyVdW_kirzVxvi7I0BucPN2x9eNsDjXkm3Aflwh6sgiIGQxKvXBc_Ak66i3s_Ej8CbV87Vd-l4cEW8Ex25A.itOZ5hcx__XGWd1L4c6a3Vpg4Hz-_cpqu744C8OF0EA
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=aRvU7RXD8vmuTy83gSaBiXyQRDu1r-QmByuJlccdo_5T31yF_ZCjQTuQX0ZaQkKFtoM8AspFENCgwzT7a0TAJQt9VJGapq6M3YVzhDEdp3n1T0rt6ySG4xZUr6NU6sfKE8-rB86Am1Xd4TLGHAkrEykwI91cfE-Vm6Y6whtOfnAJjbOX1W--x3fpQAOnX_NIMMZeRX42B96DxUeIv0uf9a6KAqS5HU_BEHOgpO7ug2dDwWcnMRHOUEVeuTg8ltRB-cFLxabFzjZgmJxu4LofjMHUP-n7A6-EvXqK3LUcqPMnuSaQ5Noh4xEp3rkDHx9SVxikSTqSEO9BjmXDDadeaw__6xdOMsiXQMlX5l2DZo-h3SYg45PVvN7qX1L2zftOERYEz_hR7kPc8xTyobRK4w.Np1s5BcpSrK1sge4UWaHuI12O8F3KD11w-tA_dTqvHc
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",🔥 Scottish Open 2026 - TABLE 2 SD
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=TYJ_PTRbQVGjGp55tqJdsHe8NJrrYkRYNVl4Zhhy4-EJOMdAzjJnUQK8FHoWdxoxYLaKoeLDQXJShHaEHM84EQvoTZUloCPLwBji-149WgcdPRFilDtXAPoUli09cLMiB1UY6T6rj6Y5p9RQyRXeliqkC8WWTp9V90bsPPUiinmxOK7MIMK-ArYFoGnl9F98cfHSEsdqfwfVOoeyQ3o2eVilzqpDocXlap7nNY78DpB5BmYIyRNTbyTCF54ti9wIu3kkiAEW9_YdL2RhZ0j76JWibHfsFtzqhNv2S748p4WUalWLlvmChgRjkPG806uykzvB1d060Sqjtk1HzQ_3_XQHCbJnv8MbV9kkpmSVY3mWtsoTHTm5P8MMmM12Ld7FW9cPuyl-fuKHdSkkiVKWfw.NNuPGX0iU21Ehw9IXoTHRT8s86bJlSNhrO0y4yhS-lA
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=qjPXmiWgoodhuVTXAEw6yR7a96EC9OZS7ZYS3FqcwWSwfr3iv4sWWRByGDnwGt7Y5bO787ZRqFGf9WdL4V5DQI67DCTkqYxdzVSt6P1yeS2qeXX2d57vDVD3wQTTZjCnXfWQuoFPfb2HIIIZrmc5w40KXb5ceFW2hJpAR1WHKj4VoUMsy6PDsEo4k70D68MO9Z-vdZ3vEadkhXuKI1H09f9ZqV--8aJIs5CKp-CawAzZt8LkkWADX158nWLkhA33nW2EnDZnXsWJsKnZTAaj_4A9TnywVAvRvk-tvweUMkqd1in6iXuF08CinqAaeOSiUYMH1CI8BZtBXASBBcj--Ol7TbydsA6r391joWqiVXw9zE_kJUeqcGQW3aBjtOUHafTgEcLDQLylq_STz6LwKw.UhgYKuASNiLoQ7uXOoaLFy4aVKlqC1IkMtxOZsdeuFY
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Tennessee Titans vs Indianapolis Colts - FOX NFL AQ
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Tampa Bay Buccaneers vs New Orleans Saints - FOX NFL AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=e86c9b2e4e34f6390efdfc8b831ea56e:f3315e9abc22589e273851f4bafb8f81
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/e2tb15igsw/out/v1/fd4de358a6b540c783e52f5aa501ce25/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=dcdaf076cb0c21ef0c22795b55ea2eb5:17d0ffe399011a35de793e77f6c3c740
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xv2s2obem8/out/v1/95227dde77214f0d9a65381f45f0e13e/cenc.mpd
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Tennessee Titans vs Indianapolis Colts - NFL GAMEPASS - AQ
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Tampa Bay Buccaneers vs New Orleans Saints - NFL GAMEPASS - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=e50aff6d1dd1cdab43cfdb4fb07b9a0b:1e6c3613e9b9e0c6c575d6fa2986c187
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/csbix1jcyp/out/v1/6165c627202e4692b14985c8ac28df01/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=d337254506e7975095a6cf6b304fe110:b43bde85645e3ece95d9e01afbf71bd4
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/nesqude3as/out/v1/b3b8187c0f7b4a3ebabee1761bc089d2/cenc.mpd
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Tennessee Titans vs Indianapolis Colts - Live TV Live [FHD]
-https://streamer.st/embed/nfl/2026-12-20/ind-ten
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Tennessee Titans vs Indianapolis Colts - Live TV Live
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Tampa Bay Buccaneers vs New Orleans Saints - Live TV LIVE
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
 #EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
-https://chatgpt.hereisman.net/playlist/63057/load-playlist
+https://chatgpt.hereisman.net/playlist/63071/load-playlist
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Tennessee Titans vs Indianapolis Colts - HD SERVER
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Tampa Bay Buccaneers vs New Orleans Saints - Live TV Live [FHD]
+https://streamer.st/embed/nfl/2026-12-20/no-tb
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Tampa Bay Buccaneers vs New Orleans Saints - Live TV Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
 #EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
-https://chatgpt.hereisman.net/playlist/63058/load-playlist
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Tennessee Titans vs Indianapolis Colts - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
-#EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
-https://pl.playlist6.space/playlist/63058/simplefuturetower92/caxi
+https://chatgpt.hereisman.net/playlist/63045/load-playlist
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Houston Texans vs Jacksonville Jaguars - FOX NFL AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -193,31 +225,6 @@ https://streamer.st/embed/nfl/2026-12-20/jax-hou
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
 #EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
 https://chatgpt.hereisman.net/playlist/63043/load-playlist
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Carolina Panthers vs Cincinnati Bengals - FOX NFL AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=dbbcbd86efc0fb5853db8730158251e8:ddfb1885a1248ba17719bb22b16de3ae
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/8thiaicenr/out/v1/a396a08838354546b7e01f14a40424dc/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Carolina Panthers vs Cincinnati Bengals - NFL GAMEPASS - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=05e8ba50b867b2717f904c1f983337ac:ca563d583d9a2b9acea48a2f771e2b26
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kavdr9d0ww/out/v1/e4e095afdddb4e2d87c9f6c711a92b98/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Carolina Panthers vs Cincinnati Bengals - Live TV Live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
-#EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
-https://chatgpt.hereisman.net/playlist/63070/load-playlist
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Carolina Panthers vs Cincinnati Bengals - Live TV Live [FHD]
-https://streamer.st/embed/nfl/2026-12-20/cin-car
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Carolina Panthers vs Cincinnati Bengals - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
-#EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
-https://chatgpt.hereisman.net/playlist/63038/load-playlist
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Pittsburgh Steelers vs Baltimore Ravens - FOX NFL AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -272,7 +279,7 @@ https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd
 https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=YNk9jicA8BDTm1f3QxHrSUbvQqfWHlT9p-N-oTQ80KmrnoVDg9hH7JIBkvK7wu3yKwjp8TS63P6zpH37Gu2WPii5WoJS40_Zhp5vD2NXw6GorjQ44_3qfOilwqPYn85BUB9AloS3z6Q6pxsQ-lkSzjQJRULqF13hiN_Bx4nFmZOMtg1LX2OP8stsGnMZcyrUsikBRkweFoR2RtzEDxVgpG9Zer-jj1eChRt1YchDpBYo0SKXoc5GWMHoSTa__Ko5ecOd2jMzHxby0pyTGiMG7VDm3fSvjpQwIm8FaHAfGOK8NMyb2zPW1de6tpB1A996c5cU_PHFDDtX0v8uhx3nJvQZvPigapY7WJLgpBeMQo--aJGp96eKm6sbcvyMmdqfaJEEXltXjp8BTGPw4fLJjw.rp-9DVSdNdD9YIy0bI7i-ofkUcmfNaUvBqRa9TNKuzI
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=IfzZaoAA6VlgdNYT8_yXdl13DyMj8TuDGKqhpbAi1psRJmq33MnNBIltOcB3rc4KvtpvAfDr_dypj28CmhpevxMbensLEEg4CS307MfV5rU4k1VGIWW_3fwAMcaPLpydFOLWnXulQoYCrl8AiBRUHVqoRhZqtkdburlrTsMyLSF7ktJYPwIlg08K-jzPXOvv-ELufaSFG2vSAIVCcIi4hslJ1nBfPM09fqK0DCuQb3CA8CsODQOFU68T_4G70sdbeoXytrwupiCJfuamg3zMPRyOWBVVvtOWI_XX3kAFUzRoCmfLb3QFP8GbX5CclcnvxHQ_kKFeCRuikKg-tCtTdbX1G25e8HQNPGU_uWqziLhwIvfZK0VLTNKKrFOkNQJeTsjLGaCKHg75oSTC6RwEqw.PtJhGQgVvyAY-3M3vLQzRJ3ghuoI12xytIGBE3JkVwg
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image",🔥 NFL | NFL REDZONE - REDZONE - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -298,6 +305,19 @@ https://chatgpt.hereisman.net/playlist/62551/load-playlist
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd
 
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",🔥 RC Lens vs US Reipertswiller - SPORTDIGITAL AQ
+https://sdn-global-live-streaming-packager-cache.3qsdn.com/102539/102539_264_live.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",🔥 RC Lens vs US Reipertswiller - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel6/off-tvc?is_off_add=false
+https://live200.kravonstreamdelivery.com/live/channel6.flv
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",🔥 RC Lens vs US Reipertswiller - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-6/off-tvc?is_off_add=false
+https://live2686.quazrixlivedelivery.com/livecdn/channel-6.flv?auth_key=3000001797795501-0-0-a92d0942f030923ed646fbcd54c117db
+
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHmypeO5XWuJbdw7uCVQWyBncqGn5jiSO7opbwt6myqoBrO7FDPQe_Rw&s=10",🔥 Jarrell Miller vs Tony Yoka - DAZN AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=5e1e238ed34f8fc18c2f195abc9bac7a:bc05a48d6621d3b7e99a519296d5d55f
@@ -310,7 +330,12 @@ https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/fuqq11fxdp/out/v1
 https://chatgpt.hereisman.net/playlist/63069/load-playlist
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHmypeO5XWuJbdw7uCVQWyBncqGn5jiSO7opbwt6myqoBrO7FDPQe_Rw&s=10",🔥 Jarrell Miller vs Tony Yoka - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=yTGw7bgpFJjoTkLxNPZAa8B9k5qKMd4zI0gJ6K8zoFnk0dtdf0GGcuay8U0oRToogg7olJhuI81NYRWNbf0QBqZ6Ik9s8IStTKwcfgFh-3u4INVEfxcVvpegDhC7k77fg5rx-ltQIV--XBhdsFbBpY5iAcd400_jMNGvGAyFLGxGJ7HJxW65wyPTUkhOTFal4_GFxQmlq51lcSIBLpaKNvpotn91pEfZ30MFAlw0Fn0Ow0MWC3J0XizchMuQzvwZk5TY_58KHMQOwo89gfgS-geID1CDPk2CoMg7wzWl0R3ZPrmIt-4pvTzLqRYFzWcB4U1eA-VI-5ADd4cVbdH20r7p_hu8QzZTY3PG2ai6-2278cQGElQFYCicrTiykrVIf1k84LTRNA0OXX_wJFLYhQ.Rl71xSnNzp1vFJz34bJ2kXvNIH_EB6gMHsLQ4DfcjG8
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=hmIVcL6h4E8vTA6MyXnPuyuxWLE8n5IxwL52M5zLabchGeM6RunNMmJRu8uEDsVT84TB5iVz11p0kyMMkG8mniyj-GcSVxOuF2OLd3UzuuFeEIUxk5LsyAYLFYLs_H6ac1EUHFoMDfjgDu47AkWVpTDO9eFjRMkDoQgzXNgxtSuo5rvMMLmkK-6o6YErTxav5CMi6vZNIPuJ2nv9nkqJidrTzV-RsIIr34GlTRZYuK3x9wwuGhmh-RMLOGG8R_tniJSl9Ehy1jMUxXiEnz0JwWFEjyjgY9337fzJ3hkl0CBvRcf26E9s8zoBgbRKk9hdLERG1RaYp_s_NIRLPwfcsPEIv99oGgQ0vUech5VHtr1xcu4q4ifpXYg7UFTGEQ5seFM15Xpjs0-E4dnTZ-8xuA.nPmzAzdOywg2DT7snF1vSqB_sqpyWNvy1fo4Dwtg5WE
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",🔥 CD Castellón vs Granada - Live TV LIVE
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a
+https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
