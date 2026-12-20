@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-20 05:45:34 UTC
+# Auto-Updated via Actions at: 2026-12-20 05:50:24 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -36,7 +36,7 @@ https://live.msnetworks.net/ten-sports/master.m3u8
 https://live.msnetworks.net/ptv-sports/master.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",Australia vs New Zealand - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=akxIIonFx6bhewQEDx1k6ArhSGs0uPQkmUUXpcI-9A885lCS8GsQAuSpW1SLKhEH7tx3VyNKgLRxCxDaquwF3IyPZRUi9gHoZ8CuvX5qtUGCzAyEHdY477whAbz84B5MzBHL60ljkY8SB19id0moPWC67mQGeP-FRxm_HTCc5GOmGKx-7zJZCCAIB6nTpVVeVaibJmw8JRrYSlUsVOsZQQht2GJlCMcJXXglySTggTfoaG9f7F6IipZEckxzot5RMtQKKeGe-d01oqaxYKWFx5ZrVE40LST55CEeMOTuBGeLBKO9H2SWjK451PVt0ajCxps8UIsHZidk-ndnr-wh1IW-Xok5rUEjTik6Mky4FDSg4LxoukkcmOF1fMB1r0cp2bnYoUoV2sNQICU2XlYA_g.x5UG30Y6mge3Rt__3yg2r-0-q_iW_IjN1qPFulSmKI4
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=fioGpnTThlp5HA8pNWu00heLprbYIunVyWokxshF9euu2UwMDcz7m9gkzxd6AYpp-QT-mXs2-fzYIFMKHm_MRSQfSFoKnhDukp1CXcu4Oh0k68XZLs6F2CsZUliOoOXNyqVwv88RF-Ps8SyWPe-yMK_Aq-qltE-aFUkXaPsRj8_ZF5FtjnsKdzi689hy4pAXGIP1359ZlK0wHHsGKQGPiA6GtOMbh9U2LRzTm7hsuZcWKRkGT8QaDntAXWcUPyxEOUIXeACsPX1E1R0f4VudQA82BM6tjp9vu6Ye9m-E5uHgQ1PutZW5fcDLgjUOtDKEaafq8xm-BnPAeI_ZsRsp9fhI7OJe__8jq7Z4yDsgXfeMvn9yPdv1sgvynofCx_hjCvGTGPr3RgJ8LQpx4zLYBQ.gE1MrwUcmWiggqJz_ZVe84f0rqqkyXcOotUeMNmVjYQ
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18793/image/dark",Sri Lanka Women vs Australia Women - FANCODE - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -79,20 +79,6 @@ https://taifood-blog.asia/embed/nhl/2026-12-19/sj-van
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",Vancouver Canucks vs San Jose Sharks - Live TV Live [FHD]
 https://p16-common-sign.tiktokcdn-eu.st/embed/nhl/2026-12-19/sj-van
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4a/Real_American_Freestyle_logo.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",Chimaev vs Evans - Live TV
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=bd55173118fc8beea36ac69b96dfceb1:448eef72a4de9c7752c4f5b8e8668eef
-https://otte.cache.aiv-cdn.net/pdx-nitro/playback/m/1ouapczcbu/1ouapczcbu/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4a/Real_American_Freestyle_logo.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",Chimaev vs Evans - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
-#EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
-https://chatgpt.hereisman.net/playlist/62995/load-playlist
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4a/Real_American_Freestyle_logo.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",Chimaev vs Evans - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=_7ehqKDDmxrR0YwBNfVFYk3p4w31fFSlhd87CDcgX1Np0yBvG8FK78_qRhkUyq490D-n5ri3xEkVqVRkctNozYBKrZ5N0YITclM_xeNGZCQ2pj8EK4NpTH1RzrlXPchPW75P_mVVbyucDfnnGD0LgfRH8_OFAsYtHT5dUMTllGbuz0DS6v6kJ8JuUcYIWT7IaOqlfVhEp3E-W7m8JA6p48uuU_6IVzJAhASWJwScMLDGIreYJ6eKaa0B3Aakdn19V3EaN9k0E1vdXqBmSianG5SdMgWCCubJPc_dpkvnqWLmfthOrNhyts7TqhXVUUnfjlogRkfosl_QcoT5KjKMQ4fw1IR34NMNBVomS3JXLR5h4otVrQz6AJO30MlPEQ2bs-s7jjS2pq2PhKSxqdTZcg.6vFgKVZo2pfho1ryxvkmg34uIxb50wHWpnDgmVD50Vo
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/AUS%20vs%20NZ.jpg" group-title="Sports Live", AUS vs NZ - WILLOW FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
