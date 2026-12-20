@@ -1,48 +1,9 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-20 19:25:33 UTC
+# Auto-Updated via Actions at: 2026-12-20 19:30:28 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Washington Commanders vs Atlanta Falcons - FOX NFL AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=4cf945e61bc74946f758c65b8ac29de2:39b71f67c9f3d2ca6d3f70057ac1f9cc
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lx3vioazsz/out/v1/0cca478a878b4ac7a1d7cd3d1fb3455b/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Washington Commanders vs Atlanta Falcons - NFL GAMEPASS - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=9e3e56861728ad491720d7fac115c8cb:c8917a5f5dac35296b92307c00906e91
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zpnih5t9yx/out/v1/d2c19471ac0141b5898b58ea52e4a029/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Washington Commanders vs Atlanta Falcons - Live TV Live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
-#EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
-https://chatgpt.hereisman.net/playlist/63075/load-playlist
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Washington Commanders vs Atlanta Falcons - Live TV Live [FHD]
-https://streamer.st/embed/nfl/2026-12-20/atl-wsh
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Washington Commanders vs Atlanta Falcons - FHD STREAM
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
-#EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
-https://chatgpt.hereisman.net/playlist/63047/load-playlist
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Washington Commanders vs Atlanta Falcons - HD STREAM
-https://s5.crisphd.top/auth/80.m3u8?token=yGZoxAMAjR373CAXMpWS6yzDIhUzmTox9injpVx1Pt0xKhh6ud-yjrj1vgGIJ3ajlY8oPompkNic3nP6s53HWspwgH1nxDOLhhIBvCzvpsnKAEd_cqpvLWI0CDTHVFHRXWJk3l9dCE1_Q3-nNI_CRKhOc2HnyTW7nNlhYdljx1ZOBzX1drDN5WY2yFK9var8rHDxjO9AvLe5ATvL74nCVEIhY9TIICzpV9dsGR1CcSgGjrqg7shOFT8h6aF87RJ_lNmljnVLhNbQK1EBv2OVKnxThLzkyYhSbTiQrIjHd4C15ZWky7MB0AWZYMkiVlu3cOZhVM92QPvhgP2Rt7hL6fbPiuILqwfnxoi892FE9YSevPiqX-cMIS1rw7ofdeLoM8PhfEOXeDmH8HTdBn5zHdVvCxOsqy75REraEcj7hlox4miyKPHMmYjhV47w6-V0e1dAUnwYkXvJYdK9qQadDFoeLoCHFgsEzgSiV9ePaW9X-FGe5Z94idNkt22eYWedZ2f6IjVXZ10cYfJaYdPLEx_xNPOeoL_5qULK07Q97SsYF2JmI1et0Xr-opV6P_JxlcKKRznqSJ-OwzIiTvNa0HWTA3cROmRgkQ0MJ6AbYrP0XXvJQmKuAODjnvjdQjQGiuTXBCU8BsAyci01RS_39pgsJzn03ZeTVVVXLgeP8RM
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Washington Commanders vs Atlanta Falcons - XRREAM HM
-#EXTVLCOPT:http-referrer=https://xyzstreams.space/embed?nfl6
-#EXTHTTP:{"Origin": "https://xyzstreams.space"}
-https://hls.xyzstreams.rw/nfl6/mono.ts.m3u8?token=ed7ae1d2487b408923a60ae5eb2ab101
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Washington Commanders vs Atlanta Falcons - AYA HD
-https://streamec.st/embed/ch30.php
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Washington Commanders vs Atlanta Falcons - SD STREAM
-https://sportsguru.st/frame/espn-401873127?source=0
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Green Bay Packers vs Miami Dolphins - FOX NFL AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -102,10 +63,10 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/dash/enc/48ywi9f1xa/out/v1/32245ff
 https://dash2.antik.sk/stream/nvidia_eurosport1/playlist_cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",🔥 Scottish Open 2026 - TABLE 1 SD
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=B2VQ7CG368ymBKeSZ8fCZ8-pWkAYKpwc8fpzAmLNggYTf0Wobi2LHuBnUXrGhBKLmyw5ULToYAxXO88zM0d-dtrqfFioSRvbwbTKJH0XNlAOijRIz7hI5YOjLwwjFWPGE5WmqHTE599jWMFKk9tSs5Tomic-ZDvDFweLEXsNfVEJH1Q4BarxvrRy7QTt9UkukGEXpZLaNPIGr_BnYSc8fcTOnhAbyDCXq_50wSiXcP0CBFJRMfdM37bgUcXgoJBlmU2c_oda62Swmbvk87pxf4pzKyJVTZ9Ugz13eiPcAl5B3WlFtA8fAzVePl-vurqD4xjVVMketADWGYq-mA4lRKEg1bfKYiH7DejAuW7juCRq3Dy5b5KBwH4a1glj8gqnvgAnP2E8D5K6bypkPKt89Q.s0e6n-6oLZoGcIg36muqfdA5UgduE1OdxKokiJh8x7g
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=lKGWAwWDw4EOxSxOGLWgaMV2fz8ngkjP8kYd1YoxMzGaHap74c9d7yv123NrP0Yv699JxQyfYvUzl-jjkUG1QZO4pJ60Rfbblzd1FF7X_nOft9UP-CgBMfoxMD39dkrFWRqJQx4-fCpVxE-jrNyfM93fmz2RNVoezORazNmbAGL99TuEY8K1Itu_6osZMYOe1mkR80z25ugGe_fiYlcohEZ7r2au7tVmP-ugWHNK-tpvNCgC1FLAQoxzVwxukLZLMMcEFlW7hO6XGqwqxPjaNRG0JqWWhzkREpLVWVod5OI7j_oSFgMIQf8zAzMl-6njK-D8yPX5jeXXJHdfEyC1gQUaGaWJqiBYsVvkszbANe9vMEEJmo2-bbhdgDUvN6KAkbvj5GNKVDCjOydEl576ng.K903PKK93t-pwkYsYr5CtKBQxjCkn7mE9RRkJFiseJw
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",🔥 Scottish Open 2026 - TABLE 2 SD
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=FHKYwK7sVQIR3z6byKvdnYH0mARX5KoriIAeIZ0n_z_z4j52uk6FuNQrBTBAoWIsVboCZLv1HSQGml-BD-lPz8AcvpzRMgyAmcAQrzUZF4SvrLopvnIJk6Epvv28mDf_4XBQo7ai7orsdyAj6icjTQttAGg1GKDpUpt8oA2dz12g11nwG3rSpOmfpeK4DwmU8qkwOxw9PIurCwFQ1L8Zobt1-UC9YeZ-dTyunNOA6YHbCp3RoGo3v60UoUmr7jLqSSKtzAuhUP8UjxbWL-eS8LVsPueFpQ8Ue74DnPm2DYw7Iv5x6QoP_Ww2Ue1L3oagETqgq_-k2CCBTnOMjw2H-B9CI2Rv9Gn1g7icDQCKaryN7E7yAtwHF4IXSyLcnN3vZPgQBTvT3-exJVFj1nxx9Q.brYqyEc4oMXRXrhtVXTjyj6HIttJ-LujnkfJH8MhfgE
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=F7r9_BG5cNKJjWgs70BD_z9jIW6cMybkmQO_T1CZvucQ8D4JjYPzECr2-q4Tu69EYoQlR3FlGH-6PRWeHDoKVNMFi6Ojyuhmn7rVcUc771D9-vKJwFgo6LqYGVJBGd_LT93dI8E9iQZ4qPMpmciiggPNzJJ1hYZvI0lsszQCZxhR1zkb90tsnfUUJKw4gUzfFhBoLbrX0CKBtXHLCsMnQRWv5FbUnS9agmUV5sDwCa0z0mpPYV-VE8MPe4dD9_s2SS3wsNNWmCCBIk0B0nubtqrq-ry2UvS_n9I1Ou6R2eC_U8LQ3cxw6dX0sSHbZkUp7cEtUxiKJes8cxA3Ndnub-JR0poR1dQHsOBlPX-W_xUEuBghmhLKEjvC3dPD650VICQzpl-_PterV6h2jAxZtg.HSJGFH66MFMXe9uunnAsxmVEBJu-pQi175G52K0tTRk
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 New York Giants vs Cleveland Browns - FOX NFL AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -131,87 +92,6 @@ https://streamer.st/embed/nfl/2026-12-20/cle-nyg
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
 #EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
 https://chatgpt.hereisman.net/playlist/63037/load-playlist
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Tennessee Titans vs Indianapolis Colts - FOX NFL AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=e86c9b2e4e34f6390efdfc8b831ea56e:f3315e9abc22589e273851f4bafb8f81
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/e2tb15igsw/out/v1/fd4de358a6b540c783e52f5aa501ce25/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Tennessee Titans vs Indianapolis Colts - NFL GAMEPASS - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=e50aff6d1dd1cdab43cfdb4fb07b9a0b:1e6c3613e9b9e0c6c575d6fa2986c187
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/csbix1jcyp/out/v1/6165c627202e4692b14985c8ac28df01/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Tennessee Titans vs Indianapolis Colts - Live TV Live [FHD]
-https://streamer.st/embed/nfl/2026-12-20/ind-ten
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Tennessee Titans vs Indianapolis Colts - Live TV Live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
-#EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
-https://chatgpt.hereisman.net/playlist/63057/load-playlist
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Tennessee Titans vs Indianapolis Colts - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
-#EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
-https://chatgpt.hereisman.net/playlist/63058/load-playlist
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Tennessee Titans vs Indianapolis Colts - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
-#EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
-https://pl.playlist6.space/playlist/63058/simplefuturetower92/caxi
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Tampa Bay Buccaneers vs New Orleans Saints - FOX NFL AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=dcdaf076cb0c21ef0c22795b55ea2eb5:17d0ffe399011a35de793e77f6c3c740
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xv2s2obem8/out/v1/95227dde77214f0d9a65381f45f0e13e/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Tampa Bay Buccaneers vs New Orleans Saints - NFL GAMEPASS - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d337254506e7975095a6cf6b304fe110:b43bde85645e3ece95d9e01afbf71bd4
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/nesqude3as/out/v1/b3b8187c0f7b4a3ebabee1761bc089d2/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Tampa Bay Buccaneers vs New Orleans Saints - Live TV LIVE
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
-#EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
-https://chatgpt.hereisman.net/playlist/63071/load-playlist
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Tampa Bay Buccaneers vs New Orleans Saints - Live TV Live [FHD]
-https://streamer.st/embed/nfl/2026-12-20/no-tb
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Tampa Bay Buccaneers vs New Orleans Saints - Live TV Live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
-#EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
-https://chatgpt.hereisman.net/playlist/63045/load-playlist
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Houston Texans vs Jacksonville Jaguars - FOX NFL AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0be10d4d45bb364e5b05a6b5e52f7b7d:21d63d8062701db498203473caf97df6
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/socdkma1ja/out/v1/e755ffafd46a4454b24c9937bad5485e/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Houston Texans vs Jacksonville Jaguars - NFL GAMEPASS - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=118c9199d68328e3c7749363eed4d67a:3fb7da4acf3bafde89c54d81a46b74c1
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/q4yvu7t4cp/out/v1/f53de8e45b044d8f869cd0b2b19a150b/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Houston Texans vs Jacksonville Jaguars - Sky Top Event- AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Houston Texans vs Jacksonville Jaguars - Live TV Live [FHD]
-https://streamer.st/embed/nfl/2026-12-20/jax-hou
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Houston Texans vs Jacksonville Jaguars - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
-#EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
-https://chatgpt.hereisman.net/playlist/63043/load-playlist
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Carolina Panthers vs Cincinnati Bengals - FOX NFL AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -292,7 +172,7 @@ https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd
 https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=tmUCPnGOMXNEqB1rP0D-zOsPq1_3JCYx3MFxHwlzEDjs4UZ8NiiOJCUVqU40rR6kZQe77TYnNWwCoNJ8wkuZLvw--8xOP4sM9uIsS6KKaDMWo-l5vCmaZ1imF2O6Nm1mAHPk9xNFnWAFjH1OTZX9t9UzXg7AChWxFCfno6beVH6-NAMKHcKnRN99J_2ooIEOwmi7ZufqwXcij_qVc25gVONSjgtMRLutE2mVUJ9AAiUW9sOWNDtNQjYJrWBd7memsuZxxKnIhGVZeMOtLyJFSpEJZ5vn0SxJEr9_foZMS4kmeFvyMBQfUYlSoc0nQ6X1PZSTC3v3G1yNUGPuU-u0mzkxa56o7R9Nt819pByJ2FoY4ms5FJ8JAC72E9JdbJVJAS1M3yT5jO-_1WAYuLpoUg.CZIQcLQgb2ATScEudC482Lnx8ttk4OQgUESPIv8sbKU
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=qLvZ2PJh-F_1mH6gRn59vJ6xornaxAOt1s_6ukvUwQmGP9Od6bkIt0U2vKDdd5bF3j6zWZGv5G-rN4FA_IZp988i4h1f1ICLNtKKK7biFYkVyHY1YcDrg4VasZs6LEUyNzravy2CbSBS6tKzrgjX5BMYZuyDiHIlPsiUZivpRk7-__BjpLrsKZqNmy_Rl28-npK1hKwW7pbh4qe2cGinvmQ1dSDXP7zf5gdlCxy9ywNV-XarW9YJwzXNJKATPrZKZ9FKll8Ky_LDl2uKmSvXxxMrI-dIV6Deer58NncyK6cpyRXrrywYfvom_889NYLmP4L6btzMHMM1TJuR9RYhQs7iyhfomHbeqSAPKHBbqS-PxqlAcPdYK5Ak42RjzGvHcmHf1MHbUMpdvJRdR3_HKg.rzwLEiCmrq7mdubaAF0YHzlSEWkp1NfPrJhyMWmDbwM
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHmypeO5XWuJbdw7uCVQWyBncqGn5jiSO7opbwt6myqoBrO7FDPQe_Rw&s=10",🔥 Jarrell Miller vs Tony Yoka - DAZN AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -306,15 +186,7 @@ https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/fuqq11fxdp/out/v1
 https://chatgpt.hereisman.net/playlist/63069/load-playlist
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHmypeO5XWuJbdw7uCVQWyBncqGn5jiSO7opbwt6myqoBrO7FDPQe_Rw&s=10",🔥 Jarrell Miller vs Tony Yoka - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=h57-YnfAsqct-DO9l_7rUIEMzm5zcNahEiUhaTtvQLOeeEBu5W74lKzNoaO4q00i4icY6KES1rLSIx6osSF75aXsv_av5D24zByw6PJTVB6SPX4I-59qyUp7nNCs8vRZcQXKxk_Ly8SQuG7h0zT_zzDAzwAjeJlFKeAQ5zjhWyA37kDOTslwXRZAOBYRl8gyy439V19n6EImjnL-m3XFOLblK4r9uM9_wZZdWAdQ9g_Ipj_wOdg8mgbL09kSkkRB8ZWv3rtFNDtpHI4P0CdEMnyYwknL6zWjQFC8mymkCG4Ta4VsbMjgsZ9iN8x2psa_Zq6gmAjtxP1Bf1rmXiridfYJGkGAUQANvLO4Bipavt229M0To12HDLgceLiHNJAgCgpTJgqxXtlKRhbuJJVAbA.I7SFW8dcgspj2cb5IXlo2WOgKmqNBdxDPnpbjmn0C40
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",🔥 PSV Eindhoven vs PEC Zwolle - SPORTDIGITAL FUSSBALL - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
-https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",🔥 PSV Eindhoven vs PEC Zwolle - LOW SERVER
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=19_FUysWBsi2GtDHCvcAcW3KdblgDH5elqp-OrupXY7ZbQjBYCeAZ_lQ1ZkTOlcS8UVhO4CqeIg93hY42kmtLtqxYifz3PqnsjnU0DpPW6klcRUK3wPBSZFlgYbHZw9Ves-Gvel_ADDYlL-n5lsWHRq6U4K5FzZ2BLujsbCbLgeIZqqymEMP_usu-6cwbB570r19y4Edc97HyEzKq9TK2O8snzvEfEhkTEI9Lc10YjetP5_8l5za2OtocQHzqpjpKAL-swq8jsnHPuh61o2L1HLDh5usVql_GZFwUafcBlhH-DOOYt_6hiY6czD0ZRolKXJdPDnORRP4jFVLP2-c1ayycZ-6SbgNxWnAgy1fs8MjE0Ul44kYen5AytemuzkW9gIO-R-1NZwi1oZDjP5_Mi0hPXZ_wVNDto99w5GV50A.p5ivOM12QPXYE4Y5L7e5Xm4HbWp1auCOKKhQiuMk1v4
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=y-nitjOSa4m_iUgNZJczgOf8Ua4odDg4YvI7bpLAa081mmDD5Tn2IuSONUloHLXS9hWFTuXL-UjGLLZpM2HID9OblRGkH49ZtkLAYjyWaiCMf04I26woTKOaTZngx2CbzNJfXfK6Vh6DaPEZkQD1KElh8tOtyzzILq5gGikYnEt383yIPrp7SNFTXp1Mmgpmj3e5tmUAZiYEWOqxIvGZDXxSgtqszjUiYkVANpxQ9AEK5RdW8YG3eQv0Mns4pTm9M4H0QQ2Lq9WHmXoMYyYt32ai4frGh4hmYrk7k6FAVf8lvDa2_jzJWD8roP-J_19NJpzVa8G1Y43Rlg8YjYKkdxeD8R7SthAFwYx4yQHnu2T7Q276WKJpJVGI2FRnHCbT6cy_APJevqalHyvyVRM_Ug.V2ku10NJnJA0-nspBvoToNSQboHiLzmn_0EQ7THWDWI
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
