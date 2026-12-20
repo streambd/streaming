@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-20 12:55:23 UTC
+# Auto-Updated via Actions at: 2026-12-20 13:00:45 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -56,7 +56,7 @@ https://live3979.zundrixmediapipeline.com/live/channel15.flv
 https://p16-common-sign.tiktokcdn-eu.st/embed/seriea/2026-12-20/fio-bol
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",🔥 Fiorentina vs Bologna - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=OPVjx_jVDBKDKR0k1LAAR-RrxdpQW7ZxYhiPucwo00pCva3xSWUV6CoPomBjwrVWIx7v4q8CW-PcdLzVADFFalGGLStPF577dps2MoNKlT8Krepi1T0nCiYygYMv-OH64d8TAFGEjUeuv6bCooh0EWKSJc0Zh4MSFYnB7uca1TA4N-2d2BqRs-95ZsQgX29tQA0E9PnLXYNnWziEBbbEkmN0Bo_Aa54w2QsljKgBkGNW1HH8FAjWgcrrJ-lUG7NmEvERe2C6l0JlFvmhvUmGaAMTM4O3UISd9eI4w9ySThtq87o3ajLukcgLiiAXbk2OhFTLrJTSIhg_vEppN2r8Z1csjGcASC9ZGZOpUAB4TDu0wQD24EBcAbLAUa14LcCk69A4-NXENJHGPpMEisrjqKGVwvuK3aUl62FF2Qh5PNk.I7gla-Rp3Xa5ULIq3mBHc7hmHao0ereCZxJ0b3uwkIg
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=fHXF9KdO1tgaodltgzB5ClotFDmF8NGU1aTpuadAQDfVmGsXAHfJM4Stg8Xiw-yc-GVsmqTgwNEOOqgZ4QiS4U9tMJSRt2HRphxTWZplyTwcHG-UsBheFUkP_reavC3Eh15fbE_AiCbElUzkGIlR2qPBUoGr-CiSuPKxWTWjzcSBUjJZDZg-LSLW4xAsyOh2e4WLhsNJ22HUqAGJ4OqwMLSu4oJkH3F5uhYbS7Oy0qWukQ9Z7IzjaWrYWusNrGzTgyzRwknNpZ5J7waYe6ht5p3qNJE7esUL1h68WKTm3eqWjyPjwHLNprsV43kZ6rQCXdNHqHXd_Z7A4OfCNbqwQYJ0Ji3QZHK3-JuT1I9gWleXrR2bSizebTKzHCPZ2x_QYNTEoUviPTC-oScuUl5ntAQasDzp_79i2w17j2RL5rs.Z60MuqCk5O4rNyHRvWN-XoXF9E3uHWEsOONcCCcxfwQ
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",🔥 South Africa vs England - WILLOW - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -89,6 +89,56 @@ https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",🔥 South Africa vs England - TAPMAD - AQ
 https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
 
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",🔥 Scottish Open 2026 - TNT SPORTS 1 - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",🔥 Scottish Open 2026 - TNT SPORTS 4 - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",🔥 Scottish Open 2026 - EUROSPORT EN - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=8c17752768447a2ff801b87f7a390781:90375b77c0f6d271caef3c8accd4f1ae
+https://otte.cache.aiv-cdn.net/bom-nitro/live/dash/enc/48ywi9f1xa/out/v1/32245ff0035b471fa7470acd23a0bb42/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",🔥 Scottish Open 2026 - EUROSPORT CZ - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://dash2.antik.sk/stream/nvidia_eurosport1/playlist_cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",🔥 Scottish Open 2026 - TABLE 1 SD
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=nv04edbr9UPm7-I63bVR_V_Nvx13_-uLSk5Y9zoQDrigpDgEGtvmGYJsBq19FWVdw543QWiJjeY81Quf2SRIeHetbm4j0X9SZ09jV7esUJk8QAkQBPhn27lF9HCP414ZR0RMbbkn_UKsQToTvtvs3QUQyS8aezC_xbwZyspsIKJLUbUux5C0snDkE6H9-CJ-Lr7kiXBoKyxCaIrfrTgQ2co64J3gjXwjfYhqLT93iwMKJxRmzAw1qGAgqCGJEs_SWBgpd6RNcjHRtcRklF_bIlChnnJEpJXFIG6z8EvpuY5ng1zzydmsSyXFLJyI35r0bVzUHPAtf_--CspjJlz20wgGvb7DV2p6ssR3519Kkz2EWf-fu0pdrK7PFCC-oj9xKGeq12BkGsEvSogFT6kfiQ.C7XIkyaX1nKoyMAE4X2Nm4BOJmH8x6KTNoe1WkM9EsY
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",🔥 Scottish Open 2026 - TABLE 2 SD
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=AVdPZlTce47fkniizuN_ZCy0FrxPP73WGY7kZa7_j3FXG-D9loK8FdYiMkuzwF7l5vBbObRMu0aOwp5J7nmCsyrIg83fDpBhrAW3H1Pwa8tjGSljILyczhLjBGfpUDGFmXE_MtFbNNTbmuE3Tvc4cGvmBxQcN3izRt6Nsan4vVWtk9odepmJj7pNKGCKCP9cIuyQjNnRd455QlZFV0Dat4f0P3-PD1zbty-hYMgrWCZBYyAzpDE6OUxwswP-QQqc95Yzw-l7J6ahiPb-vH6W59ZDujgSfeexiqQwjLwFmL8BiFLPhSxfPGeJyLTxE3fXoX8lyDSNooAQ1hGSD1EwjSF2WXGpT7NrigYhZ8tL6ohihz-e-QjWO4GB_rT47SlN4MMqqN9adw8qwEKxIBwRyQ.68YIaMzQfNV1vZ8H9KVNb_RkZ2W2j4KfhYX7UwwYSjk
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",🔥 Rayo Vallecano vs Málaga CF - DAZN SPORTS FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=6cbfdcc1f1b891383d1b4799b2e855ae:b77e9ec06fc019d88fc04f66fba940e1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yxfoooobra/out/v1/8b97f58300ae4ffeb0e3330b3b223bbe/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",🔥 Rayo Vallecano vs Málaga CF - PREMIER SPORTS - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",🔥 Rayo Vallecano vs Málaga CF - beIN ENGLISH - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",🔥 Rayo Vallecano vs Málaga CF - ESPN DEPORTES HD
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/63022/load-playlist-multi
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",🔥 Rayo Vallecano vs Málaga CF - LOW QUALITY
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=DZ8advV6rREVwbihwRXgJhrcDvhyYznv0LAXtd6GYiXIzYvvhKP0YrGN1rbzkhXh9Oly5HiXEAXuy0XFWrjTNZceKPw2XI_FHrdS9BA2xqM8rgFQbdoQE6Q4kD5lAKWjo3tuOh7sWkEgDKiBPfGXkrNGLcBj3Z7EYBgK7maSkJC1iNlhC6C7B1-8YPccv_eAMDAUoLwzY1X3cBC0tJ3oYOvMZinqeKn8v6jPCCM07hq3lIOmjpUjzGSfd_VOocy1oPCMFEhKDs1B4AZxjhfByCMnPuDijo7RkhUuYAxnS2cKvBCI4qkjlxycR8oa3bcTmD2BbVejjbUNTT9nCQ8puR2kIohNdIOP1BjRLTwA5Xmwn3csAihiUwtI8noGhig1fGNBjrMNRYpg5BaO16XlrxSfJ0_dPlcn-XAf3DEq-uI.i-xaewff3nsKrRSzTUx3VX7ny_z5UEjDlSXBxAj1mGE
+
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - DAZN EN AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=c4386516c71c4c1186dd15b7b230b1cc:788b3c874f67e662fb0c275057bd73b6
@@ -110,7 +160,26 @@ https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd
 https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=_cmaQ2D4YnlZ5chh9NNtO6kunDhTtG5LPnsf6RMhqPxcdEA6_JApefCeJ8CBRph8CWKe2twbdTugBVtuQLF0GSH5GLIoSixBZQ67WnII8UIvcZu9nO2QaaxmRux4KTYRFOk1x0PugxVLWSLltPBWV0VeObMZvlPqPuaM2WTpR5qs4387psBmlperTgbxNYiF4c0SNLSqmy-Z_URR1qZ4_hIcxNYm7zOP99DtnVrD9XXIaGR07RmP50YgOLmVDVmpnzD6w_WsCkTGVIth8vN5xTdddHc0lPQJj2xqOc5HWA0QQjMiv3HTgpJKp3XPpml8pwmp-uLtvASAyKtYf93qDfIvEx6WvBpr_h8VCUZW_ZLfRahV9oF1Z2nhyb4j7baufa-q0xBGIKsGt7jhN7jE0Q.TgXseHrTYKdwf9FMKa-l2xQrbjGbCNXqIKRCRiKiWf8
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=pLaHQA97kSt0_YHmFNxb7j16B0VhXRN7WvhxW1sZq4PudhSEtS5nUSxRd6L1wAEzBHpRxLEWPcqxGT1LIz_7qWvW_u3hk3XuMAbLgcFXdzE80dlvOJqs9OXw0Pgpz7bLA3k3PZpZ5hMg8zh563rh24L79GxlkeFHxV9yMCySTsS1mpzP7YEZWzWbAbBHcOdxleMoU2rmiI7PXj0ljEKM3RPoRyV6Bj1Y6G5rHU5uCGIiOnjfKpOmpGFLgoQuQFXK7Ta6G8PNLflrNrLETSel0uop1dVzSZTGG1I1cRsSCT6QYDl6Ej8BehSr4eBv64F9sYmSbZO_D_HHvzk6B-ywQC61zPrHNII9SP4Ihwz1EvbnC58X0k0J1BnSULxTtYa-sSRXITR-cizwqGeJnrTMwA.du0JDHmCVDCDX9ydhqjKL1vF1YXiSFKphjFm0MHNf34
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Chicago Blackhawks vs Ottawa Senators - TSN SPORTS - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Chicago Blackhawks vs Ottawa Senators - PREMIER SPORTS - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Chicago Blackhawks vs Ottawa Senators - Sky Sport Mix - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Chicago Blackhawks vs Ottawa Senators - Live TV Live
+https://ppv.ppprb.workers.dev/?q=Q2hpY2FnbyUyMEJsYWNraGF3a3MlMjB2cyUyME90dGF3YSUyMFNlbmF0b3Jz
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",🔥 1. FC Heidenheim vs Eintracht Braunschweig - SKY BUNDESLIGA FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -124,7 +193,7 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oi4rnidcwc/out/v1
 https://live3979.zundrixmediapipeline.com/live/channel24.flv
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",🔥 1. FC Heidenheim vs Eintracht Braunschweig - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=vnQAzIKD7roadt5GlWxRxlpRPH2qK__0kiAmyrqo1S6Cm_0pN0s7LPstvLzb-1cDEJbV0vRoLyIozW5YuO7gLg42pBJPunMS2KJtx1Z5b3nWW-nqDjhY0ldZ64JGo1lQCYGb0WiZYK_PavRcBJ-mAVa8u-sg8eBN-psyvuePOZLtC18GJgmIQ42C0sAQWCeEIXM_3BEm6A7nrS6clCOsqd6OiIrqsYtZQpBFLACqVxsCVFzVvSiSkYhUkZt8guJaec6-G9aPmQlqdQ4zgyE4Ewf1fO2bbGUz-kNQU9e7S7Us6jioP8tAsi9oFnekz-HWtfvDs-WCxAX4uGCiZJGoz7j7ZxJfW0z9pIZjsR9q6Rf5PYOl-4S5g1iFf36IaUswHRo1Qpn0n6g6rytNrgd9eI37yV4UzhUtFIqqQGO9SCU.--i04a01c2tFJCTIj4uNbvev8RwFoCV4T_BhaBUlvjY
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=oJwXvR_T4tvZ0TNZcgCO7uoD4EoGjYjg-rUPJfllA0EdYFYTeWuvh9aNJq6TTDaypnwx9ERfBddNmBlm7fv0raJacr59UT9GkkKD7OQ6JQ0idIbyNtVMVOZKZ698QvoHbpJrsEW1YLLXb2QbGKW9BWhioCAPtOIhUWp7huk0zXFLq6V1d2jlcP4uNfD1RI733URU8d3_Fx6utl_mznebJ-VK8XyBJj4lIpDI6AOVPlpYiaY5IrXu3b4N3lQy1nL02oZ2mzeX9fydHqIXDRv6eOIO5fKAz06Q4cTEAjve_HImLBHYSIYkqD_xIpHvpkEY-t3cCYBtvqPMuTgaiSRV4iDRAEVa1KeXp7YS5AtxV6LIMWx17ZchzgZsaB92Z-afikjP_tHX2EMFifZnZV2ZmXiQKjnsioymSb_bYgD43p0.4NMldqVWWJTccSKmMk5bHsM_XeAS3DjGI3Cn3LHp1CA
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",🔥 Hannover 96 vs 1. FC Kaiserslautern - SKY BUNDESLIGA FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -138,7 +207,7 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/w1ad3vckry/out/v1
 https://live3979.zundrixmediapipeline.com/live/channel3.flv
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",🔥 Hannover 96 vs 1. FC Kaiserslautern - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=tGQmT5Y849yuF-6bq1fG4L6tc3S4-XN4rsbtas8cNx7KzB8BR-UVEDYbyvmP4mI1V-BFfHAYwDwYEJnWLKZyfLM_H6KfxyUnrRyD7ot31Oq5rmfk93q8DwEBNJ3e9xGjNG_Fn-qpVOJgIpelUqstULj1Ys5oipbqteRWUUKyAhipEumxkwDWKeAm-FgP28RLvx6lOwY_2RGrQQWJR-dZkHfBjSvyfJaX9OHOHXtS8Yu6jtROb-VSkB0ZrozbEyIjkkf0w5ZurnjmpX0LXJJIIapuiegf3TWF7imviEEV8Nd0QW8VJW9F0V57Ap9nMQwFaN4qv6e70n23aKTEn9rG7Ay9jen_T-iCgkdmgnR8SipeWDts6GXDIV8hjC0TG4RxcduBK75wWKSYmPVF61JyPf7M-vJ4sBsbPbpuLDkbWv4.mml0LaazaPOAgQsDIc6mPOnurrsmHXjXICOf2DyhzRM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=P2DevU_SEO5bbJ2lwJNo2s4UO2s9gTCiZGDRGIIzD3NdlqdiQ5q8j3lzzVVmbc9NSikC9ifOCodkB8oIUT2te7_Mud8AnI4ShGLhZOSN8gbTRC0jhhxT4DWKi41nof6Ovsz6_BujVhuHnXg9b1OzJdLMzLcSa03CEJRLC_bSRm5bkuOifJKaix_vPToEnaubQeYujlf3EQFqeDbnC8Dc9P1ceI5Gu_PUg6bAVBV4GqhARbK0sC9PYf0MPQ6hFMPaoH5hMI1Bb-mrjZ8jjx2yGdgYnylg_yhrNO9qgsC-taq1Y11Dtt3J8qFqcrv4aa0XtZuYvDsKO9QXEcySkDYZoq7qFHqhTe0f4mHxuyAxr5hitLxYS3OAS2BgDp2voKX3XZpcWR03dY4-oixF2nG9OmBDI31z0FItgq2NgJLo1RM.NYsqp6Uz9dgDenAIxlV2fiJHF_dsa-5jK7NS-2-E5Mw
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",🔥 Darmstadt 98 vs SpVgg Greuther Fürth - SKY BUNDESLIGA FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -152,7 +221,7 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pq38ujseug/out/v1
 https://live3979.zundrixmediapipeline.com/live/channel21.flv
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",🔥 Darmstadt 98 vs SpVgg Greuther Fürth - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=ARP2XxAfa5P7xx15XfzNyT03cFukUWZKZdAN29p4yB7NK-3CWvlCsrKcX2LqMMe8jtb5zcWtLtii5vLTg-SKGgDgMoyWLprEjvdp_yOaXuX4IQPYVi-b64dW8-AO-PPkIF4gmHxwS040X3THhlMNL8aAYyR6fRil-fjRgh2PL72pMqeZRL7QgU-tBldcGnRH9ilfVq9_LENIw-3QRSSKhucM4_BHExSaYyJGyVy7Wm_Ekq9k9fkHu2haKqU4BcGexVFW6NaBPpTFSrVTahIqg8EfH3ZwWOqUSpCY3idt8bkD5Ld9i1CwlI9tYW1SNFsxEz22nLJwuRYJiHf0hPiB45A2s-GAhWa65dekm-6B5PgL9eqx5e5UDZqyfHY1_KhhHR5Rx7aVwh1qJ4sWi9u0uTydWGIeN-LzOChTqA8A_FQ.Vt0wKCRsTzzZfTB0FJMGp-IhNh3kVf10jAIpns-A0PQ
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=CriXYvqYC5g4SBIpzXqGDFNCGbHiTyghHNZGWY4pQhv9fIH9wJ1TysGCllpa_Vk9QmIVl_Qwrfwft13VJRX20fVj37KmSwC2ocW7Cwa4uVC2wrUxfmatwE7HFGeosqIL5uLmct1EaasY0M8n-cPSHVMZX0Hym_Usotcv5BGGWqD2_ALpREYSuRQZFBECiyYiDTgpaCUN4c91u_nRQ84kIG28182HPPiKLTQ6qUJrrdraphCCIKln8BaM1Vs8OwXNHYORyn_QNrzNBelL8kmGEXXweugH4uCYl-mrvrNHdBn0CSCHyTWTRsNheRx5ZLWkETjGNIDhy6qhBRA9BKXep7yRCfbu_aB6izq8U7fgftUNb2mDEOZBaHfeW0aresj8_RxRtl5Uu2b6YFiWspfgNwNHu4auefodcxOHKXf6DMo.6uyZZ1Sspu-3UTNC-4rgs2WcosCP2Sc5-W_HEnkcer8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1044/image/dark",🔥 Manchester City vs Everton - PARAMOUNT+ FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -169,15 +238,6 @@ https://live3979.zundrixmediapipeline.com/live/channel9.flv
 #EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
 #EXTVLCOPT:http-referrer=https://fancode.com/
 https://in-mc-vod.fancode.com/mumbai/4250785_english_hls_8c950f28aa22385_1ta-di_h264/index.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",🔥 NEC Nijmegen vs ADO Den Haag - HD stream
-https://taifood-blog.asia/embed/eredivisie/2026-12-20/nec-ado
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",🔥 NEC Nijmegen vs ADO Den Haag - Live TV Live [FHD]
-https://p16-common-sign.tiktokcdn-eu.st/embed/eredivisie/2026-12-20/nec-ado
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",🔥 NEC Nijmegen vs ADO Den Haag - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=8jH55hYHfm9Q4G9x9z-3GaZNj8jVDMOVKRlQexTljlZjXImGWCMx4dzWFlycLlaQyM6Amf-YlKAsWDkEf-gzHQ1ywQC5oy-cOHAOSTQXIhbeqKWjDW0PqrRqUXN3c3wIl-YDfUSIEGqMCnD4M-Azkbniv1eexMkxcXj-ta6bM0beSKfFt1c5Q-k5qnPrkOTkrZvFa0iMZGUkXRILR5zdcA7b3_RArezO-i0R30kTzkuBMAbN1BrHm86t4WtuGuDa0eqfM48i4soT2tX7QGdxVeSinxqLdspc7q1YWAWCtmYdOkgwfO1sW98XcJ_k3dBDaANy4XaSaZvkXRc78Fq-KS9D8gkyg4F058D_gPVNAohxZsoJRQXZvhrvZIrPXH0z32c_ykDAf6RwgqE1jRsr9K3nLVfJgARAJ_2YJ9yzAxI.fEvrCCvC-S0X_iZlIq1co8-c546gHpIgH70GoK6z8-Y
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1044/image/dark",🔥 Charlton Athletic WFC vs Arsenal - PARAMOUNT+ FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -197,7 +257,7 @@ https://live3979.zundrixmediapipeline.com/live/channel1.flv
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ptdju8yfot/out/v1/1044e0e957e04e4aa56297fafe7c789e/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/36/image/dark",🔥 Aberdeen vs Celtic - SETANTA SPORTS RU AQ
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=7oidFXZtCaB5hetkzNX37K9KphdTPyc4xb1Z20YvSZvT9DHLNXt5IG6ROKDzkPncT2GRVuaLJPOfE-wVQHpScAhPZmho-9poMg-IeYj4tKBTk_kC_bsQr2pJSt3g_k0ymdw758BA5XomOnn2fcRU7n67uWL8AKgDzdEGIMIaRsA.6YE2bKj0TS0N1r_ZY3-nQ_9IxukNVIZ5hrkvOenUF3w
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=3o6a0ggx7RupatHEl27CiNc11XnXHHCYaSThZBaVuIJCJs0Bi07cwYzugvsmBgO79j7TA2H-Db40RKO_dhDD1ppdJ4DBxovxVJO-hZQaWUzbfTM_TA8BD8BHqkDPGe4LFuLOIYEdzUngW0eb8ab3IcZ8rKy9uLUVYys5FBGlob0.uMHzDZD2VErF_SK2OpVNjCB_WnKYRj7jtocawj-lMJ4
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1900/image/dark",🔥 Sporting Delhi vs Churchill Brothers SC - SONYLIV ENG - AQ
 https://sonyeventsglobal.akamaized.net/hls/live/2120303/Footlive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797807334~acl=/*~id=09659953781603011684373086564681~hmac=3ce60cd6d67ddddeb856eae0242953a97967c8a9c2d2e0ff297d5ad767253ccf
@@ -205,26 +265,16 @@ https://sonyeventsglobal.akamaized.net/hls/live/2120303/Footlive2012/ENG/std_lrh
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1900/image/dark",🔥 Sporting Delhi vs Churchill Brothers SC - SONYLIV HIN - AQ
 https://sonyeventsglobal.akamaized.net/hls/live/2120301/Footlive2012/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797807334~acl=/*~id=09659953781603011684373086564681~hmac=3ce60cd6d67ddddeb856eae0242953a97967c8a9c2d2e0ff297d5ad767253ccf
 
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",🔥 Albacete Balompié vs Mallorca - Live TV LIVE
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a
+https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd
+
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
 # ==========================================
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="",--- UPCOMING MATCHES ---
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",⏳ Scottish Open 2026 (20 Dec 2026 - 07:00 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",⏳ Albacete Balompié vs Mallorca [LaLiga 2] (20 Dec 2026 - 07:00 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",⏳ Chicago Blackhawks vs Ottawa Senators [NHL] (20 Dec 2026 - 07:00 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",⏳ Rayo Vallecano vs Málaga CF [LaLiga] (20 Dec 2026 - 07:00 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",⏳ Samsunspor vs Gaziantep FK [Trendyol Süper Lig] (20 Dec 2026 - 07:00 PM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",⏳ Feyenoord vs FC Twente [VriendenLoterij Eredivisie] (20 Dec 2026 - 07:30 PM BD)
