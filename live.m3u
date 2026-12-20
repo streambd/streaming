@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-20 04:45:34 UTC
+# Auto-Updated via Actions at: 2026-12-20 04:50:27 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -36,7 +36,7 @@ https://live.msnetworks.net/ten-sports/master.m3u8
 https://live.msnetworks.net/ptv-sports/master.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",Australia vs New Zealand - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=dRDLsXWU-70BPWdjI_8fsXLUdrEBxjZ2rSiFJVDUqIT8e26OJuoTm91Ln5V50OHR4xwIYg9w4FLvgNbaltM4HP8CCsK-9nCsYKFuMrFXlwjSB87tDfmgd-eoF6dw_rneXc6KAeIrUQvb_7id9vf9hUzbp16Xfk5Cnco0PWNxW4zWAwjq7De7OWFHGint9cMf26Bl4Mon_lhJLUa-0181yNuCNzvtKzwjgXmuMc_gRmCn19sgQfCIZx97Gxy0qa68zmK8ASfyR5--yNLf6v0O2p5EJ-33Dek9DcqZVD9n2n35op0u73rl-OK_vmH90uNvcMQ5-jGk464yiAjUisiH7AL6N2jYOn9EjwS0csA0pkt22deHphG1jfVyWd3oHd5hF68O6o9XFzZKZOuGq2tlzA.IAjlG9TkYBVkAeC5EPxaKJr7HPQDZzfAg6N5_ritqlc
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=gQi5DPXUgb3HDbCIRav8KtamaTtJzD4K5RZyh22j-Wy70cJcQHPFgzHzGKSPar6AUQ3Vr4HBlA95LlgsHGoSUPV_rbt1oCbG0TYIbT9mFA31GyGfqv6ghJaGj_sCelHz96LrYXKlSXeQyUW8XruR5c-bn0piXuctm8dzrz1jVhhsPeUKteTXlSyBzZatYpsNOigOPMPAQhtza0LOBHqG9DAE9ObCS08Sr2CCztc557PANCfOOtI9qqcHnZruhD2szk739DImvZnj3a8P-Vp7jSctioUCx_3LaoLwRjrg4Kx_aXBH78wI57qMiOAvwohyyy2HquQWOmgmv-w6wpfbVK0e_p1xnTZFAzIScJHfpdSK_yKdMO6Ptsa0ASBNR9gYunLDlQJjWxXC6iJU1_VZwg.Ca8l73d-UgkTYDwbWvpgdQRbmU7w7TK30j5vE20A6VQ
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18793/image/dark",Sri Lanka Women vs Australia Women - FANCODE - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -58,27 +58,8 @@ https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Liv
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36
 https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-07)/hdntl=exp=1797764453~acl=*%2fchannel(vcg-01-ch-hd-07)%2f*~data=hdntl,QjtJTg%3d%3d~hmac=327aba50eceea46c2d13a533e930da897ef1b600c339240d57346120c3efb8f1/manifest.mpd?vcfilter=287d4c90-d88f-4636-b0f8-53214a6b4b69
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",Buffalo Bills vs Chicago Bears - CBS STATION AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=a8fbd7b9482628b7443495343cecf5e9:647d8fef205c9cde570029c0ad0c5e48
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/t5cdscxxqm/out/v1/ce1f4f7e64bf457da18e7fcb838fe344/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",Buffalo Bills vs Chicago Bears - TSN SPORTS - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",Buffalo Bills vs Chicago Bears - TSN SPORTS 3 - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",Buffalo Bills vs Chicago Bears - Live TV Live [FHD]
-https://taifood-blog.asia/embed/nfl/2026-12-19/chi-buf
-
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",Denver Nuggets vs Los Angeles Lakers - Live TV Live
-https://ppv.ppprb.workers.dev/?q=RGVudmVyJTIwTnVnZ2V0cyUyMHZzJTIwTG9zJTIwQW5nZWxlcyUyMExha2Vycw==
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=7ju7VSQE6Pj959uho1yceibltcKWBcODhYDACikTa45o1YA2bxFVEV3-_ZsoW-b92x1tJUgFto3wR9aA0D8kXQ2AGkrd6I43GgLfv0kKoENWhwNrsPDYdRpkC6z_xhlNDvr8R4JsyZ4fMc85HscS6CUWCVXVx5Q-m1M7EQNrIyTwPh75AfxQ1ixU5-C9p0lqTxK87tPohQdXslhSYuYeg6AFVxAYUunPT2Z7Uo5_d28IcIkI0d43O-0TWJlcUiXqdZqwWOUq3_wclqeHjz47FWiU4JWKHCHlVHpLaMknOOA8U7xX1qy2kRbW-z--mptuFtTvjshB48bn37bjy8E91yrCxsW3mAxKD7skQyKAK4IvIRl4PHeOU9PJymjVWXW1nDvT-RdK9jcqdVszhREOYQ.92_ZsJVNWC-OJk64HtonX-BDN_31P2sWwdrTrm2PT1M
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",Denver Nuggets vs Los Angeles Lakers - Live TV Live [FHD]
 https://taifood-blog.asia/embed/nba/2026-12-19/lal-den
@@ -99,19 +80,16 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lzphg2q9lg/out/v1
 https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",Vancouver Canucks vs San Jose Sharks - Live TV Live
-https://ppv.ppprb.workers.dev/?q=VmFuY291dmVyJTIwQ2FudWNrcyUyMHZzJTIwU2FuJTIwSm9zZSUyMFNoYXJrcw==
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
+https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/1bdbf4bb-cd15-4a9b-a97a-387f273a8677/master.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",Vancouver Canucks vs San Jose Sharks - Live TV Live [FHD]
 https://taifood-blog.asia/embed/nhl/2026-12-19/sj-van
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",Vancouver Canucks vs San Jose Sharks - Live TV Live [FHD]
 https://p16-common-sign.tiktokcdn-eu.st/embed/nhl/2026-12-19/sj-van
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",Vancouver Canucks vs San Jose Sharks - SD STREAM
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
-https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/1bdbf4bb-cd15-4a9b-a97a-387f273a8677/master.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4a/Real_American_Freestyle_logo.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",Chimaev vs Evans - Live TV
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -125,7 +103,7 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/playback/m/1ouapczcbu/1ouapczcbu/cenc.m
 https://chatgpt.hereisman.net/playlist/62995/load-playlist
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4a/Real_American_Freestyle_logo.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",Chimaev vs Evans - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=GESOelkTzrbuJS_v8NxF9kCFW5kVivgDobwrBPzKSnhT5fuuzaARW6dyqJQBnNSfkwdR2iPheU0muBUK-tbNKAnX5PreFOyAorv0vihkiAxxamFaJShd7y10G_Z6dEwB5kC4ahXuf4DUWPZl477ePHDmccXfK5hCoqZtu3zudd90bwkLuIXKXPujUNPZefwSdUs7Yf-A2TI9FDXTWXZN08vJ_YKpQUYTBukQrGEIxDii3x7Ol7MXwQUZuLWKyGurdyvsph5GX6o-2QN8WJEJdCvjMrPF8VopszmIfReFO1DUuXb20G9EzEZCOVYYVKqYrNrYLEnwuy_XQovLyBDfljV9yQ8JWQ2RPn_sRedHc9joVtO0KLWpxVKEqk-xSQR0SzsXmyIuSo2Oqsy2NZAs1Q.zYa1Zin654xJnt4YeWR33A1p6uGeA6E-XzjbxnOiv0c
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=YSo51HoJla0LsCWRhZsuFR1dqx9cqmkcoFQRF0jRCbSSgRQuCwE24MWXTbUotAHF0_dhzufiFK6qRvwIKpeNe0jOFwoHkBbLcPNWUIBIVDmBN2y48jmoDTn8tiuQVPd9bIZkFFinsPFMTU7ujqzYhKeuv6t5uRx7UAgOao3kzTOL-SkH-8vRmi54_2nOftqdHzJCGYUFUEcfsnRo4Rif1wEiD3tBZ66Z83JXygKxif2YSI_xMfQmQHHSIUk-UcP3VZOVnsTSwt1aTTKUYe2U2Uaz56hhUFD3EqS7a3uFgHm_coB_yXSP3jJheBRD5Eedibsgaeu7xaPkmypEk5Z6yX1iw3QH9ALkg5bRFYmcx9ft3vaUV1z4JUX7vFx8TU4xpFNpMjZr7RjSSoaPOfH-QQ.agLTGFuQpThQHQq-4Cl_eXSDM9r5qrbAHJQJ10fkDOY
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/AUS%20vs%20NZ.jpg" group-title="Sports Live", AUS vs NZ - WILLOW FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -152,6 +130,11 @@ https://in-mc-plive.fancode.com/mumbai/4250960_english_hls_f92c6d849d12608_2ta-d
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Bills%20vs%20Bear.jpg" group-title="Sports Live", Bills vs Bear - TSN SPORTS 3 FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Bills%20vs%20Bear.jpg" group-title="Sports Live", Bills vs Bear - TSN SPORTS 5 FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
