@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-20 04:25:21 UTC
+# Auto-Updated via Actions at: 2026-12-20 04:30:30 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -36,7 +36,15 @@ https://live.msnetworks.net/ten-sports/master.m3u8
 https://live.msnetworks.net/ptv-sports/master.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",Australia vs New Zealand - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=-CTzYOZytAxlFdLsqeFWQyFn02yWq9UmQtWvzYoQ3miAlG5akfjnE4JitvpOKHfgKgDnBOBqGdnJY-hVGQRmVv4NGXdWuRcWWJ2BPktT7lACAjnMAyWeW5SJP7y5njGGllqTDZgjvdwd1rsN-KOoRwCtyvsiu1rw26qBemglfUgbv-z5WV2BSDFjpXcZq6pyNYWx6IYbwjro8tySn5wDxxXi4AKWPLT4aqePKUkqms6MPs1J8pll9s_PLX4bghM_0Fo9rwddifgDrRsC4JhFVL3BMCEmHEplQclrveZRLVzA4gXiOKtoYyMYUa0qdZCyU5qjw5wwCQpyRG4irHzv3Z1LoWzR3YqAKD3luJqdxizIM4pR6p0-3JnBB8BrCoyACFfBeNut6kYCsz1IuP9P3w.bIdj67UObiFwCCBYQoYEDwrtFW_H-dYEa_Fb0VmnJJg
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=8A5DcJbJ3ul6LIffGo3x1oEXPqKj4ETMmeg2CC4tg-MBnnBiUn6E5yALhTyO1-nTFKfp-32adk7qW_kHmSDnqRKbfW-kHPhQwJQwwlSr2biHcJIYbFrTaoTW5hEadB8NdaigqN6epHPlzewYStLBUXYlpEW3jMeVDrVYNMcOdsoA23AsSOsdkx6TC8788HTCh7cFkLp9ymCnM4nqw1ATvanM071Ph7l6SpWR37VDNJMv5IgJSH_UWJjG2lWDxBAgqSXSANaAdM-dXo7OmJrYELMm0OJF0_igbYZnoigikLzejyCxiEYFFxt4nJ69vTzhm5l3Z0o9-vo3VjOYajPKogGmcqgCc_T-7z3XZUOCQrD_5H_kAAQAc4oNS-HWX2u9H4e23D9ncO12asMNieg4-Q.IDHPIMA2viFKa2CV51nT0vS0Erwt6tyV9kgo21drV-s
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18793/image/dark",Sri Lanka Women vs Australia Women - FANCODE - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18793/image/dark",Sri Lanka Women vs Australia Women - Live TV Live [FHD]
+https://taifood-blog.asia/embed/247-fox-cricket
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/39831/image/dark",Namibia vs United Arab Emirates - ICC TV AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -117,7 +125,7 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/playback/m/1ouapczcbu/1ouapczcbu/cenc.m
 https://chatgpt.hereisman.net/playlist/62995/load-playlist
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4a/Real_American_Freestyle_logo.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",Chimaev vs Evans - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=uV0wkLJRAY6TXsTpDv8dV800NTKtCzhXeIdvnb0YCTiMPoh0hAPodWgy2mSSvaTF_GFA6fPO0MZ_Wpu-K4A04uxVdFAwrtD8OazAwC4AuThjHqO0IhvTOb9UiYlNWW1bkAF3J5D-_Zp8gA3hk_z6mriLi5OmFnDAWSyvbvDVOvLeaz0_Z0f2eCwi5LuqQb02OqTC-lXDO1uyVMfJiW9Gg4uIbmpc4Up6oaOWmrShA9B5fvNM4LYeYGvSgcehcS1nT3Yorfl4CHcOJIrOkeiYpwRfSBwVqixeaFy-AeO67qz83-7pqduZO5ONy_JA-g_0U6m7e3qw9BVlK182DP2bnZTJ_e3ppcPVSmhOCiolF7ZpN_u0Ii5npA1pvOCRL2mb48UtrqSCIJDU5KVqbBUcmg.QCr8DTretnqqBE5ca7DrqmhuAtCET0rL8sGWgpLiOlU
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=sLu0UPMCRMWocK1tXUg_xXCsrmYX2yQk7X9kdYiMcceA-Q7PoEMvkd2KzKpO9jiaM7N9CccxWia1PafZ0QWC4xHKKDiUnfTGIYNZepph8PQygJCY2upZQVugX01zKgFA7nwMj3OK94DsCAYDgWubKo1Owwu6Yk5fN5Z6bmiXfurGWrmxTSjSVGRicEgFa0z2ZZSIv9msf_svSTFVOibTqKm0PU50sYC-hnwTf_0sHDo8g_IUZlZ4FUoRMyZW7MjQnnwRLGSYAFVjgJEEI2L5J5BZ1mIZMp15g5Xu7UrHtnIHfSiW-wPibyZmIZJbi0MIZQmDPOIePtzC7vu2TNLc92_31FA9ar_Xq8thNcbKZKCMR-se-6s4uKvt5rZOOCFoMn53vHWbZZAWZCBD5-sLRw.J3lXBjBD0RrNk35SE_kbEsOjYga8SAjIyCIQi4qUPaI
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/AUS%20vs%20NZ.jpg" group-title="Sports Live", AUS vs NZ - WILLOW FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -210,9 +218,6 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mnx92gkvvz/out/v1
 # ==========================================
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="",--- UPCOMING MATCHES ---
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18793/image/dark",⏳ Sri Lanka Women vs Australia Women [ICC Women's Championship] (20 Dec 2026 - 10:30 AM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",⏳ South Africa vs England [Basil D'Oliveira Trophy] (20 Dec 2026 - 02:00 PM BD)
