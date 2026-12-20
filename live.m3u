@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-20 08:30:30 UTC
+# Auto-Updated via Actions at: 2026-12-20 08:35:22 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -53,7 +53,7 @@ https://live.msnetworks.net/ptv-sports/master.m3u8
 https://live.msnetworks.net/ten-sports/master.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Perth Scorchers vs Hobart Hurricanes - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=iAT2iS1EnWW9rwYgRA_npncmueSZPIHuVIzlmxxybdN-fXYJlWAw4YDZMoRPSd7jJyqBOhApU3dRG3tVgsdpFxw5pTEZUY4Va1r33BM_eV9M6LB7vJ22KosaqtDTNSth71fldqHgy-b6bj9AsjoS8QWtxFkyq3pWUOB9UJf6Y2TM0U888DURk4mqWGGMW_4lvMsZtaciVX98WqJ2goZIdmaKp_RxTlIIrpQwojws1YjKzD4hv-20RZE9CLIAFkM7GPZP_GXiozycvof5XfkRNy6MSorTSkmaeqLG-PP5MTGD8MTS6cdWJwI0Lfa5pBx-WdoCKucQYyomd8JBKom9DyBIiuVJ5kQZEzSEH2kKVEEV_Fhdv2jGkd844u44Uaiu9UuXkpMbxshGLJTcxyRgTQ.pBBZc6bAOhgNKu00iisNGr4K-LLU4l2G1NemEljiadY
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=snXaWI7tAPIlKHng4DHoNxiNx4WfA7wSeCEMt_gU75-giO-OEACaxqGWisJdspzYJf6O6mu__7i8YMyFkIfJgjMQSUr7cgUVSVLV1h0AGgkvq3nIc_FWVPUUQfqQAuR2pwMt4uyfQiGMJ3Q2_ODY2PYsSsQk-Miq_jGgK9Aq17QlXuiaEJA2ESnxuFCA9p7tolFEHG-ptFuf9FXHSLWyyv8exwtdX4rNMhd2B6ToXlzzG7_jvDPpqwG-Noa14zJjlJjYRPyWefC672XLxJoxLpi6Pg6dDmkHlYdVW6otID2jFD-hKSnk9Ose9sgm34PJ8KRKPemxkXPu2E5rywQ-0ORGX9A_9ErXMzAn5D1TQ3ZCbhTv3jclI09o96UZWn9frWcDW7264-dOSidYCeWTTw.nN6TCKduUeNm-HVPPXNS0uIlyEOHfs-YwtcV6OTz4Wo
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",🔥 Adelaide United vs Newcastle Jets - TNT SPORTS - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -346,8 +346,8 @@ https://tvsen5.aynaott.com/TndtrtnuAfsdg/tracks-v1a1/mono.ts.m3u8
 # #EXTINF:-1 tvg-name="Willow TV" tvg-logo="https://i.ibb.co.com/9HNtwDKJ/images-2.jpg" group-title="Sports Live",Willow TV
 # https://tvsen7.aynaott.com/rEBp38Ax/index.m3u8
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://i.ibb.co.com/Z6Y14TZ9/images-3.jpg",PTV Sports
-http://103.114.11.37:8081/PTV/tracks-v1a1/mono.m3u8?token=sbox
+##EXTINF:-1 group-title="Sports Live" tvg-logo="https://i.ibb.co.com/Z6Y14TZ9/images-3.jpg",PTV Sports
+#http://103.114.11.37:8081/PTV/tracks-v1a1/mono.m3u8?token=sbox
 
 ##EXTINF:-1 group-title="Sports Live" tvg-logo="https://dtil.tmsimg.com/assets/s143807_ld_h15_ac.png?lock=720x540",Star Sports 2
 #http://103.114.11.37:8081/Star-sports-2/index.m3u8?token=sbox
@@ -370,8 +370,8 @@ https://d2w9q46ikgrcwx.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://i.ibb.co.com/ym83QZvd/download.png",Bein Sports Extra
 https://bein-esp-xumo.amagi.tv/playlistR720P.m3u8
 
-#EXTINF:-1 tvg-id="019efa45-e8e5-7353-a606-b361cf5f42ce" tvg-name="Cricket Gold" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_dde39b3fb713d4946a32e2c8ad5db00a_playmist_cricket_gold_400x400.jpg" group-title="Sports Live",Cricket Gold
-https://tvsen6.aynaott.com/M2W2UR49dmeKbZnmdRzN/index.m3u8
+##EXTINF:-1 tvg-id="019efa45-e8e5-7353-a606-b361cf5f42ce" tvg-name="Cricket Gold" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_dde39b3fb713d4946a32e2c8ad5db00a_playmist_cricket_gold_400x400.jpg" group-title="Sports Live",Cricket Gold
+# https://tvsen6.aynaott.com/M2W2UR49dmeKbZnmdRzN/index.m3u8
 
 # #EXTINF:-1 group-title="Sports Live" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SONY_SPORTS_TEN_1/images/LOGO_HD/image.png",Sony Sports 1
 # https://stream.ottplus.live/live/ten_1_hd_abr/live/ten_1_hd_720/chunks.m3u8
