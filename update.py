@@ -22,7 +22,7 @@ API_AUTH_TOKEN = os.environ.get("STREAM_API_TOKEN", "").strip()
 API_CATEGORY_IDS = []
 
 # 2. Secondary GitHub Sports M3U Playlist
-ENABLE_SPORTS_M3U = False  # Set True to show Sports_data.m3u, False to hide it
+ENABLE_SPORTS_M3U = True  # Set True to show Sports_data.m3u, False to hide it
 SPORTS_M3U_URL = "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/refs/heads/main/Sports_data.m3u"
 
 # Set to True if you want all Sports_data.m3u channels placed under group-title="Sports Live",
@@ -626,7 +626,7 @@ def build_channel_entry(ch, match_title="", fallback_logo="", default_group="Spo
 
 
 def fetch_worker_api_live_and_upcoming(seen_urls, default_group="Sports Live"):
-    """Returns (live_m3u_str, upcoming_m3u_str) from the Worker API, putting recent isHot matches on top."""
+    """Returns (live_m3u_str, upcoming_m3u_str) sorted by: most channels -> newest startTime -> isHot."""
     headers = build_auth_headers()
     data = None
 
@@ -653,15 +653,6 @@ def fetch_worker_api_live_and_upcoming(seen_urls, default_group="Sports Live"):
     live_items = []
     upcoming_items = []
 
-    # Lower number = appears higher in tie-breaker
-    def get_cat_priority(cat_name):
-        c = cat_name.lower()
-        if "cricket" in c:
-            return 0
-        if "football" in c or "soccer" in c:
-            return 1
-        return 2
-
     for event in data.get("events", []):
         if not isinstance(event, dict):
             continue
@@ -669,16 +660,16 @@ def fetch_worker_api_live_and_upcoming(seen_urls, default_group="Sports Live"):
         status = str(info.get("Status") or "").strip().lower()
         match_title = str(event.get("title") or "").replace(",", " ").strip()
         match_logo = str(event.get("image") or "").strip()
-        cat = str(event.get("cat") or "").strip()
 
         if status == "live":
             is_hot = str(info.get("isHot") or "0").strip() == "1"
             hot_rank = 0 if is_hot else 1
             start_ts = parse_utc_timestamp(str(info.get("startTime") or "").strip())
-            priority = get_cat_priority(cat)
             display_title = f"🔥 {match_title}" if is_hot else match_title
+            channels_data = event.get("channels_data", [])
+            channel_count = len(channels_data) if isinstance(channels_data, list) else 0
 
-            for ch in event.get("channels_data", []):
+            for ch in channels_data:
                 parsed = build_channel_entry(
                     ch,
                     match_title=display_title,
@@ -689,8 +680,8 @@ def fetch_worker_api_live_and_upcoming(seen_urls, default_group="Sports Live"):
                     clean_url, block = parsed
                     if clean_url not in seen_urls:
                         seen_urls.add(clean_url)
-                        # Sort by: isHot first -> most recent startTime -> sport priority
-                        live_items.append((hot_rank, -start_ts, priority, block))
+                        # Sort by: most channels -> newest startTime -> isHot
+                        live_items.append((-channel_count, -start_ts, hot_rank, block))
 
         elif status == "upcoming":
             league = str(info.get("eventName") or "").replace(",", " ").strip()
@@ -704,7 +695,7 @@ def fetch_worker_api_live_and_upcoming(seen_urls, default_group="Sports Live"):
 
             upcoming_items.append((raw_start, match_logo, label))
 
-    # Sort live matches: isHot first -> Most recent startTime -> Cricket (0) / Football (1) / Others (2)
+    # Exact SportsBee sequence: most channels (desc) -> newest startTime (desc) -> isHot
     live_items.sort(key=lambda x: (x[0], x[1], x[2]))
     live_blocks = [block for _, _, _, block in live_items]
 
