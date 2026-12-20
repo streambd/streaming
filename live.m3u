@@ -1,49 +1,9 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-20 14:45:44 UTC
+# Auto-Updated via Actions at: 2026-12-20 14:50:23 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",🔥 International League T20 - WILLOW AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=7e8e77d0aacddcd39fcc320e3a45fe1a:6de8579521b15d545b7a01c43e2a9175
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/upcoidmnmj/out/v1/9c946613df9a4ed8b5d3eefe1321ffb3/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",🔥 International League T20 - FANCODE - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",🔥 International League T20 - WILLOW S2 - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=7e8e77d0aacddcd39fcc320e3a45fe1a:6de8579521b15d545b7a01c43e2a9175
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/upcoidmnmj/out/v1/9c946613df9a4ed8b5d3eefe1321ffb3/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",🔥 International League T20 - TAMASHA PRO AQ
-https://cdn03lhr-n.tamashaweb.com:8087/appcast/ILT-S05-SVOD-abr/playlist.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",🔥 International League T20 - Live TV HIN AQ
-https://dai.u0k.workers.dev/cmaf/live/2109038/ILT20S5-M01-141226_HIN/master.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",🔥 International League T20 - TEN SPORTS HD
-https://live.msnetworks.net/ten-sports/master.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",🔥 International League T20 - UNITE8 HIN HD
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=Vdri3JVGqQJpwy1D5aUw4NWN7RH0C9AOkGQI4W_GcsurSaF2FRgWeRjaD2hfqSEtEKHtQnRkgHhut2cBGuXTIadZKNtJ3SQUOYY2FucY4thi2rtk1EosMonb7CIN7QMZ6GywiipT6z4Si_5ALXe53wtPiVPJ3ShtdxarhG5s26Y.t6GF-HYGQTVEwniUTimKfEJSdtZbuUIiiIzxm2jCCpU
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",🔥 International League T20 - UNITE8 SPORTS IN
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=a6a3ca35ffab4461a3aad236c95cf672:01b547c2ef92a51b724d532d587dbafe
-https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_Sports_1_HD.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",🔥 International League T20 - ZEE5 HINDI - AQ
-https://falconstream.zee5.com/cmaf/live/2109038/ILT20S5-M01-181226_HIN/master.m3u8?hdntl=exp=1797689307~acl=%2f*~id=0-1-6z51111267_DF060DB4-0033-4A5F-A1B0-A060E2AF87F3~data=hdntl,2109038,ILT20S5-M01-181226,HIN,5276fce618cf90502e2542f0a69f75dfd88b9782177da8c3bee0a20661d5524d~hmac=0e35a1c7201f6d6d9e65415e4a63d66b210809c9fa4cc9244bc67c460a0021a0
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",🔥 International League T20 - FANCODE [IND]
-#EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
-#EXTVLCOPT:http-referrer=https://fancode.com/
-https://in-mc-vod.fancode.com/mumbai/4251082_english_hls_fa11d404c820516_1ta-di_h264/index.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",🔥 Scottish Open 2026 - TNT SPORTS 1 - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -67,24 +27,41 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/dash/enc/48ywi9f1xa/out/v1/32245ff
 https://dash2.antik.sk/stream/nvidia_eurosport1/playlist_cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",🔥 Scottish Open 2026 - TABLE 1 SD
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=NZ-2xc-uXoXuLEfn0WrVNrd-APmiB62r3sFmPTJNU_sV8S1yH08BSWn9NtBNSlMnDkA9t-cvW14O5TEYjtCuyxy8s5IApPb9TLLIc6h9Ip8wKbQD2vxO9Hs3e8Uxoy5Ha3yjSQv20efcsc8d7e3D8UOCyIyNd3_0CfGS03rcVhieCNBMCE4NLF0eU4lWBbkmS8I7CH-ZakTy0LvQ0y_49AkOPYBjd3AXWx137POTaIPfoltQ-48Ww1Tits4sppgSVFwMazseZRgjGZwUup3dJXdXQGezr5UXqS5RdFFVlxr-2MkToCOFrAHAytquEilQUWfs51c7-WQXIJfnQFFM30OkqKt5ayWetmrBxVDZ0dJ24JRgKZGhmnz2PUrFFqqqCW-r9ZpBpWVrEX8YHDgr4g.YCO0LgCCrCDCHqwwJlGqkOJnpuyjlV-iJ11GEQd5zZk
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=DhOWTnBGL0nKc68J4RbGe3lnrqSPZv-mXW0A5k6S5HpJLKtsSN6crn3oVBrJ8diXzwoekQlKzm2349fz4aD33KXDg-K1HgAkJOkRVci_SrQtBn6v6fqVsx4F4Grh4CHk9Gennr8hZYmtlI90z3glmwQM6hj7BQdqPEW8rob_YsTOeAcGWrPuvlr0BcMWuaL4KMu2EBaGeitUs7vXvjnzTd5M3ec_Upkyo90uwpAgRvKInNNlSMW_TFhVkRJMC-U1Wn7cnSJ4adNPoyUYabIDR7PAMN-CWVNm22NNzDe_N2FRXmzms1lyrOcdF0x7T_YnsWAEwlt6hfyjjo6TOFBReFTksMnc_h9RPUq-TpTeI609n81YM37EnjN5eQUvnbM-MIXjRGK9ILpuQ6R0Wn-row.Y_kgXNaMN0JjnWu40HfZDAEg1vcsVH9SaLIP0jb36sg
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",🔥 Scottish Open 2026 - TABLE 2 SD
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=yYqfyO7NieDRyfdn8vKM4EL8UcvlCTVAj4cylNi8kXxgmWGZ4SmYhxUPJ_bnA6VQzXKAJ3_wxUJgG1oQIrYwUGI1-LSIFoUO35wDAPeMIfjIQo1J0eCoHzExtgXFkZZViLUxlMtRzV_7y8KXjIeD6Xwfhf-00jG2QfomadWBYr2AeSESb0oqVMj-JJkRSqLix23Nx68_BFxwvpgA9dw1AJIhXd2z3rpzvaFbDmiG2heKeK_WudnqM0B1iIGLglYrDT8-rBJcxUiANDbekl9I70okSVXGS70LGudT7--QseEzwbJLHzLo6GxoZcIf5xHRG2Jlxv_wjJ03uWcM3f2g64ZqGf5rBPfG0MeLi38Jau3ojw1YO4VgVZRcpN7s_kE2U16jM71sU8jy0ohKgB9QCA.-SysbsDb7Ovu6Vrh7tWsef6awlYzbhTkbFc_4IKQm_0
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=7tHVWNUuUGhTxcGc5Q0NfdDpYmdj1yOZHJMJprANyRSP_mXmnNy4CLWAYNG2Wva2AeXRR4_UmVS_Tl-vtcDHWxh6yMYhcex7G8uqmOAtTT8Az3_katFdhDl_bWwtlyYQT-lu5nWuhJMbGyvJnxyn_A4cDrc4bkdcj9GN9nWjVK1Jv7d7AeVRmlDq-zh-RqQOjWhHR15C9OAoySW_ngVe8uLIXwHm_3XmuxgdDWGiQPt8GCNUMrYiv3HoIxOJvT1yu-t9MFo7EtGbSlfg3U2yxWbuctNUnhkFajpQ0_2wlg1VqpnPvNfiUg3-ydoRWbnXXa-XJc2rLiOi_4kqg_zFCxqmgUk_GB_G_z2IHTITTopXl04aO_E4Gc3ll5d4I7ol6gZ8aXhQAUgKLsyeKyKUWg.lJiBdfz8onb325FPuSW9dMOM4JxgdCivsZlAgo5N8oM
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",🔥 1. FC Heidenheim vs Eintracht Braunschweig - SKY BUNDESLIGA FHD
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - DAZN EN AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=42650c79c7a241e79d18488fef3d75da:42c319fd698c3914b7bfbaa38d08e41e
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oi4rnidcwc/out/v1/0e3c984eb7284664919152f18e7915b1/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=c4386516c71c4c1186dd15b7b230b1cc:788b3c874f67e662fb0c275057bd73b6
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/2bbraqnhqq/out/v1/89731f011efe4b37abe0d10a0dcc55ca/cenc.mpd
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",🔥 1. FC Heidenheim vs Eintracht Braunschweig - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel24/off-tvc?is_off_add=false
-https://live3979.zundrixmediapipeline.com/live/channel24.flv
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - DAZN DE AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1ba93d9e2014a8a419ed58323375066e:0b87da1be39bfcf6075688327bcfc45f
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oh5x9dduux/out/v1/f63c847d9e9a488bb1a22cbe6ce58426/cenc.mpd
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/44/image/dark",🔥 1. FC Heidenheim vs Eintracht Braunschweig - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=QuGaMccw0_ZsTrd1THy3Dm0bp82F4lP8Kjp7rrdJXe6usDILr_bS_eDLcN70wrfqlg5Xa9nqZNrkwrC0-odj-F0rtkRvjTI-LlpQ2TXIa9kVf23Ks7v-1HVROzuS7bGrzcTWOZnqr-enr94PkBxNrWcamtxEp1TgTaNvIF_0Ng7i-oQAzEBJ0BTBEOEMHNcZ5VO_75UY_b06JXNz1qMt0_DHp5BdJx-187TJHAMF25TpHYEWc4Zm6pIg8avYIOql4ptM6Y2cO1jOXmn6YschAL1rLsM1izir3WfdnnvAmFZMHSVCLnzHm5y_NLHqf2XOXntZgApqHkEpbBDUP_d29WhuKcu6n1CuuugFZc5BvUj7XNZRXvzStFswG2Dc8LYLhXBjuvw_njGJDq-t2gGMkkrK7B-l7WDzovnFvAqVFuk._w8AflN07RmL1YS-pCIUKz3UOND313Ay6FAgxaiuoqE
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - SPORT 1 DE AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=98f2ab49605f0469a4b97de40277fca0:7ed06b6908edc372f2cb8ef2df2615d0
+https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - NOVA SPORT CZ AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
+https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - SD STREAM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=T2DioFscnKllFgkTS10GvV2gWw9jW90ouS9-O0ncLqBAKbpS_qx6_CCVq2LyibaHDqXklTx8URGvBdFOpYxXVn17AOXQhgFLUhalu9D2YpO7gAZiUpos_IUOGIF8AFrxCGDzA5vKVFlR9_gnKkscb9Jkp11KoFGS7YSfovtM6sEUoxkyWzgyTyfjGbpY69w4JFvO09gtyIcTt8nHb0EABF_dTUQzzVOmsuBOsJV6boWzQUK5KVHfb5Mq-l5qc3tiETsaqeW_zgEasEAPvscigb5Jyzn6PR7GScfIixbDZooJVB1_On0A1smWJyKJCiZUCZgTBl3sKgI5B9PcuUiebArSNNT_zPX1t8oZ_mCEH-J50PlQqz1eqcMTbpHXhNsi9cKn5XLRr8AefEaN-eYkIw.R5PgAYOHjItBNhRhieBYhIb1fbHDxPZyzWDqjtM9dN4
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",🔥 US Castanet vs Olympique de Marseille - SD STREAM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=H1qOMiVvoexR8gEovjPsIMZBL2nxq7Dv5uGb1CYmJyrvxoLIgp9ReMUW2TPM9I7IsVKid3yXP-RGYc7OIepJWzjapVsSe7XVc-tvf23kZekADive5AEmd57XXiU_CbLCzquWfJHOH4FsoXC4UV-LOhAvUkLxed62xJKWXSlJ8-vKHJk3vNOt_E2OFcCK2w2lb852FUdWWp9vrUQ4bFlyp3T1UKS0huJBWbUDrR9zw03tfeTLuULmsC0ljhjNaWTAhQ5HXRQmZncgdArgWHnwl3VtM252MV5bi4tUKhVDghdVUT0L2lqug1gTbNmftfg7MIbAMb6D8Lnax_siyTBfriYhqvN0gsqvjJGIKEhjGzDDBNCe9YcKTSV4Xj1RL6_d63m11_1itPfnF7dZAPadoA.hGLVRlmqn6wMlGBbjiTfmhBCyq2zl24KAqvivUzmVyQ
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",🔥 Albacete Balompié vs Mallorca - Live TV LIVE
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a
+https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
