@@ -1,76 +1,35 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-20 15:00:35 UTC
+# Auto-Updated via Actions at: 2026-12-20 15:05:26 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",🔥 International League T20 - WILLOW AQ
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Chicago Blackhawks vs Ottawa Senators - TSN SPORTS - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=7e8e77d0aacddcd39fcc320e3a45fe1a:6de8579521b15d545b7a01c43e2a9175
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/upcoidmnmj/out/v1/9c946613df9a4ed8b5d3eefe1321ffb3/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",🔥 International League T20 - FANCODE - AQ
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Chicago Blackhawks vs Ottawa Senators - PREMIER SPORTS - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",🔥 International League T20 - WILLOW S2 - AQ
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Chicago Blackhawks vs Ottawa Senators - Sky Sport Mix - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=7e8e77d0aacddcd39fcc320e3a45fe1a:6de8579521b15d545b7a01c43e2a9175
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/upcoidmnmj/out/v1/9c946613df9a4ed8b5d3eefe1321ffb3/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",🔥 International League T20 - TAMASHA PRO AQ
-https://cdn03lhr-n.tamashaweb.com:8087/appcast/ILT-S05-SVOD-abr/playlist.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",🔥 International League T20 - Live TV HIN AQ
-https://dai.u0k.workers.dev/cmaf/live/2109038/ILT20S5-M01-141226_HIN/master.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",🔥 International League T20 - TEN SPORTS HD
-https://live.msnetworks.net/ten-sports/master.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",🔥 International League T20 - UNITE8 HIN HD
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=gnBrWefRjAJvZmRy0c-teqIvxO--6XgYF7FYUsZgPlXyf0snGc4r1E5dwKnIfKEEIrxWhbLqvDmS39x59xz10OaA2wy7_3EM_BLVnbKWU3xok04hAIJguZ6fo5ka8P1wiWbHN2JAj-NEHgTUSHr3b8LUmop527YB0W64-qspLOA.N3pC4HLrjneqY3PFVyyzNga4_vY-hKX2AMG-25LTKCE
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",🔥 International League T20 - UNITE8 SPORTS IN
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Chicago Blackhawks vs Ottawa Senators - SKY TOP EVENT
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=a6a3ca35ffab4461a3aad236c95cf672:01b547c2ef92a51b724d532d587dbafe
-https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_Sports_1_HD.mpd
+#KODIPROP:inputstream.adaptive.license_key=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",🔥 International League T20 - ZEE5 HINDI - AQ
-https://falconstream.zee5.com/cmaf/live/2109038/ILT20S5-M01-181226_HIN/master.m3u8?hdntl=exp=1797689307~acl=%2f*~id=0-1-6z51111267_DF060DB4-0033-4A5F-A1B0-A060E2AF87F3~data=hdntl,2109038,ILT20S5-M01-181226,HIN,5276fce618cf90502e2542f0a69f75dfd88b9782177da8c3bee0a20661d5524d~hmac=0e35a1c7201f6d6d9e65415e4a63d66b210809c9fa4cc9244bc67c460a0021a0
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",🔥 International League T20 - FANCODE [IND]
-#EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
-#EXTVLCOPT:http-referrer=https://fancode.com/
-https://in-mc-vod.fancode.com/mumbai/4251082_english_hls_fa11d404c820516_1ta-di_h264/index.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",🔥 Scottish Open 2026 - TNT SPORTS 1 - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",🔥 Scottish Open 2026 - TNT SPORTS 4 - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",🔥 Scottish Open 2026 - EUROSPORT EN - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=8c17752768447a2ff801b87f7a390781:90375b77c0f6d271caef3c8accd4f1ae
-https://otte.cache.aiv-cdn.net/bom-nitro/live/dash/enc/48ywi9f1xa/out/v1/32245ff0035b471fa7470acd23a0bb42/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",🔥 Scottish Open 2026 - EUROSPORT CZ - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://dash2.antik.sk/stream/nvidia_eurosport1/playlist_cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",🔥 Scottish Open 2026 - TABLE 1 SD
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=ABAwsX4q2tutAevYz9OraGgo-_U8qjdX6-79CNZzcb9pCUFIKWRrKxfQg0650zNGvwDQ0w7sdKDDB7Tk2XwWb4AOVHFjgTvpwxrpxS9_kcN63e6DDg3159Tzu42jN1nfo2Y60zOdTI5MauO5NAuOObK1nuzpAx4IfLSOGa51-9nhJ1VZuQHOXgj_lbavzeEKEtL4Kz0N7hh5Nk5P-CvM-SH5gp32R7wqw7r-5j6aIG4JcigalfzNutqwdV-AwZ1sIOjDsj-f9octws-9z6XraXue69_lRIdC-iUwlHqMJizIiXz5-tyZtn1BbmwMPnv3-_YdmuXUc-GScHGeiMhuVWeAqqSoFBTfmq3QiyOaGn6FLfu73a-C6eJdlaHd6hO2dfRS3eYKSqtIR6_mgNUrcw.2NGf13-j8eYjD-k8QIiHhtXnAdvy4U9JReasHoNmOqs
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",🔥 Scottish Open 2026 - TABLE 2 SD
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=SgYxosqVdQ1tMNTxZQfHMbdiC-8YSrXDxzVUZho81jzRl6LcN7g798t0cDSpPXWHxyqvRxIHzl-RW6-RDcppSFEsguPmx2EKdWXNnPUY2PhM-aRqXU7X6YhKM1bRzEpBW4yTN_-o67sK7ESlC1PjvrYIq0ZRl89iE3ktMBgwjL2LvNnUTghwsPAGbBB1vigjz551vjbUGAg5sc1hIvOuIDWUe1RbBj7XaPoxg80TThafYlRKiurmjeNvpk0XReUZJ7QVVp4RUwRwPMGkqgT6L7fRcRLT2J3juHgkRmw_ROETfkg8CCjSmSEeatzxcBdKnibiOmKAecLeIo39cd1UyziJ13OPgj9tHYz1wSTYJRtq8hXaIvW7HbaI929RO2rEmnEM70gKooeBeHryoaiCHw.SpwySoZXlhWcyhtPxeLeyiJoTQkMzIGW97V-6yNxVuM
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Chicago Blackhawks vs Ottawa Senators - HD STREAM
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/63021/load-playlist-multi?&.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - DAZN EN AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -93,10 +52,15 @@ https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd
 https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=vU8SxpQUZDGpNsKpp83U4S-z2Znlwbua6YMRUhU_VfnKc10QFzi6KmaEcBtPpFPY0bs4SmdVc9aq5iDZi5VEnvJ602cBO-ocLjvMuap0U2tuFNAEyZbwd-WJvof2YAf60DgImKOkRcB4CcEJ1tSwqN08fYrqZUC0tocQcxHhOAInGg90Y4IeY66U2hvJ6HsRt43hEGd2ipldPlCjyQ398Xjv-ZtsjrHqhi_jHU-dMEBH4AvU3fHfB3GwvHXX8CBdwvUbqZ_wNpm3nnl2s6lgRioGIfJvjh4AmZKysIDtv6TNPYME7JnDqr3Ci4iK9DwOhGG75qe1BCKeCh2ZMO-bDgaMxsH1tLLllHiXR3J7OVhOXBZ9G8X2ocLIrZfvjJHNcu98Sbv-a3l8WcsL1KwoBw.1S6pau3TjlDo1A2c_0sVqGJD9Px2uEuGxNz_MZ0fvtM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=G_ZwNEcyWX34GKyFtst6ko8QI4Hges-JEAHdwKz1fKTPsKxllEQbt4pfead1e9tWLyQZ25b4eEPTZ9VPRiM_Ue2IKqaCTYvS7qK7b01igRGuhakRtX7yWXK_tktr1e_UT9wlOk0IRazH1_U-myRwDtwVKK2u-0MdKUmyFLzv7A1bArTW53dF8FVGDn7xmXdOj8ogCM1f5BHmLBP6wMKYRsLG96DRIaFqFdtpe0By1CZ7Z14as4eTCoNSCTLGf7QTFC2zC0E_19BkNjkQOv_UgZURRmDd-FJmfB8-0xR2SuKPZTxaPLFuVGeiTmH-_C04T_yJ7_0fM8tdPrJTuxS1OZExyUlS8N8ta064r-NHC4Vn6fXVECLK2qh2jFH-JmXtdoWNYzzCSLWPCsdz_hWTNA.eUrXvmfWOKItC78NiTe2agdqcHTQADA-n1EPWzcp1ac
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",🔥 US Castanet vs Olympique de Marseille - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=YNto4adwCRye1EdApz3ArbD3Yg0eP6m5SdEFoMx2tqfZW2OWa8mcM8qdPRwfLs1sWwtgFvSkD6zySXBEb12PTLnjBD4E1Bkdmu7uDshxwJOe8Ov4oDYbYOLJ-VbavrkDP17N4jVHl1uV1wEXlc1Ssm8lldOIChVkAmUP2n4tXJ4aCx_lpO2HwrwAh6P1zth5lgNSRUbjGS5RG2dkh4IkHgP84lfcqLT0YqJYwJzUWa2DK0j1LXWNmpKow1xioxPd8DlvPjY6VVtYDRaaCxEdWMolGlOvs9UInbOr1q2u1jd81WIfZI6DXP6ZMJpuALl2FV9RMblXBzgKVaWrl888FTXAea2hxSHTg6pfOY9TqTunoaeC2elr5EBClhOraZO29P9_L02Uwen1FQst1i5KFw.T1e42ynArqs27iCZn9fmAR5GgIGLxJjMkx3f8T0Kj74
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=YURyAZahWohJT_KzhF5FcHJwJ7l5_inOZb8vB35EWkCAm-mC1WpVS0HjytHbz90ldhnT_KC4lzANLiqpQO32vNt7vs8X-J2W3riqA1JgxtjTMMiIxvp86nhxp51ottX0jasT5o4M77zFLV6KRFn-njoNGk39Clh6NVk-NawzBKJh297NNQCrGo4OzCHkDIGcaHrDUNELy7KEg3r2oX4iDoiFxYzTsyaiID-2B4F93eQIcoVXO-vqObq70bW8bcuqBO6W-zqIZafAimKm14IuTpjSqO4RK_XAKpckrUXCl30Gc47QPaR5tkvT6nBomG_06bWnFmqscBSBD6AfrzxdGai4iAF9MpY4jnavqTAx4iKZFSsZ_SszfGGhJ072n1_GGTho8NHiBG7QrimjGLE-AQ.g3CaK64E2FbvEW7f99UFeTzcWwHPEVTZpZ81B96ZPQU
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",🔥 Albacete Balompié vs Mallorca - Live TV LIVE
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a
+https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
