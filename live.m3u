@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-20 06:25:25 UTC
+# Auto-Updated via Actions at: 2026-12-20 06:30:29 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -24,28 +24,6 @@ https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Liv
 #KODIPROP:inputstream.adaptive.license_key=39bd302cdeed3710a89fb004d232ab67:9869f804ba18d7e508cbff781829221c
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36
 https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-07)/hdntl=exp=1797764453~acl=*%2fchannel(vcg-01-ch-hd-07)%2f*~data=hdntl,QjtJTg%3d%3d~hmac=327aba50eceea46c2d13a533e930da897ef1b600c339240d57346120c3efb8f1/manifest.mpd?vcfilter=287d4c90-d88f-4636-b0f8-53214a6b4b69
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Vancouver Canucks vs San Jose Sharks - SPORTSNET AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=451d417e2c3e09bfb36aeb56c99760f2:759d401cca37d7fdbde2916e618c412f
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lzphg2q9lg/out/v1/0d504a784fd9420b9d78329e1237240e/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Vancouver Canucks vs San Jose Sharks - NOVA SPORT CZ AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
-https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Vancouver Canucks vs San Jose Sharks - Live TV Live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
-https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/1bdbf4bb-cd15-4a9b-a97a-387f273a8677/master.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Vancouver Canucks vs San Jose Sharks - Live TV Live [FHD]
-https://taifood-blog.asia/embed/nhl/2026-12-19/sj-van
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Vancouver Canucks vs San Jose Sharks - Live TV Live [FHD]
-https://p16-common-sign.tiktokcdn-eu.st/embed/nhl/2026-12-19/sj-van
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",🔥 Australia vs New Zealand - WILLOW AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -78,7 +56,7 @@ https://live.msnetworks.net/ten-sports/master.m3u8
 https://live.msnetworks.net/ptv-sports/master.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",🔥 Australia vs New Zealand - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=1zRRT7tGTSDU6fh_tMsKFcQKqnIIjq8iyh00KTidvKRM_np_m5oEvWGJ3FGiWjn07WT3ESEJFdG4cFDTPRk4FgvuaLaUX4AFeqjwq4lM8bti4fRrjf4ux8KykZhWtLdr7FWS1sdZ7NaOmWlS6y44tK0RIoAljtHb9Eah4vl-0MPCRGF9lNrYl3h-jteUdj_KBbEmZjq1AD4jnMToCZ-l0wsrI4FwPgOu7LR5PcImxbjgpAR-CKz31PzoYFdmQyr3fDFptHupsjqRB-sTr8PoyiB8JvI0mbGRcHRvmAqWFAzm4mm5-llkTErQ_kEgqOGxijh9FPvDouiICRzuXIo-0D3srwm9sMtI6w9tdBPavh_e8NpUZ8SA9OC3W96uQmhq7FhyINdZU9zC09Q-raDoTA.o40yfoksnvDzlsP5XWsF9HnefZ6T2o37IMcxaf8GgJE
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=kYJ8T3VXa92NG7W5HdC3nx37b1VI7H2d2RmrV3EEkjjjVCw1Bk0jwuf_zUJ3m5f4oKywS5PLYwl7XuYilx6dbyPt-XRUeraWiQ1QqJ8OXJY_g5OTk_E5r_e8OubUNic9_-ci96HuGBYJ-_8alT9RUC-jwJgLFkrGvrN5-L6s7BwYCcYjUacQ7NuQ7m5a0VujtOGY0OXRwWhc9Tj-RxPhOEBVS445J8PCed-nK8V53tEV1sq5MNQQ6Ge05sJx2oEvu8wnAeRjAC7YLBfRUPcwDCY8rWEaZMtuJmDZH8LjdCFhq0ZxwTBGBGB8EG2ibL6ZTPOOqyLjzNdieTphBmV1PP5vdneBwOvnmy3-AovKStaOxAzFOTJLmgQKRkTlAPsk3GOlKPsOZ6O-jxBTBKmG9g.eK4cKprmdGsNDRqhi-0cKRIPLE69sO_55zqEdFvx5c0
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
