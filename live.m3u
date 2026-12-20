@@ -1,81 +1,9 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-20 18:30:31 UTC
+# Auto-Updated via Actions at: 2026-12-20 18:35:20 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Arsenal vs Manchester United - PEACOCK EN AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=9b0c3528f1177bbf40ef4eb2bca54354:239992f7f8cb597f449dc579f9aeb71d
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/d61w77wa44/out/v1/75d14d263c9646afbc2179ddf505e6d2/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Arsenal vs Manchester United - FUBO SPORTS - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=166fd8c83362f4a2913b27305f2891e5:1563b4a77c145a7b5e386d76de6b4d1a
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ojjpmcvi0p/out/v1/42dd830cfc8140aea984c2c01166fd1c/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Arsenal vs Manchester United - Sky PL DE - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Arsenal vs Manchester United - FUBO SPORTS - ALT
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Arsenal vs Manchester United - MYCO - AQ
-#EXTVLCOPT:http-referrer=https://ml-pull-rtmp-pk1.myco.io/EPLBONGO9/hls/index.m3u8
-https://ml-pull-rtmp-pk1.myco.io/EPLBONGO9/hls/index.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Arsenal vs Manchester United - SKY SPORTS PL - AQ
-https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=eXsDq9RXXLqUQkamaHEreA&e=2075749056&scheme=https
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Arsenal vs Manchester United - SETANTA SPORTS RU AQ
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=iPHoMwqbKY2mrFxXSC3SmbQAz3kZOW4gfkcbMlQlrNKoJ91SihYt66KUY3w0Ud39CT0lf60ngKi03QS6ToaR9s8fZeAF9M73Th-4YOJ_1NlF_ezl4yLa37DktbTGX97nm5TQZCthGsZFb8-cfDWAnZIJCBI0HRoyDgT_HlluANw.XA-2eN1-szShhyWIgWmdSMtz-OHCSXnn6_fSpNZqiuM
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Arsenal vs Manchester United - STAN SPORTS (AUS) AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=3be0be9af8383172bb36a9cb49ddd314:8e643415df0c9d45077d363f4b4cd105
-https://awslive.stan.video/out/v1/live/live-8572599C/CENCxHD/timeline.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Arsenal vs Manchester United - STAN SPORTS (AUS) - 4K
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=a9960eda933b3a9aa4db8ce3f18f832f:a5aeec9fee86af7b5e1c22da38714521
-https://fastlylive.stan.video/out/v1/live/live-8572606B/CENCxHD/timeline.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Arsenal vs Manchester United - PEACOCK HD
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
-https://chatgpt.hereisman.net/playlist/63040/load-playlist-multi
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Arsenal vs Manchester United - Live TV Live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
-#EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
-https://chatgpt.hereisman.net/playlist/63056/load-playlist-multi
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Arsenal vs Manchester United - BeIN Arabic HD
-https://cdn.ylpkooralive.online/cdn/live3/master.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Arsenal vs Manchester United - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel1/off-tvc?is_off_add=false
-https://live3979.zundrixmediapipeline.com/live/channel1.flv
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Arsenal vs Manchester United - Live TV Live [FHD]
-https://streamer.st/embed/pl/2026-12-20/ars-mun
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Arsenal vs Manchester United - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
-https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558657_gqzm.m3u8?auth_key=1797787109-0-0-80d27d6049b477833f391dc566d4afe7&token=d30d52ce8c38933d&device=4&platform=rrty
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Arsenal vs Manchester United - LOW SERVER
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=TXmL1t4j7PphWXp9aElQVetz6svi-gnUnsOcu19lcfmo7jQnhTfRwQX-y9svA_uoDCQMZWRZHnwNvq7HD7lYLe8L6saqviggbgqY7dEeR6X4xIvQ7pYh_ac6B1emjuk5Gq_4iuyraCBna9k08hR1ZKfgwq_eYGwIPUDt-SjWyBmlU97XaVjygHsW3iOyi7U1rz0rPsuPKxzw6uuiMFpEn-4DCAMSmprA_fp6ONoITgsVi3PEXKtgEd60wn46QgGFnSY6rtvHQAX1R-QUOO93vRt6nrDr3CwzMxgFyx-Kmo5XL0s_uW2h6X7p_98x-GMyk_4elq5ri-DwpFGlYmqJlwwo0mLF0aQhTCcxhOTMIZeBNZO5BYnNr3SzW7qFWsGVuZDEwpGuWcOioygFLazeVQ.zP5GdqQY3CRaDj_-_e9UsOmVmRTYNnQvpOoSigp-sAk
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",🔥 International League T20 - WILLOW AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -107,7 +35,7 @@ https://dai.u0k.workers.dev/cmaf/live/2109038/ILT20S5-M01-141226_HIN/master.m3u8
 https://live.msnetworks.net/ten-sports/master.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",🔥 International League T20 - UNITE8 HIN HD
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=C41GifqIAlWfw0GQjhanoAPmzeZjPJdDS_MrTt5iz1wQLQ-ceE_hmfXOL72Alp_yHn__uv5jBjdGPnzWWxUGSI-XTq3lJU6Qy_bhqEpJLJs8mM4iMMksS_ojhLFOU08khqdv5iDhbinEea4Jmet5ywZsbxDibLeKM-S5f4n1rT4.7KupVHYerg27b1ol9kwoLEYisrkRTDz47WVUINY11w0
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=Ag7JEonJW2sA4ZtovMmH7mWI9AyWgZ7GjnrjSubIMbR1lzaJIUqOfVDq3t5nFjeWHi2kTV_YWpV4rzvRvO38pr7wTJDbhCwR_UzP-BmtKprSjV2YrjzRyQqTBHox5yzJq0HlRQI6hZcWfv2UbvaYYJ6hnZlZnpshFQy-p3RbAEU.QKakfwrmRxl9IWarxZt0BhdhJtdh3LFFEHvLn6__E8M
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10",🔥 International League T20 - UNITE8 SPORTS IN
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -155,6 +83,35 @@ https://streamec.st/embed/ch30.php
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Washington Commanders vs Atlanta Falcons - SD STREAM
 https://sportsguru.st/frame/espn-401873127?source=0
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",🔥 FC Schalke 04 vs Borussia M'gladbach - DAZN SPORTS - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=75126d45280348ca5f3bbc04df19f8af:be9d906311919f9d806ccecb76309903
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/w5xh545x5y/out/v1/b716c80fc1a4443c86ac10dda8f5949f/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",🔥 FC Schalke 04 vs Borussia M'gladbach - beIN SPORTS - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",🔥 FC Schalke 04 vs Borussia M'gladbach - Live TV Live [FHD]
+https://streamer.st/embed/bundesliga/2026-12-20/s04-bmg
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",🔥 FC Schalke 04 vs Borussia M'gladbach - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel2/off-tvc?is_off_add=false
+https://live3979.zundrixmediapipeline.com/live/channel2.flv
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",🔥 FC Schalke 04 vs Borussia M'gladbach - HD STREAM [BK[
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:http-referrer=https://gavang33.live
+https://live2.zktsva.app/live/307240.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",🔥 FC Schalke 04 vs Borussia M'gladbach - HD SERVER
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4566302_gqzm.m3u8?auth_key=1797794251-0-0-88d31777c3130b763cec9c924c784183&token=b60a0a0e877addc3&device=4&platform=rrty
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/35/image/dark",🔥 FC Schalke 04 vs Borussia M'gladbach - SD STREAM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=uQTNQ9T_3NBGYLf4yE9K2TK9ogzEhE5mbL5VPBmZR3G8OjDEcEK1NWdpxZL0zho79Apne7Vljic1W8Um21OXOCaXLcFdytBXFDZffsVFKrSJ0FPPcmDRXaaZQL3Br87aWeiRHzho83tw4XuoEoonGOFIBhKu2sfgB41zdCEqkmQizkIvz8_GUGMpgxSjZmfhALXptxCa99sOVRWGY1pLSWtNvB_EA8v6pD-Ia2nrP9suWISdaCrl-CfpZj93GILXQumILbg0llG4Bl9OoemJgJvoyIxwDjy-Oh3M_WfQhv7AYOodY90qZ-RE063G_pfEfjxrV9CnCeFPeQGcQORVSCa65Uw6tBBjSS4AJBHr-EM6EvacsAz5ObIx7hybmAt5sbPC6R_6sirWOh1V7-4yftmrpQ78nSbicJtA8LlJQhA.SUVr6zgK4N_MqMvdErpwTp2rwBoz5NemCcJde9SnF94
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Green Bay Packers vs Miami Dolphins - NFL GAMEPASS - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -207,6 +164,32 @@ https://streamer.st/embed/nfl/2026-12-20/cle-nyg
 #EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
 https://chatgpt.hereisman.net/playlist/63037/load-playlist
 
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Tennessee Titans vs Indianapolis Colts - NFL GAMEPASS - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=e50aff6d1dd1cdab43cfdb4fb07b9a0b:1e6c3613e9b9e0c6c575d6fa2986c187
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/csbix1jcyp/out/v1/6165c627202e4692b14985c8ac28df01/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Tennessee Titans vs Indianapolis Colts - Live TV Live [FHD]
+https://streamer.st/embed/nfl/2026-12-20/ind-ten
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Tennessee Titans vs Indianapolis Colts - Live TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
+#EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
+https://chatgpt.hereisman.net/playlist/63057/load-playlist
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Tennessee Titans vs Indianapolis Colts - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
+#EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
+https://chatgpt.hereisman.net/playlist/63058/load-playlist
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Tennessee Titans vs Indianapolis Colts - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
+#EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
+https://pl.playlist6.space/playlist/63058/simplefuturetower92/caxi
+
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Tampa Bay Buccaneers vs New Orleans Saints - NFL GAMEPASS - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=d337254506e7975095a6cf6b304fe110:b43bde85645e3ece95d9e01afbf71bd4
@@ -226,6 +209,26 @@ https://streamer.st/embed/nfl/2026-12-20/no-tb
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
 #EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
 https://chatgpt.hereisman.net/playlist/63045/load-playlist
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Houston Texans vs Jacksonville Jaguars - NFL GAMEPASS - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=118c9199d68328e3c7749363eed4d67a:3fb7da4acf3bafde89c54d81a46b74c1
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/q4yvu7t4cp/out/v1/f53de8e45b044d8f869cd0b2b19a150b/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Houston Texans vs Jacksonville Jaguars - Sky Top Event- AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Houston Texans vs Jacksonville Jaguars - Live TV Live [FHD]
+https://streamer.st/embed/nfl/2026-12-20/jax-hou
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Houston Texans vs Jacksonville Jaguars - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
+#EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
+https://chatgpt.hereisman.net/playlist/63043/load-playlist
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image",🔥 NFL | NFL REDZONE - REDZONE - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -297,7 +300,7 @@ https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/fuqq11fxdp/out/v1
 https://chatgpt.hereisman.net/playlist/63069/load-playlist
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHmypeO5XWuJbdw7uCVQWyBncqGn5jiSO7opbwt6myqoBrO7FDPQe_Rw&s=10",🔥 Jarrell Miller vs Tony Yoka - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=J2p1zwEH9qANS-OzwTjj5u1yqTNIwY5cos2TVZhRQy-hoWLxV9geY7Cor9tcdGkk7BdPii2YQdtGNJCuTbi0IFWXdJw0R_x12GT6kArjnDKn-ZItWRzM62uSgoULTFQORlp7PT6d31MrPkwetBzF1po0hxt8LFTnBImGFevDZQ6SPCAUzHjcPktpGTK84SFQ99hc9IN1g6F2bnPz_1OZN6blq4TXRfPiC4eXTMNBV95NCLGaJs1MUSlCtuBtYpm59bi7itPKkiW3Uq4iTwgeWAcfAe3HpNhXpN4J28M1Sfdy9Zj7MdVBb48m_S0Wtr9PTYiNK_vy5bsIOYV8bfIEXfCbm8r7VEnsbFzR-VI0MqhOkqkLLuMxG83pICig5Y2JsQ3zduzRans0z5GXrOH3ew.ojOQPFXwshceMsHSixaMzAsq-mNZpWqSeTucFgxnUxU
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=4mf7yzQ1SXxc98m_WhPa1cuhtcTQKa0wREUQZFlMtGMCt2tMv8KWijRYmDtO_v0OWtCD_94yPT39y-BHrhlNOkzFAlNkCv0w76bNPMv7jrBkvQ2orDm6QFqzA_Dy8GczbD-Agbo_3FPM4gkBIK4nnWkz9BC8BZTE2_awhF2TFosbqhFn790r2nK33dHFIFZiltwlPWWlE63QZIyvuEZQxhFwTsrAyfpm2bU7zF3ZwwlocNb6rx50xU3WT0BwBz1VMsfspO_f0fiRm_RN_Hv64fdgiRj08mrnhopqaBDdYC8OtzZ9l6yq7TwcgN_d2lqWLI1pKlOD_Xx9hBTcxkyMLIt0K48gjxdl60SIbW8cGNCL0SJj1j_kzxA_xffEkZ7fFzbKnP5T-mgQWKTcJnXGkQ.-UeoprbLgAv5JbbNT8SE5mGcA2J6gk5Uc65Ge_yTgxs
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
