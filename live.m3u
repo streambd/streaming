@@ -1,9 +1,73 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-20 19:55:24 UTC
+# Auto-Updated via Actions at: 2026-12-20 20:00:32 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",🔥 Deportivo de A Coruña vs Real Madrid - DAZN SPORTS - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=4c5683e5a7665d851de41c329433c219:29439cad2620c015cc95a2170f30c88c
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/so0cjrak5o/out/v1/be81f8641b4f4d32bc5479c48b29d963/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",🔥 Deportivo de A Coruña vs Real Madrid - beIN SPORTS - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",🔥 Deportivo de A Coruña vs Real Madrid - FANCODE - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",🔥 Deportivo de A Coruña vs Real Madrid - PREMIER SPORTS - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
+https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",🔥 Deportivo de A Coruña vs Real Madrid - D Sports ES - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",🔥 Deportivo de A Coruña vs Real Madrid - ESPN DEPORTES - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7
+https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",🔥 Deportivo de A Coruña vs Real Madrid - DAZN SPANISH AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=4c5683e5a7665d851de41c329433c219:29439cad2620c015cc95a2170f30c88c
+https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/so0cjrak5o/out/v1/be81f8641b4f4d32bc5479c48b29d963/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",🔥 Deportivo de A Coruña vs Real Madrid - CAZE TV BR - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=34475edab991ad5e92548aebd710410a:501b209cccd323ac00bf5ac15b406cb4
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/3ynrpdanq2/out/v1/81fd4c26584044d2b1a1cc5b32fa9af0/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",🔥 Deportivo de A Coruña vs Real Madrid - SETANTA SPORTS RU AQ
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=G4T7BJ_AEtf8YZn8XJzIr8jWozCWoKLQ-hp2KpI2yl_yuH3JjJmP5GBUKRhuP5Ggp9hRFTuOUGpdovibqeQLpw5xx_f5AJR3xbZ7Tkxmsk8Jvp3qGuhGIy24GXNT-dHLgLlzdsWT-30H8U5H5ojURElpd0NJy_fhEcZdsVcE5u0.Dm-hVvv8Q8qUFit4icVuUCQENFmBl7q8IJQ1aGndXyY
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",🔥 Deportivo de A Coruña vs Real Madrid - TAPMAD - AQ
+https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",🔥 Deportivo de A Coruña vs Real Madrid - ESPN DEPORTES HD
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/63084/load-playlist-multi
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",🔥 Deportivo de A Coruña vs Real Madrid - HD SERVER
+https://rrty-sound.hunbiad.cn/rrty/hd-en-1-4565676_gqzm.m3u8?auth_key=1797798411-0-0-8b3f8539236e06d96ed4e33e37603cae&token=8bfcc7f628d360ef&device=4&platform=rrty
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",🔥 Deportivo de A Coruña vs Real Madrid - BeIN Arabic
+https://cp11.adabmedia.com/hls2/bein1.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",🔥 Deportivo de A Coruña vs Real Madrid - BeIN Arabic HD
+https://cdn.ylpkooralive.online/cdn/live3/master.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",🔥 Deportivo de A Coruña vs Real Madrid - LOW SERVER
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=4bPIS2aTVJm5ukSxYoSbDuf-T8HaHmhBRoWEEYluVyXMrv0-Ds25bq6-Fr-3Kfy_smesUAGKc-fZrWfyTl_sZGW0VRBRrwNXO9i7G5_7VH8wiBUl65QrV3rvysBUXA7cjkqGdjvTIoCzB3wdHnnHD5ppOaxgM2mUFFYi_S7REdhQOeI44e6KvEFQmqkeErC-MtHM0R-dcejN3P2WOPW0L0aA1rRC1s13OIqtDgGnKyIJWMgDobyYJraIYRa7IV7XoPzkvRTMwF0JbhSR4Eg0OhrRWfRqEEOtv5_0cr16zuHR-1h2elMu-sTX_oil_18IVurp7ATtfZkDZ4wkTVhiiLekRGqwbRUx5WzPPrg8GoVDlCTpUOvd6rUWlidwrDga8c7FghQKFvV0ZG2a1WOYYw.YsIiwRatIvUURDry61KgiVMNyMVd7Q_FcPl1cUi8uVE
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Washington Commanders vs Atlanta Falcons - FOX NFL AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -102,10 +166,10 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/dash/enc/48ywi9f1xa/out/v1/32245ff
 https://dash2.antik.sk/stream/nvidia_eurosport1/playlist_cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",🔥 Scottish Open 2026 - TABLE 1 SD
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=Soa0h4Ev5QMsHBHeJFYc_SXvSqfLPh5A0BZSm9pmzqJJw5_uY7uMcxuIp7hjpRtHH3DqaOHWDZIHuXQ22LZOM31Kn5S-H05_mGzsdXujHNvNbIbl5hFSMF9ljpLYlt-XLRB0wOuWghCnF0Vf4KUSDFKUsx7Ef35HLOv2hBxRo9Xp9VvGcreoKjdH71sJsVjekBQzwXCK2f_cM1-3LeRsj3LvFpXzevaZXwvqQWOeQjVWU3m-38fwb0ycOQkxPiXFiNxmINSzUwySBbDkz4ghvceBJaw3whCJOXqfxMhmwLlqb_Ho-0dfmznqRzp8lzQVHWzpaM4XYGu41gSnHyZtLwWjfsHQSs0L-qucOa-e8cpuuYIG107Cjhuo5pvCFTBG5FZe7C8vn_6VeBK6BU_E-A.qZd49K6Uvd1SXIxmj-lChQVx2AofZQRwUrkDB7ZDPqU
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=SRHCjMAs_RsvA7KwnYlyek9h9k0_w4JzZ_P8xwYgQsW7B25bk3pW3t7zRiKqSROP9OL93dUSBX9dCMfpRM06lLlEkA3IfzPQQJTryxAuNQ8wbs7Ya97M4w2QUHDuRKUTpues8u8_dTrPEx7qteVXp9dBejNbNJfB8O5kzSUiUY0e5vZHXWK-GTZaWLiZpxhi-XPYiSAUG7zSO9a24f3xy8tXmA0pKxkBw0razpMWw0sj5VImLiQqazTegmMyQro8KZ1XdPIewzsQxEBdSsrJpSY1yPhL1RMYmUaAyCEyP6WmNXEi1xsWj_g__z0MKpdVziGUgWefcfTUfTLDlnL42vKgBH684fV8KBxZzSRupF6HGmewImIfxqafWvit7GzuDZLE3zf1g64-cJsaV66HLQ.YqJL9l3hrXT_3TwDn2jmfQqE8fPMwMomkkFY-xnEhIw
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",🔥 Scottish Open 2026 - TABLE 2 SD
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=TE4E83epkindDNb3ci7fSaGvHZZtgvhkvVATtpIIVfc0sERuqkkW782InI4icP5N20mTPhqigJ_99XrtbxyId7SALzFLNHvuXOmFkdCwcDpIMD-VQK7Ty-V0xkMsTUq1ELw9a34B2j81rW_-DuJX1CFAkFUgLXyV78vMq6E1ZB6KAMyc1XJUK5pW81alhlUgUL_Q0sikrTsd4yZLg1BbxSnOYMKl_ZOe9mhFqro8tYcmNuy6z7fe91BBS4ELY7CFHObcVvZZcV3IZkkqAkkQK5LVn4Q2Atm4Ze8IQoxWr3tZhVVDQkX3tBE3KOv5U6qEYqFqbYdMfgLa5YQPNaqzsg1gKMoBTMyRLHOcG7RMVyeqrl2Eub66IgWkeSIacGmnbU8IaoYk4tkFHLlEl6gmNA.EDxCJyjCr41ZGKAUbKnFygzVmPqGtHyvuark3hBYUK0
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=yrpBKvjLFmGRNDE7QgB9frZMB-JzU6vn29Pxr9OqnSYFdBzzytj1RjNMXgyhxLjMG02ndYDRqxuHQjQnpWHzOxDML4zUlPAiJlR7ynAQJw9mW1Daj4G5IMJMCwFxIOLnxopYTbaysK6RaaFpj6rhHH1sw6OSVhBBe-hl4_PeNiTHQlnOp4pjbIeG7oQBvHiJA4YWKWISwcg6gjVSR7y8ERRS2wVZnEqKzclnVP0zUEyXiYoGwzZ_ScgAJmmPH8CK3XhUgkAxcH7m2T5lWBY2jTTwpzxDYNx8OkSdWljlhmZQCZi9hSM-eYpnu-exwEXYkECFBf29gpjN6ba5Knf2xBGXl-SysDPgMR3qdQgjSXBj6El3A4XgEyMPbxBaRkxF2nogRAhxtYJ-OYNlvzJoBA.IYnZpMeIUhh9FqUfCOHjuvNo6MVQ1iszC_JzlW2TQgE
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 New York Giants vs Cleveland Browns - FOX NFL AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -188,31 +252,6 @@ https://streamer.st/embed/nfl/2026-12-20/no-tb
 #EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
 https://chatgpt.hereisman.net/playlist/63045/load-playlist
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Houston Texans vs Jacksonville Jaguars - FOX NFL AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0be10d4d45bb364e5b05a6b5e52f7b7d:21d63d8062701db498203473caf97df6
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/socdkma1ja/out/v1/e755ffafd46a4454b24c9937bad5485e/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Houston Texans vs Jacksonville Jaguars - NFL GAMEPASS - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=118c9199d68328e3c7749363eed4d67a:3fb7da4acf3bafde89c54d81a46b74c1
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/q4yvu7t4cp/out/v1/f53de8e45b044d8f869cd0b2b19a150b/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Houston Texans vs Jacksonville Jaguars - Sky Top Event- AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Houston Texans vs Jacksonville Jaguars - Live TV Live [FHD]
-https://streamer.st/embed/nfl/2026-12-20/jax-hou
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Houston Texans vs Jacksonville Jaguars - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
-#EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
-https://chatgpt.hereisman.net/playlist/63043/load-playlist
-
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Carolina Panthers vs Cincinnati Bengals - FOX NFL AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=dbbcbd86efc0fb5853db8730158251e8:ddfb1885a1248ba17719bb22b16de3ae
@@ -292,7 +331,7 @@ https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd
 https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=REsv9jFCcxvn6-5eFa2jML9TG6S119Uzp6wj_bVV9Hz2QGAp7MC4-YeP20Wz9qGPyo0T8nLHY4Sy3EMs5r26Rfu_4iUvq0yfA4LLy3P-4Vumsb8L38nOY-SLtqXvTAhUEn4b7dW0pXWscop2HtF9Jp0zCEszUcXDRNZLwMaP_a9gNqXUE_uQvw-AoScih26xw54etckE0Wzl7kozk2DC9HcgKokf71jq0a0nru9KnZ5cvZq6Yu-QwSSG0EbgxdVytAw2yE6ContF1nzWUF-82Q9Udl5QUWJ7_9vIxVScqmfAtzLolnxoqz7tw0IZPa_f5rLBioDfQxguLTIkvjP-wImk2NfnEuhf0Hq97SEw6FV90bNKDYRMO3Dh67wJ5Y5LTTDnzZmgl9wjkiseWBPx1g.qfTQ64uLvVw1vq1ORyIx3Irnkx5dQqv1TX7AfNUDqvA
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=6gIeVn2Sz_89ueX4rMSIT446Fe1eShBrFSCavmClkpbCdurx92VDOAms0aSY79kOcH-KI2NnQJNAmhC0y2zgF45E5dS8EOFFBlxyvMwjx6ZDkFi_y4RpLxb1mBPV6aetcH0wBBsEFPuumvRfYZZllkp3nBKwB-nmR2ZEH3tN8X90IJPnFrLv17Qs228EvLpwm5u97fAmwJoehX3ocdrMhzSXa0OZnAHrPO80C1lax6usVe3fF99rcHY3ihbtrsrUYVb49_r0Tci-13bsHcmqbtZfpOFH5GyDFqVU1zKOJZ5iE7Ljpetd2WVU3hiuPAMddCExZKUBBYlnFQaOQswLqfbtKeXYsJuNjDWncthe8P3RvAU9Dffw6BVMImK6OM3ZVKVIi23dzkmUsYxEkixQfA.NIz6rz_dbTJR4w7LQOvf_OeR_Uf05ibSR8IRgnpcCrA
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHmypeO5XWuJbdw7uCVQWyBncqGn5jiSO7opbwt6myqoBrO7FDPQe_Rw&s=10",🔥 Jarrell Miller vs Tony Yoka - DAZN AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -306,33 +345,13 @@ https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/fuqq11fxdp/out/v1
 https://chatgpt.hereisman.net/playlist/63069/load-playlist
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHmypeO5XWuJbdw7uCVQWyBncqGn5jiSO7opbwt6myqoBrO7FDPQe_Rw&s=10",🔥 Jarrell Miller vs Tony Yoka - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=dH72pCSMr7BnDkB8cU0w93-0J0DS8HqiMaPnF-lFq21fdZ33QyKJ8Qfu8fFTMKwm6d9soMkD-RqMof1eHqPPbstHO3Yj57qYegZTSlTJ0oMGqJlhCHFBlyceGCP6euu3T9ghU2vEaKXuYf3nmzq7C3gWlciK55Xc1nd-l4ho2PeZYTWKu-U3mLvvWCTET_C0BCsWpNjok-fa0eVjMbQDroUo4K6ZmEfESrrH6FlHv-bxsjxEd9lSqsm_9pqRXHbfYxclvudZOTvia3w-Hrf5w9IyNaTIEygg1n-ELC8xIqNUAQWnm5L7MT2fKZAOoouzvIp01bq8mZXe0FKkOtSzsF3c_Tw3czdWyKn3v-LPlMfyOQuA4wo0X1AF9A0YAG8jyNVNB3h1WCWwmnw8w3vE0g.3702kf1lLMTvouOsnglinlvnLkeU7zlKBG8pClvKEBs
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",🔥 PSV Eindhoven vs PEC Zwolle - SPORTDIGITAL FUSSBALL - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
-https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/37/image/dark",🔥 PSV Eindhoven vs PEC Zwolle - LOW SERVER
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=s4LYY5uaX5WvJxr_PT1XE_yOXZQ_xVO5L8cLVoKECE-gZg9CdYmPZN-_93grss22c4fcktUwLIgFGpg1qXYZ2euieU-ZwOQWmWxUG4szOOZBb1L-Cnp_nm0VdyqRYgefigpz42lFaJzK_l0PjftThG0SP5EBCu4pioPE0M-uLI5UhLAcO39T9qV1pkuf8N1W5XN_kFksVOPaP0Gbov2-yWAkEAdrIA5zHzp7pV7gDe7_1Nj6PMDRbqSfpCsMnLS4lnkXvsVJYAD1GCzqzqL2Sbhq9L3Q8xAWqINIALlaJyhm7sYJl3Vfx0iTk8ZaFPEmZ8tkw4cz2P4TOc4gNlj3MRWw5SajuXAC-ClfMs41kKIu0fq5U27LlsXTrV_ZP825ZmOKEWeC2ceQMVQV9vIcgwFuOHvgHXU7RxSi5ewtrDc.xFnrjP3vJo96RDdIvZ9cwQEwC6PYdRydKVCmohbuIh0
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=69pjgyS5g2g5y8Y7ao69Efezr7YAxMQiuZBvDUBKAYTaH4xJF2wo9_FoVRVp3RfgwLQez5ZN6Y1-ZfJpYQkWEl7xIt1yFaeTNy9dNTxLre5GaGQw_bgMqW0C8U4nAi3UITb0f29dHA8MdYzkdywVhfHEzQQk7_kLbFpDKR2eVvtWOuYiBR7axjWvipr2_ri0z90NZndC6er-5oJVzEuqGZvhjLOn0LlPT2Vzj-cJK1IlJnHZaj3OsnpeR1fXHrlaiNf4XsomwhUxr_EvzTHPYc--x5P3QM9f2iBSGC1bznp6_gPKQiIvjxDpT5RD9I3qXSKdD-TWo3i4dI43bux1QOtDMmUmKRJZJlO_rJVODdJfBVs_WWC5K1d7MLBRbiB-STjTXLcLd_AhZMPeLSwrKg.MTFhQRB_9wA-lLDp-PbStZaHgMka2dqPweUzrv7YKHc
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
 # ==========================================
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="",--- UPCOMING MATCHES ---
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",⏳ Deportivo de A Coruña vs Real Madrid [LaLiga] (21 Dec 2026 - 02:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/335/image/dark",⏳ RC Lens vs US Reipertswiller [Coupe de France] (21 Dec 2026 - 02:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",⏳ CD Castellón vs Granada [LaLiga 2] (21 Dec 2026 - 02:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",⏳ Brooklyn Nets vs Washington Wizards [NBA] (21 Dec 2026 - 02:00 AM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",⏳ Toronto Raptors vs Houston Rockets [NBA] (21 Dec 2026 - 02:30 AM BD)
