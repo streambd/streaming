@@ -1,0 +1,10 @@
+#EXTM3U
+# ==========================================
+# 📺 Pakistani Channel
+# ==========================================
+
+#EXTINF:-1 group-title="Pakistani" tvg-name="HUM Masala" tvg-logo="https://yt3.ggpht.com/a/AATXAJxoVpGct1foR5mXifBQfUwKDEOfGFQESSBYEHg5=s900-c-k-c0xffffffff-no-rj-mo",HUM Masala
+http://38.101.217.46/HumMasala/index.m3u8
+
+#EXTINF:-1 group-title="Pakistani" tvg-logo="https://ev-img-cdn-lb.shoq.com.pk/prd-peg-data/default/images/logos/live/ary-digital.png",Ary Digital
+https://cdn4.mjunoon.tv:8087/streamtest/84M/chunks.m3u8
