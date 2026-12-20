@@ -110,11 +110,11 @@ https://dpv6ceilvhyrw.cloudfront.net/en-sub-cc1/index.m3u8
 #EXTINF:-1 group-title="BD TV" tvg-logo="https://iili.io/CjUVOHG.th.jpg",Bangla Vision
 https://tvsen5.aynaott.com/tgUzrtunAFgd/index.m3u8
 
-#EXTINF:-1 group-title="BD TV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpLHadezgXahsoVDya0qDQXw81vBZjEgKwQSnyc_m_YQ&s=10",Jalsha Bangla
-https://dish.porosh.com.bd/hls/jalshabangla.m3u8
+##EXTINF:-1 group-title="BD TV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpLHadezgXahsoVDya0qDQXw81vBZjEgKwQSnyc_m_YQ&s=10",Jalsha Bangla
+#https://dish.porosh.com.bd/hls/jalshabangla.m3u8
 
 #EXTINF:-1 tvg-id="019de785-3978-7f99-9708-4a0d34e53511" tvg-name="Boishakhi TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_8a69251df11b66c4e85e7a2fe6d89286_playmist_boishakhi_tv_400x400.jpg" group-title="BD TV",Boishakhi TV
-https://boishakhi.sonarbanglatv.com/boishakhi/boishakhitv/index.m3u8
+https://tvsen6.aynaott.com/AfafgAdoetRtWZM57/index.m3u8
 
 #EXTINF:-1 group-title="BD TV" tvg-logo="https://i.postimg.cc/Zqgx8hm1/20260430-184013.png?ref=skym3u.dev",Channel 1
 https://drk6xq0vhn.gpcdn.net/hls/channel_1_hd_720/index.m3u8
