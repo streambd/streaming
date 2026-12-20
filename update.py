@@ -60,6 +60,7 @@ PLAYLIST_TEMPLATE = """#EXTM3U
 {DYNAMIC_UPCOMING_MATCHES}
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://iili.io/CjUgT6G.th.jpg",T Sports
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=_DQlaxhv7JBkoc2Ku4O6fNfGqGeBzSOSjVL8NTBqe3xxAiRJSMgJwSd1NeEzv8SOp9EAWLe-umbvPX9MA8nDCPzmw-3k5JyBJH_84-LhmJtwJkq7s9hvyLe1r-vSqsKWrrtObqB-6MKdvdowq_fu9n8MVzcjHxYpyoV5enwO7Hs.e-zfDQYu3t_028IzusORdEuKX-bC3jfVedkuH4E7DZQ
 https://tvsen5.aynaott.com/TndtrtnuAfsdg/tracks-v1a1/mono.ts.m3u8
 
 # #EXTINF:-1 tvg-name="Willow TV" tvg-logo="https://i.ibb.co.com/KpXz60d6/images-17.jpg" group-title="Sports Live",Cricbuzz Live
