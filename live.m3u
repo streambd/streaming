@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-21 07:20:25 UTC
+# Auto-Updated via Actions at: 2026-12-21 07:25:25 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -36,13 +36,13 @@ https://live.msnetworks.net/ten-sports/master.m3u8
 https://live.msnetworks.net/ptv-sports/master.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",🔥 Australia vs New Zealand - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=LeduCaSpg-D1GISWytOy-BwMKL5wh0USMY-cSCe5D9ygFWqzaq_Fi1EFmrh02YOttIEbhVw_YHRIbdSNEgn6shX2RjPKPtY_0isxOS1s3ZM_XfNnft_URBSx7NNgSX8loaTOHbjZ_4IHp9ZMocqclwIq4HsDT4zpovHK-Oj3WWwSP0tw4IqfMx16wk6Gi8WcpS1EvsJwszbNfWQJZ_mRUv6uwE6KDm3cy3tP8ghOo8AEwAsVMpU_7DUOGyAZxvh6-03o3tdQoavtrXQri_Q5lmO90kDgGrQVRhju6SF0codflcLgfRdsTxpvgcr3Prp8mzM9BmEZ85dpfRpNS5cQT4zZlbOWy3RUlqIPD84ebBprfYtiurqzXZ9vkdMa1bQPue1WPzpW0c-9oFYbuk37ww.YPzCHY2eyTSTXIQnGVIgvdVp8MuUww_n5kNBjLY3DFg
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=1vgBgFW4H-zQGRw6sktx84Me4cL49SqHz-3cBuT6TFL1B3v9zgGam6SvnM87izSRz9tj1XgfLPPB26LmwrmFWReQK02Sd7RemMn_Bh8uK9CYkVjdKtOiRuVCJyIj7TmbFpi5BNdfQzQElSCHc2I0OPgYFaLztwh7lcgxClCZATJkXddq3DK1qKtT-iY41H-7nNffXncR2hDyXiT4X0UIJ0uaqJxQNuVhs0sYvEJZWDDyRFNWvR7McGiKNjE2dB91fuyVIPUgXxQXZLWmAi6GH4jNRr8Z1ypMbV2yAyYDvCtv0eI4-iqDKGmigzMRpdDqR4-JUvDQIMJdkioJOhyMZdKQj2C3yHowOWu4pN1wAZHPGz7ENqvuKMfBdodBFCqR9AF_piGNihY5mtYW3SMjUg.t2V4qPbxvAOc3mYCU5fLDyLumrGrX_7aUuc_0NSSLcQ
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/39831/image/dark",🔥 Canada vs Uganda - ICC TV AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=39bd302cdeed3710a89fb004d232ab67:9869f804ba18d7e508cbff781829221c
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36
-https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-07)/hdntl=exp=1797850853~acl=*%2fchannel(vcg-01-ch-hd-07)%2f*~data=hdntl,QjtJTg%3d%3d~hmac=db48f4e09f6aac148ac76c4c1037bf7b83e6dc97640812f5d3b3bb17535987c4/manifest.mpd?vcfilter=421ed29b-76d2-4d03-b243-03d35de0a6a0
+https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-07)/hdntl=exp=1797864936~acl=*%2fchannel(vcg-01-ch-hd-07)%2f*~data=hdntl,QjtJTg%3d%3d~hmac=d683ff8f83118d632c6fa8be0b6762b5d26955da52d89f521c6aecf84913890d/manifest.mpd?vcfilter=e8a2a594-095b-4d70-abb3-08f7b26a0fb4
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/39831/image/dark",🔥 Canada vs Uganda - FANCODE [IND]
 #EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
