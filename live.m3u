@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-21 22:55:25 UTC
+# Auto-Updated via Actions at: 2026-12-21 23:00:53 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -26,23 +26,6 @@ https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 Texas State Bobcats vs Western Michigan Broncos - TSN SPORTS AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 Texas State Bobcats vs Western Michigan Broncos - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
-#EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
-https://chatgpt.hereisman.net/playlist/63163/load-playlist
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 Texas State Bobcats vs Western Michigan Broncos - Live TV Live [FHD]
-https://streamer.st/embed/cbb/2026-12-22/wmu-usc
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 Texas State Bobcats vs Western Michigan Broncos - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=gwFU2pNi1KvUX9Wk1IFdxLDFY8a495g1O0bYQwlhV88a_sDQkb5J_JAUoK2DixK63R1y6cjeZf1hU9_adVSyYl1Z_5MBvlD3ov3plSlS1UHf6d0msXtjNRTmauFhJDz7shu2K1cvCzyZkj3yPfqclgh6poU4SytuTBDhKym78WNWVKrJNyR4ijn_3J8CKHDewukpUsvPIoM0Kh527-VDGOt-cPg9MYRg1k1X5k3G6kVAf_B8kN6DjXx7P7tkhVO02uTpeJ5e_UtSwk9_T2-OfrtG8jLu446IQxFPau5RM6-uPhgyvbxIxvSeqNzv_RMvXeAUw_jfz4C1RIQ5xCT0EoVsQYOoETVF8O7EziJ90IkTkfpBPkGWEr6ShVuq7U-uUkq38nFgHZ947x99axaI6w.O-2FaWIvc7iUpJGcAf2mL6a_1BMPNUI-bcJc5S03AzM
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Toronto Maple Leafs vs Washington Capitals - PREMIER SPORTS - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
