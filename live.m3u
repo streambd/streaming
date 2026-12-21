@@ -1,47 +1,9 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-21 13:10:29 UTC
+# Auto-Updated via Actions at: 2026-12-21 13:15:29 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Melbourne Stars vs Brisbane Heat - WILLOW - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=00ba1246b8dc4783fb36511dc0333e1f:0626f88483f3aec1592f4ef815b92ebc
-https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ofvvguo95r/out/v1/ba44a38786294251a32bc59dcc215d2c/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Melbourne Stars vs Brisbane Heat - SKY CRICKET - AQ
-#EXTVLCOPT:http-user-agent=Mozilla
-https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Melbourne Stars vs Brisbane Heat - TAPMAD AQ
-#EXTVLCOPT:http-referrer=https://tapmad.com/
-https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Melbourne Stars vs Brisbane Heat - WILLOW S2 - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=ce9ed6327283800ba15d04f215906084:b9e0ce8befa3c427df393476f18047e1
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/rfdnkkirbc/out/v1/eec7c7ea0b5a40ae8c15562a1579b5f3/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Melbourne Stars vs Brisbane Heat - EUROSPORT EN AQ
-https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Melbourne Stars vs Brisbane Heat - PTV SPORTS HD
-https://live.msnetworks.net/ptv-sports/master.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Melbourne Stars vs Brisbane Heat - TEN SPORTS HD
-https://live.msnetworks.net/ten-sports/master.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Melbourne Stars vs Brisbane Heat - FOX CRICKET FHD
-https://streamer.st/embed/247-fox-cricket
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Melbourne Stars vs Brisbane Heat - FANCODE [IND]
-#EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
-#EXTVLCOPT:http-referrer=https://fancode.com/
-https://in-mc-vod.fancode.com/mumbai/4251274_english_hls_fdeb4c1c1959729_7ta-di_h264/index.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Melbourne Stars vs Brisbane Heat - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=4Pj-npi1TwYvtIwfoQai-zc6li0k9qW1bSnevxzGSNPS3wmyRH4jercTNEdRCATZF8LLM4uyk4HZacCIXekOoEQmuJDKWe2Gg4V5IBLTmZ5Cd-c5nxd_8OUC_ZJNUcXxC1PkCuDISJyKTQ_3qAc08kSfcND50JI97Hp18g8mrn_68PWv6l5E7tncyS3GHv6cw3kMNyQfGGT7kVI_s6Uj0xl17-jRZQPDwq_9iSBDxUKUKL5UV2Bfe4PoW4vkho5_uASPB-40orczwFCERyBDWCL0I2oSQg3rPjQEFzETUEG2HLA6QPYnpPb3hpTl4O4tXFqFKkqnyi5D8bpYdQm_5xIMKrCKNxedrY2IVhDoB1YAn4tsQcPt9Wm1tDu64CNrUkWxWKLDDFB_26V6oMWcmg.zX5B-Z181JMJTBMraZ2KkvZgh67ee6WheEgzbSLW71w
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - SPORT 1 DE AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -57,7 +19,7 @@ https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
 https://streamer.st/embed/sky-sports-darts-33944
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=3cO449xvN7JcGJdzHTwyrEap4DrnQZLaCW3Z5HKycJLS_4gCgYp59pKjMbRUQeBFGabHoJjeNINOjsJJ20mPGyzsq0z8qMyJeOQGdcgjdChJxOkzWislpZtI9YohQdypUhlv9dyLfIjPyqObtqEtRyKbYD2A2Yy32wOGpPRGkEhiWC8IUOwwLb1iT4jTmcUGdZDlMrh4kfTxpCDKMuHF9JSv0066SveDQJiEWtZMoLGoDchFFxxzmzu5oV1aaZtgTi4OqLB0M2d1Cxw2-ECfXzIr5kfhmwclJQym7TVzJApibG7TiXWuxB-tndRda0I5j_S5TNN3XyQvzmHv9gmraA9TGTn4eCaoefbMP76QIw1PiVpIbCMkAPQo-YPRNTChwlS0GWNBzL39_xVkb4un9w.4P03edcqMdv3N3mO6ZR2iomn3OhjcvsOODtFBMlwml8
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=hzMC2pDU-LMm1euHA5ThG-h3rDbuQesrf-SX9TQfEkDdLBmXPv-Ds_NopCT5J8S4-udiO82Dcap6bc6fzOV2ziEAldawdZlgQP-zWTbne-3HX9-vEtcw3i9OZC1xWMh2CVCwYije_tHxiUU2bmm5wR6RxlVyXDPV_nAdw-1o4cxJ6Nu4r8AcTE0j68H6cfLlUD8XTfgyFL_V-ZEqx_2wSE_gTlZ_A5TvUc5vr3YXcLYsh98tEeIaU9eqHtPTtVXzxUsxRx05cbLaMB1_4H-CLOnc5k4J-jb5HwJ7P6dFaxsYLYm18ps29IHUaKDDbjpnR3lud5oHdqdN4Fh1-4sp9VWgh3G-5kXfy-5lFxDwawZ0HYIO-knPuQimQUhlaHa1j6Gwo9Wh3UBpNvuibERNjQ.JCdRgDcbo22tKz_z2SvRTty_od9FJ59FuIbIiuZglFg
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
