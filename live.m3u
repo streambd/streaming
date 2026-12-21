@@ -1,131 +1,9 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-21 22:16:27 UTC
+# Auto-Updated via Actions at: 2026-12-21 22:20:29 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Chelsea vs Aston Villa - FUBO SPORTS - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Chelsea vs Aston Villa - SKY SPORT PL - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Chelsea vs Aston Villa - FUBO SPORTS S2
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cj9ylmqsf0/out/v1/0ee8b60f8f9f4da2a4ef153a1c5df21b/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Chelsea vs Aston Villa - SKY SPORTS - AQ
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
-https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=Dxx13S3dlOjavbRFqRtQ6g&e=2075285630&scheme=
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Chelsea vs Aston Villa - SETANTA SPORTS RU AQ
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=ZyvFlSN3zO-Rvle19fmPZxkwuBLKbdyuoOAndxbAYyE1rs8d4EUuHFqd1gup55aGJkLJgIjN4axLdKsK3LIr6i7Ky_Em2NVz6S5BclB22N13Jf7BAsveO-zaxvYlj5DtNp2dcVaJ3lRg7kHYm7dW-SikMnWb1Ow6xhN57C-mhTE.WPcfkntGAJJdum5_vpSU52PjBU-W0QSmS80SoEHSTdo
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Chelsea vs Aston Villa - Live TV Live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
-#EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
-https://chatgpt.hereisman.net/playlist/63168/load-playlist-multi
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Chelsea vs Aston Villa - HD STREAM
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
-https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558673_gqzm.m3u8?auth_key=1797885819-0-0-8d48cd0ac59a69e1c2d36b9592b932f3&token=495dfb93ce059f12&device=4&platform=rrty
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Chelsea vs Aston Villa - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel15/off-tvc?is_off_add=false
-https://live1.zelvarmediatransit.com/live/channel15.flv?wsSecret=105cf77eb16cc9f33574d8c58173d153&wsABSTime=1797921221
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Chelsea vs Aston Villa - BeIN Arabic HDI
-https://cp11.adabmedia.com/hls2/bein1.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Chelsea vs Aston Villa - BeIN Arabic SD
-#EXTVLCOPT:http-referrer=https://lferda.publicvm.com/
-#EXTHTTP:{"Origin": "https://lferda.publicvm.com"}
-https://lferdaa.publicvm.com/my/1/index.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Chelsea vs Aston Villa - FHD STREAM CN
-https://pullal-ibo.njyg56.com/live/sd-6MwdqQiHdu9fWWuGtE.m3u8?auth_key=1798228460-0-0-f8a3140a8eb51553837feb92191079dc
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Chelsea vs Aston Villa - Live TV Live [FHD]
-https://streamer.st/embed/pl/2026-12-21/che-avl
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Chelsea vs Aston Villa - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=6Z_RiC_nmFjp2pfqVps32PxQPrRVg5OnV00NXx2WPcJSH6wt1XnZyygQiEGjiPIEua2OrziVkvjh1NWEnwgSqqTjnDCeUltb2uxLqAfNxBO8VHIuwC3HcSgmi9kKhH84KrBELuF_ZC4C3x5G0VoMmxDe46lmwPtY2ff_dHAoKwSfVmsGyH0lWs2PWa8NfE9L.Unua5yLYEi7ua-oikuAsiTKVgAEskzMne0LSkD-uFYI
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",🔥 Athletic Club vs Real Betis - DAZN [Multi-Audio]
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0b82e9e64b4832929b7f3a7f7269baf7:233579bff8aef9a3dd9d7e3cf0083208
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pzxzsmkdxs/out/v1/ac51a6d16a804570ac12012bb950df89/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",🔥 Athletic Club vs Real Betis - PREMIER SPORTS - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",🔥 Athletic Club vs Real Betis - beIN ENGLISH - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",🔥 Athletic Club vs Real Betis - D SPORTS - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",🔥 Athletic Club vs Real Betis - FANCODE - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",🔥 Athletic Club vs Real Betis - SETANTA SPORTS RU AQ
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=fL7ryF8AyyZ3XSsBJIHV1VciFM89I-dJRUJdzQ0Mz3zf3woNYEdBmrOfdUo--VzIVyyHsvWR4Xc4vP6z61UZc-2PvCED3LQzsShPMy7v6hz7P6WknF2T1UBLg2ZtzB6XxZ7ENuMCRqSFQLfAX040z4-L3O7ZMR1-CicxHJtzdk8.Dl3NN22zplU6cW51HJ9S23ShV1BjA3CxdNZJiwd_2lQ
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",🔥 Athletic Club vs Real Betis - TAPMAD - AQ
-https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",🔥 Athletic Club vs Real Betis - Live TV Live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
-#EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
-https://chatgpt.hereisman.net/playlist/63164/load-playlist-multi
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",🔥 Athletic Club vs Real Betis - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
-#EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
-https://chatgpt.hereisman.net/playlist/63164/load-playlist
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",🔥 Athletic Club vs Real Betis - Arabic HD
-#EXTVLCOPT:http-referrer=https://lferda.publicvm.com/
-#EXTHTTP:{"Origin": "https://lferda.publicvm.com"}
-https://lferdaa.publicvm.com/my/2/index.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",🔥 Athletic Club vs Real Betis - Live TV Live [FHD]
-https://streamer.st/embed/laliga/2026-12-21/ath-bet
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",🔥 Athletic Club vs Real Betis - HD QUALITY
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
-https://pullal-ibo.njyg56.com/live/sd-6MweaGyxB8RxuX8NAJ.m3u8?auth_key=1798228460-0-0-e7717089acdf22d775c5252556295024
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",🔥 Athletic Club vs Real Betis - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=Hb6UNeC7MB3NUGPfIqHahBiXQ7tSdc9jtSLuYRZdIDluMC4syOago4svJFujfaSpCUrNU-BP291uj2l2iOryX0FYxsOoRE2zqTrevqdfOPmf6e15nnpGbrk05TRCMtt-N7US10j166z4Xr_7Ka8RhEzLmOCCGf_RJahTfoVQW1jhqljzMBUBRV0UC22HEQHE0-icRs-YljD1ZTUwXn7i8AixBjcOy0GVtvltZldkRO5OKxhfi8Ii4AR_f7zWqC2rPCNzLDvELdeM76esNz3243nnBogN4pvvhdfV9mEm4xK8F1lAUxxpPqlCdVRHydQlEwePOFFHjpv7GMLYsP1AoMCYsaQjOizPbxcDDjS76fbLqrUyCr5QSdW379BxEEqJ8W0V9Y6TFD2xKLrODmZsH6M-P3-ewvXzQ9e7S8aysB8.UtU45I_IVVnynSa9M4GL1cNAK0QHIlYgAVNWl9q86fw
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - DAZN EN AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -146,7 +24,7 @@ https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
 https://streamer.st/embed/sky-sports-darts-33944
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=GW0Jd_kwKHA_hLYGKmKEjUAc1KkogInxT9vIjHSLDFUrrG1Bw8kXOZN33hzHgaMdjN9XopTozzjemH9EA9nwKad4aD9niTWWloZ-V3B-fDHO0fyqEj8NybM9YiIefp_yyxKx8Ma8iniY6l9WPlykqN2iIyI2sYtQj6g0KPLjC6WpwJ0r09kXVRKMaBMrvLIprBqL7KdqxoCBdVrm_u21grO4CPkl7rKfAIuKS8AYtQjk2hfPcjPDNgo5kwETgsEvBl7hoqSnax4zDJzldKE8-Yu0k08AGtsqO0sgyu12p0YjUUM82maXYIvW0YLCcfowCNH8FACVv1hGsaBMQbHcCpIQmyMVbDe_vlVw6-3UlbUV22NZriLUhJm5oYDjsrRDg9HKnb7TGxT8DcHqOZRpHg.g0IX96A1zQFy4naEQcPqlsiH-Qh-mKiUhuA7Uwdg-xQ
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=JIZPwNOwOblqaGxliO2BYBTxkn_gp6c6Uvht3WBrsHwF3eGovWSqMpGKAN9SCvX98W4f5_D3mDg1LOAq9hJHewIeok2bNACp2yq0yCN38RNDcT5_Qp5Vp7o8yylxC9B1ORhvMMQz28rOQwslWTmR-JSof0ElknYAxACV8Ot0mclkbvAA4HaSuBnyyv9Tj9e8vvgD7wLFomH3GH4qfhYj8PygrliAkKC1TaaG5n-DyixOh8JNEk2TBQKPLOXkK88WXZr-dXhJCOT18X8cMZPi0rvqN5lSv3CsonzBwyVeHQ-OKOVQVGAyqeOCEPtrQZCqrWod_Tj0A9W8IVVhaieqi8bdlzJjOWJ-JijF_rlirAVMQcb8zOwgU1Gl4uIOybt3y2oEhunvFaIHYYRi0bx2EQ.DOnP6jkoo_Fj597wqMltj6dUfb5PS7uLktTUuS16SVY
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",🔥 Famalicão vs FC Porto - D SPORTS - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -185,7 +63,7 @@ https://chatgpt.hereisman.net/playlist/63163/load-playlist
 https://streamer.st/embed/cbb/2026-12-22/wmu-usc
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 Texas State Bobcats vs Western Michigan Broncos - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=_uYMWS7UVNpdal-GZGDqaph2THj2mSA3rk73Az6s5IctNM6t7CO-cXFDmLT0WJMt2L2-eqUs3r68LtxVPXNkiu7S9DtF-L_XPKW-VmZAhb9CAO_J8op8aoGFv30kSVybhUAq4c_wl3VX8SDNExH227bHQ3sNdgKuun4V5GqMx0CbwSL1UrjbEyanThHmvYrR97iiulR8nZ0-20B7-mR4kh4csJabvEQISw2eyhKn_h3QzgrRjBdGnhPbPdRTMMgqqnYFymlbrBWmU7zobyzeSNM4huAzc4TYSjrAMIuLsLf_iGasaMSfxDrlA-xm1nrJnOuY1dsEZzsS0lLyxMcga1VxxJ7OmEtAKsJpuLfjig57Q9ttbjJMLzIChykWgpfjHYZ2UFQNpIm_Pq0oNlOHWQ.0a6l8157eyK9H4NVCoO0-uWcLmJUUQGdJcSnkcJljjU
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=58WH781uOBj8t26p64M40-wsGxi1GnQ4wvF0tZh_tJhSTa5f6GkM6Y6e9qR5_AylzqxGNMNWoaTW87wZXdYELcbuHahxUqgKpnb2oDxx_CQI8p0Dv8xsEFE1aUBItYDVsOpC4ZzHikxDCz7kUv7-_pGbYsDMHbFNofIf_-_kxtua-gDxpXgko0J0TC_zJim_29slmaniinylTYkvTHzQuI0llgTV7769aXrY4aSQTEKxXJzkMaa1_v6cz6onm7x_FZjYTS8cnSjs7zDa9r6jxSa4nW_B3bNhazFHtA3C9aPpLWreQ8jTgGs2fxLy7sv-bisEncHmFzWB-UAVdQRLKud7jxR3LLKKKFlKH2Q3_egk3ehVYKwHWQHB1CNtWsoIMIi1RydsArad07G1Jkdgzw.bbhRIOp5jBzBbAx_aAwZukY8mtu_GnR3dxIF0kG1ejA
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Toronto Maple Leafs vs Washington Capitals - PREMIER SPORTS - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
