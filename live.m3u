@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-21 02:55:21 UTC
+# Auto-Updated via Actions at: 2026-12-21 03:00:36 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -80,7 +80,7 @@ https://live.msnetworks.net/ten-sports/master.m3u8
 https://live.msnetworks.net/ptv-sports/master.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",🔥 Australia vs New Zealand - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=LD2sMbJdMkJBTkoE1Oj5Te2uz79Oqv0dyMja6BIUZ5uR6hJ8-gE4OY17stwg77O8WDylBJIrzIOa37InclqAnyI0X2u95WUZwC_7_I3Ht6stTiWl1xRseyoCIQSIO_dAzTqoXYQ1KUoNnBwO3X03h27YzvbMQOJLPq92j_gK1qf5ZxuDzFYq7HadSJ8iR2aiCjT5xG2nZvq8fHvxyC29NHa5MmN7H7-hb34ij1zT4RL1f1myXjE488vx9a3Dk01ZaBPX8_LhvFmJKT_Zei64fkJaQLGRLWyuvITY87qAOoVEx0a0IrU588enAg6wZh38a_pi7tMsx4HypA5X7j7RvPwPQUYPchaqpeAadQpqR75GaV77mOccolZ_5e3lP2ziorygAFGLHCDMVdaSGCyxtw.VkSfata8twOokKUNciZTHrLqaWZIcvg3fHYdRLWBV-E
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=KahaAE3R-mPZO80C2Q30PbBw7H2wE-ma5lRrGZzwI0SU9sEeFtrVzFhdaQQH8BKi8GGdbynyhwwCNwJbJlTXujTQ7W-kfs9tcdWsJIDk6IM7FKdqJiSIw1rWQHMKetFYJbDx8Lim1CPg80wwT8p4wu7uiUhKDBJZflniHVE4IhtpQOmZh0DzdoMB2BVxsG9RuXUI6gAf6Div6cdwm7X43BCfOzOehkyTjiv6AsPxrdLcOhAYJoBtN3RdO5aDwcd1Mv4IdEbM5Qib83eH6st8B2nWGXe9pWXKqWKNcZFd2mu_qpc38iDGn66r5AkN2JIkQkhpsWBCBhtGDPd9-fax5dNAiShOYT0CR4k7XaaKZnn4MhOhsFoiDB0rb_agRMXBgOv8gtxUeYunmomGJQg2mw.spGYGPE9LR-1mj1iklCAcxsSqFeu-UjZ_hS559jufNg
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Boston Celtics vs Detroit Pistons - Live TV Live
 https://ppv.ppprb.workers.dev/?q=Qm9zdG9uJTIwQ2VsdGljcyUyMHZzJTIwRGV0cm9pdCUyMFBpc3RvbnM=
@@ -115,6 +115,17 @@ https://ppv.ppprb.workers.dev/?q=RWRtb250b24lMjBPaWxlcnMlMjB2cyUyMEFuYWhlaW0lMjB
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Edmonton Oilers vs Anaheim Ducks - Live TV Live [FHD]
 https://streamer.st/embed/nhl/2026-12-20/ana-edm
 
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Los Angeles Clippers vs Indiana Pacers - Live TV Live
+https://ppv.ppprb.workers.dev/?q=TG9zJTIwQW5nZWxlcyUyMENsaXBwZXJzJTIwdnMlMjBJbmRpYW5hJTIwUGFjZXJz
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Los Angeles Clippers vs Indiana Pacers - Live TV Live [FHD]
+https://streamer.st/embed/nba/2026-12-20/ind-lac
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Los Angeles Clippers vs Indiana Pacers - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel25/off-tvc?is_off_add=false
+https://live200.kravonstreamdelivery.com/live/channel25.flv
+
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Milwaukee Bucks vs Golden State Warriors - Live TV Live
 https://ppv.ppprb.workers.dev/?q=TWlsd2F1a2VlJTIwQnVja3MlMjB2cyUyMEdvbGRlbiUyMFN0YXRlJTIwV2FycmlvcnM=
 
@@ -125,28 +136,6 @@ https://streamer.st/embed/nba/2026-12-20/gs-mil
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel29/off-tvc?is_off_add=false
 https://live200.kravonstreamdelivery.com/live/channel29.flv
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 New Orleans Pelicans vs San Antonio Spurs - Live TV Live
-https://ppv.ppprb.workers.dev/?q=TmV3JTIwT3JsZWFucyUyMFBlbGljYW5zJTIwdnMlMjBTYW4lMjBBbnRvbmlvJTIwU3B1cnM=
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 New Orleans Pelicans vs San Antonio Spurs - Live TV Live [FHD]
-https://streamer.st/embed/nba/2026-12-20/sa-no
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 New Orleans Pelicans vs San Antonio Spurs - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-68/off-tvc?is_off_add=false
-https://live2686.quazrixlivedelivery.com/livecdn/channel-68.flv?auth_key=3000001797798273-0-0-c4c2d5fd0646cd25d5792e16c789a862
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Atlanta Hawks vs Oklahoma City Thunder - Live TV Live
-https://ppv.ppprb.workers.dev/?q=QXRsYW50YSUyMEhhd2tzJTIwdnMlMjBPa2xhaG9tYSUyMENpdHklMjBUaHVuZGVy
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Atlanta Hawks vs Oklahoma City Thunder - Live TV Live [FHD]
-https://streamer.st/embed/nba/2026-12-20/okc-atl
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Atlanta Hawks vs Oklahoma City Thunder - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel25/off-tvc?is_off_add=false
-https://live200.kravonstreamdelivery.com/live/channel25.flv
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",🔥 New Zealand Women vs Bangladesh Women - TNT SPORTS AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -187,9 +176,6 @@ https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/qmpdzckwa2/out/v1
 # ==========================================
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="",--- UPCOMING MATCHES ---
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",⏳ Los Angeles Clippers vs Indiana Pacers [NBA] (21 Dec 2026 - 09:00 AM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",⏳ Macarthur FC vs Central Coast Mariners [A-League Men] (21 Dec 2026 - 02:00 PM BD)
