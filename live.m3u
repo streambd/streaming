@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-21 00:15:27 UTC
+# Auto-Updated via Actions at: 2026-12-21 00:20:26 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -34,13 +34,43 @@ https://ppv.ppprb.workers.dev/?q=Q2xldmVsYW5kJTIwQ2F2YWxpZXJzJTIwdnMlMjBVdGFoJTI
 https://streamer.st/embed/nba/2026-12-20/utah-cle
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Cleveland Cavaliers vs Utah Jazz - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=jS68pYuEZBWihRa3LGpNYF4IWZjUliM8offoe0ew9SEiSpnz4c1bceqPRhVhnuyYwBfI3znmhmwCoPZLAmPCpKTy59TXqFPE2l_b7Qv5LkvvgIy_JQveigzrX51EAkwgDgATfRGdLzd0jkYEMpyofTs3SDzNIM8gSQzB9RSMDfv7HSUPaW-aIh4KCZojjYBqkUQ1NAd1W4ADs023gIswknsCUNjCXILDqLB_-S8Jgtev7w1m2kGZw7mzNwbhklonvK6zEICwjRBx_kxpzrsNK4NRvkSEVMlt8XTd784kMHIAsY4CDjimvjFe8Kb93udi4jL0YdKwmpPxrY3J6q9ZL-SiouDor_cNMrX3f9v-bpSGh2rPsz5m7DiFRVfpn4csL6BsAkrb6lETAOiw49O90A._zXknW4SVsMkiY3mp0Yb8jT4w6DRn8OgKH7K-B_VB4k
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=agamrrXfiLpsIooL5tWKFUElOvK7SUFpuDEv007MPIPFBTPJde5r-dKYkfuQH7na-rPYxZMkfmM46CWVpanT_qG5lFnj9bz_yRNMPnrm2itX0iuwenvpMNO0Ku3NPDkmsJXGFFzenK0RQPqOftlu_p-t7hZ9ogsBljhM6PmGmyyUeOYTcHTyD6ed8qgttlSI3KvZ8iDdu1UA_j_sTh38ayGcsxaUA-fwOMghjIa-H-bkYCmRop4vw07BeD4ozJCUd13uUcEDfBXHrUscsyRZG3uvQeQjwg60Zwmf_qLCay7m7MhWcRQaNzTBqhYO_aHNuhd4Nbyl-GG0lHLZAplSo7UcT5sizdaSrrUeWUkdsE3JASkccvV5_Efk8iScHzPOt25jrxcRfZkliaDuUj80BQ.tKtqIxNbfbISywkFMWSSHf4-mcz6OoFDlgRPC3xI_h4
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Cleveland Cavaliers vs Utah Jazz - SD STREAM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTHTTP:{"Origin": "http://www.fawanews.sc"}
 https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/24907e9d-f943-42d2-a5a5-c26cee2b0cea/master.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Miami Heat vs Sacramento Kings - NOVA SPORT CZ AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
+https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Miami Heat vs Sacramento Kings - NBA KINGS AQ
+https://digitalstream.nba.com/s/q/iq__3AZSyYZ9yHmbHzqEXswuYnvguLun/rep/playout/default/hls-clear/playlist.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Miami Heat vs Sacramento Kings - NBA HEAT AQ
+https://digitalstream.nba.com/s/q/iq__rFdaoGgjfL7f6v9xGTYNZ3rrtkg/rep/playout/default/hls-clear/playlist.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Miami Heat vs Sacramento Kings - Live TV Live
+https://ppv.ppprb.workers.dev/?q=TWlhbWklMjBIZWF0JTIwdnMlMjBTYWNyYW1lbnRvJTIwS2luZ3M=
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Miami Heat vs Sacramento Kings - Live TV Live [FHD]
+https://streamer.st/embed/nba/2026-12-20/sac-mia
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Miami Heat vs Sacramento Kings - Live TV Live [FHD]
+https://streamer.st/embed/nba/2026-12-21/chi-mia
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Miami Heat vs Sacramento Kings - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel45/off-tvc?is_off_add=false
+https://live1.quickscoreboardz.com/live/channel45.flv?wsSecret=b7d0c3fc4db21608da3e71cb9c2f155f&wsABSTime=1797841451
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Miami Heat vs Sacramento Kings - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel27/off-tvc?is_off_add=false
+https://live200.kravonstreamdelivery.com/live/channel27.flv
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Detroit Red Wings vs Tampa Bay Lightning - SPORTSNET AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -222,17 +252,6 @@ https://chatgpt.hereisman.net/playlist/62551/load-playlist
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 New Orleans Pelicans vs San Antonio Spurs - Live TV Live
-https://ppv.ppprb.workers.dev/?q=TmV3JTIwT3JsZWFucyUyMFBlbGljYW5zJTIwdnMlMjBTYW4lMjBBbnRvbmlvJTIwU3B1cnM=
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 New Orleans Pelicans vs San Antonio Spurs - Live TV Live [FHD]
-https://streamer.st/embed/nba/2026-12-20/sa-no
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 New Orleans Pelicans vs San Antonio Spurs - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-68/off-tvc?is_off_add=false
-https://live2686.quazrixlivedelivery.com/livecdn/channel-68.flv?auth_key=3000001797798273-0-0-c4c2d5fd0646cd25d5792e16c789a862
-
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",🔥 New Zealand Women vs Bangladesh Women - TNT SPORTS AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca
@@ -256,7 +275,7 @@ https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/fuqq11fxdp/out/v1
 https://chatgpt.hereisman.net/playlist/63069/load-playlist
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHmypeO5XWuJbdw7uCVQWyBncqGn5jiSO7opbwt6myqoBrO7FDPQe_Rw&s=10",🔥 Jarrell Miller vs Tony Yoka - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=uWl79itSSPYeXb5ET1ZEmw2o3t1CQZoonJH0CxO8ma49rjEdYUFbX2neeVzkX2BVxXudFQB_Oi5N3dHeaBwqcM3n4Ae04Z_Mix4zlvCNSh_BrlsKT_rJEKmX2cYjDyvgaVUEVi6CdNgiIG3u5qmY1IR7hh6ay2_97oYLhe6cGUYQIweRW-QkjgJ05W_4lp3_04_5AvLhS3Gx1O6uUb2lWgzI40S7HMjpClyT5YCAZkJ7TDxTqTVvuNGTOIHZuttF71lkiTOHlXAJPdqF_hr5bdhfw5LVsiuMR9wkb8aFhUA1gfRhHRdgFblpGIJlj2ove0Ur73CUuF-f7QUYUmPklyJCpNguciBXOEioXKiPqDjp4hm0eEqsPK6M1JGJzsq58zLnLxLL-euOAfaA6v-XKw.E1PTB1J1_hGeBvbO4srtZXzJ1XqnC0-kVBnnW1B1bwY
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=G2S1hIcj0yRZ9I00U2P7LnzjpCqDDg2Vb--wwW8WPPNLvcTkb-kUpiMDo-xRTEW8-JAkQJmKcCvZHdUG-ue1t3fjucgU9BG3JtVPo0_1finaiFjD4wZB6eBamRgRDp_rchzokrGdV2OtaLvJ4d_dc25g6tOSSXmQIVV6nff6-pWen4rfsRwZ1lsENhMO8TJPq38SMN6Nl-5JMLhCERDkMizAoxiA-iltBzs-yeOoyM_LmIX3o6UorsiRUuYpsrhgy0SbLkyVuuEwBc_FW5oebiK5R2U6D0tN1wKK8nntZtGIXN2YXkR9RlFd1npumql59mPQyOM-7MizenVh5Rx-6ShOLe1S5j98_AoVrVfWwr-87m9PCEqWxi47mk5v_ErlYgumA2tOoKVmBsX6i4t6GQ.MGL4q5mkqSg47w1y2O6sJ_CKXczB4DYlP5Xibv-myzQ
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 New York Islanders vs New York Rangers - Live TV Live
 https://ppv.ppprb.workers.dev/?q=TmV3JTIwWW9yayUyMElzbGFuZGVycyUyMHZzJTIwTmV3JTIwWW9yayUyMFJhbmdlcnM=
