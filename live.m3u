@@ -1,9 +1,37 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-21 08:15:27 UTC
+# Auto-Updated via Actions at: 2026-12-21 08:20:25 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Melbourne Stars vs Brisbane Heat - WILLOW - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=00ba1246b8dc4783fb36511dc0333e1f:0626f88483f3aec1592f4ef815b92ebc
+https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ofvvguo95r/out/v1/ba44a38786294251a32bc59dcc215d2c/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Melbourne Stars vs Brisbane Heat - SKY CRICKET - AQ
+#EXTVLCOPT:http-user-agent=Mozilla
+https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Melbourne Stars vs Brisbane Heat - WILLOW S2 - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=ce9ed6327283800ba15d04f215906084:b9e0ce8befa3c427df393476f18047e1
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/rfdnkkirbc/out/v1/eec7c7ea0b5a40ae8c15562a1579b5f3/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Melbourne Stars vs Brisbane Heat - EUROSPORT EN AQ
+https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Melbourne Stars vs Brisbane Heat - SD STREAM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=2iMfe420qEmU-ad1LQut72_Pq6Zr7rsslSfLBtlzET3wQDgdW7almUWl3yrILsJ58_r9VpJuPJrDTl0evsIFalHgEhZZ91BI3KBi80k-GjDIp9GH1WV9vmnXyMi3hcaNHy2DcZg6tyay8531mq9lkP0_D3X1GmRoZwpfE-no8k5X-6kcX32sMC22fuvUXmmsU931UkdSCrF4MEWBJoLRWbfec0QcvDJzRraO1-QjKsKzDAb2XSIBv3b-PjnDg1Grdx-3gj5Fs3kj-vdQWDkyLlrpncXZA3oMAHSdFFB_2oJ0oNDwXJKPEHCBN8ZRUVYK0QesU4LkFpYYTfT3BrzTb-ZxOXR3CPJfoo3u0QjppKLXUQUMtHFiDTl3DexGtP8KWsrjNKOY_MlvWyFYN595XA.rooUNm8GsjC6pyXSpiDnOtb0a-JO19e9gLwYYJscBZY
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Melbourne Stars vs Brisbane Heat - FANCODE [IND]
+#EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
+#EXTVLCOPT:http-referrer=https://fancode.com/
+https://in-mc-vod.fancode.com/mumbai/4251274_english_hls_fdeb4c1c1959729_7ta-di_h264/index.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Melbourne Stars vs Brisbane Heat - SD STREAM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=dNbaVJJrkGVjP8wc3krnnv2xPfFqAnK7xB4Cw0H6CH-L5viyqkZUkcpPecPsx8iVgTSZ47QDAtu_zF5Ozp6TXqAWS4ObNCGXUOa4RPC7OYgNVDy2mLdjlQvxZ6Sy6tpBPyrENhtD4GDAmKiJ9E0dlpwGsyKAXs4dHL2cN0Stu8y9bqJMbuV_x4yCfQESIJIfyXRolGQNQ8ZysRMAK3kq5kAH-yTI3-lb_OvWvGmNwC4F-Sk4dSarHC-Is7vR1KCWNZsWV5ETSeuYI0v_ebUahuyi6h1QPpV2fcdsf5PIYipMy2K8-sib0X-qvO5OFyXz5lE_VLSyTzYDeyyAaPxeBzKjTMLIANXblxIZn09KtPj_nso44y8WxjuuMvK_JeACKj9_MTC29zGJOx0qCrKx6g.w7DDutZepMsniHMa-hbloorC4oI0bNxcypL0pRR4TaQ
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",🔥 Australia vs New Zealand - WILLOW AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -36,27 +64,7 @@ https://live.msnetworks.net/ten-sports/master.m3u8
 https://live.msnetworks.net/ptv-sports/master.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",🔥 Australia vs New Zealand - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=JeMVnZza3Zp6OgKg853P26grQLuLM-87d7Y7WMr7X6i7WEsd86CzRoUv2uzHfT24NO5qjtPzv-KU2nGg2PfhJbBFjMu7wfnMwnFkIUi5QjSx2V__LhujBW_RjnMvfFq0Waey1KpnuU6S2Ar2HY-s9bAQNTo1E8288IUynowGnPRiFwWmeAKq21HERfmTvpy3-gUDUxiy_Xd6m2tvyRKYK0kzxbbLwJnmFo6pSQBYkwqA5zvKyXNANAroCcVcs3ahKJWZcZqlLdcEc80Tquwgh1FUfM0OCjx_NfMJHzbkm-GHgz_ktUb_Yqq3JmAFCY3JhY-6xQzGbYb-q4OE_qDPQgq-jap6FqCwn0WpZQ5zdzGD8en_O0ZOlVCyftny1ttOOGrU_Dla2T4ZqdNdCALDMA.fXPjrvN4nlvTAPGK8AIkPMFihVA6tv_ig3kRTp58knQ
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Melbourne Stars vs Brisbane Heat - WILLOW - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=a5a4fc93eeea1d33d848b54adafd8b6b:78e0c4ff5d3ebe8b5aab9272a20d6a9c
-https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/nrrlpuacik/out/v1/528b47eeccbd43439b7d7b407fabcef2/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Melbourne Stars vs Brisbane Heat - SKY CRICKET - AQ
-#EXTVLCOPT:http-user-agent=Mozilla
-https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Melbourne Stars vs Brisbane Heat - WILLOW S2
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=a5a4fc93eeea1d33d848b54adafd8b6b:78e0c4ff5d3ebe8b5aab9272a20d6a9c
-https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/nrrlpuacik/out/v1/528b47eeccbd43439b7d7b407fabcef2/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Melbourne Stars vs Brisbane Heat - EUROSPORT EN AQ
-https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Melbourne Stars vs Brisbane Heat - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=rBnpRUyZJ8Kd0uzvjdpZyyVHkmphbYNiZIMX63BMgVPngis3y-pkKDs5OA-fg5z7J-Qw4i0DsJ0Dyi_IZzK6ZV038UXlIcVpntrTfSqWe2QTNrjR1LlLrvSj8pdx6caM58PXvPyuDAHcXmub7G-WpdNsr5_yRIoBBxp9Cqi2yli3qv8VCYx9CmTVh6jzV_j5pdw-mUiokS8ishGJBEhjl6T4wT04Pms4EJiYkB-Yhj_REvzWVNzsFJfyKk9_wp9u3lQlVG4N5KaJ_VibldQSZFOr5EN9TWqVFfWlUmOSVr76sSZfSDcbEcTKtUIsvvSYeUMwA90zy4yTk03rVhMvm2H5CoEQS-hmExZYyd_N3oT_EZMKSWSOODCpb-PxyyaXfmCf9sHRNNLQuvSaYUsN6A.zieVYex3Mp5c1W94IGBbjCFnGDa2rOCnzGV6GJYAOMA
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=zdBwl2E1zFGk9VMY2iwi0nt0OdbuX6sTfxmE7sMnrdJEBvCYZMh-boirzYe9c0IXVqL-_ULpF8l8j4gmPU_8QcYDYa9wZVhvUexBlFu73n1rLgzCgLjwYAeCxy1Bwca3LDV6BfbJcoaoHwprRWomzHfWFwvVRvBn7_XPQOXsGf69ba-TN0BxIxfmxG_4EzylBw4B66wXoJNRtyJ8FsyxIxKHwaHXvOmr05-XB5WzX8wEHHmMTFDVvnJHsc-SdgcoKjWt8v8WRkSHTels-yw1lDXiDNG0Rz11yxOGNut-shMFzyV_CkF9Pvs_ztiY4n4aku2VKxuOUPl0opMxm7FaG_fwOPenW7V7RBiegqBdImgNbzZYqk4-60FJ1qW4OHRT2TunwjD5Jiwq-SOevgaAtQ.xSFdPdUCj2Dk6N2lsMD0qWsljMLDwjfkW05ml8ldodw
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/39831/image/dark",🔥 Canada vs Uganda - ICC TV AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
