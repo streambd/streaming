@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-21 17:55:25 UTC
+# Auto-Updated via Actions at: 2026-12-21 18:00:37 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -33,7 +33,29 @@ https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115f
 https://lferdaa.publicvm.com/my/4/index.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",🔥 Al-Ittihad vs Al-Shabab - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=bYrT2TByLM5mTkgDSq05sc9q6bD09g7CDdrpPk01zCA6Q7K_sT5vCl7j-7zQdSgJIQft13KiiPE0bzbSzTkK09PbVd5UMgp-yZayWO5RwINjhGBHkyzCqm9kuMCbJZlw2BsqpM20CGBb1S7iJNgjjRdI-dg1Oa3eturxBnhfM1ynByWX-ws9eeLaLpYEXsRf9rvVlfdSzmXjiOerIv8nMoasOFlgoqMlXeDRFmrayJiNx8wv9ZUo7EPQvtCECDJEttAoHmrEWWnHwgx_e3JVh-Q-UAI8X5KsOEynlTYCboclWx3PsayWRCzIqk7hMTwkEv3RZkomgiYJxZThYo_DsK5hUzdMktDDhDB8YSM2mE5F4ZAgPrRsGLv24SMMa48FNyjBQkrMy0YsjrXWx4-BcQ.0UB9IhswAVXZ3PRbnrp99gShiXYPFnZD9pt_-J6m_7A
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=8yOSUrl1w1fvRMkDLw5hjPF4wPXXDXmox0BLdHa7FvooTeQK3i0e6oC8ikC56IwMRrga2RnWOCGuvWVC1zH946DBSpDcfWCVD5M6cQVeHlsELrI1zbhnAOG9pYVqKzKY3q-ZGCXS-C-GL_PAcbGeRo4aFNpz_wAdx6lN492rhGu5Vj5F5zaClKURMiccVUqt6eJyorrpB7KbWNBUXtt_RuflvwpoFnaQf3eppHhbTDPriibyUEFGAlp_YQOMPvUBKysI_s3wRfZrpezedWaCc4KCsTqJDKGA6D2Q2Uychn6NFbUp-I9pMexeeV-d0LGkE4XSJdkPFtNcLCp5EUEIW3UerEhPyOZ59e5MpMBd4-LI1a5eEevCHznRrSYfcPCc0eY7TvTmT7tRFhgtKldWhg.i1U9bAvGyqFNmAHUlctfgk6fhvYqXyZmLbLnFb22Au0
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",🔥 Ultimate Pool - TNT SPORTS - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",🔥 Ultimate Pool - EUROSPORT EN - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=8c17752768447a2ff801b87f7a390781:90375b77c0f6d271caef3c8accd4f1ae
+https://otte.cache.aiv-cdn.net/bom-nitro/live/dash/enc/48ywi9f1xa/out/v1/32245ff0035b471fa7470acd23a0bb42/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",🔥 Ultimate Pool - EUROSPORT CZ - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://dash2.antik.sk/stream/nvidia_eurosport1/playlist_cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",🔥 Ultimate Pool - TABLE 1 SD
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=JPrBaPuy3_jRywdQbJyX73HxhQehiWMNMNSPHiOF-4ht0HNBKhH2VC0_IbK7VmZHBK6Cc6LF_hr1gb-S5ky3U6H0xduuqqTk_W-cpHI51883NWA1SMrK71R8D3uexVsFKFXm8MbBptUeDGT920_8HyJTA9avTbAqrxX1QUIj6Wg8Vl3xa3oavupku4kkNAJ8A472uLwoPZCk_9XH2HY1Zh3khz7YBLSJkPLt13TGswabmxeRcJKSMVR-S9OZQi6rZNuYNG0vubZJbvXPHFNr1S39LnVAzO2L603qeiOq8fqV2vWh__JGhwnXtngx6Xad2VS32OZEvp4HExiFx4k0gqv18qeAfXUtfcaE0fLcDLESSfrclcbBx5zbUYpZ7s68b_qPmStAu7l7lSXoUP4T7w.McV3X8L9Hn5RT1_mI2xw9ufG-MKNNssHjfhtLk-qqiE
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",🔥 Ultimate Pool - TABLE 2 SD
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=6bLGzAWLMQORgBfbHZHDsT9OQxGE6HxOXliRlk3_W3kc7GISLwS2MQhps2bSOdrnHMmSWiIogmL78BoC2_yf2Zvleu3r7SqOj2TvHAyEy6KfAVHiDqnIm3fTYmLsVz47zNxTne0eYd54Ln7oB1h3chmPjkQRUl3eyUIv4Pwc38ug_sFtCGfciHKhMxJHXR9YTJ8z9WHA3l_KqJzCdeV2-Dy_fSIm0NQpFHgg0XoS8Kh7IiyWUQgnzjnPPgo7Jfw9olfqbooPiCG9G-qK5_Rv6ukONMMCHS_0Lz29pLXy3dEap8W_-MzWuYRyj7f4EAbXWQZY3iC9ppv4VMEfe63YPntM0LDxiTpnFt1jRjWM7GG6YRUXuA5R8ZyLDb5w7csHnVaJZFu5pDQ8ZF8fihkQhw.BnPBg1WsIRUcSfY_z_-1mCil3t7Hv9U1fiYnrHASrus
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",🔥 Trabzonspor vs Kocaelispor - beIN SPORTS - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -59,7 +81,7 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n7hbpksb18/
 https://live1080.nyxelledgepipeline.com/live/channel24.flv
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/52/image/dark",🔥 Trabzonspor vs Kocaelispor - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=rPhAO_1M3A_s1uBeNC-oeevOkOkiGhUYCJB45PSV3cs9q3ZZt0R_lZwX458ICX6UG_0vxBkY3ElgpTmEQ5QCjaZMPcKxWQVU1PZH7OeG4q2TSaxo73nH9_7LDiEb6xh8Fd_AAal7wSzaIM7X7b55rw6j1btdoVx3a2mDSz1D6x98pFzDR1Itzj6vtIal3bzSKGU-v7cQINLHN4e6dqv2fu00giTU-5fRfDySob14G7yT59l000KLxz7fR3MYneb9H_OEqSgLkJsGyydCAIWtR1TJP3KBHiHiaQbv-HBsB9lDB7eM_ZRu2FnZDeEC-KAhLO1vvhhGGzu_tYT3P3qVxz965gCyTBr_1BO_6pKoNigYhfbVtUcl86SrQTod_aRXT7nQekxaJAo9rz7S4_7mzAJUPNLU8MIRyEDb5gufy7w.oBetLN65HDPbute6RC3KSty7as9egq6adBBQPKAgmlo
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=TdGjxhqc4DhZmnTSD0UlJ54FrSBijFgUljs1cmGeSf0agITqw3QUiU1NvN13QTDSAxrTBW3t7CGaKVilAwbOhkDUgbZUMIMjihuGA7bXFhhGYgAJoAajtlzDQsi7lOgmn466q1HkS2N6-ykAgKB2OhKibxTJ1ljpxHTLzAMbYBiT80Lo7INelgiJ6AF4u9UJw_TDUUBrzvdKPZbxxsDbEY_i5WJEzFYnjT_NEnIY5-IphEsjgAyjrAsEr3yp5mP7i2mLRIhm9ooIADoS8BYGf9Ih6duQfALI0oYmnFIPPjvVZMF8kzgmk5bjM4SlHOwV8NcNLkVIW82bM_cC4fb6rbi2g23GpjrE1i_hnLj_pDXU8q9D1byvO5jfUQDtCdBF7-wNhbqFxpebx4IWLLCwsXVk4iREmnLLcrYzBMAbPbg.gSAIAAXOge8apRwwDEEaUsCKzckR0tYcy8G2cOvzPAY
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 Middle Tennessee Blue Raiders vs Appalachian State Mountaineers - TSN SPORTS AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -71,9 +93,6 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1
 # ==========================================
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="",--- UPCOMING MATCHES ---
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.magnific.com/premium-vector/pool-billiards-human-red-table-with-snooker-cues-balls-logo-design-billiards-sport-ga_1151527-7157.jpg?semt=ais_test_b&w=740&q=80",⏳ Scottish Open 2026 (22 Dec 2026 - 12:00 AM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",⏳ Rio Ave vs Benfica [Liga Portugal Betclic] (22 Dec 2026 - 12:45 AM BD)
