@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-21 04:00:34 UTC
+# Auto-Updated via Actions at: 2026-12-21 04:03:55 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -80,7 +80,7 @@ https://live.msnetworks.net/ten-sports/master.m3u8
 https://live.msnetworks.net/ptv-sports/master.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",🔥 Australia vs New Zealand - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=j7n5iyjS2BEYkNBWBDX99lPNUlns0Jyo7inoKEKfaFOrUZF7MpQGq68p4h9uRoZC3KtxD3Q9yM1oTaD2nRyL71BNJjTtBsKK91oOWdGrBVb3djPKbv0PXYGr0n5QYDPH1sP8KO3QW-VvRiUntmDFv2Z1TGmeirggQ6Aq0MyAOHkZ0PqPHJzhnfAhrGnk4Wv_yJtC6F3uXUin2IFd7-WquZWf0Q_85tOq4_IkO0qvciCfvCncyDTtP4NyhYc3RC-96d9UibZ68efEL_2e61t2qHmvbfG3cZkwrjT-7TDVRA2P0ZrVWQ3oKTuxEPh1dytZmsWf_YuYzS1TQC7PlvMemZZyD2ohXXfwDtyrHtAo5DS2woCVZseqOrIGoXbedghcaWlYeTWU9HC1JtqsUm8Zaw.nxp8euZpadJiMdzhe-EG15IICOmvvXBAnXSQ2Q0a7A8
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=4JCWfoyHkM-3vwTxXyELGRItmp5NCoS9uiVWvtjt_TMpmLkv214TWLzNlP_6LD1Qud3Nl32QKgD8FGpIlhyuQUCMr_VNFfPp2WWIvvAM7aMkLqispgUizZYAjDI4xWSYL4M18BV_kX1Nspk2BJOafJEETB9bFemGm11oYfdaZF71vAJk_cALM1DPh977mr9zc-yF4wVtdbl9QH6JEfiH764Zzbqn8HMvMCw8nu6uQCzCrm6vfNlWlwO1KCJURfre0i93eBpGLmUt1yMxQVe_A07vGx7hf3ZditiAUfPw6tfj2sf5GVO_56h0DE865DMLPq3yj7uN4iV1NsDOhUW9OiUPGT_jq7Dv7688-2QLGnJ2qeoKOJOCgQePeDL0KBcTkO6e0YgsMmuUznhiERxyhg.iTvUMtf2bYVjmOB_BLLkrGTRWL0CHjThgh4u7OrzDWM
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Los Angeles Clippers vs Indiana Pacers - Live TV Live
 https://ppv.ppprb.workers.dev/?q=TG9zJTIwQW5nZWxlcyUyMENsaXBwZXJzJTIwdnMlMjBJbmRpYW5hJTIwUGFjZXJz
@@ -99,7 +99,9 @@ https://live200.kravonstreamdelivery.com/live/channel25.flv
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",🔥 New Zealand Women vs Bangladesh Women - Live TV Live
-https://ppv.ppprb.workers.dev/?q=TmV3JTIwWmVhbGFuZCUyMFdvbWVuJTIwdnMlMjBCYW5nbGFkZXNoJTIwV29tZW4=
+#EXTVLCOPT:http-referrer=https://ppv.ppprb.workers.dev/
+#EXTHTTP:{"Origin": "https://ppv.ppprb.workers.dev"}
+https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797868514~acl=/*~id=62768372085286968033434579972454~hmac=fc63f3e10cab3f8011b0ad41808114abd061a19de27f78f135ded2098acbaffd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",🔥 New Zealand Women vs Bangladesh Women - SONYLIV AQ
 https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797845504~acl=/*~id=51412099307819678208256085338337~hmac=1b7b722437b0748012037e13fb54ad77889c21ad8d4814e17d6d3a97c386d5ce
