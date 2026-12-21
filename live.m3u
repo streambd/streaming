@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-21 01:15:25 UTC
+# Auto-Updated via Actions at: 2026-12-21 01:20:24 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -34,13 +34,57 @@ https://ppv.ppprb.workers.dev/?q=Q2xldmVsYW5kJTIwQ2F2YWxpZXJzJTIwdnMlMjBVdGFoJTI
 https://streamer.st/embed/nba/2026-12-20/utah-cle
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Cleveland Cavaliers vs Utah Jazz - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=RtOpi3h_5pJ20SP8B0vo4cBf8NpMdia756d7YN5vZT8WpchvVenPxdkbk5D2p1EzCAAijwReoJ9yE1UV5t_WmmxhIORUHmmYLBEZZplCc716C_GFhGIo2cQfGRWSRxikTnNINx-5EuVAgAfW68s_U-tVH-6bs_pDR6jUkhv6u8Wv_KSVLus7tgvCs3cclFV3BawyvKg-dF6LY4ePCdCtzGeXb7Qy_F8STFw-Y2zKjGSlt-pjEjlI5AvGegcrJaq9erfz72VH3mNNAhipqDgAffTY9gjJ1WL_ASXipbmht4s9xKa4H33H6zhkbkO8doFjUFbTrq0NYRwfxRVNEPZ8oasdWvFZBeM8lNumT8op2KdvQaVNlVJxcjxcGODaRcyjpXWvERfB3nvi6_PqL2DB0Q.aPwbW6O1643e2BTKfrZyDOWYsB-H2cSeC-V8V-Br3xs
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=7hEigiSyJSm-Hs6150pnxcCNtigiWNjpKfF1-Dps3MrYJ2NW1oo26kJVdXntNueagyrNowfUfalGl7rFW2HAwKL9y4d0rCDMToE8v7SqyYjK7tDjQkqF9KkTvp9Qu3Rj7IWbhMjl1iULDuNMxjSBPZYbObpCFxIL301N7hGeZ_0A-D2n1cbPinKWvg5_TpbTy1FHzN9aU0v8XPhHBYnTgVcHwsfkAn8eCyU1gTbYQzRwzvebx-eHNG0hV8WkkAHWo1w1y9vZL9LA7RJWkgv2rK52sEFGCFmGx--cieAKrKTBJbTgjpWtOeHUddyz1NQcVNS0xxQMndho7Yv9Yk_BDVukD09lXEvAnQ-saWgS42g0VNOZKhAVIIMrqwXJB40lfBzbNvlTefcncRbXxFLJlQ.ZOE_u64OPWOHOb3eUSG_KckgtuJCM3SM1sZV1DdtsMo
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Cleveland Cavaliers vs Utah Jazz - SD STREAM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTHTTP:{"Origin": "http://www.fawanews.sc"}
 https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/24907e9d-f943-42d2-a5a5-c26cee2b0cea/master.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Minnesota Vikings vs Detroit Lions - TSN SPORTS 1 - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Minnesota Vikings vs Detroit Lions - NBC SPORTS FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=36a385124dcdfb2f0969935065e03afa:ccecd65514dff22eae493b975ccf9a9e
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dx5hfbpk7u/out/v1/c14185a397544650b9761d43ad2e8e91/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Minnesota Vikings vs Detroit Lions - SKY TOP EVENT - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Minnesota Vikings vs Detroit Lions - TSN SPORTS 3 - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Minnesota Vikings vs Detroit Lions - TSN SPORTS 4 - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Minnesota Vikings vs Detroit Lions - TSN SPORTS 5 - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Minnesota Vikings vs Detroit Lions - SporTV BR - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=9009b7189e3e68cc09d17811f2beb55a:dd3f96a94c909da48ff40c92aabf8cf3
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4yiko4it8k/out/v1/b77dd424c745443aba2f3f88d418f797/cenc-sd.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Minnesota Vikings vs Detroit Lions - Live TV Live [FHD]
+https://streamer.st/embed/nfl/2026-12-20/det-min
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",🔥 Australia vs New Zealand - WILLOW AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -73,7 +117,7 @@ https://live.msnetworks.net/ten-sports/master.m3u8
 https://live.msnetworks.net/ptv-sports/master.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",🔥 Australia vs New Zealand - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=GwmuDn9ixvHwILmTUaCE3uT62oISDcKzvd4Yj2XTujvCl8EgvEIZ_hXo9GvLqaHz_oWZvEpLK0xRQV3HyHoVftexNI0SeQZVNsjMImVKH6NE16PMtkfASIyHYNDlESztczi4caTR_8DaBdC6E8mke8CMiJeJ6uV4O-Rb0P6-56C7NyMC1mlcqFpH_3slKfL5B3XqN0hBvJIYEkIN5aLwmKN64dunsk7tDiddeOBDMIHCSPOotbni-BOqY-2V3QcUAwXnfUmjefqZxrACyCu-e9rzn4CCbqb4PCO12O5-dxPYGm1fpBoQK4oL5U4Ag7TrQQBLzgwe1vUqREdG4nkn675ehNqpzAEZHNDnP6iHORnOA49ic_nfmBGnPEkc9ZQJPhFROhcCAVLZhaRViaG0Tw.BsB_x7kAjfks3zPTIDvZcV9oS_FZRiNz8silx4AQcS0
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=9uzOpUdtBfdcCrTiNgJKEuM0QIHs-eE83e49AzIAmsCVEpA1rXcvex8ZiA-zrwLY5nosJ2tr4u6HHNbBvCPU5YYUvWA_tO4rshaLWzLfnHAJ3Mwgs0Ea-xj1mXh-XWAFxgFzjX-8wDr8oPEwDh4_MqqkAK-uRHq1Dp0X5MDWjjOi7hdAtor3x7N4b_LplP67OpF87NZ-cKTXuopudUtUC7OqWQIW56lAv4DykkR4Q9riPINpo5TQScXfbmTSFgd1O-kJgV3sQ7f5kLbR1fSKp7UEJ67eDjsLpGO5WF7eAvzWYphiEaFgaGpNMgIzZpONUogYoi8V3IIM2d78cw9HzilTNsn2IiNGe0oTJuWS2UZL9ir6uAebpU1oLGiOSJZuo9RNgd4Fnp0Ys0CpZrq3XQ.8cfqMC6xJUIH9RGBVQk1QaZeWePyT0EmE6IG4fObC5o
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Miami Heat vs Sacramento Kings - NOVA SPORT CZ AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -157,11 +201,6 @@ https://streamer.st/embed/nhl/2026-12-20/la-buf
 #KODIPROP:inputstream.adaptive.license_key=5ccae3fdbf79157c4a438a5263c94812:9908e8b015143a42e1ce5eca13839c97
 https://otte.cache.aiv-cdn.net/pdx-nitro/playback/m/ad3k1rwizx/ad3k1rwizx/cenc.mpd
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Winnipeg Jets vs Dallas Stars - TSN SPORTS - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd
-
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Winnipeg Jets vs Dallas Stars - Live TV Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
@@ -210,17 +249,6 @@ https://ppv.ppprb.workers.dev/?q=RWRtb250b24lMjBPaWxlcnMlMjB2cyUyMEFuYWhlaW0lMjB
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Edmonton Oilers vs Anaheim Ducks - Live TV Live [FHD]
 https://streamer.st/embed/nhl/2026-12-20/ana-edm
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 New Orleans Pelicans vs San Antonio Spurs - Live TV Live
-https://ppv.ppprb.workers.dev/?q=TmV3JTIwT3JsZWFucyUyMFBlbGljYW5zJTIwdnMlMjBTYW4lMjBBbnRvbmlvJTIwU3B1cnM=
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 New Orleans Pelicans vs San Antonio Spurs - Live TV Live [FHD]
-https://streamer.st/embed/nba/2026-12-20/sa-no
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 New Orleans Pelicans vs San Antonio Spurs - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-68/off-tvc?is_off_add=false
-https://live2686.quazrixlivedelivery.com/livecdn/channel-68.flv?auth_key=3000001797798273-0-0-c4c2d5fd0646cd25d5792e16c789a862
-
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",🔥 New Zealand Women vs Bangladesh Women - TNT SPORTS AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca
@@ -244,7 +272,7 @@ https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/fuqq11fxdp/out/v1
 https://chatgpt.hereisman.net/playlist/63069/load-playlist
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHmypeO5XWuJbdw7uCVQWyBncqGn5jiSO7opbwt6myqoBrO7FDPQe_Rw&s=10",🔥 Jarrell Miller vs Tony Yoka - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=699WhUMu-xRYnZxbpTb7OdiX-m2GxXFhOpKGMxz5qWrzhxD_zQe03C_rWnD47A1g2vEeSPhVd8t5LPCHtzHNU5IERgpCA0s49ik8q-J1wWTdI1X7DOwqizYEwLVP6i2k2rySghxii8mK2lMgQk1N0cMR-MCSyThxtzZC8jkZGiTC6Z4yVW9amtQMnLWp__xD2KKk784nQ-_Cstz9MU-O6NHCbIWYrEuqiQinttRQKcHrsElao3G5-h5arqILHmHvOUX41_kEsbyLAy525X4ccIZ0g-VH8a9VlF1ufXvrtS2a9e2Rr1r49aebxY4D2eYG56VKwWHaBm9koByXgWO1YtKmjoFW7FAoAVtQpVFPvzXWhVBLqVCACYRQIV60GLtSTMPNZpRlJlA1nGT6xgjhGg.Fn9YBd-KUdJcYDDfGKeJTfXQ0-WV8FWw7g-7q_DpuCk
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=6l-nTL6hwNegLnMug3-gjN1FlbfdxRM0ObKOrLl_9sCE4FttQFHXs9pHsIErDRr7YL3hwS_GoZOFJIVkcXEB1eL-jJ0fgsfLRQdtQ_Z4qz98Ejtcxo8e_U6_EA0PP5hutahSxGdA6ftdLCyyrDmlQ8qi_fWkm9ch7FdtUWryk7SmsXsOwGvNqGoJY1mVlaWtS130ydjVjdMunYn3IOCUcF2-yqjL3GyIaoG1nseyQHP2BSj95h8ktCla9TZHylN5_4Z8S3VpmN-O7hbK_bOCR0Wh9DRE-fBug_snzXveQAYe7dWdPJ1TYKwnON0kTdF3mBJgxVBgvP22pUAznEBAjChX2DQS95DnOlV_0PmQJx6Ox7osOGymoN3TgqJOrzEHnfxned-JcHnETrLS70kh1w.SmbWSbKCFsNrnSjPDtYudA7bTBoW3opMfmSpPbXL7Ws
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Colorado Avalanche vs Seattle Kraken - Live TV Live
 https://ppv.ppprb.workers.dev/?q=Q29sb3JhZG8lMjBBdmFsYW5jaGUlMjB2cyUyMFNlYXR0bGUlMjBLcmFrZW4=
@@ -274,9 +302,6 @@ https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/qmpdzckwa2/out/v1
 # ==========================================
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="",--- UPCOMING MATCHES ---
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",⏳ Minnesota Vikings vs Detroit Lions [NFL] (21 Dec 2026 - 07:20 AM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",⏳ Los Angeles Clippers vs Indiana Pacers [NBA] (21 Dec 2026 - 09:00 AM BD)
