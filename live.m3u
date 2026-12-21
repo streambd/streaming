@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-21 08:05:21 UTC
+# Auto-Updated via Actions at: 2026-12-21 08:10:24 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -36,7 +36,7 @@ https://live.msnetworks.net/ten-sports/master.m3u8
 https://live.msnetworks.net/ptv-sports/master.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",🔥 Australia vs New Zealand - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=1fomMB_VNwm5bi-l53bX78GBMJLyuJ_4pUbCc20AeSFMgTYjwTJ-uBNzCN5z1JdR0nNRoyIONgCLMfuDeGOnd4oov22VEd_7CdnLcrsyE_yF2Lck3ylOqH3zbwP0tMZqur9EUa8CShQW59sfzcUyNH1DkdLWnXpeWwwCBYoLbFciUNj3qNmMwFi2h0AgKMnFDRUrlgtYGqgC7Jb01rqIwhhHTlMRqLEb7WL6bSpdhFGBROVmdFHJvnvdejUzsr_HJeQIGmSfksw2d-p6SWjaSzroLYWLXBJbhODUv4Xxf9YT2IMSUeNi-VksKD0Kl1cFrt5O5xuwA3tOc2RAYwfhXoet5yjSHEOFL7ysWt2iuSZTrx9kf_27gVraXbp35shbcWvQtzNsldxA_kzztzKqMg.IXdON7IAh2BJyHc5malOBHYt8-TGw8lO0cspvIwY7UM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=mKSt2gecovxTsPCm-5fU6FotNRjOGL5v2-HvilnlS11yYoXpjYb4OG2d5Q0-60JdtlHYKVePCYV_Ofnmy-d_9p-TUtQbIUBd7Y9SiRbwY0xWjZUMKzTcFopvPI5Q61VqC4ObF0MQ5aOIcZIFmsCYoxdnHwfNgYbNiGI0sFhLRkzjkK4u8ZEPqkF4QfYgxSoU8CuqeCuazCkwdUec7plZZoJmbwPNIuvtERRgnr7AJ2joPuTXAVOamtJjccVFgcIaSXhcqGO-irTo9udDG2l91L6CwlacR9vGA3vEP6ICbDq5df2PDZxvVC84OuJyINNcohtYF6WBtrR-RCHmbhVuvovmFvhIC2sQtXCFiELFZcAlgqG4Row3ZYuA9t4BDPEE9y22MRH1CeSfYymPZ-fLuQ.sOWWWQt0gj0sOlmythLCnbvA-wsddvmG_jFUPwBsH4A
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/39831/image/dark",🔥 Canada vs Uganda - ICC TV AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -52,14 +52,18 @@ https://in-mc-vod.fancode.com/mumbai/4251200_english_hls_fc7962e09763969_1ta-di_
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/39831/image/dark",🔥 Nepal vs Kuwait - ICC TV EN AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=39bd302cdeed3710a89fb004d232ab67:9869f804ba18d7e508cbff781829221c
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36
-https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-06)/hdntl=exp=1797850852~acl=*%2fchannel(vcg-01-ch-hd-06)%2f*~data=hdntl,QjtJTixOUA%3d%3d~hmac=fed0f223f5c9dad45a21c54cb95f3edf96e6385d51a66457674fadd0d399d951/manifest.mpd?vcfilter=a7b18a6d-9660-44a2-8695-92189d0a00b6
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0
+#EXTVLCOPT:http-referrer=https://www.icc-cricket.com/
+#EXTHTTP:{"Origin": "https://www.icc-cricket.com"}
+https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-06)/hdntl=exp=1797864571~acl=*%2fchannel(vcg-01-ch-hd-06)%2f*~id=2ac03f6e-df86-481e-a05f-ec1015c944ac~data=hdntl,QjtJTixOUA%3d%3d~hmac=1d0ed22d939b194ae7b65b2f6d2123efa53aaed1354f71e4763bd538dd36abee/manifest.mpd?vcfilter=0ce9001a-8fd0-49d8-9d05-2e071903eb72&
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/39831/image/dark",🔥 Nepal vs Kuwait - ICC TV NEP AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=39bd302cdeed3710a89fb004d232ab67:9869f804ba18d7e508cbff781829221c
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36
-https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-09)/hdntl=exp=1797850855~acl=*%2fchannel(vcg-01-ch-hd-09)%2f*~data=hdntl,QjtJTixOUA%3d%3d~hmac=b6147712a30fdae4cabeef8c09fab369099a9f94b93215c965bd21ce10335ca2/manifest.mpd?vcfilter=9a2b426c-1cd5-4be5-8101-79925807b6a2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0
+#EXTVLCOPT:http-referrer=https://www.icc-cricket.com/
+#EXTHTTP:{"Origin": "https://www.icc-cricket.com"}
+https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-09)/hdntl=exp=1797864568~acl=*%2fchannel(vcg-01-ch-hd-09)%2f*~id=2ac03f6e-df86-481e-a05f-ec1015c944ac~data=hdntl,QjtJTixOUA%3d%3d~hmac=abe6eaccec50a848f4a72af9f6a4b78c4e9b863662e09c06b4e70ee161a2e664/manifest.mpd?vcfilter=a1bd8ec3-2823-41d6-b043-bb484d508b48&
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",🔥 New Zealand Women vs Bangladesh Women - TNT SPORTS AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
