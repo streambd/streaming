@@ -1,9 +1,30 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-21 19:25:24 UTC
+# Auto-Updated via Actions at: 2026-12-21 19:30:48 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",🔥 Celta Fortuna vs CD Eldense - Live TV LIVE
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a
+https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",🔥 Celta Fortuna vs CD Eldense - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel21/off-tvc?is_off_add=false
+https://live1080.nyxelledgepipeline.com/live/channel21.flv
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",🔥 Celta Fortuna vs CD Eldense - HD SERVER
+https://sportsonliinne.click/channels/hd/hd11.php
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",🔥 Celta Fortuna vs CD Eldense - HD STREAM [BK[
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:http-referrer=https://gavang33.live
+https://live2.zktsva.app/live/301263.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",🔥 Celta Fortuna vs CD Eldense - SD STREAM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=C2ZoePy66IZXC51HUsqgqPl0-W9Nust58PI55ZhjibSV8aFRCwXzlIWNYgI-AwkSsnSQyy1CMh9zewn2kXGXnYuACSOSwC_kRnautPdoKpiNN1alJu8xVHw3wfBqSm9otFWPLxcNEvjWS2O56YEkhuCTdw3H7zfCVyiQIhtpwO0qrWwdssrrJ40uQHL6B5k09WCKiRuESF3Mrtw48mXReOREdwF_78MfLc0KELrwwtAj-EZgTo5C61x5ML0ARHSAvzqSwD7aqSfKag5jU7WanHhhbV_Y6K0f3FmM_VMZgswsSdHHrPn-7SO1TwH623CiIA7nwRPU16tPosJVxmqYFW-RzR4YhSRS4_INUNA9lJLWJ0P7A6bcIFltk56u2grIhEH7tecW6xFvlmMLji41tA.vlqSHVjv7qMLW3rsYIYiAYhgYU27i2t9YzjW-yG57aY
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - DAZN EN AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -24,7 +45,24 @@ https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
 https://streamer.st/embed/sky-sports-darts-33944
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=0ZtDk59kkPpScJlmYZ9-IMpYdGycsHA2GWVrJJ--P0C2mOP856WpAF7sH6zRv_V3oozMQxXSBLwfunMAsYdrzQHoTplqiJgDXH14pXNQ0BFg_nUprh91tcufP6a2wQ1Eog3QjrJh_YELUWrNXmoTqfczphBOGhl0r_0atoKTKEqrzpOwHGeGj8hHm8A46BZ0KYBWIvYuYwrtRSqlBGZvQZKPcPuE1K8as3HIMk20k2iqJ859-Jl2UuBS8T5qKicd-ClBaH3lvtYbNouXzuPxU_-4a1JlrJ_kMBjHdGcWuwa3_5Pjh6P7HP0O_iJXMeZ7TgI4q-Qxu2xI5kr9sSdINVcYx6pcI9PelY4uNa3af-n1ttJYzkFlZluLs9i-Q6ESFD0BnlYI7aTjAhXDE8MGfg.RCFV1CUEn9Nu97YVIJbO6elmPFQjcQhN7KL-dmOOgAA
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=y2vdXr18Y5Ddg0W5JGY_YTycGOU5ZSEP5WURmWhREbS6imFBqIPZqWnhPDIVqKZ28A5pYKY8mS-OAq6Om2jGExH7iZyCX8oBxX-aXdsjOUJ6RJDGLyFSV9agzNyEFHhYrxHt5IuJUFtlPuV9wxGSfV1eYWRao-7Ps1ZtsPW1knGk-laeeRtTsRmOdQfp9AzkCJiRAx2q-QRBF9q_WP5heepD_byaidJ5E5on0U0BxvOWNc2iUwAksjDSTnSlzHGHizD_x5DmynkRGGozvEPa1XlWZOScDB1S9_Gt4oNBYmoyb5VKkJ-yc50gz-QU233xEfshhLBvM9sdQc0hZjYPLrPB6NPh0eCjE3eoBa8LAsirHzN2_NjBG8jDJnRV25TwwJiAkiY7kIbnwFmQenEEMw.CXJicDoPSM3DYJTsxY2FkZFqJP4n6cUDTwSSpEz7beA
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 Texas State Bobcats vs Western Michigan Broncos - TSN SPORTS AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 Texas State Bobcats vs Western Michigan Broncos - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
+#EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
+https://chatgpt.hereisman.net/playlist/63163/load-playlist
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 Texas State Bobcats vs Western Michigan Broncos - Live TV Live [FHD]
+https://streamer.st/embed/cbb/2026-12-22/wmu-usc
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 Texas State Bobcats vs Western Michigan Broncos - SD STREAM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=BbZaViSEALS6RH-ZGHjfJfqECym2QLDltaX0x9_OFUpzmhurrS57JfQExxY5ReE5KjzEvrc4BtIG51Xgq01vfDw8EWPKAcU1arbs4oEokTQeSNHHG402G3Kk9ZaOuPPoom26XXIqM-IcO3KJry90VNFhGDvg-M6xxb5N2hjnMrfynIsTEUpNyZiJyWZctYMmnWjurUIOBHLLqohxCq2yN9AkfdpPXfDlvPOlIC-UvC_xw9qQJHlGzpP32NhuMcxP_UpWuuwyK1Pfpk7Su5S8hS23MSIhnflktJ4_35VN-MHiCKx_j-bCwyYwFrbFXIkjwyUgHmFkDTfxST8LODvMMit0Ojo44JsN3Jdk9vI84xcpHf9hqC17khHvDY4dOe8Uyaqb5-MYWeYBtIMCzT8Xlw.muqMWRXlz5WT-EeC3F-NsJHZctz3pjU3pn4qEwTHR7A
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Toronto Maple Leafs vs Washington Capitals - PREMIER SPORTS - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -73,22 +111,11 @@ https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/
 #KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 Middle Tennessee Blue Raiders vs Appalachian State Mountaineers - TSN SPORTS AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd
-
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
 # ==========================================
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="",--- UPCOMING MATCHES ---
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",⏳ Celta Fortuna vs CD Eldense [LaLiga 2] (22 Dec 2026 - 01:30 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",⏳ Texas State Bobcats vs Western Michigan Broncos [NCAA Division FBS] (22 Dec 2026 - 01:30 AM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",⏳ Chelsea vs Aston Villa [Premier League] (22 Dec 2026 - 02:00 AM BD)
