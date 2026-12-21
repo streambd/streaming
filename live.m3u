@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-21 09:05:22 UTC
+# Auto-Updated via Actions at: 2026-12-21 09:10:26 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -38,7 +38,7 @@ https://live.msnetworks.net/ten-sports/master.m3u8
 https://in-mc-vod.fancode.com/mumbai/4251274_english_hls_fdeb4c1c1959729_7ta-di_h264/index.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Melbourne Stars vs Brisbane Heat - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=bSZirPSZaq0qi6H60bdRVSg0_V8CVmggIBgCi0_z0W0W_zoiKnTaA1gEBB1kZmn-CPikLYfEWxFac7Ygw90pP3U2DLd_lV5LdMoOzbymnfpEBSCaOHrTOSx2ULeKRvu11kKYl5OlYXQapcHwZdmYBezJhHAyEViHLUZ5AxcojgtnfkioNObXLcEYt4EXpDL1-SAdwud-cuuJ7kWuP5cKLEOyfc9Jq7K7gl_7uBcIsH3MX5agOTPFHl7gGUjAZZ9bp1fR7YHv1BWdpZQEeMnLhnUQtQ_2pbNv-FwQ7Q63GUjtDN6HM23k_Y56XPlZ0cdOSEzrtJ1S4eI2-CNaXOhTy_CoW2TiyG-NKvxGCTnm5ctKOk3910D5KQ7bPRS-K-E0f90GvxmOi0zCM3w1BNeIMA.QRvAJ_7rayCdGUFpO2DFE2NFKhEjrx4H7nrxo4cBPqs
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=g6gmqnjcCzI2M3H6RPj82DilUv49srz2eTQd1Rz7a8tNxmTqzGSHB-3Um0qjX0y2SZKVz33wnTc716EBL01gf5N_1hbfcG4ZufnbvFWi1RYIeBObg6zTmIBK5hCQ3_XJz3o0-1u1ZDXV3tg4Ju96KjdUY6953C4Uz8In_PcYEiIU6LIgnuffXSEVJHWjnSfvM2P9K0WUZRPKZPKnQigadGB4d51SJaHb4S8q8FS1USy1ICy0uDpVBWZQBF5hREx_gJDQYN5b-bqgTxHio8HFLvStEW7RSwKoqZdgjTNL02QOHKRYvIotIvFQ3Rv6rzahH71q2tRD5ejBU9siuP6rjNDeDf8EJbcub_hLwGPWdSlw2_eiswGBMoIECFY_hbNDdPN1dnfmTJB9B_GTjWiXmA.sZ_-Y5t9bJ3vYmcMauqrWEG1wOW449itvHg2z0JlisA
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/39831/image/dark",🔥 Canada vs Uganda - ICC TV AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -50,22 +50,6 @@ https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Liv
 #EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
 #EXTVLCOPT:http-referrer=https://fancode.com/
 https://in-mc-vod.fancode.com/mumbai/4251200_english_hls_fc7962e09763969_1ta-di_h264/index.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/39831/image/dark",🔥 Nepal vs Kuwait - ICC TV EN AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=39bd302cdeed3710a89fb004d232ab67:9869f804ba18d7e508cbff781829221c
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0
-#EXTVLCOPT:http-referrer=https://www.icc-cricket.com/
-#EXTHTTP:{"Origin": "https://www.icc-cricket.com"}
-https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-06)/hdntl=exp=1797864571~acl=*%2fchannel(vcg-01-ch-hd-06)%2f*~id=2ac03f6e-df86-481e-a05f-ec1015c944ac~data=hdntl,QjtJTixOUA%3d%3d~hmac=1d0ed22d939b194ae7b65b2f6d2123efa53aaed1354f71e4763bd538dd36abee/manifest.mpd?vcfilter=0ce9001a-8fd0-49d8-9d05-2e071903eb72&
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/39831/image/dark",🔥 Nepal vs Kuwait - ICC TV NEP AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=39bd302cdeed3710a89fb004d232ab67:9869f804ba18d7e508cbff781829221c
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0
-#EXTVLCOPT:http-referrer=https://www.icc-cricket.com/
-#EXTHTTP:{"Origin": "https://www.icc-cricket.com"}
-https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-09)/hdntl=exp=1797864568~acl=*%2fchannel(vcg-01-ch-hd-09)%2f*~id=2ac03f6e-df86-481e-a05f-ec1015c944ac~data=hdntl,QjtJTixOUA%3d%3d~hmac=abe6eaccec50a848f4a72af9f6a4b78c4e9b863662e09c06b4e70ee161a2e664/manifest.mpd?vcfilter=a1bd8ec3-2823-41d6-b043-bb484d508b48&
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",🔥 Macarthur FC vs Central Coast Mariners - TNT SPORTS - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
