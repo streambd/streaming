@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-21 09:30:28 UTC
+# Auto-Updated via Actions at: 2026-12-21 09:35:26 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -32,13 +32,16 @@ https://live.msnetworks.net/ptv-sports/master.m3u8
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Melbourne Stars vs Brisbane Heat - TEN SPORTS HD
 https://live.msnetworks.net/ten-sports/master.m3u8
 
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Melbourne Stars vs Brisbane Heat - FOX CRICKET FHD
+https://streamer.st/embed/?id=247-fox-cricket
+
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Melbourne Stars vs Brisbane Heat - FANCODE [IND]
 #EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
 #EXTVLCOPT:http-referrer=https://fancode.com/
 https://in-mc-vod.fancode.com/mumbai/4251274_english_hls_fdeb4c1c1959729_7ta-di_h264/index.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Melbourne Stars vs Brisbane Heat - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=GDfloIA_NpTbbzlY0pnbwGowwjbUU6DQfoLf5cb0QtOgUFotsGCJjjnVSBaLxtMBElUEnoP3s8XRT3-aCmI7M9D9C-g5QCN9sVtWvYmlu9p6_FWhdiAENkLWqTkRHexTtj3Md-sctavIIt0Bgr_XvGGNLvwajZPPqQGOmxW7FIMaucV1ht5SlGrRpVuvEyOlzAwuxwAIWHXwvq3twrWX1xMRhoVdFgU9r8awMPcY2EJ2RmoN4cuTCDLyPFgl3oT320_C7YYrS5E8-KQMcrP1GZ35vAV2ffr-o3QNhvZhzKIzM5fLbFDj9eOxOUbNHSuJJ9lWkjKsZ_MDewaTjJFwNjOfbep4PyE9L4C3ftrsmWja4GK-YUHZUw6I_Da0lFJPfPJGDQoe_oP_KrFpd_trWg.dylTbUAz91vhtzrCo_YtTprp2T2gjtpev_n_ncnsqwo
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=NHH8pivsHVnxEGQVdYBngtvUa5wlW3qScIwGrH48wrpnTrTPPt61hzppZlfZe-0YSotc6K2c65YIdZgsc0GGEPqG7QmLtr0XNA2DGN4qk0K9ZjOFJ8_5h5Qqu5ViRQhm7bk8v6SEwpKVsBWTiBB_ajrWI8H-ehdYWy_myOrSM4Kfx43FqHvzU-4IZL3uZwE3B9VuamFEPnCvuGkxGWvHT6XLq_iWkmBsXTDHwOpE53RhCZvQ8W1YCaIdoBPfsOHiKxc4Ski09O0KBcyub9bD1aqzO1AehM2oCRbs0--hrvDKMKhedkHcP16G4FguJU_L8BgDIaqHa0fA6cScPjXiCQ97228MgXiY6x2MLGYqghQVvCC7IJ-nHon3gFuuA8jzsxBI3UQ1q5qAp7maOaTqPA.UXR0xgUGrZse1DphVLaHgtM7Kk1rSmnpQ_npNBHlRBY
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/39831/image/dark",🔥 Canada vs Uganda - ICC TV AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
