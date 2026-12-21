@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-21 08:35:41 UTC
+# Auto-Updated via Actions at: 2026-12-21 08:40:26 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -22,46 +22,19 @@ https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clie
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Melbourne Stars vs Brisbane Heat - EUROSPORT EN AQ
 https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
 
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Melbourne Stars vs Brisbane Heat - PTV SPORTS HD
+https://live.msnetworks.net/ptv-sports/master.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Melbourne Stars vs Brisbane Heat - TEN SPORTS HD
+https://live.msnetworks.net/ten-sports/master.m3u8
+
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Melbourne Stars vs Brisbane Heat - FANCODE [IND]
 #EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
 #EXTVLCOPT:http-referrer=https://fancode.com/
 https://in-mc-vod.fancode.com/mumbai/4251274_english_hls_fdeb4c1c1959729_7ta-di_h264/index.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Melbourne Stars vs Brisbane Heat - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=EWWibJfiH3LzLl7Dtfc74dKbytk1gZL1sPKBs-Np-ByZlt43aO-e0_1umYX0daJ2GRqXtlszWNkULXVdKXZn7tcXXogYUI1GwzBaYrTT6y0jzExzTyYLJsFf1D1LimHoQldCIhF_BIwDMmOGqs3X-MMF7xm83dhaxtiJmpmX99gZm01z3uooXsuBOvhfXP419ISwLavgbNbRaemsZHZbjep23piEfSxoLs9mfHGaST3a7m3ND-2GPtIja0xcsjpYEAc-Fj1iuy4AFLUMeE6bNVlqErJ92orBxfzHpGpSGOAZmYGej-BfwLI22eo5i3sGRnyPNL0iWyN-AG5bTvs-yI3FrtQ5iLiMf7EN3Onc5GEfxG3kMEMWFgXWhsnGax6Xhv5OM5ByK6sk6Vpq4ba46A.5imVpZ2prf6EtxbmSvaH06bKNvQA3hZNieZ3VuAbb0c
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",🔥 Australia vs New Zealand - WILLOW AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=804d9f965f24d87f0e6d37312ef7a9dc:4985f8259eceda7a4fd9c29670990b71
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/aobrv1pefk/out/v1/cdd72704b2d24176a1a6067502444880/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",🔥 Australia vs New Zealand - TNT SPORTS - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",🔥 Australia vs New Zealand - FANCODE AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",🔥 Australia vs New Zealand - TAPMAD - AQ [50 FPS]
-#EXTVLCOPT:http-referrer=https://tapmad.com/
-https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",🔥 Australia vs New Zealand - WILLOW SPORTS AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",🔥 Australia vs New Zealand - TEN SPORTS HD
-https://live.msnetworks.net/ten-sports/master.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",🔥 Australia vs New Zealand - PTV SPORTS HD
-https://live.msnetworks.net/ptv-sports/master.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",🔥 Australia vs New Zealand - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=TYxdIYq8IVbJ_3xB4ZnlUerWLMmIEdAfzdA8E_X9og1gHRaQhU8LYcNrDfrxeu1lPOCy16rdRjJ7zUtAhZihPXHgLiM1BN-blLFIbAe6V_S5N-VIoyTuWw3nbuwD0sRpp9o_i7JA46YgiE0xi2WH-oghUJpTJoyHz76hGJ9e0haaz7KykQX72wHdYZbu-NbkVYIaItz6HjQNaBig6nIfqjxdyL1U5aXsdQwb_GNBIInd-QvEuhf4cfihs9UEZTjSqn9bJjHe-Equ0wA2gVnWjfo5oxu2OtkDQUxf0oUQgrJJb_8FzlI1Z6EfJqV8GKoqeVTmEdSK0MDFdgGF4NrOQsQxFrVCqcwtTxQLleKfbyx_M1Qo-9oQELgVAgdpL5XvowR_NKCBioB5V_If5xK8QA.j9l8ZG-0I0uccMZ731wlfnESZt-Gpmg6CjPIdN3mSqc
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=9lp18i2ZSrWoAz030KKvzr9EWJXWz3skvRNB2iHnDIC4ORcZ_Hs4DVYLIC-OnQgl33wfw-EyCoq54vj2UwJCQ5YQdbrPulvd2pLDTkulD9sfh0A83Vfpb-AISxo0xhiy7fK4s_Xh9V_U6ciktrZgpXAO1H_Q9KCdRO34TKvHO62OD65U7qCB9jLIXMW_cYwo0Rn-MliiFp-HcZCblsqPOGpreha6kvjj9kkjjlJOSKpyde6VXcFWqrVwraBsjusHSaC2vJKeDkmG2XzDYqpM1NU26zIFwO_cUeoA-rgfFIToG73z3ZAIan5I3mb7EQeZ8g9bRXYPoZs23iPWgiZImK6K55Ng_yCBqxB6IDMR8mgnVeMkLTNIO4jGRAd3dsvo0E1w3s85CGfg9IRtT-AtlQ.3e28JogXvAbQteYh1OjI0KaDD2NajGuiqr6UTTKvSJ0
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/39831/image/dark",🔥 Canada vs Uganda - ICC TV AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -90,13 +63,10 @@ https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Liv
 #EXTHTTP:{"Origin": "https://www.icc-cricket.com"}
 https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-09)/hdntl=exp=1797864568~acl=*%2fchannel(vcg-01-ch-hd-09)%2f*~id=2ac03f6e-df86-481e-a05f-ec1015c944ac~data=hdntl,QjtJTixOUA%3d%3d~hmac=abe6eaccec50a848f4a72af9f6a4b78c4e9b863662e09c06b4e70ee161a2e664/manifest.mpd?vcfilter=a1bd8ec3-2823-41d6-b043-bb484d508b48&
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",🔥 New Zealand Women vs Bangladesh Women - TNT SPORTS AQ
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",🔥 Macarthur FC vs Central Coast Mariners - TNT SPORTS - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",🔥 New Zealand Women vs Bangladesh Women - SONYLIV AQ
-https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797845504~acl=/*~id=51412099307819678208256085338337~hmac=1b7b722437b0748012037e13fb54ad77889c21ad8d4814e17d6d3a97c386d5ce
+#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
@@ -201,6 +171,9 @@ https://viralclub.top/upcoming.m3u8
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://media.rolex.com/image/upload/q_auto/f_auto/c_limit,w_1920/v1795082945/rolexcom/rolex-events/sports/yachting/hong-kong-sail-grand-prix/rolex-events-sports-yaching-sail-gp-hong-kong-sail-grand-prix-logo",⏳ Rolex SailGP Championship (22 Dec 2026 - 10:30 PM BD)
 https://viralclub.top/upcoming.m3u8
 
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",⏳ New Zealand Women vs Bangladesh Women [One Day International Women] (23 Dec 2026 - 04:00 AM BD)
+https://viralclub.top/upcoming.m3u8
+
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://pbs.twimg.com/profile_images/1383079031805972485/3sWoMX-R_400x400.jpg",⏳ NXT (23 Dec 2026 - 07:00 AM BD)
 https://viralclub.top/upcoming.m3u8
 
@@ -211,6 +184,9 @@ https://viralclub.top/upcoming.m3u8
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/20269/image/dark",⏳ ONE FRIDAY FIGHTS 184 (25 Dec 2026 - 07:30 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",⏳ Australia vs New Zealand [Trans-Tasman Trophy] (26 Dec 2026 - 05:30 AM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://pbs.twimg.com/profile_images/1383079031805972485/3sWoMX-R_400x400.jpg",⏳ Friday Night SmackDown (26 Dec 2026 - 07:00 AM BD)
