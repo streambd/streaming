@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-21 08:10:24 UTC
+# Auto-Updated via Actions at: 2026-12-21 08:15:27 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -36,7 +36,27 @@ https://live.msnetworks.net/ten-sports/master.m3u8
 https://live.msnetworks.net/ptv-sports/master.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",🔥 Australia vs New Zealand - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=mKSt2gecovxTsPCm-5fU6FotNRjOGL5v2-HvilnlS11yYoXpjYb4OG2d5Q0-60JdtlHYKVePCYV_Ofnmy-d_9p-TUtQbIUBd7Y9SiRbwY0xWjZUMKzTcFopvPI5Q61VqC4ObF0MQ5aOIcZIFmsCYoxdnHwfNgYbNiGI0sFhLRkzjkK4u8ZEPqkF4QfYgxSoU8CuqeCuazCkwdUec7plZZoJmbwPNIuvtERRgnr7AJ2joPuTXAVOamtJjccVFgcIaSXhcqGO-irTo9udDG2l91L6CwlacR9vGA3vEP6ICbDq5df2PDZxvVC84OuJyINNcohtYF6WBtrR-RCHmbhVuvovmFvhIC2sQtXCFiELFZcAlgqG4Row3ZYuA9t4BDPEE9y22MRH1CeSfYymPZ-fLuQ.sOWWWQt0gj0sOlmythLCnbvA-wsddvmG_jFUPwBsH4A
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=JeMVnZza3Zp6OgKg853P26grQLuLM-87d7Y7WMr7X6i7WEsd86CzRoUv2uzHfT24NO5qjtPzv-KU2nGg2PfhJbBFjMu7wfnMwnFkIUi5QjSx2V__LhujBW_RjnMvfFq0Waey1KpnuU6S2Ar2HY-s9bAQNTo1E8288IUynowGnPRiFwWmeAKq21HERfmTvpy3-gUDUxiy_Xd6m2tvyRKYK0kzxbbLwJnmFo6pSQBYkwqA5zvKyXNANAroCcVcs3ahKJWZcZqlLdcEc80Tquwgh1FUfM0OCjx_NfMJHzbkm-GHgz_ktUb_Yqq3JmAFCY3JhY-6xQzGbYb-q4OE_qDPQgq-jap6FqCwn0WpZQ5zdzGD8en_O0ZOlVCyftny1ttOOGrU_Dla2T4ZqdNdCALDMA.fXPjrvN4nlvTAPGK8AIkPMFihVA6tv_ig3kRTp58knQ
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Melbourne Stars vs Brisbane Heat - WILLOW - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=a5a4fc93eeea1d33d848b54adafd8b6b:78e0c4ff5d3ebe8b5aab9272a20d6a9c
+https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/nrrlpuacik/out/v1/528b47eeccbd43439b7d7b407fabcef2/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Melbourne Stars vs Brisbane Heat - SKY CRICKET - AQ
+#EXTVLCOPT:http-user-agent=Mozilla
+https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Melbourne Stars vs Brisbane Heat - WILLOW S2
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=a5a4fc93eeea1d33d848b54adafd8b6b:78e0c4ff5d3ebe8b5aab9272a20d6a9c
+https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/nrrlpuacik/out/v1/528b47eeccbd43439b7d7b407fabcef2/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Melbourne Stars vs Brisbane Heat - EUROSPORT EN AQ
+https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Melbourne Stars vs Brisbane Heat - SD STREAM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=rBnpRUyZJ8Kd0uzvjdpZyyVHkmphbYNiZIMX63BMgVPngis3y-pkKDs5OA-fg5z7J-Qw4i0DsJ0Dyi_IZzK6ZV038UXlIcVpntrTfSqWe2QTNrjR1LlLrvSj8pdx6caM58PXvPyuDAHcXmub7G-WpdNsr5_yRIoBBxp9Cqi2yli3qv8VCYx9CmTVh6jzV_j5pdw-mUiokS8ishGJBEhjl6T4wT04Pms4EJiYkB-Yhj_REvzWVNzsFJfyKk9_wp9u3lQlVG4N5KaJ_VibldQSZFOr5EN9TWqVFfWlUmOSVr76sSZfSDcbEcTKtUIsvvSYeUMwA90zy4yTk03rVhMvm2H5CoEQS-hmExZYyd_N3oT_EZMKSWSOODCpb-PxyyaXfmCf9sHRNNLQuvSaYUsN6A.zieVYex3Mp5c1W94IGBbjCFnGDa2rOCnzGV6GJYAOMA
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/39831/image/dark",🔥 Canada vs Uganda - ICC TV AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -78,9 +98,6 @@ https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive2012/ENG/std_lrh
 # ==========================================
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="",--- UPCOMING MATCHES ---
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",⏳ Melbourne Stars vs Brisbane Heat [Big Bash League] (21 Dec 2026 - 02:15 PM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",⏳ Darts Live - WM (21 Dec 2026 - 06:45 PM BD)
