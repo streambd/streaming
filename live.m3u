@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-21 03:25:24 UTC
+# Auto-Updated via Actions at: 2026-12-21 03:30:29 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -80,7 +80,7 @@ https://live.msnetworks.net/ten-sports/master.m3u8
 https://live.msnetworks.net/ptv-sports/master.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",🔥 Australia vs New Zealand - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=CCzOBUlfXlF_2J3upcSZVvK7IV3QSqpf_T7NbekV0hmspq3j9sboIH1JTk3mxqHXqKL9smPeCcj9JoEyVLWd_V-DZqnBDJigrjjlYlCV-d7C_aYA5LYioBoeP7idB-MN5-ozuzjVOml1Rjh4N3FnDvjYNv5qwFCfMz-X_ndHjazlnIdGh03wfakpYSOcWqD7LmIcFfNxgQkfdilGtLqd_7C3CBToHEh8XVggvtI_BTc8UQ-1QSBsU1fKmfFQclocJQBzb9Nyx50YD0oy5RHBRKvx1qkjhh_uctNRLfMI8p2aBNyIfmyNHla3kQkatX8cygd47K5I6YCRJdeK8SrcfAotQSkhNmUjBdqBzbOb0XBB4X2ix1_X8Y95cIIkFQK4A6b_HyuCue1WQtUlxVMVgg.Id2h00oFmektHh0mZPF3R7tvB-7eWI3TxbGSTJBeCcw
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=3YPEsgmIvMa5EEKgoLLSxCq5nb--31asojloL49oed6jvpu4oVU6Kev1O8bFsMwC8BXXNOS1GVFXQTih-_NxXYwLR71DzXUKVmA0Usrcff4ySs4qKwwfUfdoYTIuxmvN19vNP3GukPZ6ZCPo0OjBPGBnKqPc1HU62TFZWWFC1LZUx-K9k5QVlbnAIg2mh5d_wvrKoEQ730tZufjt8cq7jbaRcV2853TJrErtebyZB1S85pB6ZfN5iciiW7plSrKTm2YpIP0Khis5_bTGIeFO25vqzrITlDSnbw1c1yLS5hQolJjWtmr6xuyqxWbpKhZW-aojsCUdcIYS2J_fxle3w6KGFZP7Q1pDJjpfUkjDEgYDUBaqqNOOx7SAfRwHtC5Zcq8wQ5O_Xmqe2_2f_Qqm0A.4ovnGGLLGi35kyuVJmCWo86JlDDHoYY_Ww18X7UlrUE
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Boston Celtics vs Detroit Pistons - Live TV Live
 https://ppv.ppprb.workers.dev/?q=Qm9zdG9uJTIwQ2VsdGljcyUyMHZzJTIwRGV0cm9pdCUyMFBpc3RvbnM=
@@ -97,23 +97,6 @@ https://live2686.quazrixlivedelivery.com/livecdn/channel-69.flv?auth_key=3000001
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false
 https://live2686.quazrixlivedelivery.com/livecdn/channel-1.flv?auth_key=3000001797798309-0-0-847d85fc1710f0d69bdb9b8f469a6058
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Edmonton Oilers vs Anaheim Ducks - PREMIER SPORTS - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
-https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Edmonton Oilers vs Anaheim Ducks - Sky Sport Mix - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Edmonton Oilers vs Anaheim Ducks - Live TV Live
-https://ppv.ppprb.workers.dev/?q=RWRtb250b24lMjBPaWxlcnMlMjB2cyUyMEFuYWhlaW0lMjBEdWNrcw==
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Edmonton Oilers vs Anaheim Ducks - Live TV Live [FHD]
-https://streamer.st/embed/nhl/2026-12-20/ana-edm
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Los Angeles Clippers vs Indiana Pacers - Live TV Live
 https://ppv.ppprb.workers.dev/?q=TG9zJTIwQW5nZWxlcyUyMENsaXBwZXJzJTIwdnMlMjBJbmRpYW5hJTIwUGFjZXJz
@@ -153,18 +136,6 @@ https://ppv.ppprb.workers.dev/?q=Q29sb3JhZG8lMjBBdmFsYW5jaGUlMjB2cyUyMFNlYXR0bGU
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Colorado Avalanche vs Seattle Kraken - Live TV Live [FHD]
 https://streamer.st/embed/nhl/2026-12-20/sea-col
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 New York Islanders vs New York Rangers - Live TV Live
-https://ppv.ppprb.workers.dev/?q=TmV3JTIwWW9yayUyMElzbGFuZGVycyUyMHZzJTIwTmV3JTIwWW9yayUyMFJhbmdlcnM=
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 New York Islanders vs New York Rangers - Live TV Live [FHD]
-https://streamer.st/embed/nhl/2026-12-20/nyr-nyi
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 New Jersey Devils vs Nashville Predators - Live TV Live
-https://ppv.ppprb.workers.dev/?q=TmV3JTIwSmVyc2V5JTIwRGV2aWxzJTIwdnMlMjBOYXNodmlsbGUlMjBQcmVkYXRvcnM=
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 New Jersey Devils vs Nashville Predators - Live TV Live [FHD]
-https://streamer.st/embed/nhl/2026-12-20/nsh-nj
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://cat-logo.pages.dev/boxing-gloves-1-1.png",🔥 Bahamondes vs Covington - DAZN AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
