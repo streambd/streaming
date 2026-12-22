@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-22 17:25:23 UTC
+# Auto-Updated via Actions at: 2026-12-22 17:30:31 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -52,14 +52,16 @@ https://live.msnetworks.net/a-sports/master.m3u8
 #EXTHTTP:{"Origin": "https://www.hotstar.com", "Cookie": "hdntl=exp=1797978156~acl=%2f*~id=d13ba3b301e02e0a7791aab3b8bcc4be~data=hdntl~hmac=460d5a9c3c0422b7868f5c0eac343a4b1b1e784c1fd8104d5f75e054e4aba193"}
 https://livetv.hotstar.com/mp1/gec-india-1540068301/c776132a964441e1b929b2c0451222af/index.mpd
 
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",🔥 Fenerbahçe vs Erzincan Spor Kulübü - SPORTDIGITAL FUSSBALL AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
+https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
+
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
 # ==========================================
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="",--- UPCOMING MATCHES ---
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",⏳ Fenerbahçe vs Erzincan Spor Kulübü [Türkiye Kupası] (22 Dec 2026 - 11:30 PM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",⏳ Miami (Oh) Red Hawks vs Delaware Blue Hens [NCAA Division FBS] (23 Dec 2026 - 12:30 AM BD)
