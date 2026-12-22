@@ -1,9 +1,80 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-22 13:28:55 UTC
+# Auto-Updated via Actions at: 2026-12-22 13:30:46 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark",🔥 India vs Sri Lanka - WILLOW - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=e65c393edc6df1b4cd6056284c7cc540:85ce971277f03d3216f4c98ffe724cb5
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ktdbjdjosq/out/v1/2faadbf50b4643fab9b4ce8ae3252cf1/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark",🔥 India vs Sri Lanka - TNT SPORTS - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark",🔥 India vs Sri Lanka - WILLOW S2 - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=9462863cec81e52e085be6f0f34e9a74:becb52bf23db292ea249e5417d396f24
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/y3gn76q9bz/out/v1/1e1419d5af42457ea76f184e91fcc53e/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark",🔥 India vs Sri Lanka - TAPMAD - AQ
+https://multiregion-asia-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark",🔥 India vs Sri Lanka - HOTSTAR EN - [IND]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=14d0c8ee09944c32bafea44a987d0000:74d35f4034b14854bd3ca83dd3aa2fb1
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169%20(Android/15)
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#EXTHTTP:{"Origin": "https://www.hotstar.com", "Cookie": "hdntl=exp=1797978156~acl=%2f*~id=d13ba3b301e02e0a7791aab3b8bcc4be~data=hdntl~hmac=460d5a9c3c0422b7868f5c0eac343a4b1b1e784c1fd8104d5f75e054e4aba193"}
+https://livetv.hotstar.com/mp1/gec-india-1540068250/1d0752e2f605404886fec4ab49cc3350/index.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark",🔥 India vs Sri Lanka - HOTSTAR HINDI - [IND]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=effcadcbcc634296a6cf65e231f10000:569c794c69ea496e9ad1887f557ea4dc
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169SportsLovers(Android/15)
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#EXTHTTP:{"Origin": "https://www.hotstar.com", "Cookie": "hdntl=exp=1797978156~acl=%2f*~id=d13ba3b301e02e0a7791aab3b8bcc4be~data=hdntl~hmac=460d5a9c3c0422b7868f5c0eac343a4b1b1e784c1fd8104d5f75e054e4aba193"}
+https://livetv.hotstar.com/mp2/gec-india-1540068298/9f99e1af0bdc465b8a3015e3a1a689d8/index.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark",🔥 India vs Sri Lanka - HOTSTAR KAN - [IND]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=ae315fa52d544372a525f8b947a50000:8224183f754244c09664e825535aea4e
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@Premium Plugx(Android/15)
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#EXTHTTP:{"Origin": "https://www.hotstar.com", "Cookie": "hdntl=exp=1797978156~acl=%2f*~id=d13ba3b301e02e0a7791aab3b8bcc4be~data=hdntl~hmac=460d5a9c3c0422b7868f5c0eac343a4b1b1e784c1fd8104d5f75e054e4aba193"}
+https://livetv.hotstar.com/mp2/gec-india-1540068325/822fe9161d924f25a8f14d9a4e6f1b34/index.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark",🔥 India vs Sri Lanka - HOTSTAR TAM - [IND]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=8cecd7ec1ee04eecb49ddbdc8c420000:499ea72b59f14337a0acb057cd9dffc0
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@Premium Plugx(Android/15)
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#EXTHTTP:{"Origin": "https://www.hotstar.com", "Cookie": "hdntl=exp=1797978156~acl=%2f*~id=d13ba3b301e02e0a7791aab3b8bcc4be~data=hdntl~hmac=460d5a9c3c0422b7868f5c0eac343a4b1b1e784c1fd8104d5f75e054e4aba193"}
+https://livetv.hotstar.com/mp2/gec-india-1540068337/9e957d4aa8054fdfa75a02de6c38e8d0/index.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark",🔥 India vs Sri Lanka - HOTSTAR TEL - [IND]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=4de245d511444b37a263c1d86ce70000:b326780ffb3d4dcf8d30fbc0f3008a22
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@Premium Plugx(Android/15)
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#EXTHTTP:{"Origin": "https://www.hotstar.com", "Cookie": "hdntl=exp=1797978156~acl=%2f*~id=d13ba3b301e02e0a7791aab3b8bcc4be~data=hdntl~hmac=460d5a9c3c0422b7868f5c0eac343a4b1b1e784c1fd8104d5f75e054e4aba193"}
+https://livetv.hotstar.com/mp1/gec-india-1540068283/9fdb797729344658957bd7382590c557/index.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark",🔥 India vs Sri Lanka - SS HINDI DIGITAL IN
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=b9f1cb8a1361457bbd8097f8c2590000:1960274b7ba344cb899eba2e80916774
+#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169%20(Android/15)
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#EXTHTTP:{"Origin": "https://www.hotstar.com", "Cookie": "hdntl=exp=1798030383~acl=%2f*~id=13fcfc2a14a1f287267ca5a79c7325c5~data=hdntl~hmac=e5f8baa48a8af227ee5c99d422205b20a1fd63d9a9459a0248b22dc8423d6e84"}
+https://livetv.hotstar.com/mp1/gec-india-1540068295/5a4eb3ac6e424eef8a30962d2232f80f/index.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark",🔥 India vs Sri Lanka - WILLOW HD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0a1b5aebb086d5765b8b970dde0b154d:41942588e7a50f0bc20c4da6957edddb
+https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/quoehmvafb/out/v1/98c20ec4b3814658902846c7a3b4b785/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - DAZN EN AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -24,7 +95,7 @@ https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
 https://streamer.st/embed/sky-sports-darts-33944
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=com7b7Wk8BVkhVY6anZ0PKPntO36TmD03avMQjsk5qRzq6p82G-tiD4QcVtg0g8U-nPE8_JqcF4Rxx7y0TNLzdT0zYYOZ-qAfh3WIufbpF9idYTnQXo5jgAJ_KFtM3qevW8CSTd5S1xF4D3UosHvF2ypzQLfqVKGm36Vn6ahw4gl9OTAOVb40J2WbfjBAtoxytA62MslyA4Xl6HT2bUN_Vi2pbR_dHaECcpatY73fT9Yc3sFuKnk2hZ_UC6nWH5cjihL5qEng0l0OHDCADYgwDgzy-_Quic-OTfTJ6pc31-mGxxKU9nQv3UTj52oeP9O1nbWc1ENzblXjk2kqr_jJ59V0Qj4Y1BCWkV8N1jYIj4ZZBHGXn81mnpN1JHIx1J8qcW0X_XLJZ_kXeQKv32iSQ.GN_sKpKjF9gJLi3Xtj8rLZaknHOBrUUnLxorA8MCseA
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=7s5VnmWRdEQ8gUs38Q8Wt_NnfkYx4ALtzWcwYfEEG0fif2c-Pkme0a15v5XkJQ_KBFS94mYxt5_JcWKWHETFhpTNGKplAjRzp4sOTNQRapupkItqK-I2nTbcNwlZnIRpgmpYcrib9UFnMpqtKzfR_5bctCLOpBQopuN_Q76BREWba4GcskJN2Sapy7kWEh0njTjNNT41M_HAdlHFn03YJwVSkp6kGUXReCs9LxboG4uuewWIRebP38XIQBZwQbatM5zBv0Ep-Q1A5wXrg1XtSg8NIrsMB5dpKu2pbQ6-d5PJHKeqXAqUieZDlLDJTzqtIC_wGQJCSnFO87pLmMFhGJ9MXpry3xTqkCkUGOEK9SoM3_sf9r1TbkEIRTSZ28BTtqTESNzbuGr6WGmsRmymqA.nehMAntA0zTi_HQta7LsLtMVgV693N7H8BzSgiazb28
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18793/image/dark",🔥 South Africa Women vs India Women - WILLOW - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -66,7 +137,7 @@ https://sonyeventsglobal.akamaized.net/hls/live/2120301/footlive2212/HIN/std_lrh
 https://live1080.nyxelledgepipeline.com/live/channel20.flv
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1900/image/dark",🔥 Bengaluru FC vs Punjab FC - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=BFbdUADYI03OlG4TY0KbayYifMpDUYFYnIRnOfWzKRkUZki_b40ZFMLJdq7hE6OEOrVxHzfsW983p6ItvKCLHiD9FHwOj0rSZT-w4AgbvGdMDAknYQImcn65YptUUjUQUD0E9PnGKXMy7gA7EVj-9uaRItgZPswONrYvYM-du2K8zAQenkHTc0jqyo8tlw9SWQ3UK7_PpkrGCnc76zCAyLGqfs7F7oAwZ2ERKfcNPyVjgF7sZZSVFIAHmVdFKWxEbytR80ybnzP70fSDgSRmaDr0OcAGBDLjh6ROyEVLkVrANHfjnpRf2NjJhTDTorVV4xJ_e28ovXwhU8uXzbP2tLc9rx1KbdcMOEqwS34cVPn5ZVF6Dn-2Gy4bnT7-kTZPm7U4c0VUGULzU8ZyD42a0g.34sK2VxkDSK01EkbShCLMKbh2lzkVJfVl2_nv5-22Wk
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=v7xR5LHtvJOE4xAxMzDvlkyVHyX2lsEozuJw-xDNPtYwdJbRTtDRDVg1no-s1cwKmtMn6HBiksCLAiWZ2tnqtMPTkduIJjJ7wV41JviwZaAG_zPNt_aeAvg_BWoLK38_RtH0nDOit2j5MGdgkiNwG7TIIXL2qMiTIrNqNw9jI0EfVEeS_kenkHtwsUhkeCuOfTQ6hZisWScstnwS2_0KxwT1tt1sGm9M22kpVM-uXAZcZl1GPSQArxh52Xf2jRyVXYEh0DiHOkknDhtA-UkFjvPv5ol3rjSPUb_Mq9A2M6a3Y7dXVJ6-ds3uTPsA4zeLntH5NcefeoquOMLJzv9za5aXZ_qs-Tv5Dek1uXtl89CQcKtVstt9YZ4F-ANe_U_e7DK-JT4FeT2-8xC8RIWDMQ.a0hEj95_VXmduEi0r1eRZsymngH2xsEs5F1kU5Vt7vE
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",🔥 Konyaspor vs Ümraniyespor - SPORTDIGITAL FUSSBALL AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -84,16 +155,13 @@ https://live1080.nyxelledgepipeline.com/live/channel14.flv
 https://live2.vortexstreamnodecdn.com/livecdn/channel-14.flv?auth_key=3000001797937501-0-0-ed8226dc51baf20f7a6104b962d309b9
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",🔥 Konyaspor vs Ümraniyespor - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=qstIguKZIzkpJ3JfplSAaxdqj_jNnnVVntZCgBdC99SMjpQ6uUpTlzkBaaqL8vErql7TYH7pOBbqMRxt0EFlHLnZ6pkvyt_DOWsKB9g01CMU0wqb9xv2MAUIQEPpVE9TwW6lH8hv67mEODwNXkvSmJ5-x16gOYwZCum0NxmOcVpdRnRV5vSvXrDtrHpSuVQ9YylNrWCm4xfTX4GT9hT8Z6zZRgB4Rdif65yocjiLctgCVwcUdgdLr52ekASrqZI6nLBbffZZW9DfnptS9-NzvMQkdve4PKFVKp2HpXrV0ZB-fc_f8u4G-IsGZq3YKDDyfLeX7Bso5QkJ8OK9t1uhP_sD0i9EuXBiI5HsPDo-EdePJTSwdE1Vu403Bj216eDoxM8Er0el7-LVxNqaB-slgA.-FXTRywtEt88NSyexpc0FAlGhtyOOT23h5-5Dh620WA
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=XxavmgZHsiqoQ28LhTtjC-riH4clcyHEcX2Y0CVXkwaoAS1hFVyHaO5Evg4KLIJhCQmUOnjStOqjY_XNGkbdMUJ_uoVMX8RcKDd5Sn05TyT00ZSBvS6jcKKM702b5-BlTdOXpQQqrEeg4davx5c6gkD4ZQmUac_g9qENlcoXgSGw0u0SvPZ13LaVejn59bJyVHNxWXh94WHcoLwWhZC5LqTp8bQsZMnrddPYwPUHLMm6X5hamVhtUDjBIIJKAQAG-CaW4-BF1ipBtZtZl-E_mLYZnbwPPloYzf2y3-JYXOmx4o8kM2NV32PB7BzT05ZdpeA7HGC5h_YMOewbLfIinKSl2hn_YRJ12SbF0mg7dW6HlgmRIfZu08pBPMmOW-9EEzOOXy4RK_lH_BbTdskjxQ.Dm4TXqsRbQbLqSSFobeGN8si2RGsGw9eBxfvobGOjL8
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
 # ==========================================
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="",--- UPCOMING MATCHES ---
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark",⏳ India vs Sri Lanka [T20 International] (22 Dec 2026 - 07:30 PM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1900/image/dark",⏳ FC Goa vs Mohun Bagan Super Giant [Indian Super League] (22 Dec 2026 - 08:00 PM BD)
