@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-22 01:55:23 UTC
+# Auto-Updated via Actions at: 2026-12-22 02:00:37 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -178,6 +178,12 @@ https://ppv.ppprb.workers.dev/?q=RmxvcmlkYSUyMFBhbnRoZXJzJTIwdnMlMjBTdC4lMjBMb3V
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Florida Panthers vs St. Louis Blues - Live TV Live [FHD]
 https://streamer.st/embed/nhl/2026-12-21/stl-fla
 
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Vancouver Canucks vs Utah Mammoth - Live TV Live
+https://ppv.ppprb.workers.dev/?q=VmFuY291dmVyJTIwQ2FudWNrcyUyMHZzJTIwVXRhaCUyME1hbW1vdGg=
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Vancouver Canucks vs Utah Mammoth - Live TV Live [FHD]
+https://streamer.st/embed/nhl/2026-12-21/uta-van
+
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Philadelphia Flyers vs Columbus Blue Jackets - Live TV Live
 https://ppv.ppprb.workers.dev/?q=UGhpbGFkZWxwaGlhJTIwRmx5ZXJzJTIwdnMlMjBDb2x1bWJ1cyUyMEJsdWUlMjBKYWNrZXRz
 
@@ -189,9 +195,6 @@ https://streamer.st/embed/nhl/2026-12-21/cbj-phi
 # ==========================================
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="",--- UPCOMING MATCHES ---
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",⏳ Vancouver Canucks vs Utah Mammoth [NHL] (22 Dec 2026 - 08:00 AM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",⏳ Los Angeles Lakers vs Indiana Pacers [NBA] (22 Dec 2026 - 09:00 AM BD)
