@@ -1,58 +1,9 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-22 22:15:27 UTC
+# Auto-Updated via Actions at: 2026-12-22 22:20:27 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/341/image/dark",🔥 Inter vs Lazio - PARAMOUNT+ FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=7aee50ee50cce8a0c14aaf8fc2e30f24:c5a3b315e86e440b5d82c19e49f9dcc2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/f0jsb0i2z1/out/v1/9ddfd10b61a948399182d39752c247e3/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/341/image/dark",🔥 Inter vs Lazio - FUBO SPORTS FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4zomejgnew/out/v1/aaaab12c95924d80a77f87f7c745782a/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/341/image/dark",🔥 Inter vs Lazio - PREMIER SPORTS - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
-https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/341/image/dark",🔥 Inter vs Lazio - DAZN SPORTS FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=e3a08794e048605e7b0a3b39155e14cc:a6c3bc0197b19efb649515ad8a3c1134
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1syakspfo7/out/v1/f023f28975ae4680a45c49b11888a807/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/341/image/dark",🔥 Inter vs Lazio - FUBO SPORTS ALT
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/341/image/dark",🔥 Inter vs Lazio - D SPORTS - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/341/image/dark",🔥 Inter vs Lazio - SPORT1 CZ - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
-https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/341/image/dark",🔥 Inter vs Lazio - HD QUALITY
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
-https://pullal-ibo.njyg56.com/live/sd-6MxjK7jGt7ncx7Nhnn.m3u8?auth_key=1798314823-0-0-a0d4fac8ff8397d4722902b27b32e647
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/341/image/dark",🔥 Inter vs Lazio - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=WU2y7b5RIIvGdAPZX7-8mq3-kK83hw-L2GBAoYnm--KFCOYRbVsH6QdtDL5illGLZO4A8J_mUAAJFzEe4Jc2gYkf3nhT48zkxsbHsSBsmDzbBCuSNQyNfVQOChB8Du72Ophgb_IJNh8iWHhkcl_OUe-7fbehWux1JsyeEbcX0dGu6iP-7wVVx9HTORM5RedLXDmKGcRu3s3sIYLmatUgD7Erz6sQzBbj1Oo_maMv_WOFxnkDMPovScTchUNlxiU57M_GK5w1Ea-1MBXgwM4HqJnuFrCZ6cU0h_W-PS_yJ_MGu-aWUd2iapqYjvx-_qAWSBT1JIDMxHV0OKYXnOfQRCas5uS3HMtleo3V6WOsGLKVPVWzRjh_lSOfHS_J4o_JpAVly41P48UbUT6MEI5N_Q.VGH8EoyMdRjChlBqN1wnHG2V62SbRbjwHqmzmZHWKEk
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - SPORT 1 DE AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -68,7 +19,7 @@ https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
 https://streamer.st/embed/sky-sports-darts-33944
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=qRajgUtmIm9GHEPKiHZtwhiBhQzYsCKOngK8qEmj7FzjCxloxL9TL_ao1xGDO1XulBeCVRgNz01AZrubuy8o_yDdyRtohheWnNAHjCJJtf3rxKSqv1cy5MH_Er1wOrEtZZbbv4hkqu7OjBQjoS1QY9KS27U1XJsvF1dck_GifMI2iwKeqJY18DsXcnmwsdZG1M9Im2L00C_OxA-d6e2Qq8hGBjDYJdWriA6Brfgug02_W3PS1Sa-qYab0xjrIoVuVUICJwN7jr9Nu8iBbf_BKTUWbvgGL9VOkJSCsfP8-ZLefhyAh0KGCZ1vDRdbJgMUAVFQQG9Rq_ekhR09G4GSLcRWs2mumX1l9N1HyUp-CIqk5gM9s3iipXOZ1HQCtsVvRjviV4XZv2JeII7OEsugNQ.wuVbGxNxa3w3UXDke2j2ohLuUdBvav_QEhtckN8dHAk
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=okPCD8n4eEVyqiAuMJ0jzch8uJwBd4wnP_EQ4gEYmV6l1K8QWvlyfu0-tTR4OBBPS3PNENUHQwNv5B0VuHw8nAIPG0dm4UeU-bqb1L_UtEZH6-4gpI_flSSGAi3N5bgrGcJf360GAhKyk_r98xxdNlMsCX3OpBcE12wk636G4vdRvuDSuujSPSEMgtoxFaUe6tX5BULjCM-Ax_pIpHZFSdqFrpu3bCijLhuKghFGzvQi9YcLRskLmQBsXR0KZI0ykao7dMt_hhyvhTvsHVsQ5IOIUVQrGbroM5Lki3JET4NOgg9E-PpToxmcPIXqTSbX1r7q11IVSgaGPJ-dJsxdKwMSMJcPBcqGlfJovuo7RZ_HaWD9YvReGyQ-KSD8cr9pOOWirTYNOkqxhWs3e7wsUw.-Qj2BZV6T9DCfPjKC_bhdkTjfXsZitBvVAKeBfp-_L0
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",🔥 New Zealand Women vs Bangladesh Women - SONYLIV PPV - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -112,7 +63,7 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/jblnx1yys1/out/v1
 https://live1.zelvarmediatransit.com/live/channel42.flv?wsSecret=7d493e4fbf41946b4ae99546d767647e&wsABSTime=1798007939
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",🔥 Virtus Bologna vs Real Madrid - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=ghIDJeaJTC7arK_ffD70K4HvZnSNFyiiqvUwrdCxr38XkJNk64fEVHjiy7vvYpjoJAEQNNxPT810IDO3CKsa3ShdhxsXAH_9VLa0ThDfHyIVWCpfOJRJxNS4r9xmINJuzK4aIQgLwZBEO_1zvvXn6KxowZ-hM-vbHIbghEjSR6bVfwxhvWPngXS1ASxI8ID4Ujj4Zt6bebh3OUN8YKLMfsXRqRyRtScuGAahCUy467CfdnWAH15uvoI0l-2D9aYNbGfGqzi01PForny5fql5hMCsir_nGc_gkwqxE0CgKboJVSEPE4FibcKn4sW-k1DSytUKokZLx_qsTSe1GKzJ2G8gcGR_qVD94F4IB-8HiYjWUdwfeeZy3TNWCltteKmkRfBf8jKJ-JEPCs9nvb4eHg.ex_YT_hMBgAN6TqY7bJVUQcmMYHvOLrv4rKzI3TTgn8
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=qoXHsgDJaxnrcsTojM-hLT1yxOqv1Y0KElJGxkS4vp7s80WRqw48yotvkF1cFt9O0XpUBY-A1aF4FcTEXmPQzRwVyqFfg4TB6DdMEBeBjyHLXV4QpqNcCp7JAuSceFPzTcVYRdQcD0xhPTgQN1CvA0vI4p_8pMBk17kwfXb2Xrs8_e6RtaRKWebFoAoNaf2Dhk0y-BbxkluiN2pAN7L0zgn9B4m9_DJOmO7YVEPCrIaPf9RDfBOpPZklLvzo_gq35tS8aTfePgJ7QyQrxVlbdaH-S9TumDNfhLBKjVwZ1UrmwGKQVduiImszttv-Vi7_jlahAsAvR5e40sAgNwF0RJpVnom7eTcrsvlEbwcN3IqAPhpnGHy_cD5uyuCl9C3F5MUWlgC9qDxKCh2YYrlK3w.mtXHQe0gCQkFkfTPHnluRQn4yI4N8_YAl4bo7qETdVA
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 Georgia Southern Eagles vs Toledo Rockets - Live TV Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
