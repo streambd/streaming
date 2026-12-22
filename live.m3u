@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-22 09:05:23 UTC
+# Auto-Updated via Actions at: 2026-12-22 09:10:27 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -36,7 +36,7 @@ https://live.msnetworks.net/ten-sports/master.m3u8
 https://streamer.st/embed/247-fox-cricket
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Sydney Sixers vs Melbourne Renegades - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=9caQrQxI_GPqyn5L-cOuM5v0HYLK0ODWYsOA82zWzS_jC5XRQSWLv6v1TzUWV2HLJKrL_GvOD8h5_oO34qrxvzoAux6VYj7_6x_PDWiWqnYrSZw0LStXCyEjW_egDvwhALa7EzzCrlbWT8eqD4ZWMPmsWPLHJUziXWv_rxQfwUVzBsF2I73OaaKw7zwN5oQhSRINThdei8w1tVIxfiV133EPyo7tD-m86HsssDfMI0pvqugkkft5PAfqDEP2TQs_yozCFwI_hknjGc6CXmr2koBbvxoePgaI5OkYFZ3btq9iy6UVj89Pv7LyRoT0ayQfRORTj3pKzg1s0ACNbo9Suz-nSfvmNaR9ipuBt7696Ic1ifDVFFeT9IdXWoCiOH5mBoguV6BT1CKsRBF5YUyx0g.TanE0ALLt5q2EjlHDgIyaYmh8syzpsGBftVjQhQuL1A
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=54u1DA1wnww_1IGh94mfFutj2IfR6TLYyfvYvXAc98dB4xJmpMfoZwHIoBL-8HeQBFcao_KI7b3Br6IoUZt4IzO3YXp85MfE20YLQ_noYKx_Jzf52P-Rl_MH6KH4mR2Iznlf5gQ8mziklJFeY48042f-iKZq4O97I03MM45GpyW25lSjmYXBgLOwV3QfXe64y_8Z7k5S5ixbraWD5DgrCEdUlWPn7bY7BsNsgLLK6kCviDeZ-2eC8uNni808xAGK8mb7tIrNVqeSn5VkV7H9k1HsDlXDMR990dXX1Jvanc3s8Fisk9lNeIh_sSleTQ7C6LuD27pb4jbWAGYggWPM2tOJ4Gmz6QMYg5qDiAI9ZrpOQteZ9rukge7Hw7iCNmMMM-7NssFe5tbPXwqYSJbe4Q.ol0zDVhNYeuBw8qYvOE92DhF2r4NCrrY0Drdk7WFTH8
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
@@ -263,10 +263,10 @@ http://103.114.11.37:8081/Sony-sports-3/tracks-v1a1/mono.m3u8?token=sbox
 # ==========================================
 
 #EXTINF:-1 group-title="BD TV" tvg-logo="https://iili.io/CjUVOHG.th.jpg",Bangla Vision
-https://tvsen5.aynaott.com/tgUzrtunAFgd/index.m3u8
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=bangla_vision_hd&sm=.m3u8
 
 #EXTINF:-1 tvg-id="019de785-3978-7f99-9708-4a0d34e53511" tvg-name="Boishakhi TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_8a69251df11b66c4e85e7a2fe6d89286_playmist_boishakhi_tv_400x400.jpg" group-title="BD TV",Boishakhi TV
-https://tvsen6.aynaott.com/AfafgAdoetRtWZM57/index.m3u8
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=boishakhi_tv&sm=.m3u8
 
 #EXTINF:-1 group-title="BD TV" tvg-logo="https://i.postimg.cc/Zqgx8hm1/20260430-184013.png?ref=skym3u.dev",Channel 1
 https://drk6xq0vhn.gpcdn.net/hls/channel_1_hd_720/index.m3u8
@@ -274,11 +274,14 @@ https://drk6xq0vhn.gpcdn.net/hls/channel_1_hd_720/index.m3u8
 #EXTINF:-1 group-title="BD TV" tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1735556516924.png",Channel 24
 http://premiumtvs.space/live/YqXTywueEV/damp2purchase/391.ts
 
+#EXTINF:-1 tvg-id="NagorikTV.bd" tvg-logo="https://i.postimg.cc/Z54fVGww/20240822_230947.png" tvg-chno="90" group-title="BD TV",Nagorik TV
+https://nago.mirpur.cloud/nagorik_r/index.m3u8
+
 #EXTINF:-1 tvg-id="local.264717e2eb106e90" tvg-name="SRK" tvg-logo="https://asset.bioscopelive.com/uploads/images/2025/08/11/thumbnails_58ebcef1efcc65837557de15952d2643_goplay_srk_tv_landscape.jpg" tvg-chno="108" group-title="BD TV",SRK
 https://srknowapp.ncare.live/srktvhlswodrm/srktv.stream/playlist.m3u8
 
 #EXTINF:-1 group-title="BD TV" tvg-logo="https://iili.io/CeMZ8fs.th.png",ATN News
-https://tvsen6.aynaott.com/da6WMXAksrtyhFg/index.m3u8
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=atn_news_hd&sm=.m3u8
 
 #EXTINF:-1 group-title="BD TV" tvg-logo="https://i.ibb.co.com/fV9sQ582/images-16.jpg",Rana Cable TV
 https://ranacable.duckdns.org/RanaMovie/tracks-v1a1/mono.m3u8
@@ -287,10 +290,10 @@ https://ranacable.duckdns.org/RanaMovie/tracks-v1a1/mono.m3u8
 https://tvsen6.aynaott.com/4XcqdofghuAsdsdfS/index.m3u8
 
 #EXTINF:-1 group-title="BD TV" tvg-logo="https://iili.io/CjUX1CN.th.png",News 24
-https://tvsen6.aynaott.com/dsrhshRAfAvfsde/index.m3u8
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=news_24_hd&sm=.m3u8
 
 #EXTINF:-1 group-title="BD TV" tvg-logo="https://iili.io/CjUTzjj.th.jpg",DBC News
-https://tvsen6.aynaott.com/pF66TkzxfnunSFSdS/index.m3u8
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=dbc_news_hd&sm=.m3u8
 
 #EXTINF:-1 group-title="BD TV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpLHadezgXahsoVDya0qDQXw81vBZjEgKwQSnyc_m_YQ&s=10",Jalsha BD
 https://dish.porosh.com.bd/hls/jalshabangla.m3u8
@@ -308,16 +311,16 @@ https://byphdgllyk.gpcdn.net/hls/deeptotv/index.m3u8
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ayna.stream/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-logo="https://iili.io/CeM6ooG.th.jpg" group-title="BD TV",RTV
-https://tvsen6.aynaott.com/rtv/tracks-v1a1/mono.ts.m3u8
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=rtv_hd&sm=.m3u8
 
 #EXTINF:-1 group-title="BD TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-01/images_99c9ba1977777337bdc037f79ed921ea_playmist_channel_i_500x296.jpg",Channel I
-https://tvsen6.aynaott.com/FNHpYdAfsdrhgAdfsw/index.m3u8
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=channel_i_hd&sm=.m3u8
 
 #EXTINF:-1 group-title="BD TV" tvg-logo="https://iili.io/CjpNgix.th.jpg",Ekhon TV
-https://tvsen6.aynaott.com/fbgZdfyjudjdj/index.m3u8
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=ekhon_tv_hd&sm=.m3u8
 
 #EXTINF:-1 group-title="BD TV" tvg-logo="https://iili.io/CwNc0IS.th.jpg",Desh TV
-https://tvsen6.aynaott.com/ryFkXfhmSFDfggA/index.m3u8
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=desh_tv_hd&sm=.m3u8
 
 #EXTINF:-1 group-title="BD TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/d/d7/Duronto_TV_Logo.png",DURONTO TV
 http://103.114.11.37:8081/Duronto/tracks-v1a1/mono.m3u8?token=sbox
@@ -338,7 +341,7 @@ https://drk6xq0vhn.gpcdn.net/hls/independent_tv_720/index.m3u8
 https://tvsen6.aynaott.com/tnuxfnunffynyunudn/index.m3u8
 
 #EXTINF:-1 group-title="BD TV" tvg-logo="https://s4.gifyu.com/images/image534fa27d7683f33d.png",Ekushey TV
-https://tvsen6.aynaott.com/y4mEVZNAAGbbZX/index.m3u8
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=etv&sm=.m3u8
 
 #EXTINF:-1 group-title="BD TV" tvg-logo="https://iili.io/C5X9K1j.md.png",Ekattor TV
 https://nkafmbewiff.gpcdn.net/tile_1/1080p.m3u8
