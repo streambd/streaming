@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-22 11:10:44 UTC
+# Auto-Updated via Actions at: 2026-12-22 11:15:30 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -9,6 +9,12 @@
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=0a1b5aebb086d5765b8b970dde0b154d:41942588e7a50f0bc20c4da6957edddb
 https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/quoehmvafb/out/v1/98c20ec4b3814658902846c7a3b4b785/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Sydney Sixers vs Melbourne Renegades - FANCODE - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Sydney Sixers vs Melbourne Renegades - SKY CRICKET - AQ
 #EXTVLCOPT:http-user-agent=Mozilla
@@ -32,11 +38,17 @@ https://live.msnetworks.net/ptv-sports/master.m3u8
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Sydney Sixers vs Melbourne Renegades - TEN SPORTS HD
 https://live.msnetworks.net/ten-sports/master.m3u8
 
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Sydney Sixers vs Melbourne Renegades - FOX CRICKET - HD
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=6d-cgw1xMRCqpVZrp-pHe2tHlzWFVKLWJYCmeGVbeDflkeVmnqWDkDXyHTai6yMdkQZt9OUt8ULFRZuFb7bK4EPiDU4Yb9mFO9BurM8s2qmc4ZIjWoaUO0pV0rhMluCXehtocqsmBkZX6kKWySmq_bwgXf08IcuenQxirko33Qu8Ad5G1CaCQgeXvfMpxKkr.vj4GByROIhPRuLI9DFgsIm19m35T8qzhIKRR-iAzwpU
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Sydney Sixers vs Melbourne Renegades - SandBrix - HD
+https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8
+
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Sydney Sixers vs Melbourne Renegades - FOX CRICKET FHD
 https://streamer.st/embed/247-fox-cricket
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Sydney Sixers vs Melbourne Renegades - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=h-4F56G0Bn9sRW-kM_cUKzP5DLZKmnsWu-LXpCwZCEUXBb0dShEXLNjnhi4IPid-XBu99gYNwTxfmvmRdt0r_D3Gvg6di7pO6tw79_8OTf2_UJCeW9zhb0KUwVBll2eDtAG3eHxOOqjpD1R-oC1-lksVAIV5zrfWzfOas7LiAX6ijbjIac0_TUbrhlILK0VR4pZoF3bSsGwCbms3Cek_JFeG82HnpaOocvP7lbqseuOnlUl8yretjNYqJ4J8lkZ4PYYjYREi9QTf6h61cbqau5sJqO8ZQsB4WCzz-R8kibqbT6QFWAz7BL6lfk9x3dr0VLGr-tMvCR1XxSdJP0-HRZwPam5DSZcphKE8ukX5xKBdWKcXF_N0wLyYTScDg1ya0YbDHXVPwmw2awJRG0JRjw.kgs-LE3y_H1j5hriFIqVu-zIJ4Jgc6XJtdIDwhf4kcw
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=1VI9SMXT6jSvRWYwGQ0PH_YTs1My63RrYILuZCyR2XNNPIhFy_KLRumKSg5UxyUdoUgfjmdXvTnaDPwgiZtuknoeQpQpZbefBU6TlDgx1x_4C1xGEx7fCJ9IbD5Rf8mx99ySFF7-p9Vxg9XphkEyE0Vdjf5U5V81IDXT80esQ4HK7482lHs1hXVHUoxo6lxaqeKFJ4wvTgAXNWG6JoIcteQKF3sKX__LSDPziDnMMecmjXEYdBKyb1RI5rnzzhw8GOaGQOfun-UOjuxVRc-tswuaqXUE73GmsNUejutsLETJ-jMqY184LEgySCA2Bnk3ewLX2vb9Lma5nGdWpdEYKfyl2yKKW428pUHVn0t27dwT-TDrM34GshsfVor9IIw78ppiNUPowLce7_Jd_zOo0w.HQE1CPlWzdhizsRcvlNqr3GKy85zA82JebtXMiynaLw
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
