@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-22 19:55:28 UTC
+# Auto-Updated via Actions at: 2026-12-22 20:00:52 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -21,7 +21,29 @@ https://ppv.ppprb.workers.dev/?q=QmFybmV0JTIwdnMlMjBMZWljZXN0ZXIlMjBDaXR5
 https://streamer.st/embed/efl-trophy/2026-12-22/bar-lei
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/334/image/dark",🔥 Barnet vs Leicester City - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=XuUqLFxJiis9ep1gnTLXJTLIRsubZHmmosbG88wDs1PUP4hx9ysGEsrs7Cx1tbNGffOj-070V_I3P56q3FakWKv1Cd0qe5OsZxdzcsKC_fcvfd43TYK5rLMUYxuMmKZ7my_vJ8eWOy8qTYdPu0PcqWnmazkEI0oLMZFbcJxtIevn-KBNIoUAHc4a06q1oHAZEI3xg_o52qkLhGPC163wcoWoEO5u4OvaA1Al0cUDtrYvP4gDDlo4HX6M562YP2Cn7mdk2CF1kD_Sc5w5TpXeoaaBGl-jqvFzyHa3Dkwn4ChFrIEc2fCxgUa2_U2cSZihDaInnA4S4seb3hEdtYva381bSmaqJXtVaV5Xh7Vigkb3vykrs2OHgBN0YrQaNGKb8N7rCOL8nT015gwJ9DSopQ.ySWy9I4eGVKI3KeoPCZge74VKlcUo2ADY_O4wrzP2pw
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=ZWJtQKX6eW2wcgrykg9g2CTjp4WaUJT1dzSvXGf2fFR5w10Wz6tGgRVA56C25Mp0rB5ZNjqIUHnO95wGe7_3DEt8RNKdf5vx1IjoHa9PRvMaQh23jTgjT86kY_Qpzp_mCZ8veiQJXzD1_br6b12I3h4xb78mq39Wo3XPGKMfr5qHejzO6kHT-de2LeNY9DynelZ1NiIAh5FFnzRlkd3aAb423kdCJIhmctRplTxajiA4mgFbnf2OfF-bClQcmjqSWzg_z2HsAolYWshz5MQyd-_JXCFxUhOmnrQvp1okHgBhUaF_5pkQ0uvKqk_ytctB7OUlMbVwRPlfGW4GkuhiEJehP8f9QC0QRnbIcFwu4hrTDgdHZYDrUZ-Bkq1ZJJ8uHmy8rkXSt6O-zVSU3f3OGQ.4xvxgcd7Tz_uj7hi9x47LQS1YPSexnAScnyRym0tj20
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/341/image/dark",🔥 Inter vs Lazio - PREMIER SPORTS - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/341/image/dark",🔥 Inter vs Lazio - D SPORTS - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/341/image/dark",🔥 Inter vs Lazio - ITALIA1 SPORTS - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=00f9f3c0783536b8ee91704e23b78016:bfd04d6f544c9cc4d35cb13ab6778587
+https://live03p-seg.msf.cdn.mediaset.net/live/ch-i1/i1-dash-widevine.isml/manifest.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/341/image/dark",🔥 Inter vs Lazio - SPORT1 CZ - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
+https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - SPORT 1 DE AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -37,7 +59,7 @@ https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
 https://streamer.st/embed/sky-sports-darts-33944
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=aljCJpHfGv6daJCnQaMb_esHN9L2eBkLRUe5iOFG2JWkQv24JFJiQehWRRvscBfZ9HWuakQbkYC-10Ob3B8NIe2Qq59pJw7MiWHEveqFU3iQMzsaR3pgI2fs8ZfYGASdsg9WwYSa4iWDSlC52hSrx1P7MhTucvMgYbD2hze5xjovh10g5ICCCKOE6L5KqGQyL-sxuFvZsZCHC4Lns1JxJaOYJIvAUJf-R9-xutcD_ZbmS9hOpN-I05C1gB8Bu9o0V1r2kjcrFOimaC3nkiZoXw6hEmroW6153a_YnBkM0A1-_8qkc8R0qRaB9uBHYcLKMV6sFioYcFqL475hXDWTnE1MtvP-3EnGtxDtesP9Mc4Ccb-33AVtPXuFl8ToBm99iXmd6q_TdSfAy-JW9OQWyA.bCv_QhWnC8OpUcInDFFMAo2VceXyjXPe520HvGTEj8Q
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=86u5wbPwAGQUvN9ANAd7duuIdN9HRRuIrimBcLMy9tLgmGDwdQWQkH_s00crtDhmsHMi0RfOsX9TFaTPy1aiES3lsmOagS7hFdd_oNIbuK1Z86UXMsA84pboa-GvEWPfI7cX7DLQCepz1d-fnRL3cShH1xMRBS-0XANkGOo5z_J_MTpJuPnBQZMjNcF_Jo718VKQl6xuEGyTO5766XMPErKshkbbntxWZUG10yjDn8e_FRHUDdbiYJ_xbjB0fUYNk8rWWSCtPzbns9qmg-Vm_g25ZrP9wVsmZln4_P8yEGONGDfrAE5-ioVOea7dD6l8_S2pdnI0hGQqCnnQMQUQVtqMQd7Z4Xzfm52w7QjcSeMRoeEa61Kau_PdhE7bsBbyrkl1zRPvCYRakel-P9bn-w.mYQ9lxORMiCLpHOApBepIyqdh-Uee9S7sXeP5O_WpuI
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",🔥 Sporting Braga vs Académico Viseu FC - Live TV Live
 #EXTVLCOPT:http-referrer=https://player.on7z.com/
@@ -54,7 +76,7 @@ https://live1080.nyxelledgepipeline.com/live/channel15.flv
 https://culzz.publicvm.com/my/6/index.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",🔥 Sporting Braga vs Académico Viseu FC - LOW
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=m1SxQA06mxNzogoy2e7GGi_uHH2ZRPGpX7MHJdUxko8jy2uZ11u2ND7XTyf0R_1IVLMYMhcxIxKN--buY36B_iBRVOwAW74lMXBhNLvsg4IhxDk1jWrcq7NokXPtRuSBs_UzgPbagmaMTa2bW3qDTSTj8I-TJHQ-HUaGbJx8NQwzU6CMBSZC5AZ1qedPE-0G8Tev59lwvIJ2lwM0ALviPiRrIroYdszHcP_LGpRrPaLmvA0JHLmZa8sL6rudesmxZ7vOmxSOMQciTyJHWpW-Ur2t1khlVC6YCNh3OEkE32tOx2OBDKPUV49eSuEYT59dPrv4w1I-S3_AzNAkkoptNvMlqXJE1S4gIZRl__tEL67_zJNCM9l9sPshagesb5BVhftHNKgZ4M6cBEUPMRl9aA.nkR0b1W6Qv2HWbcSEca8RYg_E335z-s8fv1r6_pZEtU
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=NSkZGhXJyEXkW7vZc7O-fiTHla73Dfz7z_8M-h2yjbn2r1gB58APsa8B8DzpPgoNcWKMdrTm590BJ5K0gU_ISrptySVc4dWJJejKHF0bKcXfWMx6smFMuRNYUoZc8Nh3hP-qMdyL91jdq--kFSBeWeWbSK85A8Dm3wmlvXqnLk3Yzth3rD5Y-hL5ellN3XC8K-euRXjAujt9YrNEvPbOzWFdZChYvwGB45Pp-fUuI8VX6u-GGhf63ZeD1qhpD3HhCXVzwhxSKkl1T2TAL8OUfq55QxR36UB2_K6gqE3RqOVWHDdgk-q_hxODrCw6pRj766ruT9wyeyl3CoH5DlC_r-79psajvbHrD-yvg1xpLRxzSg_DXaqhBxAZIW8PtvKUjnvR6DKk3VPR0B52c3gZIA.VrMHtsLzClwcRCF4lgJ82Cyc_QKSYuECxuL1lvXsNbQ
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",🔥 Virtus Bologna vs Real Madrid - YAHHO SPORTS
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -68,7 +90,7 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/jblnx1yys1/out/v1
 https://live1.zelvarmediatransit.com/live/channel42.flv?wsSecret=7d493e4fbf41946b4ae99546d767647e&wsABSTime=1798007939
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",🔥 Virtus Bologna vs Real Madrid - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=Z8KTo7FxADRyU6QmMNwLuAGSU1_zQg81rh_W_loGBH1kWPNP5F_kMo7mCJqObhSoXRZVDBdfQD4GQrw18-Ztj3H-fBM7nSjFMVtJg8JMreVCREy8xGPU5k8Ww_JBxIGYKf68CAND37VU7SV18PwF5pBxLK1BRGzXxnqgnv0Bt-WgUr11m_8YWYqkvolc35J-zYftIaRKvJrc99QF40vxe2DbKN_A8NCGzaNpU0H-FZKTslEtjFLmQRVXWEj4bVi_T-jAx-EWi4DLbOvy7PuMKmvTpy90pVZjGsyadZM90yANmpOTHPAg71w814uADu0n7Un8PbM-7gfv0xxlG2xkNLJrCkLQElugSY28_8bT2HGJCjMEOdVV7iNKx7Q3lZBcL1Q6Xa18HB__Xa-ep8TI7A.lXI1MJRHorzQ5BQ3rwv1BZxxgcPYbVIK0LrH6t_zSMg
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=IwOyI59HPDDWnqSRVVvnbdkkdvAEXJK9et-SiW-tiMz4yqmZOxO301M92NbBWBq6xB2BLAV3d1558pm0ViUsHLIRPRSyUr8uolxqtTwISPsceqGJgUhndxaWLkjmNZ5j9FSWSjGJcicE2WyeFhV08lSaz_CTwUJ1FzjnYhR3f4whPyKlYL18GNnA1ODToiTDi3JGsC37JlA0tRuIEOIj_tDZcosrpC7Qs9-5Q4T9wII6Wj_xFx1twWMqAF6Znhv3shsMHxW0S6coQ96K6f7Z5K3NZTsM4rf5AKA3BTyp9NBSznN8dSF1SOlMU62TilT94FVPepHJeQQ4qFd1PkwqGt8mWVqi2hER4GyskZXryOBFal0ldf8OnA_TcyBai3G2TLwwwhDNWZR7MvqD6XMFCg.e5Qe2KlUTXHadD_gmWbVelqCQwHwn7x28uuz_Jj0A14
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",🔥 LDLC ASVEL Lyon-Villeurbanne vs Barça Basket - Live TV Live
 #EXTVLCOPT:http-referrer=https://player.on7z.com/
@@ -80,7 +102,7 @@ https://live.vivo155.com/live/sd-2-3926720.m3u8?txSecret=c5bfb2aa166aa3152c9f64d
 https://live1.zelvarmediatransit.com/live/channel41.flv?wsSecret=da8fd3ae20a8f189f7bcc7685bc289c6&wsABSTime=1798007729
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",🔥 LDLC ASVEL Lyon-Villeurbanne vs Barça Basket - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=B4xKk2MlGlS7MzIjO0rJL9AFAS71lDGOSaJysOCCUn7aw6KiT2NFmHyk3yyFOjq4Ut3qGpuB2S3ytYj2FQ-FS0xQx7Y32_fH-4PlNs1UtoDba0UolONOJPqNujaLCpdL6YW9g6IFPuDX06t8Nhx-LZOh8ugqdO9LTLuVV_m0bvXNP64jBQ3X8q8hpwpO8G0AgaoOVwE2_nCNBxDA4CqmXhnI0pj_xn1EygY83IjNzscwgo9QDTcw34-nBkH-GVHxJ0Oj2dWRkg4v4lqktwrTGy-YVPkynOKdFyWZtrG48rSRawCi3semW3jrBQNWFNtZuPWaapPfjOf-3yi7K631efLkn1e4gKgLQjXKv21WXdMEYKuRRvSf-GDuMGPsEeAfQGHwLf99VMfkEa-pU407xQ.c3q0GhJucAmBxhQOQr3iZ6xxrKLKhBCYv0Ig9_UVbiU
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=Sw5QhzAAYqxMQTqSkgWJ6p7JB0bejDhHF1wgE4SXoob4UTfHxv488mcsDHDu0AaZyt_c8yzuhgx__FciqUYSujljzitxg0gyFoyWZUtUukPgSil4vTpb0XzwkaK1aMozNicjxRiqHp0maw97BNdOi30haeVC6zM38JeN845vCAY4tAzmtK51qSWNZsZ_xrb_wm5J3ILzcM7oH7D72pcT_Vj0lTFFF93gZ4Mrave6s4AG6XpTYTjK3gEeyBio41G3bh4fqW_dlS15_f4Psc1BokxOQ_bGWt_q2-7qY4jt-KQtYrnSVk8kjZOkCvR_nRD_wxELTJyxmDfFzbCy7iRUeUSB-6b9YYOv_Y7fz8wDlFupMdkZpJJdRSIuSchB59VTY4gy-ibqXUBZ-V5ltmZ5uA.JvW6gxc6N9JuJZ1qBgKInVz7JjbowpWJ750KRc8Y5To
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/334/image/dark",🔥 Luton Town vs Crystal Palace U21 - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -88,7 +110,7 @@ https://masfi-tanha.la9730137.workers.dev/v1/play?t=B4xKk2MlGlS7MzIjO0rJL9AFAS71
 https://live1.zelvarmediatransit.com/live/channel6.flv?wsSecret=d74fea1e2cfa18641b1e99fb701e043c&wsABSTime=1798007727
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/334/image/dark",🔥 Luton Town vs Crystal Palace U21 - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=C3Ah4CW1JiifIzV-XVvTBZlPZdub-puu5pGTFvsIlTMV67O-T_AT-wOUMk3KGAqZIdvvvUCoSEoSAKLaJvSD2mCyVVUnauA1h0fP953eAzRfIRFk6g4AiURMEYMX-aMDWAVfd5w18jaPNDWJpr2SZX7FIgAchaaLXktPZuC1Ru0Bnwf95TuQbNs7Ms6RLvRuy5dYDzMYW0vxL1so5Z49qNMoKBaim57_CjEB5sNKDqne__o7x-a3ftd0n-8jNMD52wPKi6TwVbIrJoreoYdPibcJe8XkuPLbjgA_4-j81cBPydNc9F229U2WG3ZsBU1GVrEfhVQCC4HXEsrzDsQfLBNfypbM5wubo67UwEaxvlnjep1gfhx-G_UPkeup9bUcvVO0gzIAw42Lfd2Y5gOvcQ.Wq_etu7pOLlPbcZkuKehK_A5ydhVFE_2PRd1_ylpSK8
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=z56-I4OBOZtZW9rsGf1xNk7QZFFyey1Vu7mIf8RjjoODbJjJ-JxTgYhvIyYf03C-InZsIJV8OcC8u32NjjF6l2VvrFZSXY5gadF5MXeztX4GmGn2wV7gCYumUjWLGuMzBcTwrb4fNSyFsXAbpo4je3xV86PEBsHBLHq_O76r6_5_Rfmd9MLozrYtcZNOi76OLo0LB_dyWT6R6slyDjxBZDMKGQHw9G6XjtqGHwm4d9R3wg-sm8aYNNAS4zLXnSRoUyyy6O1dBlTuMqBAh0fwTmk5zeEUmGbmbqsPjU78NIxMMlsVEUSCnIJrvSyg7aZev7IHuPaL9AqJN4lOHfl9ATT3Qf6A12Siu5bNU6lRoO7nHEG5c4QHtfCWI2qWoyDctef3Q58_dA3dt1TAFCQt-Q.AbZtQKEInDYZjiiZW3ny501HzhyIZL2lPRvrCg2OOqo
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",🔥 Hapoel Tel-Aviv vs KK Partizan Mozzart Bet - Live TV Live
 #EXTVLCOPT:http-referrer=https://player.on7z.com/
@@ -100,7 +122,7 @@ https://live.vivo155.com/live/sd-2-3926488.m3u8?txSecret=196a9b59108427989ed7e2f
 https://live1.zelvarmediatransit.com/live/channel40.flv?wsSecret=8cc09d55f3df8352e7658e87206a202d&wsABSTime=1798005631
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",🔥 Hapoel Tel-Aviv vs KK Partizan Mozzart Bet - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=FB2TCikuuevcI_xj246peirPXQDDk0b8t48_YetKV9X1y7tJOwa43AAULha7gyDTbvrA5GE8O17mv5dZUtv5I62gxcmJNfwJD7OjIdk6G3CrNdEaXsdxRcMbJDVIb8wzYsQTp9p8NVDvBOMFmH8YZHyXrvyUoXLuGq725_Ce_YTxhqGAowUyZlBF5pVeY-V-FXaiQj3PjTEA2K0YM1GDRYYdb8VMqHPCiTchzfybEDxvkXs59tlIY3drbdOAb7sjKAa5y1_nKnoxljCGRz7ASZ90i4WwDCPXVmaYA_jWwiG_HQIDU-oQAWiOTbsXJOT7mrWOATb_bOeHWjV_eLqvfoIVHNMN27jzaJC3Wg07Vfj8KdbLvkqhCVWSvENHSExtMzItPW6HPuww1TRlTxgoZA.OQYxe_NCNOlm-WJ0SzFwwsEuCfa5FQbUacf__9DKtI8
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=Xw9dzyFEUwsHpR4wyACQx6MiUQ_ty6G_4awIVsRCITqSecZGEHL8vhNDQvGfY5u3RnY7kP_xfCX3wd9kSjTH24IuT0u3ZIhcPD7a4cyhRXnPfFC0H5CGWrlZwMng8ZLMFHi_vQVKHTTKZ6aJsOpKeoRkRmd98eq5uNGY2-tTEbwbYwktWtC_fq8iESkrSJaYAIJm-nt4OovpCoUAw6kYTWmESMeI2EFzVw0ULQbbgHfqbNS10ChWX_E5OkKNna-cuuaUo-q8x3clLmPktN3OnJFGbohyERTeEpsS1ynfg1x6MwZZ2sITaIDCkGlPP0WnkzUv5_fl7hQ-JVrTNuaZD7oamNVqUjPPeGBHw7JgApeF-IY_nQ5rlpSI53PqcXWeQWcxm1_kybPdiu0I3S-rkg.b20DBIO-8fkdIecf4WoloFWB6qfb8Es8I_hnxmNMQvw
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 Miami (Oh) Red Hawks vs Delaware Blue Hens - TSN SPORTS FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -121,14 +143,14 @@ https://live1.zelvarmediatransit.com/live/channel6/playlist.m3u8?wsSecret=80aa6f
 https://live.vivo155.com/live/sd-1-4562465.m3u8?txSecret=5d3d6f255544c2cc17c79218f3321daf&txTime=6B2AE348
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/24/image/dark",🔥 Mansfield Town vs Leyton Orient - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=pSUZ1hmxj3O3ZermiNqsvvgOPJ_fBaqvCpIT6EgOo0IO8NQ4DS9p-kz72Te8UO4hDk5_Dpx45o3v2_S4kBTYtbRJ6cffgO72LNG7VHM0-LckN91487b4iskFELUu9XUKy-MgOTqdKmItATGD3RuVZli-ABVBDT5JgqPSan9CNunUcCcYXMHF90G_ti8VdSvSnqdx5QLtywmYS2WmYmgjZTwuO2QXD6owVW3vKaNA0D1O3ryMhWxTmDTu3prT2gvaK-bCLZPXD74lyTH0RczSNMRgaktFSdIGSlT1lKRFUc2yj_3quT0jVA4LsBE6Hi25ZEk4chqrTFr2PoqXFURbp62-6o46TrBEeuZ91ByQHblnX6lf8QUkV8RiN3M8AKYcYtkBDBT1NbZ_6YCFH18wgA.mey1LnUOofa_7d7IQwcz9gmpcHMP0IXKVl9RulAmwgg
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=vJCZzKizhr7tL9q8PhhX24lku5ZHNrqM71HO-6yJX67Ppcj05yT1mc03jojBhBF_vEpKbfvcNF_IvM8c8tHKrj2AwsV4hyrqqmHfrAFk7sJqr6Y7QVFKNunVVNsuvKw5j8pXMdCrNU2MmLepObtJ5pz50CUQKliQn96xSFtpqV5v1oRHRNveFPxrQq2HVjEWbp4hYbsaZs9Y1THmVYdWCHBd8nBBWhjQUMLvVM8rrVZ4EY0YmGjiHMSPpd1GOy4pBHN_6DyEN8jlik8dEk9sFT8aHccHjijOOQkeuh3pgqZIoOyZnLvBaLQZN4obcuwhBTGZCVwwdQtaEOJV8djvQdXMde2i4M-3GZIAxn7zOtm8Sew96Sn1eExO4u-M_95T929G06qHGlQkO_423KtnTA.bQK4RMW-boKWUaLKKARlzD2xQs8zlY6F0z3DlpIvBUo
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",🔥 Bayern München vs Olympiacos BC - HD STREAM
 #EXTVLCOPT:http-referrer=https://player.on7z.com/
 https://live.vivo155.com/live/sd-2-3926569.m3u8?txSecret=c5d1a95c1ed081deb4ced36bfa4d48e0&txTime=6B2ADC92
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",🔥 Bayern München vs Olympiacos BC - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=xDKaghpMGF1VX-G1WCdkThTB9wcccqG-VxsWg-e7FU6A6q5fLfiwhPA1Cdlil2fcUnlo4vyvLq5xg0DOF5yCa-QWhcUBQMdY9Y26OFxyeiBEk8Eteuuz0JpKW35ogwMlHXFIBIpETcgnA1GLMbNkbOOuIzgCfuJkmWBVALfKt8wHHyzG_6WOXHezz9YCS_-LTsl6MGfT0hg0C9_2erwXbTyA55w3Dgd0mb2QojizSYIk3X6gii3FoI_FuE_ZaX_OZ65QbiG3hcw5tGpVNymVgxAvZeol7t8zH-hnyn5qs6o4oxxsymzYXn3DxMYewU9cpx2eIzXSoMibpO-7RWjC3QyZfR_b9384VLpiLPMJNSJPkHDoN61l9Gbm3vzRUuQXf11I77eXx5ZmxNRICC4SDg.UwG01dLSlEuy4LFqryVg7XPw_tj6BECzGxe6V0LiwWY
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=gQ_OHPgEc3QN4d5uZmGmd-DukpHv-cQe40JXh8VX3N3ST8gewD5Z1wtrQUV1ZbC7NGR3YKwLD79yFDaOTAdTIw_rAWHaHShPVEsxISnm65G5lLxpmYZXPUll7MqdkJN1LOWJTIh4XlBCVv_XYaeOHuLR1xc7Cwn-mvsCfAl__TuU_Pt5nwdDMcSnY0ZjtALWPq-35HKPUvRSMEKV3NtGKTScn6iJ0c3t7wl2HCy9lucwnLDlHXJlyeaM-Ot4Yvu4KyZ0RZLm_fa681bGVpU77_D7fBNhGWQQw675cdVPtys8SVcd5rnNaQByAbhWPk950KxD2iS4cKXUkUf9YqV9Rb_ZxLsuEXSGw11L5gJACSu7ejr9bvYMPg_4ndiPWBRb77pvVV091jP2dn2PhbSiqQ.PkIJf6t2BxOIUv6ECo_zfsRUA3ikyJZ_LeCs0WS7vBc
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/334/image/dark",🔥 Wycombe Wanderers vs Arsenal U21 - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -136,7 +158,7 @@ https://masfi-tanha.la9730137.workers.dev/v1/play?t=xDKaghpMGF1VX-G1WCdkThTB9wcc
 https://live1.zelvarmediatransit.com/live/channel4.flv?wsSecret=e375ee6b19d5522b978cfd5d1c33f74e&wsABSTime=1798007950
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/334/image/dark",🔥 Wycombe Wanderers vs Arsenal U21 - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=_BiQAov3_qfGlnD9OdYZGDSrBKHCCUdOKSxBqzbrdyfr4el8ciAMV8RsVDqITb7xn5jOd0-fMsTz16h1MhgoiqXcZHbrpc_jOyksv7kZg7LUH4yaN3YE-j-fidg81WHkzM1QItGHrjrzapSxAXBy5hlmjX_lMBNT5zazQKGqdmWBMWkPSDfyZ2MdbLlc0p7QOywkmdF830ywqadaH6xkXQR_525nVwDqkfrCB1kNZYsaqOGeKhMZtEhMcSS7RTdgad9L5Zw0GMOLLsTFQ-MUoPX6rQkP0EqD-HwMbeI0Yhdx2maeIam4REzQNt7w8C2U6WyVwTfHOGDVQzh3QneXglN5Zx-0ASpdiRiZQ10F02Ae0laFs5AFj9UsnbzyIlge7MguACy59u4P14Rr-4X-YA.PYl_YIa-4vaeLoM4lo1I7Diy_UBrHCxwm-ocU-H9bcY
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=MfD7cXij4MZUppKgRabD-Rv2sJ9hsevT1vj0M5vDbmuzRhEMOTnWiHx05daPXH-ameuAQNE5tXLXLXFQqFadG9sLJx_6lbKrNjAMy-XIEbS19Nyu9nfdMxe77Rx4Fyj7VHojK08WRnKtyEmfkgnSUVHDEA_Ycji1PdvM86j8nwJRMnUguj7eqrrsJL3BnHGAm96nNyQSomYP6SLD_pckuNAXuSeNoFKehZnezYMua9K83XgK3tQQ4oT0Nf8dd1q9ocTwcRpxPk4BxOkqLHLZ6ftAz6Hiap4XPeC_PVP165Oea84kQoM1S3JJFtYreVIMcAqpDxQdgAERVz_acqlW8w2wT1dKsYXJ5jKp3lPUyEtNrLSmg5Rn0T9wlZG0a_vS1LSltqUCfK_UNsJnch97Mg.97OhTECWULwDZbnTHFh-FUDk_fZlaGeLqeGo3Wn48f0
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/334/image/dark",🔥 Notts County vs Blackpool - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -144,16 +166,13 @@ https://masfi-tanha.la9730137.workers.dev/v1/play?t=_BiQAov3_qfGlnD9OdYZGDSrBKHC
 https://live1.zelvarmediatransit.com/live/channel5.flv?wsSecret=7e9d8bc24f1f636b1f8404cdebf2a210&wsABSTime=1798007784
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/334/image/dark",🔥 Notts County vs Blackpool - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=Gdx3pj_Gaz1HrOGEmNUQNIe0DYvH6vXHAr564Z84Mxf-5vCjIbkmpcLQ0CwDZPipE3B51m5XnkY0Ufu5WjO-Zggt9kGE2JbSYDy7zH1CyvpxIW-hRSVozmOtsTbrx0TuJGp7gN-tGrE-XjPj6ZTdR_tlA7PRTYMmzRVxrejPapWUZFd5FWJq-2qTLkkhIYJ0W5lnm2nBjvLvOj7Rb8zXwVuc1hYLHlIpqEVR6AT1ArHp9q3JZNn-N3eSv5GlrkLgAKHXpQFStvXc2Jea8ar7eawrptU0WIyESX8_I41jp8GsxJRiEIX6uOsVNacZJLyhGfaRhln0Dgz9jjmOWPUbd-BNAW612cglcd4fXz2krbv8hOz07rJFLs1YN4qN1-c0aWKz3B7hCRhCHQOMWkOFww.a7tc5xOlmSOZkQT3ivlxYNvGp0p5v5oPSZ5kgdOrZfI
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=_PpwDbbROjcneRwpNXGAsNi5t0oLZFV7A0PRhbnnXrj1pmUjAV9xDvNwx8lqyW6fNtdR72JEw4Qs7CXSRL2kMeoKf06aCM0rR8kwu55cg_AVlQu6no5xca54J-qOK6Hl5svFLRDjzDqJncG9PXH5-mpy9g4BKtkzxFCPDSoiOxelUC2kmUvsWbMJMVnVsMfgh5sRx1ovTe7OEm80GN02djoE_UHUQuRhEbJXYeItW_bExG-wOrRMD0cbDXm0HS1qJ5RH_RMwZnd370wcCprLuGzFeavPD1FbX8R-AXo3ZGi_6z6ezvAu6yetnIxr-zLGRw5KAw0n8e5SKB5CzhbpsB1XZl5uV1KaWn1SWyUYB52AdQUJbUjB5R156s5ppzGp40-PnIIGZRza64HYKWBwog.Y7crDr62wP3hASFulozXuYL-YbJpyg1ttuHIChi1XQI
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
 # ==========================================
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="",--- UPCOMING MATCHES ---
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/341/image/dark",⏳ Inter vs Lazio [Supercoppa Italiana] (23 Dec 2026 - 02:00 AM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",⏳ Sporting CP vs Estoril Praia [Liga Portugal Betclic] (23 Dec 2026 - 02:45 AM BD)
