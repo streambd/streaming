@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-22 13:55:24 UTC
+# Auto-Updated via Actions at: 2026-12-22 14:00:37 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -62,8 +62,30 @@ https://livetv.hotstar.com/mp2/gec-india-1540068334/3468fd902b12418598cabe63585e
 #EXTHTTP:{"Origin": "https://www.hotstar.com", "Cookie": "hdntl=exp=1797997984~acl=%2f*~id=530c73733055ef48214fa17355bb07d3~data=hdntl~hmac=b31aa71f54230ea8350183f04e055bbf87bc4def86e97fdb30bfe1d60129d33f"}
 https://livetv.hotstar.com/mp2/gec-india-1540068280/e8c0ed405e544793a1f827c477839581/index.mpd
 
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark",🔥 India vs Sri Lanka - FOX CRICKET
+https://prodigyliquise.ddns.net/imifneoj-1097
+
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark",🔥 India vs Sri Lanka - FOX CRICKET FHD
 https://ehgembxe.cfd/imifneoj-3178
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1900/image/dark",🔥 FC Goa vs Mohun Bagan Super Giant - SONYLIV PPV - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=ed92d5b252dbc0f11710e03a14395d45:f5fbb599dcad946b7169b9899ef69eed
+https://dash-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/l1qze9nuom/out/v1/bb06f6bc738d47a3a441cf72f77bfac2/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1900/image/dark",🔥 FC Goa vs Mohun Bagan Super Giant - SONYLIV ENG - AQ
+https://sonyeventsglobal.akamaized.net/hls/live/2120303/footlive2212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797987813~acl=/*~id=15303208749954598035986897129254~hmac=720bbfb3cbd61440521a3bebb05a9fb74b9e6bc74029238be0c7a67e79ec7237
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1900/image/dark",🔥 FC Goa vs Mohun Bagan Super Giant - SONYLIV HIN - AQ
+https://sonyeventsglobal.akamaized.net/hls/live/2120304/footlive2212/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797987813~acl=/*~id=15303208749954598035986897129254~hmac=720bbfb3cbd61440521a3bebb05a9fb74b9e6bc74029238be0c7a67e79ec7237
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1900/image/dark",🔥 FC Goa vs Mohun Bagan Super Giant - SONYLIV BEN - AQ
+https://sonyeventsglobal.akamaized.net/hls/live/2120306/footlive2212/BEN/std_lrh-800300010.m3u8?hdnea=exp=1797987813~acl=/*~id=15303208749954598035986897129254~hmac=720bbfb3cbd61440521a3bebb05a9fb74b9e6bc74029238be0c7a67e79ec7237
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1900/image/dark",🔥 FC Goa vs Mohun Bagan Super Giant - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel9/off-tvc?is_off_add=false
+https://live1080.nyxelledgepipeline.com/live/channel9.flv
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - DAZN EN AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -84,7 +106,7 @@ https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
 https://streamer.st/embed/sky-sports-darts-33944
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=DSn899wArdyGnuGt8tPI-LgUIkYNiJQ59fmHI0oyEAGd_JNsIyzjpxCN9YMRnoZ9CaqHIUQVIk46lrUkF51Lr5RsyQ49ImslNCrIsTol51zdWxyAkIcnH9QZUHeFas6pbYpBSH4ysrZ99txBgfnOvFNjlZVM22avwNkF2EgSud3mxsOMn2KYNkUV5gCRnqFq_DKQ-lS3r4_V2tcopundpJboZZ0sSXUzD4FrcMvYlLRx4f8R1KPmUqiqVbJgGNRf3Mw24iFEmQJV59aT45HmlojHlA9UmZbb-Y0ZuaczJLPjNUBxLpglWEhPABwJhzqTAEahJESFlU9qQHk8cUHGCSmAPXowBoacsy37fYWFF_a-9Lp8nEG_Waikgk-xk8lnaWtD3oNIHNz5_woTNEYHxg.1S1muyM7jT9OlvyykDppdn0FGNOxZK3mAOVo1JzdAmc
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=iNcTxeANsvTGx8L45IG1mKVPcF0rvCKhmVPQ6pGey9JaPbwFGyTQcJgw1O39VydA2uS-8Uxova9p2QAI3Cyjlp5UWvNvt1aCwBAD-VPnkj1Qh9IgVLI-4cfFSFrhOunEtOHYO9c4mRMcF9yZRMukTuDXUm0YNXJM7RnkqVQpxfrqeEgr7MbyKPuNUObqDilb-J5Kz-bG8sWN-vVUJ6V8XQH0cC7ntiFRPZNDgLVhC7EA_noluwlNtkaLCT2m2pGM6IGHZKQ32nYEf7HS9CTMgrZTZP4FlSd6pe3l5msVLTGK-3mV7jsaGqqq1CoMOpDfx6XsdzZ8cDCdxgUNJL6esOlA3Gwbzc1llhhdd80E9YF3ZLZbnMj29awEUBCBXShlInSOs7BkaYOOKCbDv0cxzQ.OX2dbNQ80LoBtCjVRIjC3s-8sF8-ALRLtxehQNCIIaw
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18793/image/dark",🔥 South Africa Women vs India Women - WILLOW - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -114,9 +136,6 @@ https://livetv.hotstar.com/mp1/gec-india-1540068301/c776132a964441e1b929b2c04512
 # ==========================================
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="",--- UPCOMING MATCHES ---
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1900/image/dark",⏳ FC Goa vs Mohun Bagan Super Giant [Indian Super League] (22 Dec 2026 - 08:00 PM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",⏳ Adana 01 FK vs Amedspor [Türkiye Kupası] (22 Dec 2026 - 09:00 PM BD)
