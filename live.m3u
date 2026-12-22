@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-22 11:25:44 UTC
+# Auto-Updated via Actions at: 2026-12-22 11:30:33 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -39,7 +39,7 @@ https://live.msnetworks.net/ptv-sports/master.m3u8
 https://live.msnetworks.net/ten-sports/master.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Sydney Sixers vs Melbourne Renegades - FOX CRICKET - HD
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=bNdDxHu7TXi2z8Fy1l5rH7U7z2EnYSimX7pt-nfAiW10iJEiSS0PKZ8RDt325G1BEys4NSd4UYiFMKH8RyjBM7opMRyzN-qDcFqDnWH1ekGXDqZDFQOegkUHtDu8bmzd8qaSP6SlSgqr84VgdSdizhFYyVJAOn_YoCE5fIDklpvSeYcDCHrb-B1iBIuOUt-a.tJNh_wuF3MRL9ymipvWOKFUFBLAYNiQ0Aq5nZHf54IA
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=foKm0dIV79pkMPHgskflNtVy6dCW5E36gEiPAN4iu8FdlcDmOLvUgxi4CbbCkNEz6R3KxvqFP-hH5qkoz6O06QG8WSoP0JrhWZMxfNbt0pDmSWGV3NWpkauU0YjYZktyOhhqGInDc92dWWlbun8EWvlh1FOka6q8JDbdr3sfa4dwg1CS12bld8eownkspx3Z.bJtkSwW8N2mqR-VSl19VA147QEwRN9RJjJ8pUj9IHd0
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Sydney Sixers vs Melbourne Renegades - SandBrix - HD
 https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8
@@ -48,19 +48,34 @@ https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.
 https://streamer.st/embed/247-fox-cricket
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Sydney Sixers vs Melbourne Renegades - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=7MAEU3usl4oXtZvF8JoiQzaSv0BFzYKfLYab4U7xVKbsRy-Xs1mi93fpJXK4EOFvbZ7YgeOqkJhXmJhHV0M29wwHcgFQ3q5eGa5OX2nll7Mbzj8nVCxCf2brFgkgASlIWWgL1oHZTl1rO3c3rVWJZGacSQ1cgZzL5FRGIjq52tNNP5KoLaSb0wgK-Nf5wCTD3C0kwX1T8R8voj6RBF4qMtqiABgZtwoc1S9-FwwuGgDS8n97Dd2hKgSHADO0kr_zuNOQWBtg-bAc4XdRqvLeevbrmz73-mEzZBQLJOIp1l1vs2FErhDnBzCdqOT3VVWmyRIuW0x3dXuDcTrlPd1LHJcsJL0JCh3dfxArrkzxIAbnCv9SeoausyYvZzugb9HX6ezIax5w7zyL5RqJXrrEkg.0k6Z8jQwLw5k36w9ic7_prJSowVaETrFiVupDqrh14E
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=FYBIxxZAME2NEqt3ueZkVgEpCtdEGbdPAsvTI_VisCBR142Ch4Z-vZLXG8R4V6hLm8K_q9wI_3ZCxAI5v1jy6p0WWqWFRsyK7TREV1WLEr9KNwm2c95tnQSOXW_6Xh2MOnVrIn7MxFx4R1F-PosjzBfCACfJjYGxv9oFnBrc5TbXQU11kd2k_1jx2LFNhYsSzzmloI8QtgFEl1FSaILGKO5WnjUFZuzME8teUxsislPkeUr_xSd8TTHr63pmE4Kia0JHGRDIlKbM770JMKawyLeILPVZ6YV_0QYr2O0ZRyOPUynlZoUzAwpvokqsp15UH76rqlTOmUqkYSiJvqTdIRgcSObCa8HhexcQcxoZjs6CD4xKs3QFEI1z-NiGPq7MSuABvVvgpuEpfhDfOeCiCQ.srze6l4sWDFENDs-1pXBkixEIh_4P6LAgTtPr1NIP_4
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1900/image/dark",🔥 Bengaluru FC vs Punjab FC - SONYLIV PPV - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=b11bde5e979063d2261063729072a1d8:649148bba07e0b9c55fac3db0e349ad9
+https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/h3na4sywry/out/v1/099ceb862e7644d0aec14449441fefde/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1900/image/dark",🔥 Bengaluru FC vs Punjab FC - SONYLIV ENG - AQ
+https://sonyeventsglobal.akamaized.net/hls/live/2120299/footlive2212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797978721~acl=/*~id=39047953914686894630033240914518~hmac=4693358c32358b54774bd2b1fa830fa1775631d9cb78b27eea0935e04ece87fc
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1900/image/dark",🔥 Bengaluru FC vs Punjab FC - SONYLIV HIN - AQ
+https://sonyeventsglobal.akamaized.net/hls/live/2120301/footlive2212/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797978721~acl=/*~id=39047953914686894630033240914518~hmac=4693358c32358b54774bd2b1fa830fa1775631d9cb78b27eea0935e04ece87fc
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1900/image/dark",🔥 Bengaluru FC vs Punjab FC - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel20/off-tvc?is_off_add=false
+https://live1080.nyxelledgepipeline.com/live/channel20.flv
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",🔥 Konyaspor vs Ümraniyespor - SPORTDIGITAL FUSSBALL AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
+https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
 # ==========================================
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="",--- UPCOMING MATCHES ---
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1900/image/dark",⏳ Bengaluru FC vs Punjab FC [Indian Super League] (22 Dec 2026 - 05:30 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",⏳ Konyaspor vs Ümraniyespor [Türkiye Kupası] (22 Dec 2026 - 05:30 PM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18793/image/dark",⏳ South Africa Women vs India Women [ICC Women's Championship] (22 Dec 2026 - 06:00 PM BD)
