@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-22 13:35:30 UTC
+# Auto-Updated via Actions at: 2026-12-22 13:40:28 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -29,51 +29,38 @@ https://serieAleague.akamaized.net/hls/live/2107107/A1@25853-tapmad/master.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark",🔥 India vs Sri Lanka - HOTSTAR EN - [IND]
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=14d0c8ee09944c32bafea44a987d0000:74d35f4034b14854bd3ca83dd3aa2fb1
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169%20(Android/15)
+#KODIPROP:inputstream.adaptive.license_key=e85897bf6e594d698b7c82646c8e0000:d2dda31234ae40538843e871cd4dcc2a
 #EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTHTTP:{"Origin": "https://www.hotstar.com", "Cookie": "hdntl=exp=1797978156~acl=%2f*~id=d13ba3b301e02e0a7791aab3b8bcc4be~data=hdntl~hmac=460d5a9c3c0422b7868f5c0eac343a4b1b1e784c1fd8104d5f75e054e4aba193"}
-https://livetv.hotstar.com/mp1/gec-india-1540068250/1d0752e2f605404886fec4ab49cc3350/index.mpd
+#EXTHTTP:{"Origin": "https://www.hotstar.com", "Cookie": "hdntl=exp=1797997984~acl=%2f*~id=530c73733055ef48214fa17355bb07d3~data=hdntl~hmac=b31aa71f54230ea8350183f04e055bbf87bc4def86e97fdb30bfe1d60129d33f"}
+https://livetv.hotstar.com/mp1/gec-india-1540068247/9a6e7c30f9194cc1a6a6250cedb115fb/index.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark",🔥 India vs Sri Lanka - HOTSTAR HINDI - [IND]
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=effcadcbcc634296a6cf65e231f10000:569c794c69ea496e9ad1887f557ea4dc
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169SportsLovers(Android/15)
+#KODIPROP:inputstream.adaptive.license_key=b9f1cb8a1361457bbd8097f8c2590000:1960274b7ba344cb899eba2e80916774
 #EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTHTTP:{"Origin": "https://www.hotstar.com", "Cookie": "hdntl=exp=1797978156~acl=%2f*~id=d13ba3b301e02e0a7791aab3b8bcc4be~data=hdntl~hmac=460d5a9c3c0422b7868f5c0eac343a4b1b1e784c1fd8104d5f75e054e4aba193"}
-https://livetv.hotstar.com/mp2/gec-india-1540068298/9f99e1af0bdc465b8a3015e3a1a689d8/index.mpd
+#EXTHTTP:{"Origin": "https://www.hotstar.com", "Cookie": "hdntl=exp=1797997984~acl=%2f*~id=530c73733055ef48214fa17355bb07d3~data=hdntl~hmac=b31aa71f54230ea8350183f04e055bbf87bc4def86e97fdb30bfe1d60129d33f"}
+https://livetv.hotstar.com/mp1/gec-india-1540068295/5a4eb3ac6e424eef8a30962d2232f80f/index.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark",🔥 India vs Sri Lanka - HOTSTAR KAN - [IND]
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=ae315fa52d544372a525f8b947a50000:8224183f754244c09664e825535aea4e
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@Premium Plugx(Android/15)
+#KODIPROP:inputstream.adaptive.license_key=eb2f9710abf44bb1bcf51400ccc00000:5f29f372823346e78934431f2a924065
 #EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTHTTP:{"Origin": "https://www.hotstar.com", "Cookie": "hdntl=exp=1797978156~acl=%2f*~id=d13ba3b301e02e0a7791aab3b8bcc4be~data=hdntl~hmac=460d5a9c3c0422b7868f5c0eac343a4b1b1e784c1fd8104d5f75e054e4aba193"}
-https://livetv.hotstar.com/mp2/gec-india-1540068325/822fe9161d924f25a8f14d9a4e6f1b34/index.mpd
+#EXTHTTP:{"Origin": "https://www.hotstar.com", "Cookie": "hdntl=exp=1797997984~acl=%2f*~id=530c73733055ef48214fa17355bb07d3~data=hdntl~hmac=b31aa71f54230ea8350183f04e055bbf87bc4def86e97fdb30bfe1d60129d33f"}
+https://livetv.hotstar.com/mp1/gec-india-1540068322/6409ab04235d4a0886656913f360c0a7/index.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark",🔥 India vs Sri Lanka - HOTSTAR TAM - [IND]
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=8cecd7ec1ee04eecb49ddbdc8c420000:499ea72b59f14337a0acb057cd9dffc0
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@Premium Plugx(Android/15)
+#KODIPROP:inputstream.adaptive.license_key=01cc63d414394296bb3e6cfaffee0000:c1fba587fc8b4218ade5ace1e62e5aaf
 #EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTHTTP:{"Origin": "https://www.hotstar.com", "Cookie": "hdntl=exp=1797978156~acl=%2f*~id=d13ba3b301e02e0a7791aab3b8bcc4be~data=hdntl~hmac=460d5a9c3c0422b7868f5c0eac343a4b1b1e784c1fd8104d5f75e054e4aba193"}
-https://livetv.hotstar.com/mp2/gec-india-1540068337/9e957d4aa8054fdfa75a02de6c38e8d0/index.mpd
+#EXTHTTP:{"Origin": "https://www.hotstar.com", "Cookie": "hdntl=exp=1797432817~acl=%2f*~hdntl=exp=1797997984~acl=%2f*~id=530c73733055ef48214fa17355bb07d3~data=hdntl~hmac=b31aa71f54230ea8350183f04e055bbf87bc4def86e97fdb30bfe1d60129d33f"}
+https://livetv.hotstar.com/mp2/gec-india-1540068334/3468fd902b12418598cabe63585e7efe/index.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark",🔥 India vs Sri Lanka - HOTSTAR TEL - [IND]
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=4de245d511444b37a263c1d86ce70000:b326780ffb3d4dcf8d30fbc0f3008a22
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169@Premium Plugx(Android/15)
+#KODIPROP:inputstream.adaptive.license_key=4634b32328f242e3be51c3e06cde0000:42e90ab215bf4a438b55851b5e0f50dc
 #EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTHTTP:{"Origin": "https://www.hotstar.com", "Cookie": "hdntl=exp=1797978156~acl=%2f*~id=d13ba3b301e02e0a7791aab3b8bcc4be~data=hdntl~hmac=460d5a9c3c0422b7868f5c0eac343a4b1b1e784c1fd8104d5f75e054e4aba193"}
-https://livetv.hotstar.com/mp1/gec-india-1540068283/9fdb797729344658957bd7382590c557/index.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark",🔥 India vs Sri Lanka - SS HINDI DIGITAL IN
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=b9f1cb8a1361457bbd8097f8c2590000:1960274b7ba344cb899eba2e80916774
-#EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/25.02.24.8.11169%20(Android/15)
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTHTTP:{"Origin": "https://www.hotstar.com", "Cookie": "hdntl=exp=1798030383~acl=%2f*~id=13fcfc2a14a1f287267ca5a79c7325c5~data=hdntl~hmac=e5f8baa48a8af227ee5c99d422205b20a1fd63d9a9459a0248b22dc8423d6e84"}
-https://livetv.hotstar.com/mp1/gec-india-1540068295/5a4eb3ac6e424eef8a30962d2232f80f/index.mpd
+#EXTHTTP:{"Origin": "https://www.hotstar.com", "Cookie": "hdntl=exp=1797997984~acl=%2f*~id=530c73733055ef48214fa17355bb07d3~data=hdntl~hmac=b31aa71f54230ea8350183f04e055bbf87bc4def86e97fdb30bfe1d60129d33f"}
+https://livetv.hotstar.com/mp2/gec-india-1540068280/e8c0ed405e544793a1f827c477839581/index.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - DAZN EN AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -94,7 +81,7 @@ https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
 https://streamer.st/embed/sky-sports-darts-33944
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=Syh7R2cfEHbZyCb0FytfV35e68TUXP9c64xGZ4IizI886LFTN86VeIrrz3TujvQNf5QAWFvdoKHgiOvxc8GQwQcAG0PRU8PicPpja9Aq9v2IsH8jkfuYXTS8vXO_VfRpMjTRha5y4cIrQOjoDFuZPX2cRd7ErxypQbfc6CCGhz1k_k72EYH2gmMmY47f6LdzNTrYZrjoGX_F_scK-W_sF8FTCw3HB7gjUSgzs0-X7M7BAn5Zh63arzBpXhEVOzSuy0oNH1T-kcdR4ZTPWrzPAZP25dl4DoZqk7Ug1wdSlfqKF0fVWt0aSXZ7EPc3BeqKBtq3EpmRDy6NWWSDibmi6ocxyka-QLUDme3aeS7Lx057xTyETr-PEXCNdh-z_YxrzPs30Ucqx2__B5vUnIgA6A.h14372tCu5uKeVmyGWUfCmDuH15nr4uSft5ZhYgqXEw
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=zUQkIhgvJOrrvqDKvxF_Q8iDOgtMPwmiHFTFaJOaajg2Ev6ttAmCaKFZtB_1YWQhLsf1QQ6-3XK4AM7WV7osf2_Xp7DaVZO7xfCocWXdZLm5JdCJQ0bx9UZDrqAjSLw1QtHf9WaOzbUP1kEzeEkSb-FbvhS7CFbxCapVMogcQWPJZCbqSQTA94gKB-04NlJOeJxiaU_kEFSW2OvV-wC48K0GOaMsW50v_djOwIHHIk2Il94fmTbhqQ82CNaWw20cYAFLqSQgKQVECKiQtaa4T6qLVh9FyrUThzfTPdIubsK9sZeYBXGtyW04CtOaHi-eEOKqseYQZTJWW416eZORIMrBKictDnR1X7mrdamtkNjU1AcsBrs4AMu9jpxGK1YM6kWhc7cYQuOpI4MVm2ZL4Q.UPCfN6daDjFrUlVJwSoZS5ddjGJA66u79vhUlAgJZkE
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18793/image/dark",🔥 South Africa Women vs India Women - WILLOW - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -118,24 +105,6 @@ https://live.msnetworks.net/a-sports/master.m3u8
 #EXTVLCOPT:http-referrer=https://www.hotstar.com/
 #EXTHTTP:{"Origin": "https://www.hotstar.com", "Cookie": "hdntl=exp=1797978156~acl=%2f*~id=d13ba3b301e02e0a7791aab3b8bcc4be~data=hdntl~hmac=460d5a9c3c0422b7868f5c0eac343a4b1b1e784c1fd8104d5f75e054e4aba193"}
 https://livetv.hotstar.com/mp1/gec-india-1540068301/c776132a964441e1b929b2c0451222af/index.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",🔥 Konyaspor vs Ümraniyespor - SPORTDIGITAL FUSSBALL AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
-https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",🔥 Konyaspor vs Ümraniyespor - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel14/off-tvc?is_off_add=false
-https://live1080.nyxelledgepipeline.com/live/channel14.flv
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",🔥 Konyaspor vs Ümraniyespor - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-14/off-tvc?is_off_add=false
-https://live2.vortexstreamnodecdn.com/livecdn/channel-14.flv?auth_key=3000001797937501-0-0-ed8226dc51baf20f7a6104b962d309b9
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",🔥 Konyaspor vs Ümraniyespor - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=2_h2CP9agiipbyIDkXUIpHqkCkqeQaPG5nQMOs1RLGysyGxz1TFMZA4FIg-seWOpn2Bb3RYsC28prihgovgtoFHgkHu15sf1fdi0WuN5E69xvbUkvCOh1fIv-eNonI1WHxF_mcuVgbgb0tAG2DTXXfy5m1JBRoWgctIuD2GaIOwndsLiMu_rSgaKoNCbzX8wa80C15Lyae0JsWtxjGEbL1Hzah1Mzd6eP7GaABdKPSOlxLoEKM-tKCIkMY5JEA-_eEuczb_0HxsiOGyo4BNy1CGXgxzH2JK9pXt6UuILeQoiBtPnGEeNpdOT-kkQDb-lOmy-KmK5zsuJKGF4wWE3A9PKZiEE7F1WtI-5iDtO5fDzNH7cRLPjwCSeF_EjuFkRdaU25m_G-Rs1l03Lj-mqMA.pWZM1X-iGvOFqEuv-0_fgjSS5yRUeJ8BaLDaCYcoCwU
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
