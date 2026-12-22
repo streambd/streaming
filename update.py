@@ -59,8 +59,8 @@ PLAYLIST_TEMPLATE = """#EXTM3U
 
 {DYNAMIC_UPCOMING_MATCHES}
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://iili.io/CjUgT6G.th.jpg",T Sports
-https://tvsen5.aynaott.com/TndtrtnuAfsdg/tracks-v1a1/mono.ts.m3u8
+##EXTINF:-1 group-title="Sports Live" tvg-logo="https://iili.io/CjUgT6G.th.jpg",T Sports
+#https://tvsen5.aynaott.com/TndtrtnuAfsdg/tracks-v1a1/mono.ts.m3u8
 
 # #EXTINF:-1 tvg-name="Willow TV" tvg-logo="https://i.ibb.co.com/KpXz60d6/images-17.jpg" group-title="Sports Live",Cricbuzz Live
 # http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/22.m3u8
@@ -68,8 +68,8 @@ https://tvsen5.aynaott.com/TndtrtnuAfsdg/tracks-v1a1/mono.ts.m3u8
 # #EXTINF:-1 tvg-name="Willow TV" tvg-logo="https://i.ibb.co.com/9HNtwDKJ/images-2.jpg" group-title="Sports Live",Willow TV
 # https://tvsen7.aynaott.com/rEBp38Ax/index.m3u8
 
-##EXTINF:-1 group-title="Sports Live" tvg-logo="https://i.ibb.co.com/Z6Y14TZ9/images-3.jpg",PTV Sports
-#http://103.114.11.37:8081/PTV/tracks-v1a1/mono.m3u8?token=sbox
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://i.ibb.co.com/Z6Y14TZ9/images-3.jpg",PTV Sports
+http://s1.sm-monirul.top/@sm_iptv_bd/live.php?id=ptv_sports&sm=.m3u8
 
 ##EXTINF:-1 group-title="Sports Live" tvg-logo="https://dtil.tmsimg.com/assets/s143807_ld_h15_ac.png?lock=720x540",Star Sports 2
 #http://103.114.11.37:8081/Star-sports-2/index.m3u8?token=sbox
@@ -107,8 +107,8 @@ http://103.114.11.37:8081/Sony-sports-3/tracks-v1a1/mono.m3u8?token=sbox
 # #EXTINF:-1 group-title="Sports Live" tvg-logo="https://abusaeeidx.github.io/Tv-Channel-Logo/CricHD/runded/12-by-xfireflix.png" tvg-name="A Sports",A Sports
 # https://playztv-apps.pages.dev/a-sports/index.m3u8
 
-#EXTINF:-1 group-title="Sports Live" tvg-id="DDSports.in@HD" tvg-logo="https://i.ibb.co.com/YBKF3Z50/images.png",WWE Superstar
-https://dpv6ceilvhyrw.cloudfront.net/en-sub-cc1/index.m3u8
+##EXTINF:-1 group-title="Sports Live" tvg-id="DDSports.in@HD" tvg-logo="https://i.ibb.co.com/YBKF3Z50/images.png",WWE Superstar
+#https://dpv6ceilvhyrw.cloudfront.net/en-sub-cc1/index.m3u8
 
 # ==========================================
 # 📺 BD TV
