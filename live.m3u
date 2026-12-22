@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-22 13:40:28 UTC
+# Auto-Updated via Actions at: 2026-12-22 13:45:33 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -62,6 +62,10 @@ https://livetv.hotstar.com/mp2/gec-india-1540068334/3468fd902b12418598cabe63585e
 #EXTHTTP:{"Origin": "https://www.hotstar.com", "Cookie": "hdntl=exp=1797997984~acl=%2f*~id=530c73733055ef48214fa17355bb07d3~data=hdntl~hmac=b31aa71f54230ea8350183f04e055bbf87bc4def86e97fdb30bfe1d60129d33f"}
 https://livetv.hotstar.com/mp2/gec-india-1540068280/e8c0ed405e544793a1f827c477839581/index.mpd
 
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark",🔥 India vs Sri Lanka - FOX CRICKET FHD
+#EXTVLCOPT:http-referrer=https://ehgembxe.cfd/
+https://ehgembxe.cfd/trefoxy/fox-sports-505
+
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - DAZN EN AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=b2d401229eaaeffff253c4a95da2f626:6f5236580506479b270e57f82d8da3f0
@@ -81,7 +85,7 @@ https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
 https://streamer.st/embed/sky-sports-darts-33944
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=zUQkIhgvJOrrvqDKvxF_Q8iDOgtMPwmiHFTFaJOaajg2Ev6ttAmCaKFZtB_1YWQhLsf1QQ6-3XK4AM7WV7osf2_Xp7DaVZO7xfCocWXdZLm5JdCJQ0bx9UZDrqAjSLw1QtHf9WaOzbUP1kEzeEkSb-FbvhS7CFbxCapVMogcQWPJZCbqSQTA94gKB-04NlJOeJxiaU_kEFSW2OvV-wC48K0GOaMsW50v_djOwIHHIk2Il94fmTbhqQ82CNaWw20cYAFLqSQgKQVECKiQtaa4T6qLVh9FyrUThzfTPdIubsK9sZeYBXGtyW04CtOaHi-eEOKqseYQZTJWW416eZORIMrBKictDnR1X7mrdamtkNjU1AcsBrs4AMu9jpxGK1YM6kWhc7cYQuOpI4MVm2ZL4Q.UPCfN6daDjFrUlVJwSoZS5ddjGJA66u79vhUlAgJZkE
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=G-eJf1t722ZZxKAP26KeNWxmmeaPd7yeYX-zd7Wr5ZQ0VvmQCZTJe1e4o73YvM-NJrHv8YMbQMdL5NxJWmC2vvUZXBA4SW8VNXQFNh0CbBv_PqsFjQtPEmxj33knYNsh9yErYfyEmRaj4t58xy_TcsLebXZJRVcuYd3GEWhfron4-rfWwPSxq4CHqAdF614ri65kOf6TtqNeqtAjGDYjFE5-AcE__lrX6t8UqyU-bROA-D1gnomq5hHCz7WPIsMj6JD1-E2Zc2wfNnak3RgoCl_wGyQFATo2B8i0b7c3tnZHq9BfRKzdE03KG0k9EcwfHhaYL88pvcO2SB9tBNSUkn5lXaK36JCNG6n2Td1k0hkNVQbG5uA0WoIC4SD398RwDnuC_Wlif86z4M4P5C25ZA.8mxLy9GkfnqISBpRCjlEy6HImDovVDRYZ2VAeoGoLe4
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18793/image/dark",🔥 South Africa Women vs India Women - WILLOW - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
