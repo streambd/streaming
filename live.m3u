@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-22 13:31:38 UTC
+# Auto-Updated via Actions at: 2026-12-22 13:35:30 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -75,11 +75,6 @@ https://livetv.hotstar.com/mp1/gec-india-1540068283/9fdb797729344658957bd7382590
 #EXTHTTP:{"Origin": "https://www.hotstar.com", "Cookie": "hdntl=exp=1798030383~acl=%2f*~id=13fcfc2a14a1f287267ca5a79c7325c5~data=hdntl~hmac=e5f8baa48a8af227ee5c99d422205b20a1fd63d9a9459a0248b22dc8423d6e84"}
 https://livetv.hotstar.com/mp1/gec-india-1540068295/5a4eb3ac6e424eef8a30962d2232f80f/index.mpd
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark",🔥 India vs Sri Lanka - WILLOW HD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0a1b5aebb086d5765b8b970dde0b154d:41942588e7a50f0bc20c4da6957edddb
-https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/quoehmvafb/out/v1/98c20ec4b3814658902846c7a3b4b785/cenc.mpd
-
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - DAZN EN AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=b2d401229eaaeffff253c4a95da2f626:6f5236580506479b270e57f82d8da3f0
@@ -99,7 +94,7 @@ https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
 https://streamer.st/embed/sky-sports-darts-33944
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=gUhggNkkOLs8SPBovFU00t4R91cTKlVlqYLdhEZ5WMkiZHbqhAUJSABsZ1VQoJAmCaPmoDW5TZxw9aM80lO0XWIgUMgduKs4jLb0e4W4QNMcJe2Jn6tFD9EP-ik_Bj3J3M_GYEifBzqgkIXvbiD1LHyNfwokn_QGtGNNy_xNfkfYHDcdhjAhvhj63hPGMblpEXaEIB-bHQO7Bn5xxfzmaOLgRrEq-GawRgxPLrv7HLY5frwQ3iDsOIRGd5SRUfmkKBsTCE24S1ID7dm2iV_zG-dmSO50xyciSNCIGfDM572pgHLDtiASOBXQaDbWW16Zgj6Kp3PvlrJvCSVxGFRGs7Gxwi0ZFVLkDYK46DkpQnVbXR2A7XcJT730aJeUAP_Rqzuz1pxJ_Ie58ARSlyp89g.sBufsTIKrtZupcMCsm4hA0Wno_Hk3ArvA5-9b42oqSg
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=Syh7R2cfEHbZyCb0FytfV35e68TUXP9c64xGZ4IizI886LFTN86VeIrrz3TujvQNf5QAWFvdoKHgiOvxc8GQwQcAG0PRU8PicPpja9Aq9v2IsH8jkfuYXTS8vXO_VfRpMjTRha5y4cIrQOjoDFuZPX2cRd7ErxypQbfc6CCGhz1k_k72EYH2gmMmY47f6LdzNTrYZrjoGX_F_scK-W_sF8FTCw3HB7gjUSgzs0-X7M7BAn5Zh63arzBpXhEVOzSuy0oNH1T-kcdR4ZTPWrzPAZP25dl4DoZqk7Ug1wdSlfqKF0fVWt0aSXZ7EPc3BeqKBtq3EpmRDy6NWWSDibmi6ocxyka-QLUDme3aeS7Lx057xTyETr-PEXCNdh-z_YxrzPs30Ucqx2__B5vUnIgA6A.h14372tCu5uKeVmyGWUfCmDuH15nr4uSft5ZhYgqXEw
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18793/image/dark",🔥 South Africa Women vs India Women - WILLOW - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -124,25 +119,6 @@ https://live.msnetworks.net/a-sports/master.m3u8
 #EXTHTTP:{"Origin": "https://www.hotstar.com", "Cookie": "hdntl=exp=1797978156~acl=%2f*~id=d13ba3b301e02e0a7791aab3b8bcc4be~data=hdntl~hmac=460d5a9c3c0422b7868f5c0eac343a4b1b1e784c1fd8104d5f75e054e4aba193"}
 https://livetv.hotstar.com/mp1/gec-india-1540068301/c776132a964441e1b929b2c0451222af/index.mpd
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1900/image/dark",🔥 Bengaluru FC vs Punjab FC - SONYLIV PPV - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=b11bde5e979063d2261063729072a1d8:649148bba07e0b9c55fac3db0e349ad9
-https://dash-ott.bia-cf.live.pv-cdn.net/fra-nitro/live/clients/dash/enc/h3na4sywry/out/v1/099ceb862e7644d0aec14449441fefde/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1900/image/dark",🔥 Bengaluru FC vs Punjab FC - SONYLIV ENG - AQ
-https://sonyeventsglobal.akamaized.net/hls/live/2120299/footlive2212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797978721~acl=/*~id=39047953914686894630033240914518~hmac=4693358c32358b54774bd2b1fa830fa1775631d9cb78b27eea0935e04ece87fc
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1900/image/dark",🔥 Bengaluru FC vs Punjab FC - SONYLIV HIN - AQ
-https://sonyeventsglobal.akamaized.net/hls/live/2120301/footlive2212/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797978721~acl=/*~id=39047953914686894630033240914518~hmac=4693358c32358b54774bd2b1fa830fa1775631d9cb78b27eea0935e04ece87fc
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1900/image/dark",🔥 Bengaluru FC vs Punjab FC - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel20/off-tvc?is_off_add=false
-https://live1080.nyxelledgepipeline.com/live/channel20.flv
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1900/image/dark",🔥 Bengaluru FC vs Punjab FC - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=VuxMjVwlZdVDuwww7rMQO2W9zHNoWqClusY9QzZgsxoaDVeWH8bUqZXOGQhVAOpUlwT6y25QAZIzevi36PbUPdt078AW4Z68I6fstcaSR20DFeKjgHsvOpNr-3uXH9yKKifuyP8rUxXUYuU6lbV7AEL9saQR3ZMaHoTAECk4axC3itGhFIALsCMfnk9HSHZCtB7qrLcQUkzDZjXRC_mXuy2I_JKuvInmHsC5Khg95lqUA15V__Y76NcZprqJ1MHhAedk2qKo_YR3n-TbTXTxMRk_iW4C5Au1-P0h4QBQc7ygo8GVwrnZOtdNoG9kZfCAKnFKSalWUuPzVscQfvK7oKCxLx98JgGVgK8HLwPBWp3KVExHBjSo6hRwLdeQtKY_fEixzxrSmlHZQ03eHHnIMg.g70-CdFscqJ8g1spZi0nxNs6-_s4Bci9gqc8tVPrhh4
-
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",🔥 Konyaspor vs Ümraniyespor - SPORTDIGITAL FUSSBALL AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
@@ -159,7 +135,7 @@ https://live1080.nyxelledgepipeline.com/live/channel14.flv
 https://live2.vortexstreamnodecdn.com/livecdn/channel-14.flv?auth_key=3000001797937501-0-0-ed8226dc51baf20f7a6104b962d309b9
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",🔥 Konyaspor vs Ümraniyespor - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=zhSXI6NrxoJE7eIkdlKAHHaZ1jJdwNUaTbbKqeuCPjOhjibVNoHLNibvsqDXtcis5k5YgM1wuOOF9AYNKRBxsXsH2bC8B6LwYUk-JrsBorUruaNktH5EjG5eOqdN501zMEXfQUsEtzdTEDoDr2Zxt0IhG8BVGbRyVRoMtcEoE49NMQ5YAOqT1R5lzd0tIAPTM3KZChUIg8CNO9-EjKRj1VolcvADVXpWm-3LqzXu-6mMdVbhrjj0XYuwE4hHyyE3TIX4P3-FieSR3TBxhX0df27NgfYRNiyCQetDQ-nqRAwTZqab_b5fItWa6Fkvfgi0TpkugY0X89DInAM2LxAnLyHWFv2EzfdDgXLz-J_dfmaJ1gnFe-0IfMXlQFvVm43XgiTMaEVDB5mI-AZsQpAoHg.4eQl2ZGMOQnj15udDQoyuXrV2rRaZqGXDAe4qhfBfes
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=2_h2CP9agiipbyIDkXUIpHqkCkqeQaPG5nQMOs1RLGysyGxz1TFMZA4FIg-seWOpn2Bb3RYsC28prihgovgtoFHgkHu15sf1fdi0WuN5E69xvbUkvCOh1fIv-eNonI1WHxF_mcuVgbgb0tAG2DTXXfy5m1JBRoWgctIuD2GaIOwndsLiMu_rSgaKoNCbzX8wa80C15Lyae0JsWtxjGEbL1Hzah1Mzd6eP7GaABdKPSOlxLoEKM-tKCIkMY5JEA-_eEuczb_0HxsiOGyo4BNy1CGXgxzH2JK9pXt6UuILeQoiBtPnGEeNpdOT-kkQDb-lOmy-KmK5zsuJKGF4wWE3A9PKZiEE7F1WtI-5iDtO5fDzNH7cRLPjwCSeF_EjuFkRdaU25m_G-Rs1l03Lj-mqMA.pWZM1X-iGvOFqEuv-0_fgjSS5yRUeJ8BaLDaCYcoCwU
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
