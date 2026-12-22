@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-22 23:00:38 UTC
+# Auto-Updated via Actions at: 2026-12-22 23:05:35 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -19,7 +19,7 @@ https://chatgpt.hereisman.net/playlist/63271/load-playlist-multi?&.m3u8
 https://ppv.ppprb.workers.dev/?q=R2VvcmdpYSUyMFNvdXRoZXJuJTIwRWFnbGVzJTIwdnMlMjBUb2xlZG8lMjBSb2NrZXRz
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 Georgia Southern Eagles vs Toledo Rockets - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=hIJoSrki91ukns3LqYNBfwe7EAn5KdBBAVGfa_tIdVEkApoMfyvJ4Y6mA1NvF-2xLFcBA71hDLHZE1NNQuewkoqEIwl5kIi9e-6joMQ6L6GZWPaU9bFvBUBTMCIfQW7YTt2P7JJNOZ3UGhdi9azKDAQ1Y1nIvWTYY0w1S8RalPKh8LKAs4mW2gabqlViL3XfGUUav8qFTcDm7o3o8ZMb0QMMQgybBwk_Uzk0Sydg4uNWPCES9fAiMwQMZ18cfLo5hnIf462x6kMJCj-SWdF9iYRk4_TQPfjFuJMJO89Q7ctFMVt5gBGIOiHD7WCg0_Bc1Mooy6yj2wD19pPXvQznX5fQusN243hxIdQ-KLhjD3MVVAcXJT9XO6HO4J1vUUUgK9X027DeNya8n29gm3tejg.1n-g2D3TSy8_UKZl3D7I4uI0oYKc4heKPAjKr0febxA
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=4HdcsjscruGmltR148aXvYLewEwy-ufoII-0sHOD1Z5F2ukQiwC3ULlXrYgkl-DyYY1__RZRVP28Trhjk3j_CFfOOY7W9dDrP1hajqRNEWThhdQs3O_NSMyhnwdH2iajPUh_ynjGg2I8a9dghEzYJ14MtdyH0IceO5mbgdorRaoYfEF4RL1sX-VZPsuvgM3H1_m8QgahMnnQ6aFXtqCmML043OVJgAubuI7LawKHZKCkzsxlKDfFE0jLOk-hjvq0ULwK1WcLkN1QwZ8fs4NeiS0pkCMzGN6kn6qAl3Zk1oTSSJJS3C65hOxWlCZn5nqs5Xs6_6-a4LiJ4RMsUvnS1iMNHYzxyNAuYu4fpRc7MPAgsYZugR2JIOe4o44ctRxBXBbtN_mtc-Zprwiyw7mqzg.eim4Lw727XhzWned7EJRJ4UGn-dldB5UjSIj1Ucy8nM
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",🔥 New Zealand Women vs Bangladesh Women - SONYLIV PPV - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -33,23 +33,6 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",🔥 New Zealand Women vs Bangladesh Women - SONYLIV ENG - AQ
 https://sonyeventsglobal.akamaized.net/hls/live/2120307/criclive2212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798019921~acl=/*~id=27527875024190665702894677791782~hmac=be45640c11066877692fcd7f5ddefe42521f8b53dac95cd69fadb173590845c8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",🔥 Sporting CP vs Estoril Praia - beIN SPORTS - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",🔥 Sporting CP vs Estoril Praia - SportDigital FussBall
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",🔥 Sporting CP vs Estoril Praia - beIN SPANISH - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
