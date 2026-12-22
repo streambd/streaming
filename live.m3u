@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-22 14:55:30 UTC
+# Auto-Updated via Actions at: 2026-12-22 15:01:01 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -65,6 +65,9 @@ https://livetv.hotstar.com/mp2/gec-india-1540068280/e8c0ed405e544793a1f827c47783
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark",🔥 India vs Sri Lanka - FOX CRICKET FHD
 https://prodigyliquise.ddns.net/imifneoj-1097
 
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark",🔥 India vs Sri Lanka - SKY SPORT NZ FHD
+https://testleaf.papacito.cfd/m3u/696473/live.m3u8?ft=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzbHVnIjoiNjk2NDczIiwiaWF0IjoxNzk3OTUwNjU4LCJleHAiOjE3OTc5Nzk0NTgsImlwIjoiMTU3LjQ4Ljc1LjYxIiwidWlkIjoiMzRmNzk5MGQtMmJjYi00YzMyLTg5Y2ItOTQyYzNhOTJkMTNmIn0.SV9NlJJRQRdQOwtR5LCvPPXjG3FBfPNYu-9fMs4BZWY
+
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark",🔥 India vs Sri Lanka - STAR SPORTS FHD
 https://spchown.bondsplive.site/852142/logosp.webp?&e=.m3u8
 
@@ -106,7 +109,7 @@ https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
 https://streamer.st/embed/sky-sports-darts-33944
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=Y4dA2fcVLk55TFq6a-sl3jgrXherU4IRK0dR-7B2T8okGDgS990Lnfmgwxr2dXEgY3wcVINrjst6UDdOm7XLBdr6-gOuQR0jSBObA5WWgCWaXqR_TDsbgV2D4xk7rfKU6WK_T-5LM2vEE0R1LrVBCNbQreBNCZvvs9lexcZ7kPx5356R8CBOUlFV2-usEtar7Kol9dDdI0mVHaXK_cKLGNBYtJiPYfWK8RsHJ9jobmKH-fe8F_IZqJNd2zPKjMerxUJghZf5CNwsebYo5RUtR7GZJV-AryYAnwvqTv65S9mUb_Gc5MVJLf-8qiJTS1NC4PlVZC47NXQkeXh4ENRvE2fBzyBrmdXZYPgt6K95NvVBa4kPHW72yOyncCFxm92v0gHU7Yqg4qLi_xaE2AxvRA.ceJqvEqaI8j_pXTezRwl-I6bHD4BhSXTK4mhLDwE1QU
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=bAEax0oBLUiSQbuk0iSLg0ueqN3zxrMMHj9nOY_DRcupNsiBbyQJS8EpadrlaTm11igi0eq_yjxGV1NtyDn-CMUp5iNrdnyxzUKDydEEyKf5lF-5-LZuAEDEEWihDdu_IHKOczNyLd6cQzOZhHoqiwqEAEoiZHst0EHeHKGvW5PY2xWgSDRYs23nm6WUQugiPPShJ3nNLM2PUfrnghLpi3DdJORs58nHGB0RNGyzIP5xuE5rnLtIgwpKn_W6EK9FbNVlK80Jhj8MaWvXaivSErP29ZJws4kCM8aiSWlGJ8NEKb2zfKUTapSvXU-Q7-JdRytF6YMP8dJTD5xW3ajKYapXNgIpKKMtijxMkQMRi7hOGdn_xDsNWKipJuAvQqAiEDbcFu2HtwwjT4SNsZsUTQ.9dcM2hhjmNftrGTJzlxurxCPYXKW_8wGWS8ncXFYYSg
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18793/image/dark",🔥 South Africa Women vs India Women - WILLOW - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -131,14 +134,16 @@ https://live.msnetworks.net/a-sports/master.m3u8
 #EXTHTTP:{"Origin": "https://www.hotstar.com", "Cookie": "hdntl=exp=1797978156~acl=%2f*~id=d13ba3b301e02e0a7791aab3b8bcc4be~data=hdntl~hmac=460d5a9c3c0422b7868f5c0eac343a4b1b1e784c1fd8104d5f75e054e4aba193"}
 https://livetv.hotstar.com/mp1/gec-india-1540068301/c776132a964441e1b929b2c0451222af/index.mpd
 
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",🔥 Adana 01 FK vs Amedspor - SPORTDIGITAL FUSSBALL AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
+https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
+
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
 # ==========================================
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="",--- UPCOMING MATCHES ---
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",⏳ Adana 01 FK vs Amedspor [Türkiye Kupası] (22 Dec 2026 - 09:00 PM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://media.rolex.com/image/upload/q_auto/f_auto/c_limit,w_1920/v1795082945/rolexcom/rolex-events/sports/yachting/hong-kong-sail-grand-prix/rolex-events-sports-yaching-sail-gp-hong-kong-sail-grand-prix-logo",⏳ Rolex SailGP Championship (22 Dec 2026 - 10:30 PM BD)
