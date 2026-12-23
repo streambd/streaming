@@ -6,15 +6,6 @@
 #EXTINF:-1 group-title="Indian Bangla" tvg-logo="https://iili.io/CEtU2af.th.jpg",ZEE Bangla
 https://d1rc86nwwc9fag.cloudfront.net/260723/smil:zeebangla.smil/chunklist_b896000.m3u8
 
-#EXTINF:-1 group-title="Indian Bangla" tvg-logo="https://iili.io/CEtU2af.th.jpg",ZEE Bangla [Backup]
-https://raw.githubusercontent.com/ahan443/vibe-tv/refs/heads/main/ZeeBanglaHD.m3u8
-
-#EXTINF:-1 group-title="Indian Bangla" tvg-logo="https://i.imgur.com/lLhY3yS.jpeg",Jalsha Movies
-http://live.balajibroadband.com:3500/live/457.m3u8
-
-#EXTINF:-1 group-title="Indian Bangla" tvg-logo="https://i.imgur.com/lLhY3yS.jpeg",Jalsha Movies [Backup]
-http://103.114.11.37:8081/Jalsha-Movies/index.m3u8?token=sbox
-
 #EXTINF:-1 group-title="Indian Bangla" tvg-logo="https://iili.io/CEtU2af.th.jpg",Colors Bangla Cinema
 http://live.balajibroadband.com:3500/live/756.m3u8
 
