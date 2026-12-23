@@ -59,8 +59,8 @@ PLAYLIST_TEMPLATE = """#EXTM3U
 
 {DYNAMIC_UPCOMING_MATCHES}
 
-##EXTINF:-1 group-title="Sports Live" tvg-logo="https://iili.io/CjUgT6G.th.jpg",T Sports
-#https://tvsen5.aynaott.com/TndtrtnuAfsdg/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://iili.io/CjUgT6G.th.jpg",T Sports
+https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8
 
 # #EXTINF:-1 tvg-name="Willow TV" tvg-logo="https://i.ibb.co.com/KpXz60d6/images-17.jpg" group-title="Sports Live",Cricbuzz Live
 # http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/22.m3u8
@@ -68,20 +68,17 @@ PLAYLIST_TEMPLATE = """#EXTM3U
 # #EXTINF:-1 tvg-name="Willow TV" tvg-logo="https://i.ibb.co.com/9HNtwDKJ/images-2.jpg" group-title="Sports Live",Willow TV
 # https://tvsen7.aynaott.com/rEBp38Ax/index.m3u8
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://i.ibb.co.com/Z6Y14TZ9/images-3.jpg",PTV Sports
-http://s1.sm-monirul.top/@sm_iptv_bd/live.php?id=ptv_sports&sm=.m3u8
+##EXTINF:-1 group-title="Sports Live" tvg-logo="https://i.ibb.co.com/Z6Y14TZ9/images-3.jpg",PTV Sports
+#http://s1.sm-monirul.top/@sm_iptv_bd/live.php?id=ptv_sports&sm=.m3u8
 
 ##EXTINF:-1 group-title="Sports Live" tvg-logo="https://dtil.tmsimg.com/assets/s143807_ld_h15_ac.png?lock=720x540",Star Sports 2
-#http://103.114.11.37:8081/Star-sports-2/index.m3u8?token=sbox
+https://drk6xq0vhn.gpcdn.net/hls/sony_ten_2_r6bv1yn8pk4wm9q_720/index.m3u8
 
 ##EXTINF:-1 group-title="Sports Live" tvg-logo="https://i.ibb.co.com/YJtbyFB/images-18.jpg",Star Sports Select 1
 #http://103.114.11.37:8081/Star-select-1/index.m3u8?token=sbox
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://i.ibb.co.com/TFkR87R/images-1.png",Ten Cricket
 https://drk6xq0vhn.gpcdn.net/hls/ten_cricket_hd_720/index.m3u8
-
-#EXTINF:-1 tvg-chno="628" channel-id="019de785-3a0f-7a8d-aa40-1bc1d60c9817" tvg-country="GB" tvg-language="eng" group-title="Sports Live" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/tnt-sports-1.png",TNT Sports 1
-https://tvsen5.aynaott.com/asdfadsf/index.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://i.ibb.co.com/fhfW0rk/download-4.png",Fifa+
 https://d2w9q46ikgrcwx.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-of5cbk3sav3w5/v1/sysdata_s_p_a_fifa_7/samsungheadend_us/latest/main/hls/playlist.m3u8
@@ -102,7 +99,7 @@ https://bein-esp-xumo.amagi.tv/playlistR720P.m3u8
 http://103.114.11.37:8081/Sony-sports-2/tracks-v1a1/mono.m3u8?token=sbox
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SONY_SPORTS_TEN_5/images/LOGO_HD/image.png",Sony Sports 3
-http://103.114.11.37:8081/Sony-sports-3/tracks-v1a1/mono.m3u8?token=sbox
+https://drk6xq0vhn.gpcdn.net/hls/sony_ten_5_n3tm7xp2lv9fd8z_720/index.m3u8
 
 # #EXTINF:-1 group-title="Sports Live" tvg-logo="https://abusaeeidx.github.io/Tv-Channel-Logo/CricHD/runded/12-by-xfireflix.png" tvg-name="A Sports",A Sports
 # https://playztv-apps.pages.dev/a-sports/index.m3u8
