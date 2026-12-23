@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-23 19:00:39 UTC
+# Auto-Updated via Actions at: 2026-12-23 19:01:32 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -16,7 +16,7 @@ https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/c
 https://live1080.nyxelledgepipeline.com/live/channel18.flv
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",🔥 Galatasaray vs Muş Spor Kulübü - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=wG8hVC5h42zWMc8z7LfpO7YhKD8uVyjdsIj7EBZNSC7XrAOsLKBAWMFVs1PsHmZiITkf9lIMkDcPQFa0IVKba9QmPtZvOqlQ8Pq2_q9pr5JSFXDFzDEeeVm04TDiuFmIX-rC5YozyAxB1JwBd-qZM8tL9STeEG5jSiFcWcPtZhDLJawU2gMpj_LJOYs0Py6eoVrapIrlCSeSnY610kAWLtRWX9RTXIOUNkObpItMW6ASYJX41irKEwAayoBf-G1-ijzp8gcbJ6tcBHPllgrE51v667vVgC3p3Adga5ufJUR8ShBYRDc93a-mR7vX-ts8eAaOKjQ-qouK41hGIX-2XLlint0CWlJipm5e0xbGt7fIet1Q_yHmXO6vvcFKjOzzEJuRbuzZLRhXGv3gA20tdA.7WSORNJVfvcbh4H-O0YmHDb02FxdfR_FvnvJSJ_F1HM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=oxelm-vr0t9ggXn5mjH8VCVTQryoU9aN4-X6j6YnNlJAQnef555v395I1NAPEWUZiU1GMyFXuHxd6hMiqS3Qe2iqKQao_F_MMdzZfMe-MJC-LXWjnbC9O77UXRVFDoQDfCusScL9iC3zj8_J6nOSPS8ijGvFG7cDWv0pWpbHvWMYBaMtxuaqXT7_iREUj_1JtP7vk5WLcYzjEKkt4OrPKT6XMZRcFfYt7fhTS4PwLAAUP0scDrwmBuEPubEVelZPfvBYsoRQ_ByaxBSsjzUt-uv-VNSXlDq5e1lV_zlxOepETnKE2i6-LoIPFsUNscM4vB9KFni7QDEvxolfjD7YXz2RkGE3eh4DYRh7-ADkDjEDksnsegDEXOSw1oCU5isIjQFT03AQfLmY8zlJCgw4Kw.trSSSSdTp2SzeKRacT5nAQhtjjkb10Fch-ltBYC_8V4
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",🔥 Galatasaray vs Muş Spor Kulübü - SERVER 1
 #EXTVLCOPT:http-referrer=https://player.on8on8.com/
@@ -414,15 +414,6 @@ https://m.mxonlive.xyz/proxy-5441/auto_proxy.php?url=http://alvetv.com/moviebang
 
 #EXTINF:-1 group-title="Indian Bangla" tvg-logo="https://iili.io/CEtU2af.th.jpg",ZEE Bangla
 https://d1rc86nwwc9fag.cloudfront.net/260723/smil:zeebangla.smil/chunklist_b896000.m3u8
-
-#EXTINF:-1 group-title="Indian Bangla" tvg-logo="https://iili.io/CEtU2af.th.jpg",ZEE Bangla [Backup]
-https://raw.githubusercontent.com/ahan443/vibe-tv/refs/heads/main/ZeeBanglaHD.m3u8
-
-#EXTINF:-1 group-title="Indian Bangla" tvg-logo="https://i.imgur.com/lLhY3yS.jpeg",Jalsha Movies
-http://live.balajibroadband.com:3500/live/457.m3u8
-
-#EXTINF:-1 group-title="Indian Bangla" tvg-logo="https://i.imgur.com/lLhY3yS.jpeg",Jalsha Movies [Backup]
-http://103.114.11.37:8081/Jalsha-Movies/index.m3u8?token=sbox
 
 #EXTINF:-1 group-title="Indian Bangla" tvg-logo="https://iili.io/CEtU2af.th.jpg",Colors Bangla Cinema
 http://live.balajibroadband.com:3500/live/756.m3u8
