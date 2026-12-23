@@ -1,19 +1,15 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-23 13:25:28 UTC
+# Auto-Updated via Actions at: 2026-12-23 13:30:39 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",🔥 Al-Ittihad Kalba vs Baniyas - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel14/off-tvc?is_off_add=false
-https://live1.zelvarmediatransit.com/live/channel14.flv?wsSecret=257abaa975b652765a9b8497cf1dc04a&wsABSTime=1798072472
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",🔥 Al-Ittihad Kalba vs Baniyas - HD STREAM [BK[
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://gavang33.live
-https://live2.zktsva.app/live/795819.m3u8
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - DAZN SPORTS FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=239e8d7248d79eaecb78af5ce7b563a5:f93f2058ba7ed8a76cbdf07e57fadc59
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hrqn6ckdu5/out/v1/1af5d9096c754fa389489aa2d3e21efa/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - SPORT 1 DE AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -29,13 +25,23 @@ https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
 https://streamer.st/embed/sky-sports-darts-33944
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=YtxiezC9Eu6cEXcRxTBEn2msMJpxtP5nleO0vEvXTP5rJ0BTol_vKd20mRTUK6VtTmjTUs2hIQX6UJuJOc6m5t3RVQ1cmuM6Uzc9TEvDdYjQeKDO2IO2mwygKaQOuZH2KKAvQ6pMjnWX0oHory0tdtSnJlakkl3Sdani3dYZ6awo-f4eSmybekgCfjXExzHcJ54lXWrCZBTqa0Fnltdq3UThNhTiMptl8DzUUHNnvtz4LB6AQH8vHZ2KgLqGMO0SBeUwRiyRVYxtM2cCOqbGt45UUpxLpcCLzMOYqewNb2jGMkFHHSm0ri4j5Ii_XdqaNdBSmKbB82B2wbe9QhN0Rmnqt7FF7jo3TaLmzJoPJ9bowC-PvYLtWs3dm2HDBBU47FWzU58IcqzEpZfq-wabPA.0rQvW4TPvngEiU0VdmdBwv7BjMIPCzDyTCZPSjjm7ak
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=1IYpPQINN4hVhl2_lbwoBWOi7MWFC3gvoJ-580CHYn8rS7qkLf9CPXpyd5ZPsT0E8-9htCL8RMKFNmDfoDkrQMzdgxk29UBj1joW5aliiv5l1HuOyd7ghzBnHkB3LtHk-5TstP6uOrLZvWlmtzk2HAAu0b3JBgT_3GjHn2jP1MivfWeaKkOlkOTGhtTodtq90pkrlq7mmgreRlte6ycRULONzhwUQIJtsyVwtqWOuN8qgrBRlwNIzpf7Hf1kwjo6EPIQcShYPuNzulpL1enHRVCe2UviAh_fAOtnlpNBOmIE5xI1U9gWMKA11GdfYNciF77mqxR9P0QykiODHEd2H1B3lXnZTFjHhtja3g05eN-h06uYkeXjzJvBcSbFQHzRah9a_eBz2dGxwl77NVk48g.qKjO2o8U0w0xA7jpimOPC8QNwcF73fgfjF1p2RMFf2Q
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",🔥 Al-Ittihad Kalba vs Baniyas - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel14/off-tvc?is_off_add=false
+https://live1.zelvarmediatransit.com/live/channel14.flv?wsSecret=257abaa975b652765a9b8497cf1dc04a&wsABSTime=1798072472
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",🔥 Al-Ittihad Kalba vs Baniyas - HD STREAM [BK[
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:http-referrer=https://gavang33.live
+https://live2.zktsva.app/live/795819.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg",🔥 D3 Trophy T20 2026 - T SPORTS - AQ
 https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg",🔥 D3 Trophy T20 2026 - T SPORTS FHD
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=gSdRLFL6g8KYPYuv0gg5VKJLrP44XIpb_upekfM7BU7y9OC13cQ92intdnqCDep7CnFyCdQ3HBx_0YdNQ-ySwJLfndC4ztUums9ptz07nWcu1fKbt2IxxuYbExusTp3A1WJGkei2QEK-4JM3MYrdtu7642IAgRkWegwLN-rrLis._oGOu1GCN42sFfDjXmr0pYzlCG8g8IqGClw97e6414Q
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=aIIDzOULqQhjTJrEFl-c2bGto96kyu4tT4Q8YgjCPpXyEVBRgZbiA4es8gyczImvhjBVmmVD2uzyFP0Fkpa3peNpo2Zsq_8Ua-KY0-yPiSBSkyxEIoqRcNLkdhYsbg4IBlbkdxsQAKknnpJy6iuDaBw1kHB66DSVomMysrYc02s.QjAStobOdBIavCUgRDDdO1Mvp7CVyplX0L2iOvme06E
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg",🔥 D3 Trophy T20 2026 - T SPORTS HD
 https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8
@@ -51,7 +57,7 @@ https://in-mc-vod.fancode.com/mumbai/4251685_english_hls_92d468b59966895_1ta-di_
 https://live1.zelvarmediatransit.com/live/channel13.flv?wsSecret=4d26e58d497738234700d552534abfe4&wsABSTime=1798072466
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",🔥 Hatta vs United - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=Dyoxn_L0noXPSJ7r2P0ck_rdgk-eK0M0rLX1TVC8EZu4QuiC4X8mL16Rn3cyRel_dmFkah3llpWUjngJTxMdcyz-TIbxLYD_ZYtbDbgMEVRdiZtuN2t4fGRMpOAx6D61pja7BN8AXyxdo-wMCD5QtHwNfByPVLqbv_moc7nxCvxEU9huKzOIi1TcA-xMnEnKATx_9jlfYKUgy9zjhtcyBbWuvNurRMgzRowc4P3W5zVSCBjHIRmHK5Ia8IySI_CrrhYr51ti53PGtz7hGnTdYdB2-w159OxvsrqNixEvFnM4ITdMPcPd_qUaQysawuSlUp0PFzyBhSjMS112PEDUPNnC88xtg-j4TRbsO32aqRJjft-KcU1l_AD2vTvozlG7WZtHCPCGbeML3rNvdxzaaQ.9n9MykSw4mquMGywYndJC_iNP-U1hE7GEOShMUeBIVw
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=ndIXydkZY6ESK_FWRcHuk0V9r0HUO9yEiGDoKvtXrr9GRF3JsUgJzH4Mpf-GJxOYqPWaHV_adQE4--iWqprPnFJ9vwisSCs7rnfOQ3pMxHs-a577K7JWZSHnHnEQKhoz9rt8_xhBiOu2mM6PNLWMsNEvu6J3RAzn6jdywJwfQl3Tqw05ekKrOSp7ohp3TmdL1LLxYEy8oCrfbX8iWWtpNPs9QepNHSZ4Ravh9aQedQ4_EjIVGJYXVeyR4Mhkeaw59phqMC0-Vl6uMWNcFpkKkWNLkPq8-dYNMeKyrpq64SdPZYkseurdBto07y8_7EgDxvfd_VKw9QOPLmFC0AoJZUmxbbtGcUV8xGhQcicO9aU4hsu-YmWGKmfD0HRivyC-KWRwGJ_T2LXa7ZfCqyyCow.N_CoEUaBLUbTQhRp1117MtIM0KT4M0Mp0fIl_zL5M8g
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/21234/image/dark",🔥 Hong Kong Eastern Long Lions vs Ryukyu Golden Kings - BEIN SPORTS AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
