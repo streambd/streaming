@@ -1,104 +1,57 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-23 00:15:30 UTC
+# Auto-Updated via Actions at: 2026-12-23 13:00:38 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Detroit Red Wings vs Toronto Maple Leafs - PREMIER SPORTS - AQ
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - SPORT 1 DE AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=98f2ab49605f0469a4b97de40277fca0:7ed06b6908edc372f2cb8ef2df2615d0
+https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Detroit Red Wings vs Toronto Maple Leafs - Sky Sport Mix - AQ
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - NOVA SPORT CZ AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
+https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Detroit Red Wings vs Toronto Maple Leafs - Live TV Live
-https://ppv.ppprb.workers.dev/?q=RGV0cm9pdCUyMFJlZCUyMFdpbmdzJTIwdnMlMjBUb3JvbnRvJTIwTWFwbGUlMjBMZWFmcw==
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - SKY SPORTS DARTS FHD
+https://streamer.st/embed/sky-sports-darts-33944
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Detroit Red Wings vs Toronto Maple Leafs - Live TV Live [FHD]
-https://streamer.st/embed/nhl/2026-12-22/tor-det
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - SD STREAM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=RKyOBKMflpkcXYHtJrYilGAM9ljArOWFl6603193olC0yS19MrCd1trogZlinNBXN9Y47U7qHAkJx3rIUo0WSt-FAgB332CgKWRd3p3of27ZATmcHG90cX_fNi0slqjv-Z_8DznWzBq4H6y8EjExIezisAwRJpp9onxbdnkauC0-Y_oWaIBiO7VdnGnnp4W75lU1IxUlnEzqogYIByVfji74G-F_Wsy5xyMyCeaqSBc9lP93OX7k6DrQU5ptszHOUgZkQwi5iPzkLAiZNVhdQ2j6-rrixK2aaIFIivqOCny-UhuZjaT5RtDxtY-Rg5Gr5Pak913iwDMTztnc1jrT_OKV6WUIJdYTl7IeydORfGtgCEyCxn0XKMt-f8PeTrZX3Lh470mBn2ThaLP65yH6GA.PMSP97eqG1OBSYMoo90A7yKTlXP45dFVVZ9WERP6fYQ
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Washington Wizards vs Toronto Raptors - Live TV Live
-https://ppv.ppprb.workers.dev/?q=V2FzaGluZ3RvbiUyMFdpemFyZHMlMjB2cyUyMFRvcm9udG8lMjBSYXB0b3Jz
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg",🔥 D3 Trophy T20 2026 - T SPORTS HD
+https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Washington Wizards vs Toronto Raptors - Live TV Live [FHD]
-https://streamer.st/embed/nba/2026-12-22/tor-wsh
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg",🔥 D3 Trophy T20 2026 - T SPORTS FHD
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=Pxu8Wa6_hc4my0CNbNMiDhgl-pl4I2fI_wyGW1XBymlen7SyPQeYHXhxtCB0GB0eOrakCfooShAZYh4VJI4VdbSZpjPx-CDYdB_qBebdhTzyJDbi007aEsLuQvmonxJ9qJKN-sCPV6-fQKTtmmYeigHhZJC8r_ScnXqlIQGhuCQ.24nP7MKfjfiaC94hO7H9qNGGRRaEB13PWoMWhBhd_QU
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Washington Wizards vs Toronto Raptors - Live TV Live [FHD]
-https://streamer.st/embed/nba/2026-12-23/cle-wsh
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg",🔥 D3 Trophy T20 2026 - FANCODE [IND]
+#EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
+#EXTVLCOPT:http-referrer=https://fancode.com/
+https://in-mc-vod.fancode.com/mumbai/4251685_english_hls_92d468b59966895_1ta-di_h264/index.m3u8
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Washington Wizards vs Toronto Raptors - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel42/off-tvc?is_off_add=false
-https://live1.zelvarmediatransit.com/live/channel42.flv?wsSecret=0d3f2a98d65ef5cb9e4f2493e462b78c&wsABSTime=1798016901
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",🔥 Al-Ittihad Kalba vs Baniyas - Live TV Live
+https://ppv.ppprb.workers.dev/?q=QWwtSXR0aWhhZCUyMEthbGJhJTIwdnMlMjBCYW5peWFz
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 Georgia Southern Eagles vs Toledo Rockets - TSN SPORTS FHD
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",🔥 Hatta vs United - Live TV Live
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=69YRRzRXFh2H6WZhhKB3oNVv1e4gG4Zq44a0kjzXlmhbQHr0UHO03U797HPTxc5vHWBicXazcBKMyjwHaeUO-TAH_wSt91ovZaK29GA3G7Lrs3-obmzDSGYOr4jbO2yzSzaQaU-vX8_xU9vGaGH8f8GAa6kIWV9fudNx-YwQ9j8G2H-42xgiCEii_5IWReJG-KCz2AtdkDpVhYJuef6jQ5SgpLOK7CH8MEN3STuaKYDXIaiQn6jEK7WFKBfYojxHHZ6kFMddZHN8VRMXkw_p2t-Rcwc6XiL5iihHAV_4HCWuXuDXFrNpLEVCDDvOKDMmt4xyQ4swPQc6Hm2eT9m4ijZk8ElnFj3o9u8_4vZ8ySo6npGJ41dNS45XotgI1cfHgz7heg3xUpi4ZkSpT_LtLQ.0eH2WKW0PdBxaJr8cvPS9td3xbkUT54Q0uts95QO0Jw
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/21234/image/dark",🔥 Hong Kong Eastern Long Lions vs Ryukyu Golden Kings - BEIN SPORTS AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 Georgia Southern Eagles vs Toledo Rockets - SERVER 1 HD
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
-https://chatgpt.hereisman.net/playlist/63271/load-playlist-multi?&.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 Georgia Southern Eagles vs Toledo Rockets - Live TV Live
-https://ppv.ppprb.workers.dev/?q=R2VvcmdpYSUyMFNvdXRoZXJuJTIwRWFnbGVzJTIwdnMlMjBUb2xlZG8lMjBSb2NrZXRz
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 Georgia Southern Eagles vs Toledo Rockets - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=Hsvu8trDHH0QOIvB0K-g0O0gsspWmx4zX0xERUyGh2hLSwKwOlmWacdxWRDJqGWQISErVstHXc4pFJg-CgTod1ZulYm33akoo9WX1WzH5Pps2E6iTSf_bNGqd5O2b4XwlmSqgR98yQ7dhCAjaa5pCUtvGswNOLvBed-9X-oMIfrOQecL9jd6RzE5ZjSx-8iwO6qggzopUSRnhMrjwuA1gcEvcftKwCmk71eOllw5kW7XZmI4qhxa31UBshr3RG5WzUcJQ7P_auKWWhBgaf_fqLk-oV3DAGHNAi4oQv3-Va9mG8-GDwgepwnHqP-Bkqg1wILoSzjxctW8H72sbNkAVYs8zuTo19D8rDLS68LfAF_FJBYid2obXUhbLGVhIfWQHHp7tFVZxl95CozXUHfMkA.sNF2X6w09MuDjb6sz_xX4a2Khhpeui8HSHUAnngVLng
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Tampa Bay Lightning vs St. Louis Blues - Live TV Live
-https://ppv.ppprb.workers.dev/?q=VGFtcGElMjBCYXklMjBMaWdodG5pbmclMjB2cyUyMFN0LiUyMExvdWlzJTIwQmx1ZXM=
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Tampa Bay Lightning vs St. Louis Blues - Live TV Live [FHD]
-https://streamer.st/embed/nhl/2026-12-22/stl-tb
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Columbus Blue Jackets vs Montréal Canadiens - TSN SPORTS - AQ
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",🔥 Sivasspor vs Samsunspor - SPORTDIGITAL FUSSBALL AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=85b277daf5aae05833fe43a68f587968:d52d7e9bc0bcd98787efd547ac91eca0
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
+https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Columbus Blue Jackets vs Montréal Canadiens - Live TV Live
-https://ppv.ppprb.workers.dev/?q=Q29sdW1idXMlMjBCbHVlJTIwSmFja2V0cyUyMHZzJTIwTW9udHIlQzMlQTlhbCUyMENhbmFkaWVucw==
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Columbus Blue Jackets vs Montréal Canadiens - Live TV Live [FHD]
-https://streamer.st/embed/nhl/2026-12-22/mtl-cbj
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",🔥 New Zealand Women vs Bangladesh Women - SONYLIV PPV - AQ
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/21234/image/dark",🔥 Khasin Khuleguud vs Alvark Tokyo - BEIN SPORTS AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=728e8be7d3992774a0e9a750ebdc8d25:d9e0147519e69f5c2f6f2c95c9a692f8
-https://ss-ott.bia-cf.live.pv-cdn.net/lhr-nitro/live/clients/dash/enc/auyra4hogh/out/v1/8a65ca4206e84347882b0c14e59e1448/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",🔥 New Zealand Women vs Bangladesh Women - TNT SPORTS - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",🔥 New Zealand Women vs Bangladesh Women - SONYLIV ENG - AQ
-https://sonyeventsglobal.akamaized.net/hls/live/2120307/criclive2212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798019921~acl=/*~id=27527875024190665702894677791782~hmac=be45640c11066877692fcd7f5ddefe42521f8b53dac95cd69fadb173590845c8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 New York Rangers vs New Jersey Devils - Live TV Live
-https://ppv.ppprb.workers.dev/?q=TmV3JTIwWW9yayUyMFJhbmdlcnMlMjB2cyUyME5ldyUyMEplcnNleSUyMERldmlscw==
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 New York Rangers vs New Jersey Devils - Live TV Live [FHD]
-https://streamer.st/embed/nhl/2026-12-22/nj-nyr
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 New York Islanders vs Boston Bruins - Live TV Live
-https://ppv.ppprb.workers.dev/?q=TmV3JTIwWW9yayUyMElzbGFuZGVycyUyMHZzJTIwQm9zdG9uJTIwQnJ1aW5z
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 New York Islanders vs Boston Bruins - Live TV Live [FHD]
-https://streamer.st/embed/nhl/2026-12-22/bos-nyi
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Pittsburgh Penguins vs Buffalo Sabres - Live TV Live
-https://ppv.ppprb.workers.dev/?q=UGl0dHNidXJnaCUyMFBlbmd1aW5zJTIwdnMlMjBCdWZmYWxvJTIwU2FicmVz
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Pittsburgh Penguins vs Buffalo Sabres - Live TV Live [FHD]
-https://streamer.st/embed/nhl/2026-12-22/buf-pit
+#KODIPROP:inputstream.adaptive.license_key=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
@@ -107,40 +60,7 @@ https://streamer.st/embed/nhl/2026-12-22/buf-pit
 #EXTINF:-1 group-title="Sports Live" tvg-logo="",--- UPCOMING MATCHES ---
 https://viralclub.top/upcoming.m3u8
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://pbs.twimg.com/profile_images/1383079031805972485/3sWoMX-R_400x400.jpg",⏳ NXT (23 Dec 2026 - 07:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",⏳ Minnesota Wild vs Los Angeles Kings [NHL] (23 Dec 2026 - 07:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",⏳ Nashville Predators vs Winnipeg Jets [NHL] (23 Dec 2026 - 07:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",⏳ Dallas Stars vs Calgary Flames [NHL] (23 Dec 2026 - 07:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",⏳ Oklahoma City Thunder vs Detroit Pistons [NBA] (23 Dec 2026 - 07:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",⏳ Washington Huskies vs Arizona State Sun Devils [NCAA Division FBS] (23 Dec 2026 - 07:30 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",⏳ Anaheim Ducks vs Vegas Golden Knights [NHL] (23 Dec 2026 - 08:30 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",⏳ Seattle Kraken vs San Jose Sharks [NHL] (23 Dec 2026 - 08:40 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",⏳ Golden State Warriors vs Dallas Mavericks [NBA] (23 Dec 2026 - 09:30 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",⏳ Adelaide Strikers vs Sydney Thunder [Big Bash League] (23 Dec 2026 - 02:15 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/1524/image/dark",⏳ Melbourne United vs Cairns Taipans [NBL] (23 Dec 2026 - 03:00 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",⏳ Sivasspor vs Samsunspor [Türkiye Kupası] (23 Dec 2026 - 06:00 PM BD)
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",⏳ Ajman vs Al Wasl [UAE Pro League] (23 Dec 2026 - 09:35 PM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/2119/image/dark",⏳ Al-Ahli vs Al-Nassr [Saudi Super Cup] (23 Dec 2026 - 10:00 PM BD)
@@ -149,7 +69,64 @@ https://viralclub.top/upcoming.m3u8
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",⏳ Galatasaray vs Muş Spor Kulübü [Türkiye Kupası] (23 Dec 2026 - 11:30 PM BD)
 https://viralclub.top/upcoming.m3u8
 
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",⏳ Jacksonville State Gamecocks vs Louisiana Ragin Cajuns [NCAA Division FBS] (24 Dec 2026 - 01:00 AM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",⏳ Air Force Falcons vs UTSA Roadrunners [NCAA Division FBS] (24 Dec 2026 - 04:30 AM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",⏳ Orlando Magic vs Charlotte Hornets [NBA] (24 Dec 2026 - 06:00 AM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",⏳ Washington Wizards vs Cleveland Cavaliers [NBA] (24 Dec 2026 - 06:00 AM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",⏳ Atlanta Hawks vs Detroit Pistons [NBA] (24 Dec 2026 - 06:00 AM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",⏳ Miami Heat vs Chicago Bulls [NBA] (24 Dec 2026 - 06:30 AM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",⏳ Philadelphia 76ers vs Houston Rockets [NBA] (24 Dec 2026 - 06:30 AM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",⏳ New York Knicks vs Utah Jazz [NBA] (24 Dec 2026 - 06:30 AM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",⏳ Brooklyn Nets vs San Antonio Spurs [NBA] (24 Dec 2026 - 06:30 AM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",⏳ Boston Celtics vs Portland Trail Blazers [NBA] (24 Dec 2026 - 06:30 AM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",⏳ Oregon State Beavers vs Stanford Cardinal [NCAA Division FBS] (24 Dec 2026 - 06:30 AM BD)
+https://viralclub.top/upcoming.m3u8
+
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB88iK4_VDCc8OWqAQ-UzYdZLl4hPmZSxXRaHiHwyf-g&s=10",⏳ AEW Dynamite (24 Dec 2026 - 07:00 AM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",⏳ Milwaukee Bucks vs Minnesota Timberwolves [NBA] (24 Dec 2026 - 07:00 AM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",⏳ Memphis Grizzlies vs Toronto Raptors [NBA] (24 Dec 2026 - 07:00 AM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",⏳ New Orleans Pelicans vs Oklahoma City Thunder [NBA] (24 Dec 2026 - 07:00 AM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",⏳ Phoenix Suns vs Indiana Pacers [NBA] (24 Dec 2026 - 08:00 AM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",⏳ New Mexico Lobos vs Liberty Flames [NCAA Division FBS] (24 Dec 2026 - 08:00 AM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",⏳ Los Angeles Lakers vs Denver Nuggets [NBA] (24 Dec 2026 - 09:00 AM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",⏳ Sacramento Kings vs Dallas Mavericks [NBA] (24 Dec 2026 - 09:00 AM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",⏳ Los Angeles Clippers vs Golden State Warriors [NBA] (24 Dec 2026 - 09:30 AM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark",⏳ India vs Sri Lanka [T20 International] (24 Dec 2026 - 07:30 PM BD)
@@ -170,7 +147,97 @@ https://viralclub.top/upcoming.m3u8
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",⏳ South Africa vs England [Basil D'Oliveira Trophy] (26 Dec 2026 - 02:00 PM BD)
 https://viralclub.top/upcoming.m3u8
 
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",⏳ Bolton Wanderers vs Burnley [Championship] (26 Dec 2026 - 06:30 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",⏳ Sheffield United vs Middlesbrough [Championship] (26 Dec 2026 - 06:30 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",⏳ Aston Villa vs Leeds United [Premier League] (26 Dec 2026 - 06:30 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",⏳ Cardiff City vs Millwall [Championship] (26 Dec 2026 - 09:00 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",⏳ Queens Park Rangers vs Bristol City [Championship] (26 Dec 2026 - 09:00 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",⏳ West Ham United vs Norwich City [Championship] (26 Dec 2026 - 09:00 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",⏳ Lincoln City vs West Bromwich Albion [Championship] (26 Dec 2026 - 09:00 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",⏳ Charlton Athletic vs Southampton [Championship] (26 Dec 2026 - 09:00 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",⏳ Preston North End vs Derby County [Championship] (26 Dec 2026 - 09:00 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",⏳ Wolverhampton vs Swansea City [Championship] (26 Dec 2026 - 09:00 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",⏳ Blackburn Rovers vs Birmingham City [Championship] (26 Dec 2026 - 09:00 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",⏳ Portsmouth vs Watford [Championship] (26 Dec 2026 - 09:00 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",⏳ Stoke City vs Wrexham [Championship] (26 Dec 2026 - 09:00 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",⏳ Everton vs Sunderland [Premier League] (26 Dec 2026 - 09:00 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",⏳ Tottenham Hotspur vs Bournemouth [Premier League] (26 Dec 2026 - 09:00 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",⏳ Ipswich Town vs Brentford [Premier League] (26 Dec 2026 - 09:00 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",⏳ Fulham vs Brighton & Hove Albion [Premier League] (26 Dec 2026 - 09:00 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",⏳ South Africa Women vs India Women [Twenty20 International Women] (26 Dec 2026 - 10:00 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",⏳ Hull City vs Liverpool FC [Premier League] (26 Dec 2026 - 11:30 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",⏳ Newcastle United vs Manchester City [Premier League] (27 Dec 2026 - 02:00 AM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/19209/image/dark",⏳ Central Hinds vs Wellington Blaze [Women's Super Smash] (27 Dec 2026 - 05:00 AM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/19209/image/dark",⏳ Auckland Hearts vs Northern Brave Women [Women's Super Smash] (27 Dec 2026 - 05:30 AM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/19209/image/dark",⏳ Otago Sparks vs Canterbury Magicians [Women's Super Smash] (27 Dec 2026 - 05:30 AM BD)
+https://viralclub.top/upcoming.m3u8
+
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB88iK4_VDCc8OWqAQ-UzYdZLl4hPmZSxXRaHiHwyf-g&s=10",⏳ AEW COLLISION (27 Dec 2026 - 07:00 AM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11166/image/dark",⏳ Central Stags vs Wellington Firebirds [Super Smash] (27 Dec 2026 - 08:45 AM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11166/image/dark",⏳ Auckland Aces vs Northern Districts [Super Smash] (27 Dec 2026 - 09:15 AM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11166/image/dark",⏳ Otago Volts vs Canterbury [Super Smash] (27 Dec 2026 - 09:20 AM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark",⏳ India vs Sri Lanka [T20 International] (27 Dec 2026 - 07:30 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",⏳ Coventry City vs Chelsea [Premier League] (27 Dec 2026 - 08:00 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",⏳ Manchester United vs Nottingham Forest [Premier League] (27 Dec 2026 - 10:30 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",⏳ Crystal Palace vs Arsenal [Premier League] (28 Dec 2026 - 01:00 AM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://pbs.twimg.com/profile_images/1383079031805972485/3sWoMX-R_400x400.jpg",⏳ WWE Monday Night RAW (29 Dec 2026 - 07:00 AM BD)
@@ -179,13 +246,28 @@ https://viralclub.top/upcoming.m3u8
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://s3.eu-central-1.amazonaws.com/rausgegangen/StdikrrxRqCvjj0YFms5_oktoktagon-symbolfullcolorbila.png",⏳ JOTKO vs MURADOV [OKTAGON 100] (29 Dec 2026 - 11:00 PM BD)
 https://viralclub.top/upcoming.m3u8
 
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://pbs.twimg.com/profile_images/1383079031805972485/3sWoMX-R_400x400.jpg",⏳ NXT (30 Dec 2026 - 07:00 AM BD)
+https://viralclub.top/upcoming.m3u8
+
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/30/Hype_FC_logo.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",⏳ YEREVAN vs ARMENIA [Hype Dubai] (30 Dec 2026 - 11:00 AM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11485/image/dark",⏳ Akcel United Kabul vs Kandahar Warriors [Afghanistan Premier League] (07 Jan 2027 - 09:30 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/19974/image/dark",⏳ Royal Challengers Bengaluru vs Mumbai Indians [Women's Premier League] (14 Jan 2027 - 08:00 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/19974/image/dark",⏳ Delhi Capitals vs Royal Challengers Bengaluru [Women's Premier League] (16 Jan 2027 - 08:00 PM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://upload.wikimedia.org/wikipedia/en/3/3a/Glory_Logo.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",⏳ Smaili vs Afakir [GLORY RIVALS 7] (16 Jan 2027 - 11:00 PM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/19906/image/dark",⏳ Yair Rodriguez vs Steve Garcia [UFC] (17 Jan 2027 - 06:00 AM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/19635/image/dark",⏳ Sunrisers Eastern Cape vs Pretoria Capitals [SA20 league] (17 Jan 2027 - 07:30 PM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b5/Misfits_Boxing_logo.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",⏳ MISFITS (24 Jan 2027 - 01:00 AM BD)
