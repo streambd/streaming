@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-23 16:05:26 UTC
+# Auto-Updated via Actions at: 2026-12-23 16:10:29 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -10,12 +10,6 @@
 #KODIPROP:inputstream.adaptive.license_key=09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/2119/image/dark",🔥 Al-Ahli vs Al-Nassr - FOX DEPORTES
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/2119/image/dark",🔥 Al-Ahli vs Al-Nassr - SportDigital Fussball
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -28,8 +22,17 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1
 #KODIPROP:inputstream.adaptive.license_key=c42b5b27e94b9251b89b75dc00d68c7c:db0379735f8f8725ad589f6ed373635d
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tvlds7cvri/out/v1/0d0b6c558e0043d3b3e33f4bd67e76c2/cenc.mpd
 
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/2119/image/dark",🔥 Al-Ahli vs Al-Nassr - FOX DEPORTES
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd
+
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/2119/image/dark",🔥 Al-Ahli vs Al-Nassr - SETANTA SPORTS RU AQ
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=Z_gPGx_Q1Mz4HiREk4bORDizyoPaLstph02iRwh7KqJroXrymVvzxEa2GiKwEXmd-o4R0N5C8u1ZNBJ1kk0TLs4cX6zqxk4PWSZSWF1cqXtMZGUct-E5f563BSaYtH0xKNBqNsywL3l08tec4G7cRCehdubnLq7p5OxaB72oqNDX1vCrHlGwjPSAGSA16vVi.OZNPWML_Rw3ZlP6gKuf9dGPYF5kgeVFFXwBJxpQuiFc
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=xYleq55A5iMm4eKCz0k2IRpR8DVqj5m-gDe-I9EKM2cmnj26UT4w4IsuNeQ1p2XSERXO426DYBoPfTSyIn2pQh1dsA_EnygtZmdjoBao1GxxZ7asDHis-6pMsMRZMItTB-C4gBcXf6-lBcVBIr_xlADwQSuMbarRpqV_4RmOpAKz_uZESIFA2ja65pnh0i9s.k6--kXDP99hvM9KVRAO5wAH7Vq55lmIU9ZHK32P_KMs
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/2119/image/dark",🔥 Al-Ahli vs Al-Nassr - ARABIC HD
+https://20iptv.s3.us-east-1.amazonaws.com/ssc1/720p/manifest.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/2119/image/dark",🔥 Al-Ahli vs Al-Nassr - Arabic HD
 https://cdn.ylpkooralive.online/cdn/live3/master.m3u8
@@ -41,7 +44,7 @@ https://cdn.ylpkooralive.online/cdn/live3/master.m3u8
 https://chatgpt.hereisman.net/playlist/63337/load-playlist
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/2119/image/dark",🔥 Al-Ahli vs Al-Nassr - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=yZCOV5cAifTvS3Ti9Ig9y4tw1NXGVfZTuXg5vRzhnhYCFmO4SwiKo-NR5Aacgo31-C9DUWPS2XdumHfDzQWYDY2Yb9nYL34YlLYzQ03tBKzhrkzg5wLxxgA0W3BS77Ftk8AT3oyZG4e5NMxUSTdvnHx6UkMTG3dBUWPk6LiBIzwHisBOet47oU1JmzQfAqYRU0pUof40qiDBFaj8o1UC2OVsHEg_8OH5z-WMX4rFYBdcT3vY2URjxXMLmyLqP87X5_GoMThUMuKz2YlwFH8EzGeuDPIHHv57T1mmiPxqNu2Upg9M8qJ86OFuiieCQxsXVEVIzqtgyT2RH_V-1M1lS_IlvlqVdnJA_eWQ0pF7xdD3bvv2N2maJ03AM4uJhP0Kt-LHGqRcpTLy_bP8h_5geg.7oQANQPDwg32ldU7mRlAgHanxJGd4mgdLsMMnQhM4qU
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=SlgkazE1b3sMR2DZ4Af6QNcPR0ulfEOCejiNUWQIHUJzH8frw1RBeVPEDgWfbxpABxgMrXjbzwk588ekwyo0MedRocLrjrYQ17tJa3WeUD8_1B8eWWgALkYkLj7_a2I589U8a2HNsqHbxX_iVhJJ63xOEBfHwIPYuUWLnay13DAA6sd-6cht966HWI1JPsj2YufreY4u7AEhwDOpt5-JLjTbNRkbARMZ3wg941EAPVy5-GawSwILwHhzF09wE7P45_xYPVlKkUfSLGukyIHQ1x3vrG6HSuYMd9YqNnenr_3jm-IPjuM0fje0ljO4y_ouw3zx8_sZw5R8iaixYpnhkqa_Jsv1DlvRVQLutwGur1CBmfuBpx3JTC-NCYfZhYAzkkZXXooUC5Q-RiH_qL7vGQ.lAZGALcGTaKVF-C9mxr-0NHdWN_nrx0kVBT-tUHGgJU
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg",🔥 D3 Trophy T20 2026 - T SPORTS HD
 https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8
@@ -50,7 +53,7 @@ https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8
 https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg",🔥 D3 Trophy T20 2026 - T SPORTS FHD
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=X8-IJeU2xb2p7YmaYqRAq_KK_etVQXhzeQWy9AHESRMcKomOuc-ScftAAyfkRVIifcJ42qvDrb6Hq2QlbQsn6y46sHs8U5G-iUZir5uLmakgHe7JMuZNJPyj3tphOE3DqIp83NgqegYSymj7V47pAKb1R_l-OZ6yUfoAVgcfTy4.E472hkdthgae2n7ig3qSXmaDzFZChW61sUwyytQJIP0
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=JZ5r0pz9lDPmGvyfiRlJyhB10iCwDAMXk0RFU02Gz_BjAGRSXFEZxOIrrzWghI9KKbDiVFisQyGul9PU30FawrQu32Iw3w109PJpjHk8hdlqhtZHo06pmIMbea75YeShJ-RchBgIFk3yfdr2pZEFE1-UYVfiaXouXu8QMuGOZXg.GZ70ntLMdjs8vydGPN1qezUH1cDtEM-0hru1lQvX7Vw
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg",🔥 D3 Trophy T20 2026 - FANCODE [IND]
 #EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
@@ -78,7 +81,7 @@ https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd
 https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=orNmx6FlVekuOv-bXe6yOKttJeO8nyFYliFVZ6dEqi0BuG9q3NAhx0Zf8SRO-pw7FV5jK2zctl_aQ0sbKVNHwZvYHjx4RHYK4a5T1-dUVAye1pyuKinfZyAKvritkIDdki2n5-xhm2_2GUYa1M5eg3llByT96YxjXvZxOPtbeNIRrLWiyKEePBvlhfPKWIx1wqoSEkbPMvQtDt3ZFjVvfGx2lsWsc_lt8W-1eGGAMJgRtNbgry6Cy7sYDHmtQHhU4apl5HH_gG5afQTQcFH1WqzZ8YRZRA3XaY4isSBPA5xTuMfLmmInE72aFjBXbSszUFYoDFZUSzbpDCRQX-3zs41A6cgyKHjvzrzMgJJQB19aXQi7tOVthKQxotfOdrzL1Pqw65KEPuOTM_eDWv8zsQ.Jz3lerSaMQXIwMFd-aEgZo3hBvSHUCHigKuR7x1sGCA
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=2Y0M-Un5Lu77WTG2-EbMvrkzZJgYEGwwVpUl-4Z4mcsE6Y0-96JiIX3C6H_Ab5y9ytnHUdJU40RzTBQ40QZGbEYweLpfUJAGSLV1c7qSbDfe8gCMgtztn1MCxK-XIbl7ByG9iLkgJNdGV291LjJS4FAnDIeCi_7IhcfYekC_MChNexBQVVJJ0EspJmsOQSGszjFk__lYQ6Wxy4hdtc39qmhfd8xGrzS1qdDybtgANQToNONi1K0Oqkk7bVKhcv4ubuFfAACaMgndjDgkTcVhSFCEUFuF06EKLr0WUMuyMMy5XcDtqsssh__ch5U0Dd0fE5l3Yn_NVBm5dbbDICUFyALU9Of0wh-WUEWG-fKnYJeL6nm9NJqu0_y_Iz1HUhL2q_PV6mxrZZ6UOYJYsfcyCQ.z8TdOnfiAvmJgY8-s1fOtj2X0pMuoGvAnblQiJHgNGQ
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",🔥 BC Dubai vs Panathinaikos BC - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -86,7 +89,7 @@ https://masfi-tanha.la9730137.workers.dev/v1/play?t=orNmx6FlVekuOv-bXe6yOKttJeO8
 https://live1080.nyxelledgepipeline.com/live/channel25.flv
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",🔥 BC Dubai vs Panathinaikos BC - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=2vP14FOzdCmYtltBm-hRu0XzgHG6oVYJKOnGlJxwSSMtNcYVI91g-7j1DPKEyPFvemLCc6AraRNd7txCS76UAMg0munYgmo-j6JEIGlzaG5kBwVV7mGvHn9H_JguKVe0VlevAAZH_qdbO94R3MhtqeWFEg5JA9pkYSdjclU-01nqxYJ-MUmOMdXzjDgbVKxBXksa99y3ovsqDxFxLYRpMAR36lRmKLWJA5yj7KO8cGPPBNjZtpg3vwHpsH72IXqOBIhrs_KcJdIFWoWsXzfgSZV3ctzf_GT0Hl9F4sEy07aTIi9C4T6x-jn-N1ItMhUBbEtpx55aXhtGS5KNwIZph1RJ3xThDyNl7YXsjWqe2zXX_vY1qOFTY5yX6VniRIJM9yYOImKP_D4M4r1nir8GWw.o-yp7I0Bi5smM3ifwH0S9VvKcAjYj29ZXvk76kzDf90
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=0uV6huL7xTW7LxWKOEZOXXQZQ6Qg3JozWRPmXeSH6uRzHT_R8KpkNeTrzHTfaHsZti5zwVln0wuePWuV-SJtvRozX8srMRC5ZGY2JiAMTCkd2xuzxL3fNDuNDjuS-KA8uuiZrELRbCimCEvwvigSBb1l_LWV34RUiK8EZJ8xZl95RyM479NXKlbh6PpF89AZuk-EMJembshw5uN9MIljDkkQjTKdkK4BljdEpnGEMc5hqHMa5Aitt9s_3Ch3EPoBRBzcUvd3vmRfF-GrZbdy-Ys7xP9j9UokTVKYu3NdXKluZipgVVnPLgsRDuk4LkQFUAN6Iqa7BoNsuq_3MgPGtRL9HQdVK21hhTCtwDuxqQQxEn74C28zzHQFtdB9myhx4Kf1B_tQvVUCzRbE9QbpFg.jL4ABp1JAaqwvQHqNbpr8_PCuZN4O-7qVlXKtgH6Dw0
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",🔥 BC Dubai vs Panathinaikos BC - SERVER 1
 #EXTVLCOPT:http-referrer=https://player.on8on8.com/
@@ -98,7 +101,7 @@ https://live.vivo155.com/live/sd-2-3926705.m3u8?txSecret=92783e5229f797adcd72460
 https://live1.zelvarmediatransit.com/live/channel8.flv?wsSecret=bc8584e3f91258b773103ace0f9b8d98&wsABSTime=1798072327
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",🔥 Ajman vs Al Wasl - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=emznHWlxQjkz-sqbPmW8NEXQm0v2zU1CGlVrPyJmrUb5tiKW9nXskEjwenCpbBenN35nuZLNqg33wL5hT6qM7oLD1dpA8gZrUFchpqWPUGrZBvD1QeyzEBGc5cgjrjD-Z12TtUIW0QFI4h8AvAvbQWEjFe4vucVyiCym9wIu5tGZ3RkIm3EYS5Vp7UhF0hsNtiUJxxVpIZV7MBA4B7nbcfC250GfWmWptS-9CX9Kt_vDYkfG1pJQdH-JJKebBltxracgUAHWACa8NRZBBhYpqZdFECZGInkiOgw7Hg7hgUKoidr6Jk66CZDcrZpy4_aNZNQBAe27ij3PLY4GLybUtn4XYsB5uL78snNbzgtnRfXYMy80huLi8zYNqz-n5YabU-zXHLr1lUZ49aCDh5sLiQ.9rk3UsWaI6oM1AQQIKwFrwKbq6xDKFIw6-NWOWAtNaY
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=g2TWBMg79xv_qmlWZNGfVX2On1CRIE3iJMXvOIjRdCFD641sa_O9DtEM2ne_FGU5-A4FOxV-Hmt3GcAr_gkbp_oe9YjSrxs7zTsqroKvTDerIEMCbyGK3jTfzBa2eb9NgOZ1D5mtREhzCRulcytesq2S7Radkr7bYrPjF39G2xgnJ8YK6wABT2V7bB1pJdffAQbDbztUStBTVjAbUTZ8AvaFs7bOJIiiJGik2BzNZfz04IEKeJL5LpezlaOicGPppzan_msFnAgeVy4KvOjLmmuswGUkinRN2e-qaawNSbJdtNp-3OM4437k8HvIN2cBAhrVomjEPKxwbSV-p4HmXovynlxFNhq2CWXI0h5bsWJNWrw2GKkz-j9dDAOzfXllevyueJsVBVBMcYFNJOs4rw.9saPoFur-oxfHVaMNf4_LcYB84nwj7w8yOZi_aFvg0k
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",🔥 Ajman vs Al Wasl - SERVER 1
 #EXTVLCOPT:http-referrer=https://player.on8on8.com/
