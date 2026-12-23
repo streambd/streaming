@@ -1,42 +1,21 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-23 22:25:45 UTC
+# Auto-Updated via Actions at: 2026-12-23 22:30:28 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 Jacksonville State Gamecocks vs Louisiana Ragin Cajuns - TSN SPORTS FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 Jacksonville State Gamecocks vs Louisiana Ragin Cajuns - SERVER 1 HD
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
-https://chatgpt.hereisman.net/playlist/63344/load-playlist-multi?&.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 Jacksonville State Gamecocks vs Louisiana Ragin Cajuns - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=yh9fgRITOWy8V-u4pn12papkYIYGqPgjiUs73Rq64PE9jsYKW8t8ptEhQxxgeoJTyVT840yhD-qb2hWKGA5UrkBUNEifxp94lvon9yPWXxVgimjLWLE26eFdFriovxoSxo0ckX95af4thGrIcJQ39JyEl15ffid7GCqaxcUNHkkjPqDXYJwDX_eEu7YP0kC5m_v0TC7fQV5Qon99lFGsTep4jsT6z6qSH_8X9DxeT-wK-SEvfDcdh8fDjz8ODcw9UQSKd_8QJpE2IR6UeAU9YkcOSqupnjc1acA2NNiv9J41Sdw9_DCRT3z_mYq9ecVJzWnMTP_bdQf5J4ZskNCb24HjQQCPYsqKhtbHqIfRf6YPHdwvCf7esrgvV8t142-dZYCA_v8No1KtDybVBsmYnw.i7IaRheJERtXBHsqnXqsA8p6YjoV5PFN_t8Ptn5mmFA
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 Jacksonville State Gamecocks vs Louisiana Ragin Cajuns - TSN SPORTS
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 Air Force Falcons vs UTSA Roadrunners - TSN SPORTS
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",🔥 EA7 Emporio Armani Milano vs Paris Basketball - YAHOO SPORTS FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d6b2a631aa11e559d6afff25aceb1a92:46850a955085e407041827e8fa127f20
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/u64jsmcmni/out/v1/e515a6193dbd406490e8bbad214dac55/cenc.mpd
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
 # ==========================================
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="",--- UPCOMING MATCHES ---
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",⏳ Air Force Falcons vs UTSA Roadrunners [NCAA Division FBS] (24 Dec 2026 - 04:30 AM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",⏳ Orlando Magic vs Charlotte Hornets [NBA] (24 Dec 2026 - 06:00 AM BD)
