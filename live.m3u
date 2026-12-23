@@ -1,9 +1,40 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-22 23:55:23 UTC
+# Auto-Updated via Actions at: 2026-12-23 00:00:38 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Detroit Red Wings vs Toronto Maple Leafs - PREMIER SPORTS - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Detroit Red Wings vs Toronto Maple Leafs - Sky Sport Mix - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Detroit Red Wings vs Toronto Maple Leafs - Live TV Live
+https://ppv.ppprb.workers.dev/?q=RGV0cm9pdCUyMFJlZCUyMFdpbmdzJTIwdnMlMjBUb3JvbnRvJTIwTWFwbGUlMjBMZWFmcw==
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Detroit Red Wings vs Toronto Maple Leafs - Live TV Live [FHD]
+https://streamer.st/embed/nhl/2026-12-22/tor-det
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Washington Wizards vs Toronto Raptors - Live TV Live
+https://ppv.ppprb.workers.dev/?q=V2FzaGluZ3RvbiUyMFdpemFyZHMlMjB2cyUyMFRvcm9udG8lMjBSYXB0b3Jz
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Washington Wizards vs Toronto Raptors - Live TV Live [FHD]
+https://streamer.st/embed/nba/2026-12-22/tor-wsh
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Washington Wizards vs Toronto Raptors - Live TV Live [FHD]
+https://streamer.st/embed/nba/2026-12-23/cle-wsh
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Washington Wizards vs Toronto Raptors - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel42/off-tvc?is_off_add=false
+https://live1.zelvarmediatransit.com/live/channel42.flv?wsSecret=0d3f2a98d65ef5cb9e4f2493e462b78c&wsABSTime=1798016901
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 Georgia Southern Eagles vs Toledo Rockets - TSN SPORTS FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -19,7 +50,24 @@ https://chatgpt.hereisman.net/playlist/63271/load-playlist-multi?&.m3u8
 https://ppv.ppprb.workers.dev/?q=R2VvcmdpYSUyMFNvdXRoZXJuJTIwRWFnbGVzJTIwdnMlMjBUb2xlZG8lMjBSb2NrZXRz
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 Georgia Southern Eagles vs Toledo Rockets - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=uv4RlzhHmVzkyLjHv39ylYlUqLxKADSFl9MpFA-ggNllweiXRJfD0X6c_APv5mkdz-EdMRpjrOlg246xk2U1N8WEc0I_3qTijD3SZPkZqiGCWvqJXUExuCD20Id8yaddSB6KM_PCBtWlJufXUA8FWrV4werCnIxnOrut7oTnPvE7eCAPMOnV6ozwjkNEpRZyc5-gK8j9RLt2Gfc1LPtn_qE0DJKMDC--StwefkpTowlHHudh3CKk2VyZ61-2z7TrM_68yt2UUKvn0otZJMUS0VK4WVAtdz6BMjJy-tECn5xdZgvgVbhen6youT0xB5AonPPJnKErHQsv7iGwJFt09gFvXxF0BY2Fzxhzs9DKd-nxqnAcrxvEqL7wZymWVAXY9UTI-bb3ql96IUhm3J1Trw.8UiZRby_sHOPu2BrF5xvRWzu1QTSwYjWs2elSC39H1w
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=Xy2AOlj2FNQEGPvWxTd6nY5doPJRd--gqmpVmlORsLxd_9riGQoy2D8zNWwGSY1guV6xExDrKUCC3NrMaIdF-Z2b1cWCIgUpkN8LPngTYtMlQVgKS4rm7tlp5X--vUTQv_AmYJjTgK625Gp0XpuD2x9q-HmdSuDE2g7Iazujl-AH29oN6ZprcnvKHo6jFyIZ-aPK3mTxXx6aeK76ZOo-DMWIVqgIaKqgW1N9NFff8YwjipKA02i1EjFMh_GZLqy32tr-uVyO21YjKCTvikSUWbPE3FkhgWNDFt8leBnvvtEv-n38f9ZWRdneuoWvkRRxUpUWVlfmY7t43BaRf93bsrFqtXF_ryQTVuT7PnsGpAumcED1QOwAZORm77ePeA69Ae10lKrl3KiFDj4pTG2ghA.Ni_WKzhnIPQYBMI1Dt7Nd-CQk01tDa14ZBOcsPd-wPk
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Tampa Bay Lightning vs St. Louis Blues - Live TV Live
+https://ppv.ppprb.workers.dev/?q=VGFtcGElMjBCYXklMjBMaWdodG5pbmclMjB2cyUyMFN0LiUyMExvdWlzJTIwQmx1ZXM=
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Tampa Bay Lightning vs St. Louis Blues - Live TV Live [FHD]
+https://streamer.st/embed/nhl/2026-12-22/stl-tb
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Columbus Blue Jackets vs Montréal Canadiens - TSN SPORTS - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=85b277daf5aae05833fe43a68f587968:d52d7e9bc0bcd98787efd547ac91eca0
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Columbus Blue Jackets vs Montréal Canadiens - Live TV Live
+https://ppv.ppprb.workers.dev/?q=Q29sdW1idXMlMjBCbHVlJTIwSmFja2V0cyUyMHZzJTIwTW9udHIlQzMlQTlhbCUyMENhbmFkaWVucw==
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Columbus Blue Jackets vs Montréal Canadiens - Live TV Live [FHD]
+https://streamer.st/embed/nhl/2026-12-22/mtl-cbj
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",🔥 New Zealand Women vs Bangladesh Women - SONYLIV PPV - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -34,32 +82,29 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",🔥 New Zealand Women vs Bangladesh Women - SONYLIV ENG - AQ
 https://sonyeventsglobal.akamaized.net/hls/live/2120307/criclive2212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798019921~acl=/*~id=27527875024190665702894677791782~hmac=be45640c11066877692fcd7f5ddefe42521f8b53dac95cd69fadb173590845c8
 
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 New York Rangers vs New Jersey Devils - Live TV Live
+https://ppv.ppprb.workers.dev/?q=TmV3JTIwWW9yayUyMFJhbmdlcnMlMjB2cyUyME5ldyUyMEplcnNleSUyMERldmlscw==
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 New York Rangers vs New Jersey Devils - Live TV Live [FHD]
+https://streamer.st/embed/nhl/2026-12-22/nj-nyr
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 New York Islanders vs Boston Bruins - Live TV Live
+https://ppv.ppprb.workers.dev/?q=TmV3JTIwWW9yayUyMElzbGFuZGVycyUyMHZzJTIwQm9zdG9uJTIwQnJ1aW5z
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 New York Islanders vs Boston Bruins - Live TV Live [FHD]
+https://streamer.st/embed/nhl/2026-12-22/bos-nyi
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Pittsburgh Penguins vs Buffalo Sabres - Live TV Live
+https://ppv.ppprb.workers.dev/?q=UGl0dHNidXJnaCUyMFBlbmd1aW5zJTIwdnMlMjBCdWZmYWxvJTIwU2FicmVz
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Pittsburgh Penguins vs Buffalo Sabres - Live TV Live [FHD]
+https://streamer.st/embed/nhl/2026-12-22/buf-pit
+
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
 # ==========================================
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="",--- UPCOMING MATCHES ---
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",⏳ New York Rangers vs New Jersey Devils [NHL] (23 Dec 2026 - 06:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",⏳ Detroit Red Wings vs Toronto Maple Leafs [NHL] (23 Dec 2026 - 06:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",⏳ New York Islanders vs Boston Bruins [NHL] (23 Dec 2026 - 06:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",⏳ Pittsburgh Penguins vs Buffalo Sabres [NHL] (23 Dec 2026 - 06:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",⏳ Tampa Bay Lightning vs St. Louis Blues [NHL] (23 Dec 2026 - 06:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",⏳ Columbus Blue Jackets vs Montréal Canadiens [NHL] (23 Dec 2026 - 06:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",⏳ Washington Wizards vs Toronto Raptors [NBA] (23 Dec 2026 - 06:00 AM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://pbs.twimg.com/profile_images/1383079031805972485/3sWoMX-R_400x400.jpg",⏳ NXT (23 Dec 2026 - 07:00 AM BD)
