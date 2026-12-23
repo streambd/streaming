@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-23 19:05:24 UTC
+# Auto-Updated via Actions at: 2026-12-23 19:10:30 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -10,23 +10,47 @@
 #KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
 https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
 
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",🔥 Galatasaray vs Muş Spor Kulübü - Live TV Live
+#EXTVLCOPT:http-referrer=https://player.on7z.com/
+https://live.vivo155.com/live/sd-1-4676849.m3u8?txSecret=80c2a12dd092323cee023c39d40433f8&txTime=6B2C1339
+
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",🔥 Galatasaray vs Muş Spor Kulübü - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel18/off-tvc?is_off_add=false
 https://live1080.nyxelledgepipeline.com/live/channel18.flv
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",🔥 Galatasaray vs Muş Spor Kulübü - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=gSp2f3HRsv2pvu-TE7JwnjrVyTiRmxWa_yBnAD0sFUMzFCPvk6HAyt7RDgBhUULgqwhrmNdf9FBAdSaG6gedVOY0h-k17pYJ66Eo3J2l-ZjUjq_ypUNrjIXjcKQGPvSg9pzQ7VYw7IblPvLvW6_oREkdjVzsqE9qXYOnhYVBvKiVS5RGT_sW-p8bmg6LhePa2LTQQlNjgXEwgEwg-LQrmhNpxpRnJGBuLWrSeciojlEBF9kFDh4X-mYVEl-_F3DTN3EX9gRsOPZcO4ZzQ8PBiOAFuoRLb2I_zE8cNQWK0BFPZa_BmQp4eLEx5R0VtC-1__rs0T45c4YyBG-hytUZRIk-sgppxPny25r9yN9EiGXuB2g-BcmSQOGZM7bxYv1Cc8OJwJ6N8yAT1g0oV88ljA.PKlDjn9bEdpA94SIDqTpg0wG11wTq1u6VktVEuLXjeM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=yRqapLKbgWlm4nykw2DAn34lgzhM_jrL4OSFbupZwuiWDQwzHAs926yy_pA33nu9NVr8qRcpMpkP2JUVXwayXzhMtEESEHAqF3FpY5de-EHKlU8g2M2S3GM3bkB76VyL3BGUGS8tL_fEUiCpkgbC6YamqENIaLmeJwHggHDl23xhiu0EU-Nk9YRcvU67hfuvV14BYvWFF4DY4UrXoHNxEmiFRrKzsP2bhf2x60rw2RzmR2nxOPhA-bBdAB8scPbGJyopQvCTet3cpbKguDLBlBn2qCytpt6P6NACvCIVlhw11KSRzj_3ow8ZV9VPdBHK-SKRet_MAp1gP4uLSC5_K_-7ILAS890aNrB9qpmAIx-AMGhKBlkcAjSsThgQ6PF3LK6VnOO617J_ZTjSjDu5Yg.KABoQornVLWZiwUUYOuU7BbMgkSKvWSDTdV-3i1fP20
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",🔥 Galatasaray vs Muş Spor Kulübü - SERVER 1
 #EXTVLCOPT:http-referrer=https://player.on8on8.com/
 https://live.vivo155.com/live/sd-1-4676849.m3u8?txSecret=9f648642b06c969faa2b2e2fa9cc86be&txTime=6B2C19BE
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 Jacksonville State Gamecocks vs Louisiana Ragin Cajuns - TSN SPORTS FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 Jacksonville State Gamecocks vs Louisiana Ragin Cajuns - SERVER 1 HD
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/63344/load-playlist-multi?&.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 Jacksonville State Gamecocks vs Louisiana Ragin Cajuns - LOW QUALITY
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=NnsAnitO5BfaJ7JaRK3Syfh3SlhgQ75CfozO0d3K2sNCY2hzENNRIkznoKBAU7RhrjISZNsjDJF7Kl3E9ele6S9xO-ONcotMcDePBM1AzMBfyNvlE7HiCXANDCdVGEmHpzl58v5ns6qJybM8BYUtvuDOOPazYl_ziODy59A4mLz_jCB_-fxO5SZGxiAO9OXcOc2f1JBACqAoMIE-jbod2oUP0nW8yTSTFNP3B_bzRDuXNaTR-Kfv7ZKbAQo4Zf-f81-H0nICYpmlrlQh7oqe6-3sc0iRWhEW6pAFqE4j_yUQadt_-hYY9YCRWw8Ywfha7fHz72rp9U20ErYSitYFT-JSjqmBcYRmYp0CSWD8lmlsoD6ZIAxwDEEqI5Rcl1zmZGaoyWISnu2kMyQkydpCbA.6WT2vQjG_SI0koAV64w2SNAaNPUnwJMAz1li68otH78
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 Jacksonville State Gamecocks vs Louisiana Ragin Cajuns - TSN SPORTS
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",🔥 KK Crvena Zvezda Meridianbet vs Kosner Baskonia - Live TV Live
+#EXTVLCOPT:http-referrer=https://player.on7z.com/
+https://live.vivo155.com/live/sd-2-3926786.m3u8?txSecret=be588e134d0d3099e915430ccb02d6fe&txTime=6B2C2C83
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",🔥 KK Crvena Zvezda Meridianbet vs Kosner Baskonia - LOW QUALITY
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=jqOjQohrjD6BVaRFxe-EKUd7KL3A5zBgCemPRgpZMmKBxwxepUeJNJwovXEvSiDNtQXejZC-1TAR-FasemcQvqUOW70VHEhNIehgr1boOwHLJMcA1yTPucpJV8MnQrLTOTssr10KfCTIPTBBm0SsMuEkhk1M9_XIoszVASlT0wWkJ1IJZCGklRNCLqALTUsPpPyruWjiHp6QuKOM1snVIQKRyRZmMUFmKd4vz4A3GY3GzvA1O9lenKKff2m0Df4MNy5t8R5okX8WHhPyialQk9h4FOerUt6MeKUTEQVK1A1S6ZIbKEF40IihlHaOaqiIDuoBzY6Uj789RooT3Y_9b3Z6SCxeZWdnd24-HNxwOWXZj5PdCKN8KO44untmsZxa1Vs7Kzjc8NXMsf1L4g8QJQ.XDdqqSIMlorHq1OqKPYDin5P20LrQ2_85m4Fx6mV9pE
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
@@ -325,7 +349,7 @@ https://nago.mirpur.cloud/nagorik_r/index.m3u8
 https://srktv.net/srktvhls/cdnlive_srktv_360/index.m3u8
 
 #EXTINF:-1 group-title="BD TV" tvg-logo="https://iili.io/CeMZ8fs.th.png",ATN News
-http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=atn_news_hd&sm=.m3u8
+https://tvsen6.aynaott.com/da6WMXAksrtyh/index.m3u8
 
 #EXTINF:-1 group-title="BD TV" tvg-logo="https://i.ibb.co.com/fV9sQ582/images-16.jpg",Rana Cable TV
 https://ranacable.duckdns.org/RanaMovie/tracks-v1a1/mono.m3u8
@@ -333,11 +357,8 @@ https://ranacable.duckdns.org/RanaMovie/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="BD TV" tvg-logo="https://iili.io/CjUEHuV.th.jpg",Somoy TV
 https://tvsen6.aynaott.com/4XcqdofghuAsdsdfS/index.m3u8
 
-#EXTINF:-1 group-title="BD TV" tvg-logo="https://iili.io/CjUX1CN.th.png",News 24
-http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=news_24_hd&sm=.m3u8
-
-#EXTINF:-1 group-title="BD TV" tvg-logo="https://iili.io/CjUTzjj.th.jpg",DBC News
-http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=dbc_news_hd&sm=.m3u8
+#EXTINF:-1 group-title="BD TV" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/09/images_d0735772a6e1b08fdea02d331e5449f1_goplay_global_tv_hd.png",Global TV HD
+https://drk6xq0vhn.gpcdn.net/hls/global_tv_hd.m3u8
 
 #EXTINF:-1 group-title="BD TV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpLHadezgXahsoVDya0qDQXw81vBZjEgKwQSnyc_m_YQ&s=10",Jalsha BD
 https://dish.porosh.com.bd/hls/jalshabangla.m3u8
