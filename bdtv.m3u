@@ -34,7 +34,7 @@ https://nago.mirpur.cloud/nagorik_r/index.m3u8
 https://srktv.net/srktvhls/cdnlive_srktv_360/index.m3u8
 
 #EXTINF:-1 group-title="BD TV" tvg-logo="https://iili.io/CeMZ8fs.th.png",ATN News
-http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=atn_news_hd&sm=.m3u8
+https://tvsen6.aynaott.com/da6WMXAksrtyh/index.m3u8
 
 #EXTINF:-1 group-title="BD TV" tvg-logo="https://i.ibb.co.com/fV9sQ582/images-16.jpg",Rana Cable TV
 https://ranacable.duckdns.org/RanaMovie/tracks-v1a1/mono.m3u8
@@ -42,11 +42,8 @@ https://ranacable.duckdns.org/RanaMovie/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="BD TV" tvg-logo="https://iili.io/CjUEHuV.th.jpg",Somoy TV
 https://tvsen6.aynaott.com/4XcqdofghuAsdsdfS/index.m3u8
 
-#EXTINF:-1 group-title="BD TV" tvg-logo="https://iili.io/CjUX1CN.th.png",News 24
-http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=news_24_hd&sm=.m3u8
-
-#EXTINF:-1 group-title="BD TV" tvg-logo="https://iili.io/CjUTzjj.th.jpg",DBC News
-http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=dbc_news_hd&sm=.m3u8
+#EXTINF:-1 group-title="BD TV" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/09/images_d0735772a6e1b08fdea02d331e5449f1_goplay_global_tv_hd.png",Global TV HD
+https://drk6xq0vhn.gpcdn.net/hls/global_tv_hd.m3u8
 
 #EXTINF:-1 group-title="BD TV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpLHadezgXahsoVDya0qDQXw81vBZjEgKwQSnyc_m_YQ&s=10",Jalsha BD
 https://dish.porosh.com.bd/hls/jalshabangla.m3u8
