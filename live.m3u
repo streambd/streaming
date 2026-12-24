@@ -1,12 +1,26 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-24 04:55:23 UTC
+# Auto-Updated via Actions at: 2026-12-24 05:00:50 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
 
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg",🔥 D3 Trophy T20 2026 - T SPORTS HD
+https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg",🔥 D3 Trophy T20 2026 - T SPORTS - AQ
+https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg",🔥 D3 Trophy T20 2026 - T SPORTS FHD
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=OY7H7ywGrVdvs66q9ocRWOzVqrLY0LEmo0XXkaT83dtd0IMbBRRMZ3MOzh9ujQ7l72dmnUTOc-HFlijzdHieS7oFJ9uDLKtEF8PayZy7PB-hZULUYZOENNP_Tc_1qjjjx82EGm96t7I-E3sAskZ7h_co8nvK5VQmcW7qdqLkpJI.PTLektDbW0Bg1rvlmEnBpgTPciJ0BkNo3FcXfAZNAWU
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg",🔥 D3 Trophy T20 2026 - FANCODE [IND]
+#EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
+#EXTVLCOPT:http-referrer=https://fancode.com/
+https://in-mc-vod.fancode.com/mumbai/4251685_english_hls_92d468b59966895_1ta-di_h264/index.m3u8
+
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Los Angeles Clippers vs Golden State Warriors - Live TV Live
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=J5DlH0VJkmJbH5HEBffs1929a9OIZJWHYCQ6Wwst5eKLi5ff0Jr-kToZ6wMQvPvWDfQiFhgvRDlNCtWBES113s_pkKlW7gm-giySUj7N13SKQ1kOEs1KISOGxCu0boTYRhuYwLamkRemXeAnKRnQSY8NMTyNNaC0lrcIoZK9TBH2yO9f-k2GCW7ynfgFg5Arve_11nBrWjN-9JefGRz5y1PGx0yHamifIo9zrQLUuSi0J_aFE2vfHe9yGVPAToTNCmi3amZWezN3a37TLfFHz9-AwAUw-69gAtKYLIGPVbbupPVMVrEA0-oN2BTIIcrdCyApLxamN70EqbAOmOS3PkrlRzy8iyUVEVOZF1W-IYhcrXlSbM13tvrBbuzx4OpRL_Gxidm0uYfrQAbYM3aR1Q.Sb4_MTVL5WE21D0zFqnAM4xcz7w36k6HP-8SLblQpLI
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=WyZr6dO5-LarBF9nNzxVSVJLz7PFHl2rlvDYdtMrOgWDUb6FgVEOVxKguDXLBQFCLHNia-UjejUwe4Ws8qLxeWLLugC7O81ZHru4f83EudiAjo1v3eGG-eMcrfy8XV09OdYZUPKgSu8T7UBhFj23ExeK0JgpC9iz5ec0QB-ULBtyAaWg6MZyZorrchk2cAA5yxrfSt6yIzrQ58h3shqIvnse3pTrxyIxm1I03QsG6iUID0LEplYDXWzQw_EZcuUeW6-zkc120w-p6nftoWGfqNccOzzcZDv4nY-9DzolbKsqDdg3VnS3leSIfM-osphPPa35dUPldcs2CRROzX_ZUvLB5ViZGFDgmk-ocXFjM3no_09Lh2zbXKmCbDQ83mN58BRbOLyu8TMNUlcUDm1Ttg.hg5PefDnphJ9Ol4Ofo9CzuXeoxDro12dLdyw0TRSd0w
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Los Angeles Clippers vs Golden State Warriors - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -18,7 +32,7 @@ https://live1080.nyxelledgepipeline.com/live/channel29.flv
 https://live.vivo155.com/live/hd-en-2-3931879.m3u8?txSecret=74c2885889c5ae80b5d598f6faa60746&txTime=6B2CB6A5
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Los Angeles Lakers vs Denver Nuggets - Live TV Live
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=F480hx_cWLH1PcmN7qPMNYp488GQoktPKTTA9ekrcytNPP3cE3PzQinyXCzMaw7sjq_Ivzuden9KxK1jDzmw3Fn2QBCAPLxUE9iWbtg0ls1CfzKyIQxhrbuzvNka4pr1NzfzrQCBG5DJGM3GY0nG4B1y86KH_xI2bwJbRmXn6Fck-jn5SCiTuTluEnLvuFzMLqc2v60nFMc_e-3lgA5WC211Lx7gpUYbU508g6t0sTgdMFs2xEbnnQXySrSfooRXMTI2GM990OEpQuN3n6COZSO4cI_sISvFUSFKVDEcp3w_joXD0hv8iIPnxRrrvNhMXyAbgsIY8FFR81aGcQ0NIWRLsjz2rvoa2H-TYE43RTb85cIhZhCyNGi-d2p-oSOyz65bPImQQdqdZ6Bju5CGww.TC2qPpXAdfOWG0iq6Ne0hvMKvxIjAcJDyZuBREZiF24
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=mmd-jpaY3Pbotb9qeBYcyxmetlBGauV8f493NEwAIGm3lXT1wTq1Ra9fdKyTXg1cXkVFOWFys2cuP3a95aOUF2QOY3pYXHcvskh_ybhyeRUM66A-2OJeACK91Vy4tQqwnCxH8x-xOEaE6Y4xdGBxMFivHvTSwVRGkS_aIAQ-__fxStuof7lbX3TTqOS_7iorRh6vyVhw-pvCAngecodbf92NnVOPFy3rvvGVy4LTPFKyyPfj9P6nM1p7iNH4RrYWT2DsDxSjw5-qUk25rSAcxMKy8B3g286Xk5BSsNEPg46H7LeyE8LTaxOFSbQBW7ZvxmZjgBEkEhhZmw_zHg_v2-ThrKaInNhhrDDISW2bEzxpsq5qKO7RxeayDRBnH0rjMU6K0onZD6ZJfIrHFBJXvQ.aD9cNsx754YuTbU5ZNxeBQEvvlfMXBDzP9hYa50icqw
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Los Angeles Lakers vs Denver Nuggets - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -30,7 +44,7 @@ https://live1080.nyxelledgepipeline.com/live/channel27.flv
 https://live.vivo155.com/live/hd-en-2-3931877.m3u8?txSecret=e34476f241513cf7df43f1ad2ff6bf5a&txTime=6B2CB6A5
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Sacramento Kings vs Dallas Mavericks - Live TV Live
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=fm7GS7YSb6JEhZzzYqiVgSl429lPfDrYNQflD9esAawG2jggxrS1AxmobFe7hsjcg5BHCUjU8u75PFFddeI3OGq_fwN7rv8_1IvoCNyhX2pMRFqtW7-WtQvhjxWsbd3cYixiYVCAuODAO2c-NgB3KSb7_d9JhFUH_X5RM9BNgN8Z4NC1qsevL5G42wNZ3S-QB-e4eByD6O7YPeF3Tn5e7q96S1QPGlyT0MMa_PO-5yK9KaRMU-H6-It-wn9-W_aWRNVTwFxF79-O1bGjS4PpYjnoO8zLe3WRy20PR8JIGkkIJTqWsGzBwUfkFZtD2FKqwmwzAIFdvcEnE3ZycYm7F4h9Ko2tZilxdlpIOjAdHue3Bi0gK7hcNTzSBqqtvP1gIIumo-glI8zBD-zJSzFYOw.TaZRMfvykHLkwxhZBk4p8y9lCaoNScU26SuNkR0sjyU
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=1opfHNvlJPU_VBbtej-4LcY58vauJdvS-QYK5BxdX_6ougOagn4uApm1LNaYDCDXNcJRxcdeZMMXxqPRfwWCnLD5ITKOeZtme5d_CHx0uc34TdDN-ZRJKE-r2EdtSfzN-FCkc9EkGjqTLzXp6qzpjcv7-u07sZsJRFXI-As_cqJ_gx123JRTfdyWikzEWSh86e8BG8_z0PSUntSGNDaTFZcE8lcCB-bINuDAd5C5SHoZPy0q6PTcIbKI9b2hpt_I9hZNYHCn9VxSk3bM1KlKM-uoMYYZ6iz_ZlqWkcbixzIrSOy9FnYv2pxSWP9Nvsg4p9w-SPIxRzal-s_8D9RUSmqN97Mwvwbc6PKY_Tm8dytShdNmVz11vzdgi5csbCaoGLcSd1VkqHZD1Z2qslRCgw.h7i1gSDfKUyTpPJNIMR_AWhcqyjcHV20UjgAnVz1Vpw
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Sacramento Kings vs Dallas Mavericks - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -41,16 +55,8 @@ https://live1080.nyxelledgepipeline.com/live/channel25.flv
 #EXTVLCOPT:http-referrer=https://player.on8on8.com/
 https://live.vivo155.com/live/hd-en-2-3931878.m3u8?txSecret=a7153d51170af39ed3c2ccedace6afa9&txTime=6B2CB6A5
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Phoenix Suns vs Indiana Pacers - Live TV Live
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=pzh3t8PxMAkfyijnROLEMvKILHGfhWjhpqQVTzqF-i09-2bKrgb8CTisLe10oD8XS-fbPsF54JchljcJBdV-BLLM5ym_WiTQs7fNAybuKmGjBpvMkaPXUIEJQP2glepGbQetsGkbgI8RBccMyhQY_9KxuQwQbN5XQy00GBEleJl8x8IX6ayReiL7DV2RuXdnl-MSQyIb8d50yQOcbCblTnbBy1JH2N_Omu_uhBVJioJANJG2PZMSvfJ-_T2MqLxIKZS645hsckyvMRcjeBaPQtdYfwOOL9CofM5CHSKhqgwtrl7CyrVcI5agQ5Vno3Yfl_AZOnllWZqFDaE_XGEGiqeT6-WNUCIEnN8wS7TKwggg1N9G4zoAOtw_irPIVjSWhmjh--cTrD4mak2Z9TW-gA.iMAuJbDZkFVbXSk7Izbxg1hYRIzW0rf1KpqLw621xOc
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Phoenix Suns vs Indiana Pacers - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel40/off-tvc?is_off_add=false
-https://live1.zelvarmediatransit.com/live/channel40.flv?wsSecret=fb076728353a40b9f00c6a171232872f&wsABSTime=1798097453
-
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 New Mexico Lobos vs Liberty Flames - Live TV Live
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=iBabwxbop8dkjgz4MTlgSWIARaW6bDefXZZhn8mIg241rf7YfnsqhOMZbkQCy95HGDDj7V1ooEfXOVQz1aD-XG_DkSK5_LM-fGeEk3VLXe-yMUfgSG2cs8HW9Ustiu9mHkqpS64L4iZ9TyfSyPb9N7Zakz1m9sURKjmgwBAJn82HArsXTGMq6WmpFdtwu85SJPs3IlGaKl0sxlPfst48zFSM0-Hjl5U3twU27njAzp0tY4yBIFkEVKYksv83NLoWX97KDu_gAJbLiMMPKNW12zzs9TQBbdGdAba1GIBr6cniUmD2KUI0swKmUACbJHM6JKR3v6rlYkYxptyV8BjvQrRRs6Q5z-aMuqWTsLxDh_yJnMg1beHS0jqIWh67HIBX0yDi8TkrYarqONabDMqzsw.WVwu0b_A-QHA3VVtlcdIt4iidyiSsihbs8_vjt24avU
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=B4Ysmgg0F3TfBlrLM9EebfOw6f3jfjAB-lgZNGpmhJZqFZFaOZ3_uRVU-I2-5WDCl47dyqJa5JlHos01iIs4hfPpvMGwPlgaz4wOFS91L1uDnt-g6drysoLkrIQ2EKLLlIIxkMebi2Xb3bIUHg7EsMMKpdpNcqOLXcX-leWzOVHlFa4Li3FREW-j8bwR9WEYQa1ChljY3ykEzncmDO67ZpJQx3aNYYxOrnbGWfl8ePAU5UCQ_WccsOqyJrmniG8rY51JaFVo9pBBQciypRH9LmN2TnC4lC5GK11zv6HcNYcjcgilNZrNpc7ZoA-UIX0K6lQH67zPGwiaw5zQvKulMtCjuc3rUxPf4IFb7qt5Fi5VcKzv9Fr6qSRlbfwJW8GnMpiwgKbiachPcHs7F0IBjQ.mFBDObSKpgM7eyIiuWpl1pBOP0vL-ObvgQETz3mh8RQ
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 New Mexico Lobos vs Liberty Flames - TSN SPORTS
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -63,9 +69,6 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1
 # ==========================================
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="",--- UPCOMING MATCHES ---
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg",⏳ D3 Trophy T20 2026 (24 Dec 2026 - 11:00 AM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",⏳ Melbourne Renegades vs Hobart Hurricanes [Big Bash League] (24 Dec 2026 - 02:15 PM BD)
