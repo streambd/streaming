@@ -3,11 +3,14 @@
 # 🎬 BD TV
 # ==========================================
 
-#EXTINF:-1 group-title="BD TV tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2025/11/09/images_484e415f29a96429ceb5caab40bc6e64_goplay_nexus_tv_thumbnail.jpg",Nexus TV
+#EXTINF:-1 group-title="BD TV tvg-logo="https://pub-dbd59bcc344f405ab5a1f9697b81831f.r2.dev/maasranga-tv.webp",Masrannga
+https://mtv.sunplex.live/MAASRANGA/index.m3u8
+
+#EXTINF:-1 group-title="BD TV tvg-logo="https://pub-dbd59bcc344f405ab5a1f9697b81831f.r2.dev/nexus-television.webp",Nexus TV
 https://drk6xq0vhn.gpcdn.net/hls/nexus_tv.m3u8
 
-##EXTINF:-1 group-title="BD TV" tvg-logo="https://iili.io/CjUVOHG.th.jpg",Bangla Vision
-#http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=bangla_vision_hd&sm=.m3u8
+#EXTINF:-1 group-title="BD TV" tvg-logo="https://iili.io/CjUVOHG.th.jpg",Bangla Vision
+https://tvsen5.aynaott.com/tgUzrtunAFgd/index.m3u8
 
 #EXTINF:-1  group-title="BD TV" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/09/images_2d79e97cb63739feda3a7b5390cecc36_goplay_channel_s_bangladesh_logo.png",Channel S HD
 https://drk6xq0vhn.gpcdn.net/hls/channel_s_hd.m3u8
