@@ -1,87 +1,9 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-24 19:40:30 UTC
+# Auto-Updated via Actions at: 2026-12-24 19:45:30 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark",🔥 India vs Sri Lanka - WILLOW - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=dce366b0b7bffab14be4297bda4e8d07:8fbce3270553e25a95bf281de4b5ece5
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/f95tu57kj6/out/v1/ac67e0b3c82146d3a51211d40a7ca055/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark",🔥 India vs Sri Lanka - TNT SPORTS - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark",🔥 India vs Sri Lanka - TAPMAD - AQ
-#EXTVLCOPT:http-referrer=https://tapmad.com/
-https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark",🔥 India vs Sri Lanka - WILLOW SPORTS
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tll6uwepxa/out/v1/a7f67cbb33df46539312956427343886/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark",🔥 India vs Sri Lanka - WILLOW S2 - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0715129714edf048e953ce89d53f53db:ebbd9f709f4748b8e21a947098f54e5f
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/1sdmi9lmmy/out/v1/079f8e0c6699442c9de4ad5c5bbd3f35/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark",🔥 India vs Sri Lanka - HOTSTAR EN - [IND]
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=e85897bf6e594d698b7c82646c8e0000:d2dda31234ae40538843e871cd4dcc2a
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTHTTP:{"Origin": "https://www.hotstar.com", "Cookie": "hdntl=exp=1798204772~acl=%2f*~id=73b4d07e909f03539c1169891a05a4e7~data=hdntl~hmac=202d2b54e42dd139d22ee3179e1fe0f3f792f2c40ac6c569bb15586843a407a7"}
-https://livetv.hotstar.com/mp1/gec-india-1540068247/9a6e7c30f9194cc1a6a6250cedb115fb/index.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark",🔥 India vs Sri Lanka - HOTSTAR HINDI - [IND]
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=b9f1cb8a1361457bbd8097f8c2590000:1960274b7ba344cb899eba2e80916774
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTHTTP:{"Origin": "https://www.hotstar.com", "Cookie": "hdntl=exp=1798204772~acl=%2f*~id=73b4d07e909f03539c1169891a05a4e7~data=hdntl~hmac=202d2b54e42dd139d22ee3179e1fe0f3f792f2c40ac6c569bb15586843a407a7"}
-https://livetv.hotstar.com/mp1/gec-india-1540068295/5a4eb3ac6e424eef8a30962d2232f80f/index.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark",🔥 India vs Sri Lanka - HOTSTAR KAN - [IND]
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=eb2f9710abf44bb1bcf51400ccc00000:5f29f372823346e78934431f2a924065
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTHTTP:{"Origin": "https://www.hotstar.com", "Cookie": "hdntl=exp=1798204772~acl=%2f*~id=73b4d07e909f03539c1169891a05a4e7~data=hdntl~hmac=202d2b54e42dd139d22ee3179e1fe0f3f792f2c40ac6c569bb15586843a407a7"}
-https://livetv.hotstar.com/mp1/gec-india-1540068322/6409ab04235d4a0886656913f360c0a7/index.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark",🔥 India vs Sri Lanka - HOTSTAR TAM - [IND]
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=01cc63d414394296bb3e6cfaffee0000:c1fba587fc8b4218ade5ace1e62e5aaf
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTHTTP:{"Origin": "https://www.hotstar.com", "Cookie": "hdntl=exp=1798204772~acl=%2f*~id=73b4d07e909f03539c1169891a05a4e7~data=hdntl~hmac=202d2b54e42dd139d22ee3179e1fe0f3f792f2c40ac6c569bb15586843a407a7"}
-https://livetv.hotstar.com/mp2/gec-india-1540068334/3468fd902b12418598cabe63585e7efe/index.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark",🔥 India vs Sri Lanka - HOTSTAR TEL - [IND]
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=4634b32328f242e3be51c3e06cde0000:42e90ab215bf4a438b55851b5e0f50dc
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTHTTP:{"Origin": "https://www.hotstar.com", "Cookie": "hdntl=exp=1798204772~acl=%2f*~id=73b4d07e909f03539c1169891a05a4e7~data=hdntl~hmac=202d2b54e42dd139d22ee3179e1fe0f3f792f2c40ac6c569bb15586843a407a7"}
-https://livetv.hotstar.com/mp2/gec-india-1540068280/e8c0ed405e544793a1f827c477839581/index.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark",🔥 India vs Sri Lanka - SS SPORTS HINDI - [IND]
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=11073b8f426e5092a2effada3bfaf721:5d1c59a8052956bd056810f260161e5f,a1ce6b9514f35174bda80ddd425bfd88:5c5e158724eced92f92ca8286fb28fd9
-#EXTHTTP:{"Cookie": "%5F%5Fhdnea%5F%5F=st=1798117589~exp=1798139189~acl=/bpk-tv/Star_Sports_HD1_Hindi_BTS/WDVLive/*~hmac=4faae96c6a8b50fb8c55a364970f15b4cd6bbf3350e61abfa0e9223596f6c444"}
-https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_HD1_Hindi_BTS/WDVLive/index.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark",🔥 India vs Sri Lanka - SS SPORTS HIN - [IND]
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=45825561f4ef516691a9e16d1d35dd1d:3951fe7fbf4b0b33e6246fc401f76797,bf95222d9be85d85a91281e796e99481:bc932276031b3e63758cf67b147c3557,f217e9fe133e5b948c323abef1e39b47:63640dc4430d14003def0c97a2dbab4d,eda3132244745c10920b01536bc8a75b:2b5f8bdba279032943a040078bb22b35,06dd6287c4b956419d15d6c8e513aeed:a82d6b850b5c281c0054fc6d55e1c6ba
-#EXTHTTP:{"Cookie": "__hdnea__=st=1798117105~exp=1798120705~acl=/bpk-tv/Star_Sports_HD1_BTS/WDVLive/*~hmac=0cecbb6f0b30888c9fdcba5b41670c19dd341f2301e6db83e0517f623bc64ced"}
-https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_HD1_BTS/WDVLive/index.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark",🔥 India vs Sri Lanka - HOTSTAR EN FHD [IND]
-#EXTHTTP:{"Cookie": "hdntl=exp=1798198988~acl=/hls/live/2024725/inallow-indvssl-2026/hin/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026~ttl=86400~type=free~data=ip=XaNF2EjDqbeE0GBLIH2lyH-userid=8W4KWRqOhibYtWscoDJbGC2iz5ialLi35dIXGQqbFbfw-did=bYm7mpPZh1EPNLq8IreK7L-cc=in-bl=jhs-ctype=sport_live-de=1-ut=guest-~hmac=a8a64b1b8c71409951272c42a5da023b2d92b162f8312a23a0d0bd194cbeb1a7"}
-https://live-jiol.cdn.hotstar.com/hls/live/2024725/inallow-indvssl-2026/hin/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_ap.m3u8?a=ns&hdnea=exp=1798198988~acl=/hls/live/2024725/inallow-indvssl-2026/hin/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026~ttl=86400~type=free~data=ip=XaNF2EjDqbeE0GBLIH2lyH-userid=8W4KWRqOhibYtWscoDJbGC2iz5ialLi35dIXGQqbFbfw-did=bYm7mpPZh1EPNLq8IreK7L-cc=in-bl=jhs-ctype=sport_live-de=1-ut=guest-~hmac=a8a64b1b8c71409951272c42a5da023b2d92b162f8312a23a0d0bd194cbeb1a7
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark",🔥 India vs Sri Lanka - WILLOW SP - [IND]
-https://amg01269-amg01269c1-sportstribal-emea-5204.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01269-willowtvfast-willowplus-sportstribalemea/playlist.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://cat-logo.pages.dev/boxing-gloves-1-1.png",🔥 Jack Paul vs Cedric Doumbe - DAZN PPV HD
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net
@@ -96,7 +18,7 @@ https://chatgpt.hereisman.net/playlist/63381/load-playlist-multi?&.m3u8
 https://chatgpt.hereisman.net/playlist/63382/load-playlist-multi?&.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://cat-logo.pages.dev/boxing-gloves-1-1.png",🔥 Jack Paul vs Cedric Doumbe - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=xU8g8DkF-IdbMbGdNc0iXdQy4qMxHESpRH8b-D5KTvNOu6u-RL3eeZ93AJIwhBI5r1nCY5GZgfbgYj-kb2JohkpMS7i3kMiIgVyjBHYXXv7Z9-OO2vcVrC15kdUqKE6zIQDmtT43uWE-v0V8OZFKZGQgvB_LFYhHN9gYp2eIlp_eRtIJqYop0xqfw4XTYCi7TIxihtjxsoF6uqS5AynT_dyKBl5zUQI0FOIm_boF_G-VGcy8S45_SN9ZHp6M0EJV16ND21DzYGcwD5Tpj__ByGk6dN0oiTdwpP5XMtF-DsWQWmO2wFe29ltafyvRamfn_na7MMM6wFQXx9Mel8fZl7_TdBvOKXXiUKWEbD348-Nh9mjgwAAu76_GgOapmuoYbW3z8Swbl9okAh_nO0gF0w.X4dXnqmIrwnEHXczP0Jn4Nq1aktZetnRSC3T7zK73GI
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=KhshwXCLKJ5vWyn7lCm9XkTJBoFeLHGjI-5rLENQuqfISYxghtDumbQny7sO7xCjWgl8b_MRT_CaFy8gOqiBQg6t9JMQhHm_E3kC-GJbXgZ7xziGlQNwjrVpJpo_KKc0OPPCBHpNyTm-v6IhVpHeIOrlP5eUBkOPS4bVMbY_kjTEFMM3YIdhw2m32yiCO3Fyd2no8085Z6E9WgpyCw-akMqy48Cg3Ulhde2h6hmbtjJg3buaQcFYUCna7OxhT6HRAFBNrE7ELpmxr9GFdmHVe8ahC7OQYZAdO0O-wMKB1IBHO1TjfQEGPdHxNK1R24QiuP7nQWZDyUb5o2_1IXaQ9gryoupsq4yFTpYll4SMfTxnDWXW_bt92vsuyqVm0TnhHoxF4UQnxkp1_t2MfhRrFw.fv0nbzCjLh_Ri8PoMMq1AEg9i-_5aQw_xMFl1pHKX6I
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://cat-logo.pages.dev/boxing-gloves-1-1.png",🔥 Jack Paul vs Cedric Doumbe - DAZN
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -115,24 +37,7 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1
 https://chatgpt.hereisman.net/playlist/63384/load-playlist-multi?&.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 Tulane Green Wave vs Wyoming Cowboys - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=_wvpxmDlDYlPUjPHgRlvOMylOky4xgomafxTmfoNNwoGiYBKamGsZjqqIh4WYjx428HN0U_uePiQNZ6J6okcM7sH0-KOl2rHEe4hBvlvrv4aH9FVQDQX1G0h9csyXDu6clYt35N9YdpYGLek4_DrHZve1T32Uq_wC3pAOkriaiknGe4BbbsKK1HXtqWxveXkrpt9yI06wrkBXc6Dr4WDVACQ8zPxC5awid5Jhge4-6M2QSLVQgqxblwc1ZfTmRyd58xWIQ216bba76qhxny7CQmGVl6uxdZtQtOLqAbm6NUV76Hw8OVl5SLhDBe3hXnBx48UFLoJ9TTQ4igSPyRAlX4RAuZSsTgflzSIwTIg1VGojnJt8M2dI27HDHDZzqePyhux8oerb2ep8lzJUA5WGA.QBGekk7v3aOhDFKS7QbxcU-edAb5d1O6gtvdoq4rZBk
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",🔥 Beşiktaş JK vs Eskişehirspor - SPORTDIGITAL FUSSBALL 2 AQ
-https://sdn-global-live-streaming-packager-cache.3qsdn.com/77693/77693_264_live.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",🔥 Beşiktaş JK vs Eskişehirspor - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel24/off-tvc?is_off_add=false
-https://live1080.nyxelledgepipeline.com/live/channel24.flv
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",🔥 Beşiktaş JK vs Eskişehirspor - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=j9t2TESbqS6BeJsWOA_SScOYCZFbRjy95V4L0FfWXgWqZoNHgCJWB6LMct_8_fVi1zTwE_DwpuDkzfXWn55sSJT2aTVO-xojXB79dzp_7rVzTKZkZBC3HMBeEOEZGFuXQUCmdghaR1ghqs7_7qpjHLQj9wTawwsBLUqRmBWEk3bwhulyTG-6JBAG2HfWr6UMDcZ5veLr22RD8jODjHNTTHJe8gRMgBp2xUiED-_STeH7UfzGTGOQ91Ye-0tIoC1OVKx1VFmkjTjyqIWlsTlRJcJF8Lj5IYO6f6mZcXCC5O0pSu7tyS7GoNXx0YSNOwrMnG2vohUJqsG1S2Mh3hoIVPYZHlmYRy5j1FhRvg_ZgkgBc-qX08wWMO4QW05yypAuNiBBHD1uMQ8PXTKqOkuNuQ.Mwt9prOEvkBkr05xXNZ7JIPuXbvHfDI8wOJBBe1cyGM
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",🔥 Beşiktaş JK vs Eskişehirspor - SportDigital FussBall
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; Pixel 3 XL) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Mobile Safari/537.36
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=ph7E8QKEFz3PlR7NcRyWLWE9C5ETuFL7vOfG6dFSuLHudJ7uboXATJPPa-bpWpD10R5nqD0ciTDU7JggKX_9PcJWbEgZ4aAxpgAD-twflznNQwpH0BQG-2pLlCdGSCmRkdORBX6cF78dgAagjJ0dnAKYYndheXaZV-sb1GkxwekIs9WRfa_qgikdrjLwWEeNi4oPc1C-56iLjh1iKmdAQqv1HPPP49j1oKK0X4MR4HBpJTQ9tu6ti1RTaJkckzM0Ic6l1ARDLL7GvbJfRUlPXlJLZhxH9poPBcWYBZHTd_un9xW_gc1XUzZSNHIX4TQVH8ibobEniEnnQiKoTfXj90nldOb14UbTf-2t_YHvDgjT43Eon9v37tDW0LLv0drZnWBMTqj9afuxNjkbowfFFg.CF8OVlLlp6iYu6dRTAmkV6rAj1OtgbCrEfH06kE0KIs
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/D3-Trophy-T20_1797367071508.png",🔥 Citizens Bank vs Acme - BD SERVER
 #EXTVLCOPT:http-referrer=https://iscreen.com.bd/stavlesports/asraful
@@ -142,7 +47,7 @@ https://z4rq8tnx2kvm7pyw.rockstreamer.com/v1/019f325acf6615fc60e92c29383152/01a0
 https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/D3-Trophy-T20_1797367071508.png",🔥 Citizens Bank vs Acme - Bekup SERVER
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=IB7VgetqI3C4qobM4XTLY3w8nidlWRLiDfB2jMoXZ0nQgSYgAqu_50vc_G3B_W0_oN6o_eiSVa02yAVaDo4Ls6bky6rwfi2qdMAfnhwr6WfZVFyFZ03-04Ax_l9m5Dskkah1Qn7sm2CD442fvUoI7AlES-bxFue7Hr5mvYvhaVc.G_gSLzqlfhey48F0X72ylCg3tYcOsvGCBAbAiUNELCA
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=pQfezw1zFioPwoTAndEqurz9PRIOqtqT7Yv8FuPG5i_kKJtlI0mqcoGicC1VQpmPth47rnAavAd9bS69ZDIS2NhAIiRR0Qjm6wEr7xLnOV9m8FQRIYAL8veN2VjqEDvuUtDJoIm9I0q6lLMIYj3YYLugvPYjV55SODtHFPzAwPI.0ZK54ZLaejhrRIr3a4HkI6e4nnlhUP_AcFmeVGvTxAU
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
@@ -182,6 +87,9 @@ https://viralclub.top/upcoming.m3u8
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",⏳ Aston Villa vs Leeds United [Premier League] (26 Dec 2026 - 06:30 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark",⏳ India vs Sri Lanka [T20 International] (26 Dec 2026 - 07:30 PM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",⏳ Cardiff City vs Millwall [Championship] (26 Dec 2026 - 09:00 PM BD)
