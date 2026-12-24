@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-24 18:55:28 UTC
+# Auto-Updated via Actions at: 2026-12-24 19:00:39 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -83,6 +83,27 @@ https://live-jiol.cdn.hotstar.com/hls/live/2024725/inallow-indvssl-2026/hin/1540
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark",🔥 India vs Sri Lanka - WILLOW SP - [IND]
 https://amg01269-amg01269c1-sportstribal-emea-5204.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01269-willowtvfast-willowplus-sportstribalemea/playlist.m3u8
 
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://cat-logo.pages.dev/boxing-gloves-1-1.png",🔥 Jack Paul vs Cedric Doumbe - DAZN AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=134ffafa95c01e892acb9f3375add7b0:b3376385597b8b5e1b194aed8c8899d7
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/zmepnd4czt/out/v1/2455e72e9cc742eea0288afee0621677/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://cat-logo.pages.dev/boxing-gloves-1-1.png",🔥 Jack Paul vs Cedric Doumbe - DAZN PPV HD
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/63383/load-playlist-multi?&.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://cat-logo.pages.dev/boxing-gloves-1-1.png",🔥 Jack Paul vs Cedric Doumbe - SERVER 1 HD
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/63381/load-playlist-multi?&.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://cat-logo.pages.dev/boxing-gloves-1-1.png",🔥 Jack Paul vs Cedric Doumbe - SERVER 2 HD
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/63382/load-playlist-multi?&.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://cat-logo.pages.dev/boxing-gloves-1-1.png",🔥 Jack Paul vs Cedric Doumbe - SD STREAM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=m-bSSdUzHQeAUm1K8yXP2vKJhPcC5KT7Yny4uPhYpwq7fW4qOQ7PMLR6GTIPEnqReZmMbEJndoT1nUevBPGzDo7QcgQo4dSKEPouH1spfqYvPjRVDxUaCOXZaiFdDohqxY_Qe1ksrr0hkk6miGzcnWd-vsMINy-ebtzFzT_07RmVLzHCaSdrj-LeCvljOGLF5zrwj2G3rT0s5EimqLmMX1fpepCRYFxZPdeiDlRfcVpP4ISWemcAuVvI840t7jyv9cQTpySEDd13Q8DfYhQvLukW2XRSVUZ5CDqHKw8aPAhqQ9YJvOyrRT4w1A2skASTMV_zvTf6d_Au6SJg36tG2K6UVNRe30GZUO7v9kzWw4oQtg818pnjiKsVbxhUqRpUZNAd-LgoJMdJ_2LG-s4s-g.EP82UgR4AicvSoXZ5dRquNF4YpwnsMN0A_nG9auKFUI
+
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",🔥 Beşiktaş JK vs Eskişehirspor - SPORTDIGITAL FUSSBALL 2 AQ
 https://sdn-global-live-streaming-packager-cache.3qsdn.com/77693/77693_264_live.m3u8
 
@@ -92,7 +113,7 @@ https://sdn-global-live-streaming-packager-cache.3qsdn.com/77693/77693_264_live.
 https://live1080.nyxelledgepipeline.com/live/channel24.flv
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",🔥 Beşiktaş JK vs Eskişehirspor - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=FAEgHn4k5rxHOLa_Ocag8HCn3hgGwpPGpimog--oIwZ0Y75S2UVXmHDWUpZ3SN-uIa7RNx-7i-37LDWM-u-yXp3dwMd2klNuvcxblvL7aGjC4V2QvKOr3KHBu8OH6VtJiorJfIuN8c-6NfnRiEzVcW-cal0xuStfDLj8oasAQjDngY4coD-CiJRMhZRIJiSRj4OwK_8PeffU75l5sa9Kw6lFCrqsk9jECQsTT7nxlTfKvv0xDblHuRNqXL66_Huco9_XM0h7ooJpGB2mTsHXVehvwW7tgte2pwofFDjycNW1P46urmHCI8UgQUTvIBxwn9q8Z-IveSiEhEwZvu1eNAvCJ6Jgh_okmJ2DFvyyBz2jD3VAX58MufN0f9c2NIoITzyRx6FGLve28rdqcZSkkA.hn6dsfsbrhzd6vcq9Hn8LPZ8M5Y0P2p9ex547pbmL00
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=ll1xGTxHHiQ-STdzJ8l4fWbbzCdktZRQ3vOIsBNkfQJinZHDfdyI3PssuXJunHTJIbUMRyIBuPBZEpC0fWdyAd5L2bxB0HW6YE_wL3YsMekPZxtk4u5GZ1UDB2mwOwrCbCCfd2wjqV6p3Dr12fUHMwTS_d7AYJYZLJn5-jAg4PyoI2iDIqNZ_a5HuZDWnAvjrUahvlttsIBU8xWq5K74WTue9UbL_AbTKytEGCtJs2N9xbkPYh1WF84vo9BpCL7zbTXU_We_-tUeGMTblYurvrKeMOFSvvq-b2ZWfooR5u5UZ43Yq3qKyuBkCvNnzv5zn1l1XQHWOLOzNyXZV06219h27z_S7E7265vv0tYJ9UeM3RY-1bBrAaVYbHdMSlpi1FnhivP8FKkgRtJPvt-MQQ.vzLlpqQ1P7K9viAQDwO5PqX5CWAkCK6CNT_bM8Jeg9I
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",🔥 Beşiktaş JK vs Eskişehirspor - SportDigital FussBall
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -108,16 +129,13 @@ https://z4rq8tnx2kvm7pyw.rockstreamer.com/v1/019f325acf6615fc60e92c29383152/01a0
 https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/D3-Trophy-T20_1797367071508.png",🔥 Citizens Bank vs Acme - Bekup SERVER
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=AcnYP4Kn6ru9vTJfeMIP2dXX8yt8qNl0IwUxBXWw2-vxcgiDIEZrvR_Z7I0a_ZJs5q7eIRqGqejo5aqnkQw4-sStA3VrPSux54Rmh8_-boQOKK7xrvTT22c1P9EHNjqh9M9KfAnex1f3XNsU6hLhsAknbpGi2Kq_wFyYvV3qQ9A._UhpPKCPJVObY02fUYn_XP0lVgtehz9aaRHTn8SvyRE
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=k7lB5ZS1nbuFBP5wdOkqwjAEVQovDAWA5iWbHMwp_AX5E5MXve-ov3CXuP7ZgqS8q9-JLdM0EyUUes9-vpd3LuqdJysMTHpv_23SoNd0V6sIXglDwKEvb44tojbpBd-7BzLKkIzkZkCD0dcjF0bX1vm7hGOeOTgoxkK5UqGAb9I.60a27gHAVetg_LSmdRwAkeV1A2QfJyZwJUQfbP-OTfU
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
 # ==========================================
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="",--- UPCOMING MATCHES ---
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://cat-logo.pages.dev/boxing-gloves-1-1.png",⏳ Jack Paul vs Cedric Doumbe [MVP] (25 Dec 2026 - 01:00 AM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",⏳ Tulane Green Wave vs Wyoming Cowboys [NCAA Division FBS] (25 Dec 2026 - 01:30 AM BD)
