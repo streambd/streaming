@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-24 15:55:24 UTC
+# Auto-Updated via Actions at: 2026-12-24 16:00:49 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -99,11 +99,25 @@ https://live2.vortexstreamnodecdn.com/livecdn/channel-6.flv?auth_key=30000017981
 https://live2.zktsva.app/live/795819.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",🔥 Göztepe vs Çorum FK - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=SERjloz1R5TkIxt4sBucdAKEf904pZp0cUtsijnEnX_I2PuGlydPCevWKB-xExwh7hzrH_pMQmiTz9ykR2yhzzapRCHJ9VK9-G5CaN6F0JPKbJMX58DfPcGrc4JR9hAQCmBgy_vLenRR7iKvHsdFqCVPECaaUledk9gquIIf8TiVOIZXWZBMuP5vOwAxhgqGKJ197RjolhqyryXdZPVa188nHXQiJA7WcNFCaxluP9sDwOxWxR496zlnSRbXwtJxwFfpyGGxSw8sz-CJJ7In-2xtVqg0F31zMo-XxX94G1rt5O7FMddUVC6__HYM77xutY5r7yld87PC7dqVuw2xR1ZCE8F0xUy4hwEFDxN7kLMV7N04DV3XNyF74nhmO86QmQNk7l_LaVceys465OIAOw._RVwxPCBAymSnRPPruQrjiNXC9n1gefEgOCk3tm4gYw
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=_yEdayGwnxSQowQHdjI4lvtrJYV1OA3_5VX8uLUaUiQtgzEKdG0i0r6i0rRo7H0cI3FcKuzB7iFlDs_5-vYA9E3qA7DtU1381Xus5xZ8_HWL1eD3U9_0LxO1IybGCo59kPVTWRoSn95SxK7t5baL6ufNO0QFyeHKAfcGVB6kPlldCU3HsdV3D_Y4T0TQfwFlrYn4zjTA2ZAcMyeEgoLSLQk1ycuC-R6kuP3UBYVeIhM9rcqipPZyEbmAFCNxscYAF2t-2oFBqJmrbZSHB-WcSIqP-aij6kzaIxsofGdSFrPEMmf9WfSygU_Uo54LudIT1hVp2-XkHMU9OrOEGHPdH5HtdzNEMmF7dvG9bx61_clwoM5a0Bp-CP1L9v9r1bkt7BT_rhTSkD63ZT8_-3uO5A.QKSSvzsigPA1nWQNL8SWJQW6B1Qs053ju3UNr0RQ9ko
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",🔥 Göztepe vs Çorum FK - SERVER 1
 #EXTVLCOPT:http-referrer=https://player.on8on8.com/
 https://live.vivo155.com/live/sd-1-4676846.m3u8?txSecret=61dfd8baac2af883ae0afaca04b41dd8&txTime=6B2D48F3
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",🔥 Trabzonspor vs Sebat Spor Kulübü - Sportdigital FUSSBALL
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
+https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",🔥 Trabzonspor vs Sebat Spor Kulübü - SD STREAM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=iny91Bu1SUFQ9zkoc6Y5bFI8KrJ1QwrQ7eM6dZTtI4e3N6Wj-2icWvCQTv9pfMCQgf7ddqCN6tX5y26hL-4JJiLDiE8B-fMfkt_b6menBzpyQuoXuS6mT59aTf_Hq_iJZZ9TOpRe3pDpp-a98GazJn59v8ohPVW5EN3dFiT6lz7lRRKa5ZHkIFNTVWm_bokZS-dyyU6xE4A1ISqRUfKOSGXDgDDb533bZOeTxBcNtJ4ydrUwqGcQkOsVo4fq3rhhVaImoBs6922SzYKSnnj-BfMBoXTvtIdme_h74mQAVYAR0HXzop7_L5xxEpdMHJojE7RKbTigfo4Myf_nP6bxE_9Jzl-Y6px6WrHDpqWrldRkfKZ8gtompSgSzm8G-dOEU1zvV28y6JYlj5RLU3eg4Q.P5Y-jBe7DldJ9DAqI6o3NrKl3Etgr6J7m4764u37w8I
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",🔥 Trabzonspor vs Sebat Spor Kulübü - SportDigital FussBall
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; Pixel 3 XL) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Mobile Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/D3-Trophy-T20_1797367071508.png",🔥 Citizens Bank vs Acme - BD SERVER
 #EXTVLCOPT:http-referrer=https://iscreen.com.bd/stavlesports/asraful
@@ -113,10 +127,10 @@ https://z4rq8tnx2kvm7pyw.rockstreamer.com/v1/019f325acf6615fc60e92c29383152/01a0
 https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/D3-Trophy-T20_1797367071508.png",🔥 Citizens Bank vs Acme - Bekup SERVER
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=hPgbM7TTOC41A8KS9jIK_umHSVQnQvzYxwveMWl0NDUYo9zWoUd9J0ALwl9CUDsioq0zfCvkQ0pObtDuZfDEM4YTnzK-9qAEv4gHGT3hroxuf2yJpt6D_7e3ejJT1wl7I3QXnRjh2-KDCHl5jCAqBGbvxu_oL_ERoKYU-1qqPHY.0Kjnh_d3gzQQYAY83JBxZ4jQwOLb7YhrJwmvOZhL1r8
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=koJAmMDBH1Qzs-cZPK19tYZb0S--BSzNC_Reip4-Gz9Kl1lRksaLmkHPD7JDsOYVIPKQny5GquVPlGER7NjC9Cc8AKQTjkYR3YCF3uTHMHDUjN9vgOUa3RziwmNaUt0QadzVyA_fAnx2VzurMTR4CWC2pio52sIKeGr9FkjjIFw.D1aFq2XplTs_3YTQXSkC4G7rvO3F1xdTDvGeWS1-9-k
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",🔥 Al-Sharjah vs Al-Ain - Live TV Live
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=9Zw-UjA03j5O6ZYAcbaAjRJr6-KXKZgYuPqDLPU3g1Z-t3kFNkQhP4e5ym-lgxP58l4w6ffBr9Xo4OnbqB-iYBgPsD_VOCrDYQf-inQwqBbpiey03P8LFB2yP9-mbF2IMy84TyFDjMS_PD_Jyw0nt-FaZa84vAf4yV4G0YE4NKu1dodIirS4Sn_h35gpSAcE37TWFJNG1mL2SyIs7Bdylr4_0Sxh29u1jpC1k-LhsjEO_OBi62EnulA2PmjbHHvsKxA3W8XMxw2t6POAJF-x7cMHULmWVzJ2B-KDHC5dz15wnjUufLWm_OGdCVTNza4wdIfe-JPkDLsetzHn9XTOWN4TyqF4ulTGqoDBRRW9TTmr5wYQ8xTVqYOc_18NawWk0hBiN2M9N20OwdwE-GiFLg.3zEQ_aKu0m6Ll1XC-LrfRpdSQFY7syl2SYgd2rRLkaM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=WMxlV-YRNKDvmBg_1j_kV0FGJ-x0UhFwspfUamdNda2DACXT5NOjqqU_S7GjpHmgoMckBcqIYl73NyxV1cZ_FU57k4kMgSv5fhwkT3-1g21sr-diop-qhC21dx_HjDlDnOBZiI7klvh99AfFLNCMLadqPgCGNTjuaTeoDL2Eir0WxLlMxNY_K1azGxkj5_E6xqoSEU501yhESP_8FN0cUC3yePcUYwRmnhKr1bLib6cRi_xnWFBLhakngwAPICLGuYwWwCkAvURZ5SVpzC3UVqlTEwBvcGOtfR1ACEALx5c5W2kBR4iJchZbVu7sTyds3-3j3mUGVH8ARVptSeuk20mvgMPb4Fr5mahHRRPk_q_9-ipJvQijmW0cw3iG4nwjzguOCkzH5mja_IJZCbol9w.ZAU-mKE8xS_hmN69oSvEJw7NYxMBuZ86BTfuE8sMP98
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",🔥 Al-Sharjah vs Al-Ain - SERVER 1
 #EXTVLCOPT:http-referrer=https://player.on8on8.com/
@@ -127,9 +141,6 @@ https://live.vivo155.com/live/sd-1-4656940.m3u8?txSecret=f506086d5b69d14f45c138e
 # ==========================================
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="",--- UPCOMING MATCHES ---
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",⏳ Trabzonspor vs Sebat Spor Kulübü [Türkiye Kupası] (24 Dec 2026 - 10:00 PM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",⏳ Beşiktaş JK vs Eskişehirspor [Türkiye Kupası] (24 Dec 2026 - 11:30 PM BD)
