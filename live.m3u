@@ -1,9 +1,25 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-24 12:45:26 UTC
+# Auto-Updated via Actions at: 2026-12-24 12:50:24 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",🔥 Al-Nasr Dubai vs Khor Fakkan - FHD STREAM
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+https://gckc0525.edgemaxcdn.org/live/troctru/playlist.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",🔥 Al-Nasr Dubai vs Khor Fakkan - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel21/off-tvc?is_off_add=false
+https://live1080.nyxelledgepipeline.com/live/channel21.flv
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",🔥 Al-Nasr Dubai vs Khor Fakkan - SD STREAM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=HIJDFkVyfcco9kODFlL5rln7ltCyqz6OuvTrZOJS3cekqv2FGIwVRaEMjFWCak_l4VyFIbdr-Yu3gsQqg97GdhP-HKSIoQfz5hFES7w-6YbTrJNzz6RWe0WMcO1RIzIc4-R_HTX8VHLDMWBAXLIwR66p4lGfIRTaFI9TIN8JIGgHQsgMRmHgRMacA9IFuEIHzrtH2cydfdGlUR1rgeaGLUTyzcWkMd2tmHYl9fCXgZU_7bnWtYT_woh9GBDSv-PsiVWekb_u3DBBOR6IgTjpN3wN7RQYU9GINmxa36jUodym3P_BhyMPHLskrPZmJIwxMuL8zS5SBISkMv4OZaTjI_NdzUrMMoh4QaG6FVA-QB8SvkXLBDtAaD_05bPI5-h1RL6eUvglkucKcJrJnsI-GQ.zcS3__iJ-kJmCFxUFrAh4q8KQQqaU-khDRA6MkJC0Ec
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",🔥 Al-Nasr Dubai vs Khor Fakkan - SERVER 1
+#EXTVLCOPT:http-referrer=https://player.on8on8.com/
+https://live.vivo155.com/live/sd-1-4656936.m3u8?txSecret=cee773cfb809a7af479c59d1e035c0db&txTime=6B2D1C3A
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg",🔥 D3 Trophy T20 2026 - T SPORTS HD
 https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8
@@ -12,7 +28,7 @@ https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8
 https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg",🔥 D3 Trophy T20 2026 - T SPORTS FHD
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=0VBI0PIl2FvnIddYQIvuOSIm8UER2Shfwmf9lrPs0xrDRJO0QVElSa8J64LNDYDjB6SSjbJq7l1EYmuu69uDYfL3I1SW5H3D-DpWGxAgNbwHRFm9pBwTriXN5c430m_qdNbu6JVEbuzPivGpBliX5xwEHOrZdj-8T7ifkZ6QD5Y.1cLXsjkyg_VVQgg9SMNlj_X9nWNtX2cPpuU2UsSeJmw
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=YQMXZ6B3Wr7E3wquVJ8IIW4u35UuUo6WSULGxYnW1wyrgOIQ4Dgoj2NHff3hr2SL8zYuX09t2LC5-TE_njddQSB8-FkuW-X3OLo9_uCn4mZJm67SessTE0gRlSxWamDTFVtufgPJlC80BTVJQ6HtfhCZwcsrgQFWqAovkc8EbdY.JsU6VGG4yyh0BdgAbW8FBLe-xSkI6t41X2w5pUWcH_c
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg",🔥 D3 Trophy T20 2026 - FANCODE [IND]
 #EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
@@ -24,9 +40,6 @@ https://in-mc-vod.fancode.com/mumbai/4251687_english_hls_d31e618a5759730_1ta-di_
 # ==========================================
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="",--- UPCOMING MATCHES ---
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",⏳ Al-Nasr Dubai vs Khor Fakkan [UAE Pro League] (24 Dec 2026 - 06:50 PM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark",⏳ India vs Sri Lanka [T20 International] (24 Dec 2026 - 07:30 PM BD)
