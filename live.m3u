@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-24 13:55:24 UTC
+# Auto-Updated via Actions at: 2026-12-24 14:00:39 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -83,13 +83,35 @@ https://live-jiol.cdn.hotstar.com/hls/live/2024725/inallow-indvssl-2026/hin/1540
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark",🔥 India vs Sri Lanka - WILLOW SP - [IND]
 https://amg01269-amg01269c1-sportstribal-emea-5204.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01269-willowtvfast-willowplus-sportstribalemea/playlist.m3u8
 
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",🔥 Göztepe vs Çorum FK - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel6/off-tvc?is_off_add=false
+https://live1080.nyxelledgepipeline.com/live/channel6.flv
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",🔥 Göztepe vs Çorum FK - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-6/off-tvc?is_off_add=false
+https://live2.vortexstreamnodecdn.com/livecdn/channel-6.flv?auth_key=3000001798115676-0-0-182f3cf7ffa42f7188999a696c972872
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",🔥 Göztepe vs Çorum FK - HD STREAM [BK[
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:http-referrer=https://gavang33.live
+https://live2.zktsva.app/live/795819.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",🔥 Göztepe vs Çorum FK - SD STREAM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=fcPsHSjq3ELOtfi3ZWoTwmKY_7glGToev-6d2EGmSOaFlt1ailNZXWczKkU3aNopi0CbLuxurAwAzB1DBsHcQeQqL3a4UtgM_XNu_A-_P0L2MRLy9teenE8FOTGQ-zdGQyf1ZB0f0AYjFJZXwatxUWPrpNJ_fZtA5LKAw-eoQyORtdOifkLVn5RcQEAT-i8VQ1jqxlCk9l_HVLtRHqBT7zihk7H8jFvvoPesBAZIkqymmxpLys9x1MlTKeh54jANjJDYSsanjGdpyD7V4-QlJjxf2a3-Kmvs5wMuZfJB4vChxCtnxAKHmXzOfKfO6Mkj23gWsVRzSIm-SkiLF6x6OfGEsfxwrQIShlk-GPbR3ukvmdt26wDZxwpW7PTaezY0Ry37FnamzPM_nbmqH2ABQw.6B2hCmc1V9oX4VP_XTYQxqfaK3PKvGt-OQo0txQL6u0
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",🔥 Göztepe vs Çorum FK - SERVER 1
+#EXTVLCOPT:http-referrer=https://player.on8on8.com/
+https://live.vivo155.com/live/sd-1-4676846.m3u8?txSecret=f8dbb712f1e402446293645fd48e3970&txTime=6B2D2CA2
+
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",🔥 Al-Nasr Dubai vs Khor Fakkan - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel21/off-tvc?is_off_add=false
 https://live1080.nyxelledgepipeline.com/live/channel21.flv
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",🔥 Al-Nasr Dubai vs Khor Fakkan - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=Z6Q1a-nmii4431SFR04at87m6vifwiDL6y-zkvUuZZ0rQifRLGJd7zFTM-rOo1L2oe9jQVSSi0a-1INT6NDmFVpiydkW5T8CaeHprXgPZPhH-KYAf6b_pPqnJXeG6F9C0szb8urRhIQnJnhGf-SWuaqKRim9pul3amThfLppf7ibzakMslaN0-x-LOQdLqgfhWydLBxqv3OqSzIkqhixMOzw9CAfA6fYbmnJO1hqqANkDJ3YZnjKjZ-09HyAaWafOHOqDcIy3DnBxG4L2TPdOrohp2muwYchwoMRJ1Zw_0TjnrrTusR0m8_Ysl5CJ6uWhrdanUGZ9JFrkG1GL4KbWsKuvyOBwuBPr9XnFdd9NAo85p2uGWTfIGKNQruWmu2o3QXt40LTclVPnO70rX6Liw.yRp4kEZtjuDkPz2tnid3MOq18tiGABNWhZPfqwBViyQ
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=FPUaquOuKOQQ29KOT7el_bOD8WzHxG-fIQhkUGNc1VZk02FGpILjFG1NqSOzbfiPRxfzOjqneGHlOOOGmJGw-qviDoEm7X4xNqVy5qHCusK81zGS5rwQgTWhrlG9z1MdvabgB78B8RglDS9oFi5DniYIQ9EKZHxQFYjHcuqXlEYHK79wwYk_3yrLTYSvI2-iT826n4n-R8Ddx5EzdCJwtJp3ZGLFsiIklGXgGeEF8lBTiywsMto3lU5HXfobv7V6TpfkxFs9Pj-Pqn9KDpmF53pVtdR0osumnq7aHBKWoDFTqhp6GLSqws9qp67JuP9GAnEca3Mvbzaai3UOe1Bgiwl5iqRC4I1qGxEMVWXU5AVbks2veaoGsqIS1lMaaYTN-I-U50rEVXFZ6Un2xA7Rjg.gci-UIz5y7Ap9lFqjlzIWLtgCO8ejj1_PyTdNG1dmSs
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",🔥 Al-Nasr Dubai vs Khor Fakkan - SERVER 1
 #EXTVLCOPT:http-referrer=https://player.on8on8.com/
@@ -103,16 +125,13 @@ https://z4rq8tnx2kvm7pyw.rockstreamer.com/v1/019f325acf6615fc60e92c29383152/01a0
 https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/D3-Trophy-T20_1797367071508.png",🔥 Citizens Bank vs Acme - Bekup SERVER
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=5oRKFTjH8kUsLTZhKo14Xxj7yVnCf9yQQGvyNSQDHnPxD4lCVLvW7XC2gh5RlDyZ5N-suDz6U7t11rOGJjx_izRq13bBiaLyIclMvclqA5jhk1mTlpPYRfEWahMzMEP7devHSxBFs4AVbi2PePc679MTnyCcVk4JQbrl-sUTa2o.zhF26Q-55R1T_07UEKDb7gs0GkdmdB8F0PMizF7qmlk
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=FhkMOZK7JLOOTK3KE7VdfDUMJQFmXYjwO_u-pVgv00tbL9S_ReDsy0up5qAjl99KZalA5QVTorpD65HPwdy3jTOIFeVNBIe2OMfkJBCkYQmJcEb8vvk25JWplFALyFQIzNGn-mPECO74R18A048VaQqQAv8klM1Vy0c5UTmtkiA.JhgmPEk59YJYHFJK7xO1u9TZM86taLVPz9fpmkzwI_8
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
 # ==========================================
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="",--- UPCOMING MATCHES ---
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",⏳ Göztepe vs Çorum FK [Türkiye Kupası] (24 Dec 2026 - 08:00 PM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",⏳ Al-Sharjah vs Al-Ain [UAE Pro League] (24 Dec 2026 - 09:35 PM BD)
