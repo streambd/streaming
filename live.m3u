@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-24 19:35:27 UTC
+# Auto-Updated via Actions at: 2026-12-24 19:40:30 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -83,12 +83,6 @@ https://live-jiol.cdn.hotstar.com/hls/live/2024725/inallow-indvssl-2026/hin/1540
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark",🔥 India vs Sri Lanka - WILLOW SP - [IND]
 https://amg01269-amg01269c1-sportstribal-emea-5204.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01269-willowtvfast-willowplus-sportstribalemea/playlist.m3u8
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://cat-logo.pages.dev/boxing-gloves-1-1.png",🔥 Jack Paul vs Cedric Doumbe - DAZN AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=134ffafa95c01e892acb9f3375add7b0:b3376385597b8b5e1b194aed8c8899d7
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
-https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/zmepnd4czt/out/v1/2455e72e9cc742eea0288afee0621677/cenc.mpd
-
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://cat-logo.pages.dev/boxing-gloves-1-1.png",🔥 Jack Paul vs Cedric Doumbe - DAZN PPV HD
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net
 https://chatgpt.hereisman.net/playlist/63383/load-playlist-multi?&.m3u8
@@ -102,7 +96,26 @@ https://chatgpt.hereisman.net/playlist/63381/load-playlist-multi?&.m3u8
 https://chatgpt.hereisman.net/playlist/63382/load-playlist-multi?&.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://cat-logo.pages.dev/boxing-gloves-1-1.png",🔥 Jack Paul vs Cedric Doumbe - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=K3cZ2keXiIhYFZMY32cVdTJpe-n43jPbnO-KDzj4J1Dw7ouKTqtYmskvDszsDdtsaM-xDOZpmk2En8Sx3fOgvFBnbqwynQwBx8uurLG2wAJ_kd-QQQ84Ch5ORcJsnw3GoFXDRm9t7yZRsVIdkErZBtA1-zw-9-3DQmbAiJn3OoAGWsN-j3fuFuX-umKNXO1jxG_tg-YMCdqijsNN7sRCD3LgXk8qKvYNXHwZdKBJtokwHzWPZrl9uy2PXgc2yKB3-k6v5UPA7SWxuuaLxg6pJ-7g2ePMEU3DhXgdcLe54jTtvdrUDatknwcnmvSEnR0_GBJSBlqzFVydndXd2f5KHkRKKigEEN2HTyZIkgtJhyNdxIMAauwRZnonrAsA0u9vpNZeV1j_xhK9yz9lgL6R0w.v7vKE1XFLMjRRmv0r0kO41K0VzgASka2lnJWn0uy7xY
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=xU8g8DkF-IdbMbGdNc0iXdQy4qMxHESpRH8b-D5KTvNOu6u-RL3eeZ93AJIwhBI5r1nCY5GZgfbgYj-kb2JohkpMS7i3kMiIgVyjBHYXXv7Z9-OO2vcVrC15kdUqKE6zIQDmtT43uWE-v0V8OZFKZGQgvB_LFYhHN9gYp2eIlp_eRtIJqYop0xqfw4XTYCi7TIxihtjxsoF6uqS5AynT_dyKBl5zUQI0FOIm_boF_G-VGcy8S45_SN9ZHp6M0EJV16ND21DzYGcwD5Tpj__ByGk6dN0oiTdwpP5XMtF-DsWQWmO2wFe29ltafyvRamfn_na7MMM6wFQXx9Mel8fZl7_TdBvOKXXiUKWEbD348-Nh9mjgwAAu76_GgOapmuoYbW3z8Swbl9okAh_nO0gF0w.X4dXnqmIrwnEHXczP0Jn4Nq1aktZetnRSC3T7zK73GI
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://cat-logo.pages.dev/boxing-gloves-1-1.png",🔥 Jack Paul vs Cedric Doumbe - DAZN
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=134ffafa95c01e892acb9f3375add7b0:b3376385597b8b5e1b194aed8c8899d7
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/zmepnd4czt/out/v1/2455e72e9cc742eea0288afee0621677/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 Tulane Green Wave vs Wyoming Cowboys - TSN SPORTS FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=85b277daf5aae05833fe43a68f587968:d52d7e9bc0bcd98787efd547ac91eca0
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 Tulane Green Wave vs Wyoming Cowboys - SERVER 1 HD
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/63384/load-playlist-multi?&.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 Tulane Green Wave vs Wyoming Cowboys - LOW QUALITY
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=_wvpxmDlDYlPUjPHgRlvOMylOky4xgomafxTmfoNNwoGiYBKamGsZjqqIh4WYjx428HN0U_uePiQNZ6J6okcM7sH0-KOl2rHEe4hBvlvrv4aH9FVQDQX1G0h9csyXDu6clYt35N9YdpYGLek4_DrHZve1T32Uq_wC3pAOkriaiknGe4BbbsKK1HXtqWxveXkrpt9yI06wrkBXc6Dr4WDVACQ8zPxC5awid5Jhge4-6M2QSLVQgqxblwc1ZfTmRyd58xWIQ216bba76qhxny7CQmGVl6uxdZtQtOLqAbm6NUV76Hw8OVl5SLhDBe3hXnBx48UFLoJ9TTQ4igSPyRAlX4RAuZSsTgflzSIwTIg1VGojnJt8M2dI27HDHDZzqePyhux8oerb2ep8lzJUA5WGA.QBGekk7v3aOhDFKS7QbxcU-edAb5d1O6gtvdoq4rZBk
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",🔥 Beşiktaş JK vs Eskişehirspor - SPORTDIGITAL FUSSBALL 2 AQ
 https://sdn-global-live-streaming-packager-cache.3qsdn.com/77693/77693_264_live.m3u8
@@ -113,7 +126,7 @@ https://sdn-global-live-streaming-packager-cache.3qsdn.com/77693/77693_264_live.
 https://live1080.nyxelledgepipeline.com/live/channel24.flv
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",🔥 Beşiktaş JK vs Eskişehirspor - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=yGtSB1WCWsU3or3--l2TGSpfaqnUqTjwxx6nh0gUBuIG9xR7p1KEx0oKGf-zs_3rSZlwrcCUi6kyS0jNkyYId03uSxigr2R5CVfHT_CMEHbctyOyJ_ByeIdpfrtfoPnanGX8Z0X_cSFN6ww8w1YnTWjZHuWBlSaAHUSaa3Am0Su6uOndNQA0QQ0mivGmROg994T--7PoiL5qRDs_rwIHOdrXbIBFeiKVurtRlFkQ7-JvhJ2EGPO-FDXHGDzC9jYJHQf4bGWA4h9Br5r380qLf5C6fuQk9Ztr3-VVIdEo-rZNzz4mZVT9vjCAeW_P-ATXqr_fWDQ4-Q3m8keCxln7h7bCiN58b4ivpgsfGL07IQWfMyQ9m7zPCvQCgBXVtUuKijQ5nRTowIY1wjtSGGMM_w.OiYyyRvly7L4ilZfEsCmNauIiF_nlVAeMG8cCuj7Kkg
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=j9t2TESbqS6BeJsWOA_SScOYCZFbRjy95V4L0FfWXgWqZoNHgCJWB6LMct_8_fVi1zTwE_DwpuDkzfXWn55sSJT2aTVO-xojXB79dzp_7rVzTKZkZBC3HMBeEOEZGFuXQUCmdghaR1ghqs7_7qpjHLQj9wTawwsBLUqRmBWEk3bwhulyTG-6JBAG2HfWr6UMDcZ5veLr22RD8jODjHNTTHJe8gRMgBp2xUiED-_STeH7UfzGTGOQ91Ye-0tIoC1OVKx1VFmkjTjyqIWlsTlRJcJF8Lj5IYO6f6mZcXCC5O0pSu7tyS7GoNXx0YSNOwrMnG2vohUJqsG1S2Mh3hoIVPYZHlmYRy5j1FhRvg_ZgkgBc-qX08wWMO4QW05yypAuNiBBHD1uMQ8PXTKqOkuNuQ.Mwt9prOEvkBkr05xXNZ7JIPuXbvHfDI8wOJBBe1cyGM
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",🔥 Beşiktaş JK vs Eskişehirspor - SportDigital FussBall
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -129,13 +142,7 @@ https://z4rq8tnx2kvm7pyw.rockstreamer.com/v1/019f325acf6615fc60e92c29383152/01a0
 https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/D3-Trophy-T20_1797367071508.png",🔥 Citizens Bank vs Acme - Bekup SERVER
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=Lf3aVncGzI1z9uuytgoS1y-F_wy9kxmQWrbNzccO5hLpMa72Dw60VOiHJUcSoK2M7J2bAON4YjgKoXmgjIJuwq2-Is_MOaCYdjaIMcxOcbagambB7EekhkvPCk7a60LskwaAIeTAaHC1OV0gS6aWODMOqVXCGfP5JrB3NIAKaUA.kvgtllFbJZOd76JZM8K7VbHgboO_ZQt-fPK9lLBDvc0
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 Tulane Green Wave vs Wyoming Cowboys - TSN SPORTS
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=85b277daf5aae05833fe43a68f587968:d52d7e9bc0bcd98787efd547ac91eca0
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=IB7VgetqI3C4qobM4XTLY3w8nidlWRLiDfB2jMoXZ0nQgSYgAqu_50vc_G3B_W0_oN6o_eiSVa02yAVaDo4Ls6bky6rwfi2qdMAfnhwr6WfZVFyFZ03-04Ax_l9m5Dskkah1Qn7sm2CD442fvUoI7AlES-bxFue7Hr5mvYvhaVc.G_gSLzqlfhey48F0X72ylCg3tYcOsvGCBAbAiUNELCA
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
