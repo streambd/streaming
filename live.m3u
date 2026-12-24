@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-24 11:50:25 UTC
+# Auto-Updated via Actions at: 2026-12-24 11:55:24 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -40,10 +40,22 @@ https://live.msnetworks.net/ten-sports/master.m3u8
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Melbourne Renegades vs Hobart Hurricanes - SandBrix - HD
 https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Melbourne Renegades vs Hobart Hurricanes - WILLOW FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=2717c045e3e42c1b729fdb1cdf7e374d:621d1c57998329407ed3579751ff20d6
-https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/ciznaqmhb9/out/v1/09e1ae2f5773493c9f45524f518317a6/cenc.mpd
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg",🔥 D3 Trophy T20 2026 - T SPORTS HD
+https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg",🔥 D3 Trophy T20 2026 - T SPORTS - AQ
+https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg",🔥 D3 Trophy T20 2026 - T SPORTS FHD
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=5YoAxZjdUrQ-E2RvTAzx2kzvdpsaMh-IaIk2g3uGwsUy8fDtu61A1QAcVLDT-3V0eWk_5AWCGMORmgqYTqwrslT6yi3VlUKELSeSZidAfI5wH_tHr-L_lYPtoi_F_IDNag2w5dOYfB1cn0SPOjrAx4GNfQUC95L9890WVPDvkEE.THhPo3x0wyPa4k5BydObC6RF_5WwGz76a_uAoLlFA68
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg",🔥 D3 Trophy T20 2026 - FANCODE [IND]
+#EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
+#EXTVLCOPT:http-referrer=https://fancode.com/
+https://in-mc-vod.fancode.com/mumbai/4251685_english_hls_92d468b59966895_1ta-di_h264/index.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg",🔥 D3 Trophy T20 2026 - T SPORTS BDIX
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=1yyWexWvnnm2qU4Lw9gE10WbPbFCwqVtgij3J9rQxfOYkfZeDLiAE9AeYLYgOg0Je4ggFiaQYDkVf21eo_LRp5myhkNR4LWdzFJRGjWnLRqyWgi06beBtR94wFU5-xs_nUe-GO9GYFTn4Ok6560coA.s6LjEspoChYlcRKnnWgPrEqeNsABy4VzhnzX1x-A0H0
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
