@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-24 16:15:30 UTC
+# Auto-Updated via Actions at: 2026-12-24 16:20:30 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -83,35 +83,13 @@ https://live-jiol.cdn.hotstar.com/hls/live/2024725/inallow-indvssl-2026/hin/1540
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark",🔥 India vs Sri Lanka - WILLOW SP - [IND]
 https://amg01269-amg01269c1-sportstribal-emea-5204.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01269-willowtvfast-willowplus-sportstribalemea/playlist.m3u8
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",🔥 Göztepe vs Çorum FK - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel6/off-tvc?is_off_add=false
-https://live1080.nyxelledgepipeline.com/live/channel6.flv
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",🔥 Göztepe vs Çorum FK - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-6/off-tvc?is_off_add=false
-https://live2.vortexstreamnodecdn.com/livecdn/channel-6.flv?auth_key=3000001798115676-0-0-182f3cf7ffa42f7188999a696c972872
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",🔥 Göztepe vs Çorum FK - HD STREAM [BK[
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://gavang33.live
-https://live2.zktsva.app/live/795819.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",🔥 Göztepe vs Çorum FK - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=W_8hXhE3SDmaayMm3Mw5cn7o-_RvKajueAYEoY4hE_7dAi1nYX79NStnHGiqlALJMJzOUp0FCB4IAVqJ4SbnX1LqPGSlA_I9J0WrlfLU1s3HrbPgBSFGAfYccgMJVzpZwLrPQGgNKjLMcYjYftfuHLkeq1bdDXXavsMhfZQLTn9YTcChdyawmRyIX4n60Oa24O26lLJWinjBxNKqUAgFFZ7YqkDws1VBnpX0yAOpaoT0D1EF2GxeZKgoPrXJ5GUiW7rLdtXIaTojd-dwNcTMEyo_0_R3zpjIL_vplJILxWj7WDo8NpQ3UHgrMyWEvBhWtsPTojx9JoAQ3Z6xlCb9Pcv5RO7cAn02v9b0CJmFBzR6HGLYhwniQrUFphaVdJ7R8jS_Hm_3vHHg4N0nSwJ2Mg.7iZnqw7edhtd4JqeuxfNB7VU3D10ksNLX5AoT_BqmJQ
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",🔥 Göztepe vs Çorum FK - SERVER 1
-#EXTVLCOPT:http-referrer=https://player.on8on8.com/
-https://live.vivo155.com/live/sd-1-4676846.m3u8?txSecret=e99fe3ffc07faefdebbecaadca9786c8&txTime=6B2D56FB
-
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",🔥 Trabzonspor vs Sebat Spor Kulübü - Sportdigital FUSSBALL
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
 https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",🔥 Trabzonspor vs Sebat Spor Kulübü - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=HiIopyDtL1jLp_7lHfLqySiGW1bsDoEifE9pw4auEtQ_Mv1MxLzrw6YTT29pEN8h-PCHRdK7bEqMX4S2ST2qLxfWvef0gXn70lnmbnYBZ-LPtF71TmAJgOl09_XhPnFq-vKygwvIvVSOpt1KQb3nUGpgRYrAtbEAXW9qpOcpeSI0fo3SEUDY0brJBQbr8n1fKicqYiFflWdJO3G8Zo7fnTFPS15uDFzedpARN6rBtSweQAwJ9JJGiTWXNJa8-WpkDDypjLW-QBLhjvrW5aT0wrjKlSzegsb9_uWtAC-EQP3nDq3ADLYPJRzbPXjgkqSSmO0SGBgZic2diQ44dfGwp4u6dQ9UOgA-RK5rI4ADjYxgimjjbs2__HWJaN_FuwF2y0fIbJGJVQlJBDsxl7U5uQ.2HdNiqgQBQoqb1OZ5Z8838sDTViQzqdNNMyPR708UXg
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=iCA0ENlm_g_MWkjMra58MJqwsIIaihAIrXVChLXAVO6svRPNZXIh-nhKpGtXkOP4ThbBvQROI9IXId2LXBXN4GkBM8XHXDwAJ6qMopKZ528ScwXumz5ZDfk6BUt1NQcapSiptz0UJqt36hP659yJmb4nJp7mwkofbEG_Va2vAFyCQTM1sCKFEM1anYcO4O-jTr9vMErH4KPJ9dTRj6YyUFLmqckLx6HQEUa09SdIkkUPPytUPvllDNt8nY9WzqL4Ux8SJicv8Ieb5qAYJI-hD1z8QM6dHEB5SSkMJNhm9eQXqvNjSE5jDrnCBlfkiTCVzu7rsKh2KGogJoL9r9pzUZUwCCQoBEa6BEaiDURF3M8Tu0n5qvOnrr8PZahsZGqcrgk7ex6cbspw0Ezd21W7LA.5jZigahcrck9pZjqvvF7hhoRfOeUlmXnyhvnoo05QIA
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",🔥 Trabzonspor vs Sebat Spor Kulübü - SportDigital FussBall
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -127,10 +105,10 @@ https://z4rq8tnx2kvm7pyw.rockstreamer.com/v1/019f325acf6615fc60e92c29383152/01a0
 https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/D3-Trophy-T20_1797367071508.png",🔥 Citizens Bank vs Acme - Bekup SERVER
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=6Kr7_KGM5wpuAYNmJsr6Mb4mP1XPu2jLbtCDK5-ZC4liCCbIZ1CWZTYZgaCAAO_lQq2h_Jv3hatYYz-wUYgMwiEeLYnFQphFDMUKZJOdZLRKcxcvozFAyzxVwLlFxDY7Ujv7Lf8bi8CyopfderuQ-_89Ywf5RGfgXiY1dvHgPSY.8v5n6RcCRg5HJKNYuthOvc645gah_C5EPDJ-j8cs4AA
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=Mt9XvD4-6yED9PUF9LWvSu-roYWjMV3eaWrx7RPQVTpJ7ZHtv04BWzqM5NEckhmfrroFlomACZhfmz-JMkpxJt8BfMNaYSAhTnMwQR2sDLOzs5y5u9XuPyhJIa77GTkEFMC807lnNMXSy2q4XOEulZzC9603sQBq_Q2gtuXcdo0.VsREk9QghF_TJDTg9PFEmYr-Wl1o1x5PEEXsFVbMN0M
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",🔥 Al-Sharjah vs Al-Ain - Live TV Live
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=XRHAtI5gp5w_1zG647Vv7X2jVEsnzkPzI5rHuVWG5KxNlJjei41Pj48yVUWUHxzC57hp4wys1gJSbs8HD0yHzZ-iX5_hjhCnk12gIfi5RLMaqRIs6bdNqapMga93ALWMBTAeiEO-dRlO2sfTMIzgi8cWrhGp3JRmPDB2U3rG0NOhXvNxzbsf6nKKR2Be4YSkrBjpsGaLOZWpEQdV7PkVyyPFGyzYEKmbCRTrdm-JZ2CG58bVnNOr0Q69VVnsCsicOJdnFsIbxlVSga1zWtb7syGJJzJz2zWY4wNMGXeEzBMV6j2B6Uu2Y7ppu-WkHObrvut9yltFynpn0i1UB1zw-4FqG4bWimm6ommrROovlMKxA90U7surQy0JN9J69Zah3rZfvOJ_ZaSw_2Lx78dF_g.zntmhxqddtEVvpDRrWtn0nN0acF9mYehKI6QCD04Qrs
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=h7OXVvjNrQd-xlGH2JWO5PrCeZJxE71rYG3yYswdPdwEv11ci5c_rn6DV8OXfzCDIl6vDJYOeoEB786p8jmE6DdQcZ4Iq5zDA4w2BNdONBGXOpCQpnqWK_vZH5hRlBWCHL7sEhj-YEFwKSqa5nIc1RgXPqnT0InfC4AFKZNxN7JuHvhkw_NDcQ0Jqx0-uUbBXbznsQiIt149d9mtBVA79cEqe-T7c7Ezc9IFDAk9J4Pca2V1Sd8N-gU_dSZb9qYthvWbj9NYqzQWyDh0KN1eF_63QkLSMxDYs9a7pgY5x3o5LkQyblEEP8as7CR2biI9PuwtOaSHJdCvOpcaGe7LATHs6CHyWLqkdKCtX9GaLHW7y-AUtx6hEUZ70W76VikZVR28PbedGqr-Cdvh33C86w.HxYbW9zcpjdnf5ut-20lbOIDFSoX6vXXJqkLzmkT3Mc
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",🔥 Al-Sharjah vs Al-Ain - SERVER 1
 #EXTVLCOPT:http-referrer=https://player.on8on8.com/
