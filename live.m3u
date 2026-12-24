@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-24 17:25:24 UTC
+# Auto-Updated via Actions at: 2026-12-24 17:30:35 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -83,19 +83,30 @@ https://live-jiol.cdn.hotstar.com/hls/live/2024725/inallow-indvssl-2026/hin/1540
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark",🔥 India vs Sri Lanka - WILLOW SP - [IND]
 https://amg01269-amg01269c1-sportstribal-emea-5204.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01269-willowtvfast-willowplus-sportstribalemea/playlist.m3u8
 
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",🔥 Beşiktaş JK vs Eskişehirspor - SPORTDIGITAL FUSSBALL 2 AQ
+https://sdn-global-live-streaming-packager-cache.3qsdn.com/77693/77693_264_live.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",🔥 Beşiktaş JK vs Eskişehirspor - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel24/off-tvc?is_off_add=false
+https://live1080.nyxelledgepipeline.com/live/channel24.flv
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",🔥 Beşiktaş JK vs Eskişehirspor - SD STREAM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=bzKrplck0J4wLzXrer6EOKMjF8QCOjvsHtBk-W-xpdBejh9BdiL7usR4mTVafw7IFuQdQcgdoYH9dfp0iIaaXdqtXF5f2wE1QyzccJN00nlomZumEYM-3tVHJbC8FzgYHfthiqCHJ73YHTygo55XALCIHytaClkoP4nHIeUlMnyDSrFR6XzHfQ1epWnKhSdH8vH_42_Ob_QIaztqkPpOTv0XL1MxnPj8t0lJYfsCjzWD_Z_vp5G7d3UIgOXPgzr4JloR6h1dSSjG7oRe4Lkq5U2pxPxP8XU7OmGySMbsYxsCMfBmnlTFerhvVlk6xzVPrENBQQdl7ilC290MoB7qRnJbAZIFgRvJLPu4O_AF9e3kgGZWYzJrSryJDT5mbabUdY6pANrFpDlTuvQj2eLnBw.8zMYMbTuKWGPP0HSt-bUZoEb97DWPJ_fBy7j3GT2Qls
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",🔥 Beşiktaş JK vs Eskişehirspor - SportDigital FussBall
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; Pixel 3 XL) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Mobile Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
+
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",🔥 Trabzonspor vs Sebat Spor Kulübü - Sportdigital FUSSBALL
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
 https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",🔥 Trabzonspor vs Sebat Spor Kulübü - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=dwekSHGekR85wnzbsxHLv9hAHv9_PSEpzl4Vouhsgi7nsjC02WTZ5FmErxKu8R5_qDgV3TqLGAxpfjv8UYb5Tr0u6q0n1dqMgkfjdELtFY7QMizWyuTDjicbzwZGKTFjJ3QOGigfHCJMFciLEKMYKQC-jM-DesQe3oufwVfEPSNPEHgkuVqzddgJu8Zu8pLGej9NRdWNqjbW3frgnUcJXNuTXLlksKk9RfkRY0eIBJ6row4mh6vtXtJLkKprPG3TqDLQ7eIs338sLYROAa_QOub-YPea-x4a5kIRq8sN3GlpZB8b7T3BON4VDmis25dzL-9HrWnORiT_6pz9ePR0heSSgUcp7_23HQ7diaKHiUckGA_6P3m_1AloM9a1tu1WTm8bZSvfrIN_YcSbnt499g.JbanPAB6Kfs7Lp7T4Tbcjg6-jQOwAtlEr017Fuh7yMw
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",🔥 Trabzonspor vs Sebat Spor Kulübü - SportDigital FussBall
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; Pixel 3 XL) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Mobile Safari/537.36
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=1D0aai6-FSMuIozH4P77-nxYtcbt56hPgdk6XQH3QJlZM0bOYNBGBX1rQYipKs9fHHcgylfgLM2I_81LFB610mzIZq2Xqk0KRNzFU6q4AX8ECpExuuu93OTIUn7WJmH-2BGGrfAawbbkAkd3KaWfqro6wNG_5P8YRLzRhaAGPz8nwseP6BxgpMAZGt_Q-Aij-0NQ2zaOZX22gaOmuwtKjv2qVUQt_TY4YCFmgd992abjfKncocmpmM1l2YZpii-sA88_TxoIqsmicbbOsINoXgN17pvpMYi_RX-OphqxyF6tY7SQWkzH9f-kc99N52Npm1DEfOyiFCGWPwWua78adUlSXF3CScqC3tcqXy3H04reT7q7npfWY918gh7kv4TH7UAN8hH1QU6onIkKPgsA1A.5oH64vWYY1nG_TaO5fPczv8S0AyVG0jddSXkslaefY8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",🔥 Al-Sharjah vs Al-Ain - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -103,7 +114,7 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1
 https://live1080.nyxelledgepipeline.com/live/channel13.flv
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",🔥 Al-Sharjah vs Al-Ain - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=CCvq5O2LBcfsPndexoTYuNvmhufiBfFUKjtK7NUt7xPbpXzY2NRusF-VTHogIU0FFH16ckGoLcvyAvvVwKO5NnqQEclS6-BCDkZqBu-LTLpJEUd6GCTJfI4N-Z6Hyw_MoFdrW10TuKQBoKg9U6sd4HnUa0o-dEz1efyrpxF1JBijhe-4_0GJ-_D9wVRBkxfVS4sgGrr1CKhFgIIjxeNtBsY-wmSqx0pVgobkKnF_Kz-yccMBvTTvAocmcyBmBjONJFRLWfXGC2eLrDb5eW3noBCh6wwuX5iQ0n9TWkjpOj_v3e3OEE5a-CTtI36XPZoPgOiDBJE6rnfc1uTHFhyhe5-dkFxYr1_bSjQmkLTGgUMbp2V0blnNhxcjp09V5GNX7vLcwUfesdLDa5pLFQUawA.B5w-YRjJKIAxC9pLAQV2dC7gvPbvHhbCixnEi6gXkWU
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=0K0Y23EWWYuLFipiCi43AbE-lwDZvLSriKGbLu3hcF5wjGeI7F5FU1ffWAgd-rvsYTGq0m2RNGEPNCiX6FSSHHEW3Njde3qn-BTlHs6Gg4KxeIbjGskxA6HM04TdJcds61qnGlFzabSXLSiQN8l4YF00zvbUyfRglbJSnhxI9VK2pMfAfcYa4y_XFHbV1op0bSeC7j_0p8USA8hb9aXpWFrQfGExeyZfoycjhbyOljpSBlVZMc3X7mce73lHQQ67Ykb3_s7pe-xRjkKuJucp-dCJyiFOwSl3Ja8CWECGc8ysrrbxBl_ecPborh6Pv_nVZm0TlQaHjfezL5_Hk_nLAbhR6K_8ya2HR1_l44Ckmv3qqpT4NY_bpUFSRjlnYBntS-Z8JE8tB47if026eDRZuA.0e61o2puV027m12-MuN9Cx7gk9LqcwPJmgdMFzs7ZqQ
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",🔥 Al-Sharjah vs Al-Ain - SERVER 1
 #EXTVLCOPT:http-referrer=https://player.on8on8.com/
@@ -117,16 +128,13 @@ https://z4rq8tnx2kvm7pyw.rockstreamer.com/v1/019f325acf6615fc60e92c29383152/01a0
 https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/D3-Trophy-T20_1797367071508.png",🔥 Citizens Bank vs Acme - Bekup SERVER
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=_Ol3gNJB0gQ3psHHq4pwGECOlusQ6FOj2fXV4Sv6vUmei6BVIDTv6lUsCe38NcVF8mLagj6bNLJgWQC2gQdw9LlwIJPUEY4-WtgJwmEsKwPuRxnI6X7C_l7OV00uzRgntwCV4bzGQXcRePgdtrcA1Nne8ArpR4YwxVci_HNXwSA.SCYTOLPeA7GY4geum_ZKyU4Glj6MBtJ8JivGP-NO8mM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=ZMXFgoNyV3adBei-Dzh-owaflYguUDzvOld4An1CgYpr2hRjFo7SoTQCSiZZLwOVQOnMq2iphuRX_l_j8xkOs3UzXAGw3pT9qZZ_MefgUgEQUYHuRQd0rAfF_SDWGrN-sl967DRwc-aBaOGJ02JaSZxvjtRWI5IKApGAzW6VquE.JLn-jf3Ypg8VrJOKlf8qSlqXWNrVBkAbHc9JSHKRmzM
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
 # ==========================================
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="",--- UPCOMING MATCHES ---
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",⏳ Beşiktaş JK vs Eskişehirspor [Türkiye Kupası] (24 Dec 2026 - 11:30 PM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://cat-logo.pages.dev/boxing-gloves-1-1.png",⏳ Jack Paul vs Cedric Doumbe [MVP] (25 Dec 2026 - 01:00 AM BD)
