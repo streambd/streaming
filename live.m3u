@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-24 12:25:33 UTC
+# Auto-Updated via Actions at: 2026-12-24 12:30:37 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -12,7 +12,7 @@ https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8
 https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg",🔥 D3 Trophy T20 2026 - T SPORTS FHD
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=w8Vbl62dVggZSS-zKP_aZWO3Lv136EpEVGeuwQIR1hquHdIB2qYYMi5f0dl1wgIc6TTRnTjfdtfBMFUB5tOoKwIukD6jPW5cvOE3DdfU6MINdZzMr8Xehx5pTe9Xt5YGODMY9qSlX0cPNiq_U0USn6H6GDbcTRuoazDQanivH7I.6M28Z4E06HnO_QHXi3Ok7Hl3VWpgI_EQlms6VUj46LM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=pd8eSQqxlR5dNnE2iU0Z29kUqAzEOZkuW0KFQxRq_vzyxyNKHsvcCVfF2Ulg-QPPv2qqHCpK_J_eDoKZfi4KPM_QEmjmsg7ulQXCpiidxLT_iSZSWZF5eEArMFj9H5Fudt9PcxnYfV8uCqQwyDlz8FQQuE2Y7fYpbAbe7Bietgg.jeM4nbD4tVDI--YvV9WijkOZII21xyS-WjrCB_z5gek
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.bssnews.net/assets/news_photos/2026/12/21/image-458874-1797840583.jpg",🔥 D3 Trophy T20 2026 - FANCODE [IND]
 #EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
@@ -26,6 +26,9 @@ https://in-mc-vod.fancode.com/mumbai/4251687_english_hls_d31e618a5759730_1ta-di_
 #EXTINF:-1 group-title="Sports Live" tvg-logo="",--- UPCOMING MATCHES ---
 https://viralclub.top/upcoming.m3u8
 
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",⏳ Al-Nasr Dubai vs Khor Fakkan [UAE Pro League] (24 Dec 2026 - 06:50 PM BD)
+https://viralclub.top/upcoming.m3u8
+
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark",⏳ India vs Sri Lanka [T20 International] (24 Dec 2026 - 07:30 PM BD)
 https://viralclub.top/upcoming.m3u8
 
@@ -35,10 +38,16 @@ https://viralclub.top/upcoming.m3u8
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",⏳ Göztepe vs Çorum FK [Türkiye Kupası] (24 Dec 2026 - 08:00 PM BD)
 https://viralclub.top/upcoming.m3u8
 
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",⏳ Al-Sharjah vs Al-Ain [UAE Pro League] (24 Dec 2026 - 09:35 PM BD)
+https://viralclub.top/upcoming.m3u8
+
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",⏳ Trabzonspor vs Sebat Spor Kulübü [Türkiye Kupası] (24 Dec 2026 - 10:00 PM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/96/image/dark",⏳ Beşiktaş JK vs Eskişehirspor [Türkiye Kupası] (24 Dec 2026 - 11:30 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",⏳ Tulane Green Wave vs Wyoming Cowboys [NCAA Division FBS] (25 Dec 2026 - 01:30 AM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",⏳ Philadelphia Eagles vs Houston Texans [NFL] (25 Dec 2026 - 07:15 AM BD)
