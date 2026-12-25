@@ -1,72 +1,9 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-25 04:40:28 UTC
+# Auto-Updated via Actions at: 2026-12-25 04:45:29 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Philadelphia Eagles vs Houston Texans - TSN SPORTS - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Philadelphia Eagles vs Houston Texans - TSN SPORTS 3 AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Philadelphia Eagles vs Houston Texans - TSN SPORTS 4 AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Philadelphia Eagles vs Houston Texans - TSN SPORTS 5 AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Philadelphia Eagles vs Houston Texans - SKY TOP EVENT
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Philadelphia Eagles vs Houston Texans - SporTV BR FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=51c0ef23b17297e5c01cd7f36dd0a6ce:8823f713ba6fdb9bbe0a2ad82d309a4b
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w8kwdfmlgs/out/v1/3aa321e477504937a439b602e078eb18/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Philadelphia Eagles vs Houston Texans - NFL PRIME HD
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
-https://chatgpt.hereisman.net/playlist/63390/load-playlist-multi?&.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Philadelphia Eagles vs Houston Texans - SERVER 1 HD
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
-https://chatgpt.hereisman.net/playlist/63386/load-playlist-multi?&.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Philadelphia Eagles vs Houston Texans - SERVER 2 HD
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
-https://chatgpt.hereisman.net/playlist/63387/load-playlist-multi?&.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Philadelphia Eagles vs Houston Texans - SERVER 3 HD
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
-https://chatgpt.hereisman.net/playlist/63388/load-playlist-multi?&.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Philadelphia Eagles vs Houston Texans - HD QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=zLIL_TNz_P0LhNH14gTmOzcTxR2y1gvzvdGQ_weIM4jEqG_uVXI5jdGHmr5-L6C5rq4zCA-UCF1YCBYWr4uFLNMJlCP_KeYNow9DjEo1oc-u9zSK2H9GgS403BNKLIKpn2MA2OQx7Q_fzQgcKtDTuto-Wvs6Zdm2ydcqDrjWURsPQaS5y6GS1XMo4W_VYQzhutHWxh_mPZ_L6akPm0BrDgzrZWCcRhfoEGrglmQ6yRjOViCxKJwH_9QWGXgHI4gd1UXAxWFdcmxr3ctfoO-2WFpIbU0nATt38g2svkIuXBwtzuAVkRQbCap9Nd_SjvRI2JsJXrqmTEpCj9We_yR5WyivKGSRRjImjQW5WJeJhgKQP3Mg_133J69_5buWb5RWfLSpXcZshP1-Nq8kilCzSA.nlheXZSQHzhgfDc2yQEXPcSI1seswgE53T9Bp0i_5fU
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Philadelphia Eagles vs Houston Texans - Live TV Live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://streamxhd1.com/live1.php?stream=espn5
-#EXTHTTP:{"Origin": "https://ppv.ppprb.workers.dev"}
-https://khala.futvivosk.com/global/espn5/index.m3u8?token=631dd717e0510d976bc5d16303f2e6a3888936e4-92-1798162220-1798108220
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Philadelphia Eagles vs Houston Texans - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=c9_Gmi6JZ-KEzOMzk_Jehnlk0j9sjO6sy2fcUMkkB-nhG0PNltVHG_RZE1hVznNC79HXtRX2DbFSkF2dO1p_8oKJHGB7j0ycwIpGA0Zlx2OpAsfDLiuU6DqAGVVDIaEuao-NHgofCZM_Ht59S-UPxjx8LI5WkPaWDYxYbPTcqYFPYcP733ZU1nMXAl5caAVkWkW6fthEMcZQNiwst5Z5CoOvfUKJZDRSw5INg3X1zkBusbVtv1B8z3RgyCSBPM5bTDMjE99z6d7xUbYnFK2PXp7Ei8QH_QjI53DN2-FbC6mD_TZnyDTyB_JGjPQPLT4aTJzGFv1_NZSOAO4n6KPTbmoIe_cpt3d3oBcsyrjfEOWPQMP_4GFWMiNAyP0SiXr8855cHS24WLvQuQEMMkJwSw.92L44OCqR9jBivJB-adjh2oHm849F-QVamoRXWrk-Hk
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/D3-Trophy-T20_1797367071508.png",🔥 Citizens Bank vs Acme - BD SERVER
 #EXTVLCOPT:http-referrer=https://iscreen.com.bd/stavlesports/asraful
@@ -76,7 +13,7 @@ https://z4rq8tnx2kvm7pyw.rockstreamer.com/v1/019f325acf6615fc60e92c29383152/01a0
 https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/D3-Trophy-T20_1797367071508.png",🔥 Citizens Bank vs Acme - Bekup SERVER
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=WRmW2bXQRH5ggcuJAxFM-9GhAeeNOVPUatSEzoBMpAonWpJkv5xo1mUEIbeDbqB6SH2_BckvKWig0IC8VEuf4oVUDL-9jcIsFFKj2EWoNI9odnNuqJ7bG-fDlAXckIFgwLWAK37y-EtvyjuaFaY6TTw5riXB35qW9yspgFDeFdQ.7YIrHtRfLXTtLnTqDMEpWRIkgBnYEKZj8s5iWXzMCNQ
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=3Kp3Tp3QoLgzpZ6HFIP9WrVIOuJV5npod4KZF1uoNgKBOiDd9-3ea6C40e938ZFBtQwKIecnz5-JLk7k8c446joyuQ_2853z69mYwi5mHAMEJkbV7ZIuZFZW9dKx_HkGqpkNIoi9TtOkdWcU-NoJe8QjQUifPBW_bnlbaeX9NPs.5fhyoLblBxwY1Ud0ko8phxAZITDQTKjagkWKS7G_4zw
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
