@@ -1,64 +1,9 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-25 19:25:29 UTC
+# Auto-Updated via Actions at: 2026-12-25 19:30:29 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 New York Knicks vs San Antonio Spurs - TSN SPORTS AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 New York Knicks vs San Antonio Spurs - TSN SPORTS 5 AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 New York Knicks vs San Antonio Spurs - SKY SPORTS MIX DE AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 New York Knicks vs San Antonio Spurs - SKY TOP EVENT DE AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 New York Knicks vs San Antonio Spurs - NOVA SPORT CZ AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
-https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 New York Knicks vs San Antonio Spurs - SETANTA SPORTS RU AQ
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=C31crzaCsgiwaFCpu-HNdhqA1WVHJk_HI-c59GWA4D_xZvPoeRyfYXP4zH8LDgBvLl4cXu-rFvyBoOHzRMuXshQz8-LBYACg5uCz2JbolQJz3TDmnuOlMmhIMMmhBnO2QUA8o9-cjqNJOlRWTwVe81fOZB4_-wvFWc-EVpBMGHg.9vN3G_MAAA8nygQVE-NxjpkRNE6gry4YPb9OfpZszKE
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 New York Knicks vs San Antonio Spurs - NBA ABC AQ
-https://digitalstream.nba.com/s/q/iq__3FjdHRYZeZxWmq5MS8uC21shuCS1/rep/playout/default/hls-clear/playlist.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 New York Knicks vs San Antonio Spurs - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
-#EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
-https://chatgpt.hereisman.net/playlist/63391/load-playlist
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 New York Knicks vs San Antonio Spurs - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel25/off-tvc?is_off_add=false
-https://live1080.nyxelledgepipeline.com/live/channel25.flv
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 New York Knicks vs San Antonio Spurs - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=PbDp9aiM6KI87vsp94qBA0ZsTIeMyHrnZeOGBHaaAMilCwLYXssHXIM5evvlMoISn9qe65ZUYHZN359nZN15RSHH1sCKMrP2LGu9_wLPkWeNkcWM5QiF0FZ_vgmkMMDixeofyp0VZuF8ZQn0Zn7oM8vdVcW1_-LCcHouB-MFCEIi6gGLHQ7cUuRkzohzGTlYVzvTJlG1pt2dVDhMaUjbvcb7nX5wHd2eylA_nryFLrVWBwbYDDZhbBgUr8GWM-3ro-nkgnt2Y0rz9mM6dEfXQKKypuaBYEdpvP25TbW7JIaWlsskY-1X_YLgy6rUjkS5qK01zYcdrX13j63wdU95Sx9sVLFeZ22Hn-NMrYd1aQhHfRKjKvyh4Ou6P_im4MF0wioPA5IyW6cDXYN1aPGglA.Hq2qtsFBKbdiYtNKOMRjPVRISmj5hZk6IrAzXEXPrDM
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 New York Knicks vs San Antonio Spurs - SD STREAM
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
-https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/dcd04541-7220-4f2c-9e7d-e77eb46d791b/master.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Chicago Bears vs Green Bay Packers - NETFLIX EN/DE/FR/POR - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -103,21 +48,50 @@ https://chatgpt.hereisman.net/playlist/63395/load-playlist-multi?&.m3u8
 https://chatgpt.hereisman.net/playlist/63397/load-playlist-multi?&.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Chicago Bears vs Green Bay Packers - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=_dflfackDVzY9Eh9kFAEmJUMj9D8FpDDbZ0odeSYTU1LDufBIvzkwXBPYojtlXCfl-ZTuzqFH7KSNeUalzW-vdJ-o_GrdEQMHII3OstbqS1Ikh4EqqP-__-oEPINm45QDRj-JPz1TFw-Ncs7QkYTKiklWPy6HdtFsfqURS2B7wXK43j4g8goLhvSGy5fVdA4z4WlFKjsww74A1RiXu6_22AVTafJW6H3uSp-hwUdVrqCRY2cCwzNO4TiLRV4UQcR2B2_GrQbauozI1t2UzrvULDLH3UKg5gWXcBSedNgcFDxGV2E7xCWMFSM_aO08-B1EQGzmjGFUsggAlrgg8REUg3b6bYqvjKoTMroI0eSpHZqQF1zw7aYMk-hTDCGsZ3tstD6ttIulEaAh3sEmpbMbQ.1cfzDG2r_INgZf8cS7hBJ0uUvY0SGEvBEL7a9wfetKY
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=m4F07fHRLqOTDWmP7inuCBl1dKWU0TjbHCcQbZyF96bR4xowX9WmCNnDTZLUgbKA7s94FgiRjLGWqs8401zd7SP1SwO8orTQoMjRn8NJZU56n0f5ISoTU5GlDqde8r94_xNF0RPWXYoJRzRBkDa1apqPS6IVi2ERQmBIhv8FXu2wddVz-kr9-cgMayIWuXjDMPcWvcchqk-nXtYnrDsM0aaCAfI-RipgGEE7uooKzHcR93aC-dBBrMW-hpEXVEf5nkBVY2lUaNf1NISKTn2aokr6Fzl50h5QDF1KcbKQzGh5384b1tez3XD0Zi8ofPKOgqQNVVWy8xPHyjtUJO7p9BMR1xJNv0KMBBh4isVp1OvzMz-FKHXZX9lBac8RFgpGrnW9_nryozigQ4oRgMjd2w.m0KiteLLkB4sZFhcGN5wpYMZU-kclegsOntsmlmMxJM
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Chicago Bears vs Green Bay Packers - BBC
 #EXTVLCOPT:http-referrer=https://bosssports1090.com/
 #EXTHTTP:{"Origin": "https://bosssports1090.com"}
 https://997.zirvedesin253.lol/zirve/mono.m3u8
 
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Boston Celtics vs Miami Heat - TSN SPORTS AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Boston Celtics vs Miami Heat - TSN SPORTS 5 AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Boston Celtics vs Miami Heat - SKY SPORTS MIX DE AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Boston Celtics vs Miami Heat - SKY TOP EVENT DE AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Boston Celtics vs Miami Heat - NOVA SPORT CZ AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
+https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Boston Celtics vs Miami Heat - NBA ABC AQ
+https://digitalstream.nba.com/s/q/iq__3BPTdeyGa8xH81NxN2iZfZjDuGY6/rep/playout/default/hls-clear/playlist.m3u8
+
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
 # ==========================================
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="",--- UPCOMING MATCHES ---
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",⏳ Boston Celtics vs Miami Heat [NBA] (26 Dec 2026 - 01:30 AM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",⏳ Denver Broncos vs Buffalo Bills [NFL] (26 Dec 2026 - 03:30 AM BD)
