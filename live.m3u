@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-25 17:00:55 UTC
+# Auto-Updated via Actions at: 2026-12-25 17:05:40 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -35,9 +35,29 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/
 https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 New York Knicks vs San Antonio Spurs - SETANTA SPORTS RU AQ
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=p2XUYhKbRQ3lualPuaKl14-HYRNwso5yiUXW8kbQchy3r_PVvPZ_IWC6iqZQkT6TfZcbfdJiZICmHpfUYc0MRDRCn6uClWPDw-wQmPgT80WUl-widlXrQF3ZqLs6EKP09lRuYvOl17GZetTNZLgPMebGlwXhy8kteUZijD4JZ14.PNrPBBNRUMfxS8msNO3sBvcpgoakv_zdPJAtDVV4UAM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=d__WBOUK0jrtw-3h4FYHhbL7-l-o8oortiDguOdtCN9xvgiL07pZGwVCv5UWONBO4axPSCDRHZf-GGa6LzjwmljzyNkV618wApdA9IYJ_sX83g-dlXlf3t211QlYFcXrK6jZjtLG6OaR-Ry9V6xrujxR9EFsj0iQBvZzTz3JRFE.mle_4outIkpMBL8gQjv-OVBA9xSF9F65-xTZ6AzpTRg
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 New York Knicks vs San Antonio Spurs - HD LIVE
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 New York Knicks vs San Antonio Spurs - NBA ABC AQ
+https://digitalstream.nba.com/s/q/iq__3FjdHRYZeZxWmq5MS8uC21shuCS1/rep/playout/default/hls-clear/playlist.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 New York Knicks vs San Antonio Spurs - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
+#EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
+https://chatgpt.hereisman.net/playlist/63391/load-playlist
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 New York Knicks vs San Antonio Spurs - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel25/off-tvc?is_off_add=false
+https://live1080.nyxelledgepipeline.com/live/channel25.flv
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 New York Knicks vs San Antonio Spurs - SD STREAM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=IMH_2PHEBwYrf3ZsVUJPRrBYw7VXjwM92cR-OQVhYvBr2O2EPKUdAv-3GQzCzMr4FydA6ERav8LudaiPRVRUdpNijSO6mDgCAa6R38JebSKN_yxld42Eb8yGSfLaZwu7FEIIQqSFi26bEF1KDvXftXTEFulVe1DWkYduxwzbWB0Gz2UIxDPo4eljdCykcI13jFfk_fmL8saPeugjMqfvrahVS5ABruVNNlDpFDjA2F57pCU0Movxk2DQzn1czSDgMutaInABhiPfslRQ7f4zdpi-RlTHyBEC8n_xn6wtkR4t00_uCCQa1QHyq0vAt1UR3rl4xU9lzw3pfLeccfX0Pz6h6zPpqkdXRAYXhW27QamuwvPnhJqZDE9bLcxMh31qBh4Lvf3xymbLIqi51Wz8Yw.E0x34ww4jvwvGoLOhUzie0mdjlDIm0m0hvnsMBNCGDU
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 New York Knicks vs San Antonio Spurs - SD STREAM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
 https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/dcd04541-7220-4f2c-9e7d-e77eb46d791b/master.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",🔥 Shabab Al-Ahli Dubai vs Al-Wahda FC - HD SERVER
@@ -46,7 +66,7 @@ https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/dcd045
 https://live1080.nyxelledgepipeline.com/live/channel20.flv
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",🔥 Shabab Al-Ahli Dubai vs Al-Wahda FC - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=c7wXD3NcFsCTUJOYEn0Bs8GfAw_nqT4CMLx-YV8Uw_Ulf2fRq_EEl69j0Na7tCYN_e7hkLLfZU5L8kkg-m9QKxJRPdPIl3o8SM6EqLYHiGSvwVWZwnJY5wgXOMKjjgvZb0FSFi0OIW7aXajmuckk0qgu5Fcysz4ES-OGxhwFRpr6GOJm0AROmWBv2FVLRYoRKafn7ajB6-BAMgC6YvtQ8RubzCFZhMAfwLVNER-6050UcaG5BXFiqAW7v0bc6GGhyJZQuIoplaFtFgZVnBjA_9BjWGSH9Vx-2u0k7ei3shfXmCc2OxwNOFKxp5RsNwnaxlXfgGHg0m2iIz8sJnZP9O-7wvS5Fs5WvUlQ8GnX1JV1Wb05ysFy74Gzp42wOeEiCOSYZMskzi0WI8i5cmD_Uw.vHHPjjNJUpBXt827fpkg2C7kLQn37nNM29Ox_qhwLlU
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=RNcEGQfn3arz5w4Kkg0cU7qVoxdq2YhODx7vDv-fTNvCQx1EqW1qg1GlM8CubK3dfVdr70dIVvBNIZGROIdGrLBCWx6I1_HDNSg4MX0DtrzIl4jZSem7FnSx4AMKtwqPJV5_XjHc-zKZ-KGLcE9drnsvMbdIGbBBol3ZZp5n09A71EFUYEf0IBU08FFK_ZSMYFm2yNXFyUUYsWQXx4Z4R3HjNVcLDukL9UdgLvwcG7XZs0TSg3qO6fcj7Tb_FS2DLAUZyy2I4sDi1vXuyX91-6XFyPamKuvrOrI4ebdSeHak_pzWP5JVv4hdVSiA9h-NTOstoE_OUtQtO2p5YjjrVipF1zF2_VZkgBxWnTUZtJu9r5ThOIy3EB33FThiCjbSwQHs-61DJbQYYC_zXZgTgg.2AwcyT1WPpoKP7WpPdfd6ZOVi96LXgPJg0fCeklDjdY
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",🔥 Shabab Al-Ahli Dubai vs Al-Wahda FC - SERVER 1
 #EXTVLCOPT:http-referrer=https://player.on8on8.com/
@@ -61,7 +81,7 @@ https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8
 https://live1080.nyxelledgepipeline.com/live/channel17.flv
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/846/image/dark",🔥 Al Ittifaq vs A'ali - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=JEpz0Bqkq03FaM2mrdGkxy5UWyHqwftgDYhVCoFxUwQ6kZSux7Q3Qnxy1T4SOQcFhtIZ_JE6T1RIitGE_uxT8oD8eryQ9kjxKW-hfKR9A_XGbZiIK2Pszv-GH1bqiVlN0o4s7sDG5x6xP2vKUzyTJwpC-mcLmLAhGYHuMb5dmepC7plkhkVLdSctMYYn67AKv3CjzBnZpqiRQgpHZQdWAzIstr2l2MTtjYuSHydv6wc5nfpKBhMpoRP5BRZHX9THe0HOiRxng2-AjQohq9v5q8MSxfUX1M_igi5b17yntRXF9Pd5GDiTTGcm4I4g50sKjTDd0N5y_gAKO7_NmH5LD_JiijuPaCUmO__vT-iNaerizzuUYn8Z4k-HWQhNq2jg7ZFMkyTnZBLkZeyKaI6TlQ.AErOZiugv1OovxXswhRVgVi7rfyTbkY2Aut4shx5iGM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=ryHB3INkZFTuZzWofDLRD1aqe_ht0dmY8fbIk6J0uECpKH9mZFEvbCf4aXdnX7_w88_pQkZYieykVcUR24PlGWasc8083YBp2F_NqwPQd6jAA3f_hpdwJt1FiIDg_ToQDCGJQVNZ8-3domkDCkeBw8fBc-E-ICFjEoJjnY6oB6nZ09zpQRANKjXLX5Ezbkk9C9d7PS7uGO9oNBqAcXoF5n8QdioraEVGW2AhSp-lLIJeUHwoVrMBDXeqvnYplXTR81habgYvMOad9kIvLMcPan-PRysPw_i0nxGclQtnTDpRoNvvXOra5PMUosjPuJHKM3xzdqtUc65IXsoGNJ5biO_K7Pz_U_YT-BSLjVFL5yxhs9YE1-3WhMZdco-CPaDF1CTXcrEW3brVzJKFrV1OdQ.MgIytsjX2nBvo5Hw54krGkccizPpyy8qrhqII-djF-M
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/846/image/dark",🔥 Manama vs Al Najma - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -69,7 +89,7 @@ https://masfi-tanha.la9730137.workers.dev/v1/play?t=JEpz0Bqkq03FaM2mrdGkxy5UWyHq
 https://live1080.nyxelledgepipeline.com/live/channel13.flv
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/846/image/dark",🔥 Manama vs Al Najma - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=xo5atoijuI-kbvLigG8Wd1XqdW3BkGnDGIqteimMXL-sZWwA323U6PGtSNJegoQwhSytg0nSSggNd5ATdTqQG3NUgg6ucpAb-MxMCOJX4rqvknYcsXAHynsLuPTqQrlpCMhTlO_XNRW5T9yCFyyiy7qPv58mdzr1CSGQmO1YeX770YFy_bdIVk09SxYPPVJZKh25btw8wnzPQKaDVDNRkIE5Rc0rAZxsvA3rREbkjDAoJ8ZW_ZIbbOqjysddTiOqrldrZltS5onaL1WHYHyxOSjz51D6EROax-o1VAvhd2H-hB1u8vhRdOJvPqiwI4ci2ug1v2ThBNMeKJ1hJGjwwUoTTM4wSL1F82ggcspAT-2fewrMlPNLWnlL17j3mwHkvyNQhaofb9pzsHU7Nn6SaQ.N4zOWX052Y8SHEOZCLTVpxVkIMreyoqfBAOja7-57l0
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=x75W_ThiyIxdN3NBtcIm_mz2uz1ytZlFlE-Pk7Ygt8hacvGIEL4JmCL9iWXFT2RYZGRJSvTkjgLu9pmTQaQwpmagVhIIQIQNIoZRcpZ8kAYDL3dY2G8TtUigc59yUMAXa1pxoB98F3vAePvsrFm2kPVYxdn3hd-kZrq20jpr7rLKFZt7bkhnReNPXP_u8bq9WVEcm_PYmSjRe20srWYXBQjRD8N7kvtxh5zKfVUmGfa2gx0UMSSOYj-BN-ZExKhwbI9-Gf9BdHMG769S_ueeBGX-1416N-fFUy41s3N8AAwKtv_bgMYozjzgc87cmUndK9wyEmQIhM1twP2PcrtqxFdUz0wd25lmSBhrscHtZD3-jxDblEHrqkZ01QQkVtsC-hYXw7_JxoV5qlCXOHzaGQ.xEDSN-djGxWKGwv_bcQpyiy6-2Wh8LKiZ_DrPtEsvD4
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
