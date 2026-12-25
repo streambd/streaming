@@ -1,9 +1,46 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-25 22:30:31 UTC
+# Auto-Updated via Actions at: 2026-12-25 22:35:22 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Los Angeles Lakers vs Philadelphia 76ers - TSN SPORTS AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Los Angeles Lakers vs Philadelphia 76ers - TSN SPORTS 5 AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Los Angeles Lakers vs Philadelphia 76ers - SERVER 1 HD
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/63405/load-playlist-multi?&.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Los Angeles Lakers vs Philadelphia 76ers - SERVER 2 HD
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/63406/load-playlist-multi?&.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Los Angeles Lakers vs Philadelphia 76ers - SERVER 3 HD
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/63408/load-playlist-multi?&.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Los Angeles Lakers vs Philadelphia 76ers - SERVER 4 HD
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/63407/load-playlist-multi?&.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Los Angeles Lakers vs Philadelphia 76ers - HD QUALITY
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
+https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/5bcaad52-3842-444c-bf7c-57694436ed65/master.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Los Angeles Lakers vs Philadelphia 76ers - LOW QUALITY
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=vCc94BvZZrbBtUj7UPw5NKygE42yHfnrRwi0wXMvi5LLjR6aOlurn0FDTMtSxsiYhIE6hPQxF3hP6iQWTH_x6q10zghSqRgetW5jBz39tgn2pbGoMHwTfOg7qHlu9j9xZcN-3dh6oURQpSZOOfokWRFNUptRbfphk4me8gRxuO_wHeeZ7FiWh3kkvltl9_ER74ToluNRU8-dwEfk4cS6ZBrKElNvqqeYe7V9eA244WFih7qHqLTW8mnTUNiIM5IH8ryKHcT3-9jBLwUPqQhk3tjDF16WFAJ4SvW3VldvTtvEARFUcfB6BA5043J38ueUeEYuporjqMZ0hoAEvkzLthWrkWZGOir7dPvaqU0068XwskztelTW1e5wApibCoqaqDiOsaT88Ocs-z9tdTc1bg.1OjWKaaF2DuAcx2K3S1zKVZkc0gZbuGAo6Syp6KvYsE
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Denver Broncos vs Buffalo Bills - TSN SPORTS AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -40,19 +77,7 @@ https://chatgpt.hereisman.net/playlist/63403/load-playlist-multi?&.m3u8
 https://chatgpt.hereisman.net/playlist/63404/load-playlist-multi?&.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Denver Broncos vs Buffalo Bills - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=bKGlWNl5KnPN9OfECU_Nno1RXTU6qny2JuLH9KQNe8yoWpouKnWexLe2FK3YHHZGZ-I8fLSSAPAe_2Ev4FjsIKzoLEyGETbU21RjMhmy7m3r0JglQQT9BvsWvCrHsTvRiIaSdg8wfZvSyR6crPSl3nsDmN8y6sH6amQp6SdGP--kUg4mlpR5wn6ZPDRKw5sJLEbYnLSrDRGpHWoXJ6tha3bJtfe_clBCS0AYv9rTFaeE4Z-dhgIPOc7gk919UZHjxFuEF8-4Kw-2zJquPwXwCiUBg5W9X_6yuOf5zMg3-jbIzuXLFvL9Cp6z67HyyyT2FEQ4rFGJrqySl9VjKw88ypxiFReeMJsZmOCEtKXjPKsz4CTHkUqO4FaNNfekULwrpbfDaOu8K5N_OVWrzEADyw.28UJdA-pem09bRhj48sf1ZjFomQE2QOqI3-TRZUhNDM
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Los Angeles Lakers vs Philadelphia 76ers - TSN SPORTS AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Los Angeles Lakers vs Philadelphia 76ers - TSN SPORTS 5 AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=2FqlMaMTauecmysCWTnXv_uCWQiImrswcIbtoSsUaWJRj4a6JsrNFfxkxqeezgom5J0Fk3ixbFF4_xzptwnUyO4H5EQ-TocBxyt8L5QWhgE4xC6PFuDTo6GKAMOY_pIaP0G5nPF2pMKD82zMU37CblohbNmTD8TflAkPirtWKcf2HGgR2h6GIcaggBczeBk6IKuFhtj0uw8kQcjqmKPAe80HzngGuSAdPVqXc0zWE5hIAYErVfFw1x9eaMbtij7oX3hZ7GuYuKkuFfvflm0J4DtfHdiC_c8jX_4sGYYDhdjgCEN6jEqrnvDQNpAv-Xr5iZaSgDHnfOMPLKMMQ6nt7d7qHKcDucub6xe5tTrxeDjuFiHY2LvypuWs5-tN_mtOz4EFZXMH55yZ5VD1TFNunw.OI1kMjKUqB9uL7mJYZglRc8cJai30nNQaMUmLwFcxMo
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
