@@ -1,9 +1,44 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-25 16:55:28 UTC
+# Auto-Updated via Actions at: 2026-12-25 17:00:55 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 New York Knicks vs San Antonio Spurs - TSN SPORTS AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 New York Knicks vs San Antonio Spurs - TSN SPORTS 5 AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 New York Knicks vs San Antonio Spurs - SKY SPORTS MIX DE AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 New York Knicks vs San Antonio Spurs - SKY TOP EVENT DE AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 New York Knicks vs San Antonio Spurs - NOVA SPORT CZ AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
+https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 New York Knicks vs San Antonio Spurs - SETANTA SPORTS RU AQ
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=p2XUYhKbRQ3lualPuaKl14-HYRNwso5yiUXW8kbQchy3r_PVvPZ_IWC6iqZQkT6TfZcbfdJiZICmHpfUYc0MRDRCn6uClWPDw-wQmPgT80WUl-widlXrQF3ZqLs6EKP09lRuYvOl17GZetTNZLgPMebGlwXhy8kteUZijD4JZ14.PNrPBBNRUMfxS8msNO3sBvcpgoakv_zdPJAtDVV4UAM
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 New York Knicks vs San Antonio Spurs - HD LIVE
+https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/dcd04541-7220-4f2c-9e7d-e77eb46d791b/master.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",🔥 Shabab Al-Ahli Dubai vs Al-Wahda FC - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -11,7 +46,7 @@
 https://live1080.nyxelledgepipeline.com/live/channel20.flv
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",🔥 Shabab Al-Ahli Dubai vs Al-Wahda FC - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=VpxP0xt6bQDtFSmSO9Y7sKCJU4snQwAhXGggqYEuMmE_o6iTLO_Gbo4VTPNzUf3tTXZv6nEVdP2w-saP6bWAI_-luAEOdZon8LEyLDEYbFNkY0ZBeWtBFCiN9ZLw-eRy0L0cuaAUT8ry2KMF2gkkgUj3YaPKZAEHXwMbzRMVvzbdnjz0LqzzGtMT8tt_c3u2kCch_Z_UK1P49cvx7DkuHtMNc-8_TXzDaHJ5KMwV4nirJ5yVXvsGX4O_Un93PYNA6g32VhdBLv2tvnNlo3azUcct3-d11ISyvCiPHKp_zrRWfWi_ypZvIoZja1mFWpWjiTB6YnrI3qOS_3RYZTfeqk3JnjwEqSPHuC04pbwSwBCzQDwWWyqcD_C8ySru4RZ_3VuCuL_ehFhzN6C2XWR2LA.Mw682ha7gIAIp3MoXjEr6Dtsr43Im3vhv_Des0E65ic
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=c7wXD3NcFsCTUJOYEn0Bs8GfAw_nqT4CMLx-YV8Uw_Ulf2fRq_EEl69j0Na7tCYN_e7hkLLfZU5L8kkg-m9QKxJRPdPIl3o8SM6EqLYHiGSvwVWZwnJY5wgXOMKjjgvZb0FSFi0OIW7aXajmuckk0qgu5Fcysz4ES-OGxhwFRpr6GOJm0AROmWBv2FVLRYoRKafn7ajB6-BAMgC6YvtQ8RubzCFZhMAfwLVNER-6050UcaG5BXFiqAW7v0bc6GGhyJZQuIoplaFtFgZVnBjA_9BjWGSH9Vx-2u0k7ei3shfXmCc2OxwNOFKxp5RsNwnaxlXfgGHg0m2iIz8sJnZP9O-7wvS5Fs5WvUlQ8GnX1JV1Wb05ysFy74Gzp42wOeEiCOSYZMskzi0WI8i5cmD_Uw.vHHPjjNJUpBXt827fpkg2C7kLQn37nNM29Ox_qhwLlU
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",🔥 Shabab Al-Ahli Dubai vs Al-Wahda FC - SERVER 1
 #EXTVLCOPT:http-referrer=https://player.on8on8.com/
@@ -26,23 +61,7 @@ https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8
 https://live1080.nyxelledgepipeline.com/live/channel17.flv
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/846/image/dark",🔥 Al Ittifaq vs A'ali - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=Yn3_7yvI3emSSSjd3RoysrnTUlkDyo29_TpvIVXb_Rbw8mdQ5wbNHSt-mx8EQED2kyHzHU9nKqE9IFevIhAeZr-f-EcIyU9qa4mpvHbhdEz-GhiIKRoOXf_E7B64bufdDFv5kkIn6YflWEf2nj9SuAW2d20UpwTyb0rUeelP550lyzCZpASO8X61HTXKHtOX21cbDGw2ZrR-Yc9xyVZeOiyJugSk5RfXz9jthqRintlVGynb5rG2bb6am92Q8OG6bZ3KkS-QzZ_Q5Anwir3jiWX_-cf5cE-MP9x5ReaSbfW_I0XLsM_pj1fXNVKjgEnMmGeVLdiLjAmd8sWh39Vms3cA-1YDy7gKHUR9KR09qQXgI3_NjyoXaAkyHk5DsTOP5IvCBMz7fP6kkUXO6dMB8g.EdmUD8OnG8uTVNcqCo-Bc7UPfhLH7b_N-nh0RnM3gQQ
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/20269/image/dark",🔥 ONE FRIDAY FIGHTS 184 - ONE PPV - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=308006101c8fd0262c0f529319b9c127:37683aadc75b1450efa82d62c647984d
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
-#EXTHTTP:{"Origin": "https://amazon.com"}
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kkfdbi2d1c/out/v1/a5b9b32dafd5499688240287ef8c9b90/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/20269/image/dark",🔥 ONE FRIDAY FIGHTS 184 - ONE FIGHT - AQ
-https://fastly.live.brightcove.com/1870589077269940904/ap-northeast-1/6195549636001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoidTBzYTJxLmVncmVzcy5pdjNqZDgiLCJhY2NvdW50X2lkIjoiNjE5NTU0OTYzNjAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MTk1NTQ5NjM2MDAxIl0sImp0aSI6IjE4NzA1ODkwNzcyNjk5NDA5MDQifQ.lXj1GmSg6qP5Vr089nM3lEvwAspkJUicfhIX0htOsRk/playlist-hls.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/20269/image/dark",🔥 ONE FRIDAY FIGHTS 184 - BEIN SPORTS AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=JEpz0Bqkq03FaM2mrdGkxy5UWyHqwftgDYhVCoFxUwQ6kZSux7Q3Qnxy1T4SOQcFhtIZ_JE6T1RIitGE_uxT8oD8eryQ9kjxKW-hfKR9A_XGbZiIK2Pszv-GH1bqiVlN0o4s7sDG5x6xP2vKUzyTJwpC-mcLmLAhGYHuMb5dmepC7plkhkVLdSctMYYn67AKv3CjzBnZpqiRQgpHZQdWAzIstr2l2MTtjYuSHydv6wc5nfpKBhMpoRP5BRZHX9THe0HOiRxng2-AjQohq9v5q8MSxfUX1M_igi5b17yntRXF9Pd5GDiTTGcm4I4g50sKjTDd0N5y_gAKO7_NmH5LD_JiijuPaCUmO__vT-iNaerizzuUYn8Z4k-HWQhNq2jg7ZFMkyTnZBLkZeyKaI6TlQ.AErOZiugv1OovxXswhRVgVi7rfyTbkY2Aut4shx5iGM
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/846/image/dark",🔥 Manama vs Al Najma - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -50,16 +69,13 @@ https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/
 https://live1080.nyxelledgepipeline.com/live/channel13.flv
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/846/image/dark",🔥 Manama vs Al Najma - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=l22JteCE_XNe91VXc6MGE6sds_hmWllCCZYTd8x7--f8cEm50wYspbbQ-Zx1QF4LflZGp02bh6yAtjqVDdkOtwpnNPIU6W3Q5ralIvrQfkxR6qeh5ndbmxvuB_mx54WbUQBVD_zB66V_8Zorh-_aPgCxEDoEzdXAPJ15ytX5e79ayk47Ng1D6XHrG4CctCxJo5uwC3uhIligfwujwypyJ9n2-7Oc6wYeqvElq53Iy1Kn5JWjSNkS1x1ydm8xp61bEtnx5b578P-OnILMxS3thLypT1klOJPOC3PRrEl47TWBe9kFtjKpOKQVzopsRmfe1kcYi98WSdY__rvxlY07-7krY2eY5H6-VNHICM4w-HnsA7ITjyhYWebQzKuLjkzoOa7NTBTC_SqAYnkTSkDadg.-UHg-37Ua9yMjmTPuN7I4u1rKwfoxAO5H6GrRlK8fnU
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=xo5atoijuI-kbvLigG8Wd1XqdW3BkGnDGIqteimMXL-sZWwA323U6PGtSNJegoQwhSytg0nSSggNd5ATdTqQG3NUgg6ucpAb-MxMCOJX4rqvknYcsXAHynsLuPTqQrlpCMhTlO_XNRW5T9yCFyyiy7qPv58mdzr1CSGQmO1YeX770YFy_bdIVk09SxYPPVJZKh25btw8wnzPQKaDVDNRkIE5Rc0rAZxsvA3rREbkjDAoJ8ZW_ZIbbOqjysddTiOqrldrZltS5onaL1WHYHyxOSjz51D6EROax-o1VAvhd2H-hB1u8vhRdOJvPqiwI4ci2ug1v2ThBNMeKJ1hJGjwwUoTTM4wSL1F82ggcspAT-2fewrMlPNLWnlL17j3mwHkvyNQhaofb9pzsHU7Nn6SaQ.N4zOWX052Y8SHEOZCLTVpxVkIMreyoqfBAOja7-57l0
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
 # ==========================================
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="",--- UPCOMING MATCHES ---
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",⏳ New York Knicks vs San Antonio Spurs [NBA] (25 Dec 2026 - 11:00 PM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",⏳ Chicago Bears vs Green Bay Packers [NFL] (26 Dec 2026 - 12:00 AM BD)
