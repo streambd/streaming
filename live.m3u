@@ -1,59 +1,9 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-25 20:10:28 UTC
+# Auto-Updated via Actions at: 2026-12-25 20:15:28 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Chicago Bears vs Green Bay Packers - NETFLIX EN/DE/FR/POR - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=46660163452187025df2db9c03034c22:4c7f3b53524c3822792ff50cf0a5f926
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/s8igg3pjuy/out/v1/e01f2f486b7449dfa71dc88fc11aef92/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Chicago Bears vs Green Bay Packers - NETFLIX ES AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=74c4cb6d4298eff6b20e9826097537d9:58f17e1af3bedbf08c1b9d5b21fa960a
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/xlbird9clo/out/v1/9a2f3185534c484b8db3582d777b2efb/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Chicago Bears vs Green Bay Packers - TSN SPORTS AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Chicago Bears vs Green Bay Packers - TSN SPORTS 3 AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Chicago Bears vs Green Bay Packers - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
-#EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
-https://chatgpt.hereisman.net/playlist/63394/load-playlist
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Chicago Bears vs Green Bay Packers - SERVER 2 HD
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
-https://chatgpt.hereisman.net/playlist/63393/load-playlist-multi?&.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Chicago Bears vs Green Bay Packers - SERVER 3 HD
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
-https://chatgpt.hereisman.net/playlist/63395/load-playlist-multi?&.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Chicago Bears vs Green Bay Packers - SERVER 4 HD
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
-https://chatgpt.hereisman.net/playlist/63397/load-playlist-multi?&.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Chicago Bears vs Green Bay Packers - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=8TlkAEgOGudR9lL_jGkhLx8xhoM_7rlc7rNzHh9XgUGraEbJq8fuD5ZFYFV3QUg9ci5vm0SjoC2waAw8S0jzAw4YDhe6J61HZCr-ifLp59ol_SNfs3GbZlTrYkjGsMh_DWlV9MfktMSKh1cuiaqMLEfK052YNukty8kUuBP6fNJBo-fbZ889gw731-TrWARo_tcWqXFC1AkdaCeboc8-_z_2SDCmtNir6PxKHtDCnNS12ShciIiUA6afzxQ1GR8eOcHJrIoW47IRlDU3qgY-qgHazhZCjxQyDZ5sWs65fw1tNE6W6Quu41rUR4USC4NGXi9XnoHxCrJ7N6GxH2dK6G5UaZ0-W4zcBFqII7xKUrTSwodXZWEBkA42TdCH5-caDdEoO2RWIzR45YchN539lQ.32UZ5aHKOipaiqphBq3Y_uQzNr8xdNrVChNWaBzlIGE
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Chicago Bears vs Green Bay Packers - BBC
-#EXTVLCOPT:http-referrer=https://bosssports1090.com/
-#EXTHTTP:{"Origin": "https://bosssports1090.com"}
-https://997.zirvedesin253.lol/zirve/mono.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Boston Celtics vs Miami Heat - TSN SPORTS AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -99,7 +49,52 @@ https://chatgpt.hereisman.net/playlist/63399/load-playlist
 https://live1080.nyxelledgepipeline.com/live/channel31.flv
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Boston Celtics vs Miami Heat - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=Hdh746Txj2-ReB_HrQ9U3n_I-Qgx02ehYI5sXqoMwumpTJHqETFPgFDBJ5nCbps1tws8Hii1gvkO37NJZ31r9nq3QzvaU29tMySezRt2NMEJp1vDL7wkj2gGRLVER1ysLm1lusb0dpcZ2YDcYfNrm2tD32baHJ8B55m4CSRJ7n1tjpZU2zSnSAryU6db8s6qmwkEqUsox2rrvmLvLqHyqJ-EAOKWwt2wLAtGjEkf9DNei5AlbwgLNjGgs0ejm-7YBB8hJqRdUlkCS1ekpnty1xpGjOC7ku7Nj3tOJerB3aV4vVuVYctufvNUrb5Xoz3yzPuMwpPykpiaa66_IGEnkLxX5WpuGFoj7bVZg3D6nUK7u4KldCoANSjrU6O-fSG0m9qdt-UgB7rJfEW7jRmJVw.hmj7xuMYgtZEtW2b-LCHuB5vHr4xibNXSzrhMafh88o
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=EzXV7SpDaAD_BTsF92_QCwcCA4fqRf3Y-FNL5P02Ov9pfvS9QXnnsYEzreEhtE7s8YehKxvQCeWcVIu_2Frd4eRohgjUqnBT8tIgroc-MFwy6KrH-oPorsmR06cc4lcs4z4P1WOO9Zy6Tc693rQ5Du-ivtT2UHRyErS_Foc5GyfKnKYFk9BWu0ywmlTrJv0820iKPZPAH69OIhwwHV0fjAHbbBUVPCS8lbN7ZZ81tsZWgRHPB96n9oHV2tv56CUZzC69Lwy75MMDxChZGm6uukYxKz2AXsIBQ_pQ9QFbGXv-E30Z_BjKCirbo2X2cF9Y1Gfjd2Fzb3IzIwR7TFevZqsEEWaw6FnAARN4N9BsKaCkOw98YAPQKm3WeAV0l1TALhhFGaJYlAKwrD85NC6egQ.0THsR_IcW7IZ2ZNLYf6YLP_6Vl-nXjYv7SJZ-T4sEKc
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Chicago Bears vs Green Bay Packers - NETFLIX EN/DE/FR/POR - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=46660163452187025df2db9c03034c22:4c7f3b53524c3822792ff50cf0a5f926
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/s8igg3pjuy/out/v1/e01f2f486b7449dfa71dc88fc11aef92/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Chicago Bears vs Green Bay Packers - NETFLIX ES AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=74c4cb6d4298eff6b20e9826097537d9:58f17e1af3bedbf08c1b9d5b21fa960a
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/xlbird9clo/out/v1/9a2f3185534c484b8db3582d777b2efb/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Chicago Bears vs Green Bay Packers - TSN SPORTS AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Chicago Bears vs Green Bay Packers - TSN SPORTS 3 AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Chicago Bears vs Green Bay Packers - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
+#EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
+https://chatgpt.hereisman.net/playlist/63394/load-playlist
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Chicago Bears vs Green Bay Packers - SERVER 2 HD
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/63393/load-playlist-multi?&.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Chicago Bears vs Green Bay Packers - SERVER 3 HD
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/63395/load-playlist-multi?&.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Chicago Bears vs Green Bay Packers - SERVER 4 HD
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/63397/load-playlist-multi?&.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Chicago Bears vs Green Bay Packers - LOW QUALITY
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=2mTYDzPhdqvy6zhkgDuZqJTbS-TQw0XqVMQtxJCtP2A-SCss4QpMAisorbvMoGCA7ktW2TU9EPqvPOoolO1wYJwdOF8TzaUeJrS6CoZFNO2Ob9XnNa5gBD9jQlbH7Y_Tup2ozvY53UejCH-8hEBMjvxMpv_KjuIzlLcBCEB9Ejsdd_NUZRRo6xUVC-uFNSgQRgkTGxUV0dH70W7dA-yT0g61o6wng1zlDo6XKUm3vUeeztJn6luKyH_shEGLAra8O0Sr8sLVzm_FJ6LoA22D7iDMORgoug1HhlL5v6CP2FiaL9S-AK6pUsTNiEgWWReH49zc1COUvnlbgEJ3l-lICVqHsnWfliYQWRFAhc_W55c29FDT5e76wfF00onpVBQQIjSkZ6p_4BLYi7QIMi4a_g.6X6q4T1OfhZl8mRa6vyI0nCIWzGzCgvHhXFPp_M-zC4
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
