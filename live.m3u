@@ -1,9 +1,22 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-25 12:20:29 UTC
+# Auto-Updated via Actions at: 2026-12-25 12:25:22 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/D3-Trophy-T20_1797367071508.png",🔥 Blue Star vs Walton - BD SERVER
+#EXTVLCOPT:http-referrer=https://iscreen.com.bd/stavlesports/asraful
+https://z4rq8tnx2kvm7pyw.rockstreamer.com/v1/019f325acf6615fc60e92c29383152/01a0479164ab1ea557842156e6858b/main.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/D3-Trophy-T20_1797367071508.png",🔥 Blue Star vs Walton - LIVE 1
+https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/D3-Trophy-T20_1797367071508.png",🔥 Blue Star vs Walton - LIVE 2
+https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/D3-Trophy-T20_1797367071508.png",🔥 Blue Star vs Walton - LIVE 3
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=tWFRkROZ9wLncD4_h9r-fN_ySw_fK31MeVCDEtWqH-hJutovpOFpptTc9P2yoqaSeI848X8WKuk7OGoPq3fgdda6WOaKKjCWLLrGOioSNROUYU8yf6qG0iepHm82fIYKagejh0CoJPaHbrhRKqEl8aNwbUxzXWxWQ8UD4cb2BWQ.6SOm9aBvK6Dvwf7m459Zn2-vKRLCawmYCW6viI1ubXs
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
@@ -420,45 +433,6 @@ https://aajtaklive-amd.akamaized.net/hls/live/2014416/aajtak/aajtaklive/live_720
 # 📺 MUSIC TV
 # ==========================================
 
-#EXTINF:-1 group-title="Indian Music" tvg-logo="https://tubextra.b-cdn.net/images.png",YRF Music HD
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01412-xiaomiasia-yrfmusic-xiaomi/playlist.m3u8
-
-#EXTINF:-1 group-title="Indian Music" tvg-logo="https://pub-dbd59bcc344f405ab5a1f9697b81831f.r2.dev/zoom.webp",Zoom
-https://d2esfk1pb9cdob.cloudfront.net/chunklist_1.m3u8
-
-#EXTINF:-1 tvg-logo="https://play-lh.googleusercontent.com/ZhYHS7gmXM3RZNv6Gz48wKlKhC7GyXiyrIPZjl1DkbVn70pqsQgoowujEz1KGHUopA" tvg-chno="236" group-title="Indian Music", Epic Music
-https://cc-3cyxq80qusspd.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-3cyxq80qusspd/d68f6612-3a4e-4ed4-9853-fc41801678d1/2.m3u8
-
-#EXTINF:-1 tvg-id="9XM.in" tvg-name="9XM" tvg-logo="https://dtil.tmsimg.com/assets/s77447_ld_h15_aa.png?lock=720x540" tvg-chno="241" group-title="Indian Music",9XM
-https://streams.tangotv.in/9XM/ORIGIN/tracks-v1a1/mono.m3u8
-
-#EXTINF:-1 tvg-id="9XM.in" tvg-name="9XM" tvg-logo="https://dtil.tmsimg.com/assets/s77447_ld_h15_aa.png?lock=720x540" tvg-chno="241" group-title="Indian Music",9XM [Backup]
-https://cc-706183qeo55ez.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-706183qeo55ez/DIYC/PMSL/9X/9XMusic_IN/9XMusic_IN.m3u8
-
-#EXTINF:-1 tvg-name="Hindi Hits HD" group-title="Indian Music",Hindi Hits HD
-http://146.59.253.52:8080/hindihitshd/index.m3u8
-
-#EXTINF:-1 group-title="Indian Music" tvg-name="Joo Music",Joo Music
-https://livecdn.live247stream.com/joomusic/tv/playlist.m3u8
-
-#EXTINF:-1 group-title="Indian Music" tvg-name="Music India",Music India
-https://cdn.pishow.tv/ott/live/226/master.m3u8
-
-#EXTINF:-1 group-title="Indian Music" tvg-name="Music India",Music India [Backup]
-https://streams.tangotv.in/MUSICINDIA/ORIGIN/tracks-v1a1/mono.m3u8
-
-#EXTINF:-1 group-title="Indian Music" tvg-logo="https://imgur.com/79g2kMA.png",Music Masti
-https://live20.bozztv.com/giatvplayout7/giatv-209592/tracks-v1a1/mono.ts.m3u8
-
-#EXTINF:-1 group-title="Indian Music" tvg-logo="https://iili.io/Ck8EfSa.th.jpg",B4U Music
-https://streams.tangotv.in/B4UMUSIC/ORIGIN/tracks-v1a1/mono.m3u8
-
-#EXTINF:-1 group-title="Indian Music" tvg-logo="https://pub-dbd59bcc344f405ab5a1f9697b81831f.r2.dev/channel-149.webp",Sangeet Bhojpuri
-https://cdn.pishow.tv/ott/live/1293/master.m3u8
-
-#EXTINF:-1 group-title="Indian Music" tvg-logo="https://tubextra.b-cdn.net/download%20(14).jpg",Sangeet Bangla
-https://mumt05.tangotv.in/87NeALx2SANGEETBANGLA/index.m3u8
-
 # ==========================================
 # 📺 Movies Channel
 # ==========================================
@@ -488,51 +462,6 @@ https://183.giatvcdn.com/giatvplayout7/giatv-210419/tracks-v1a1/mono.ts.m3u8
 # 📺 Indian Entertainment
 # ==========================================
 
-#EXTINF:-1 tvg-name="Sony Max" tvg-logo="https://iili.io/CeW7rwG.th.jpg" group-title="Indian Entertainment",Sony Max
-http://live.balajibroadband.com:3500/live/476.m3u8
-
-#EXTINF:-1 tvg-name="Colors Cineplex" tvg-logo="https://i.ibb.co.com/CKdjfpRG/download-2.png" group-title="Indian Entertainment",Colors Cineplex
-http://live.balajibroadband.com:3500/live/1763.m3u8
-
-#EXTINF:-1 tvg-name="Colors Cineplex" tvg-logo="https://i.ibb.co.com/CKdjfpRG/download-2.png" group-title="Indian Entertainment",Colors Cineplex [Backup]
-https://d1rc86nwwc9fag.cloudfront.net/260723/smil:rishteycineplexukdev.smil/chunklist_b1928000.m3u8
-
-#EXTINF:-1 tvg-name="Bollywood Old" tvg-logo="https://thumbs.dreamstime.com/b/bollywood-cinema-vintage-indian-movie-cinematography-theater-poster-welcome-neon-retro-d-classic-film-posters-board-gold-logo-118624129.jpg?w=768" group-title="Indian Entertainment",Bollywood Old
-https://vods2.aynaott.com/hindimovies/tracks-v1a1/mono.ts.m3u8
-
-#EXTINF:-1 tvg-name="Sony SAB" tvg-logo="https://img.favpng.com/14/9/13/sony-sab-logo-sony-sab-logo-in-orange-and-black-Fhr0xfHf_t.jpg" group-title="Indian Entertainment",Sony SAB
-https://drk6xq0vhn.gpcdn.net/hls/sony_sab_b3rt8lp1kx9fm6y.m3u8
-
-#EXTINF:-1 tvg-name="Sony SAB" tvg-logo="https://img.favpng.com/14/9/13/sony-sab-logo-sony-sab-logo-in-orange-and-black-Fhr0xfHf_t.jpg" group-title="Indian Entertainment",Sony SAB [Backup]
-http://live.balajibroadband.com:3500/live/471.m3u8
-
-#EXTINF:-1 group-title="Indian Entertainment" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/sony-pix-hd.png",Sony Pix HD
-https://drk6xq0vhn.gpcdn.net/hls/sony_pix_t8pz2vb6gd4ry1m.m3u8
-
-#EXTINF:-1 group-title="Indian Entertainment" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/zee-action.png",Zee Action
-https://drk6xq0vhn.gpcdn.net/hls/zee_action_y1kb7mn3xd8vr5w_720/index.m3u8
-
-#EXTINF:-1 group-title="Indian Entertainment" tvg-id="B4UMovies.in" tvg-name="B4U Movies" tvg-logo="https://dtil.tmsimg.com/assets/s140063_ld_h9_aa.png?lock=720x540" tvg-chno="176",B4U Movies
-https://cdn.pishow.tv/ott/live/419/master.m3u8
-
-#EXTINF:-1 tvg-id="AndTV.in" tvg-name="&TV [Backup 1]" tvg-logo="https://dvdh7g0f0hwck.cloudfront.net/assets/images/channel/%26TV_Transparent_c5cc189b-8493-48d2-b07c-3fa4f92d754a.png" tvg-chno="287" group-title="Indian Entertainment",&TV
-https://3f56f997.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9BbmRUVl9ITFM/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ColorsRishteyAmericas.in" tvg-name="Colors Rishtey Americas" tvg-logo="https://i.imgur.com/xkOunuW.png" tvg-chno="291" tvg-language="hin" tvg-country="IN" group-title="Indian Entertainment" nexus-score="100",Colors Rishtey Americas
-https://manatv.akamaized.net/090823/smil:ristheyamerica.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-id="DangalTV.in" tvg-name="Dangal" tvg-logo="https://dtil.tmsimg.com/assets/s142771_ld_h15_aa.png?lock=720x540" tvg-chno="292" group-title="Indian Entertainment",Dangal
-https://live-dangal.akamaized.net/liveabr/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co/KjjqnRH/Picsart-23-06-30-21-35-20-283.png" group-title="Indian Entertainment",SHEMAROO BOLLYWOOD
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00864-shemarooenterta-shemabollywood-ono/playlist.m3u8
-
-#EXTINF:-1 tvg-id="HumTV.pk" tvg-name="HUM TV" tvg-logo="https://i.postimg.cc/vT4DKmf3/20240925_075103.png" group-title="Indian Entertainment",HUM TV
-https://cdn4.mjunoon.tv:8087/streamtest/82M/chunks.m3u8
-
-#EXTINF:-1 tvg-id="HumTV.pk" tvg-name="HUM TV" tvg-logo="https://i.postimg.cc/vT4DKmf3/20240925_075103.png" group-title="Indian Entertainment",HUM TV [Backup]
-https://g4wlkwx8l23a-hls-live.5centscdn.com/HUM/271ddf829afeece44d8732757fba1a66.sdp/HUM/TV1/chunks_dvr.m3u8
-
 # ==========================================
 # 📺 Pakistani Channel
 # ==========================================
@@ -547,48 +476,9 @@ https://cdn4.mjunoon.tv:8087/streamtest/84M/chunks.m3u8
 # 🏆 Islamic
 # ==========================================
 
-#EXTINF:-1 group-title="Islamic" tvg-logo="https://i.ibb.co.com/5gMzQmLm/Islamic.jpg",Islamic TV
-https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/islamictvbd.stream/index.m3u8
-
-#EXTINF:-1 group-title="Islamic" tvg-logo="https://i.ibb.co.com/ynGHYLH9/download.jpg",Peace TV Bangla
-https://dzkyvlfyge.erbvr.com/PeaceTvBangla/tracks-v1a1/mono.m3u8?sid=dyNhNcg1VEi3XupQTz4JtA
-
-#EXTINF:-1 group-title="Islamic" tvg-logo="https://i.ibb.co.com/hJ332kvz/Madani-Tv.jpg",Madani TV
-https://tvsen3.aynaott.com/z24qLsqV/index.m3u8
-
-#EXTINF:-1 group-title="Islamic" tvg-logo="https://i.ibb.co.com/84cYwzVL/Sunnah-Tv.png",Sunnah TV
-http://m.live.net.sa:1935/live/sunnah/chunklist.m3u8
-
 # ==========================================
 # 🏆 Infotainment
 # ==========================================
-
-#EXTINF:-1 group-title="Documentary & Wildlife" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png" ,Animal Planet
-https://drk6xq0vhn.gpcdn.net/hls/animal_plnet_sd_720/index.m3u8
-
-#EXTINF:-1group-title="Documentary & Wildlife" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_eeb6d70d6636b0f7b2250ad2bf1f6358_goplay_discovery_hd.png",Discovery HD
-https://drk6xq0vhn.gpcdn.net/hls/discovery_hd.m3u8
-
-#EXTINF:-1 group-title="Documentary & Wildlife" tvg-logo="https://assets-prod.services.toffeelive.com/KS6x-JQBv9knK3AHwDZy/posters/6594d216-aaca-4eee-b6f5-bbc6b80feb15.webp",Discovery Pakistan
-https://livecdn.live247stream.com/discoverpakistan/web/playlist.m3u8
-
-#EXTINF:-1 group-title="Documentary & Wildlife" tvg-logo="https://i.ibb.co.com/yF8cbnXj/images-4.jpg",Wild Fox Hindi
-https://bamusa-naturetime-emea-eng-rakuten.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 group-title="Documentary & Wildlife"-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4ZQWcPxt5kC7VHUHvcGN5is8XySLDC5RFpVKcctUgHw&s=10",Real Wild
-https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00426-littledotstudio-realwild-tcl/playlist.m3u8
-
-#EXTINF:-1 group-title="Documentary & Wildlife" tvg-logo="https://assets-prod.services.toffeelive.com/AS6s-JQBv9knK3AHDTZb/posters/eab8fd0f-9351-464c-b45e-332f38b49f4b.webp",Discovery Science
-https://drk6xq0vhn.gpcdn.net/hls/discovery_science_720/index.m3u8
-
-#EXTINF:-1 group-title="Documentary & Wildlife" tvg-logo="https://i.postimg.cc/qvhngJ1Z/National-Geography.jpg",NAT GEO WILD HD
-http://dvltv.cc:80/play/JvsXz_cArojddiYVPA_CZU5hEmrO2wJbeGXGNSnXx78/ts
-
-#EXTINF:-1 group-title="Documentary & Wildlife" tvg-logo="https://bbcearth.ca/wp-content/uploads/2024/02/BBCEarth_Logo-1.png",BBC Earth [Backup 1]
-https://amg00793-amg00793c6-xumo-us-2669.playouts.now.amagi.tv/BBCStudios-BBCEarthA-hls/playlist.m3u8
-
-#EXTINF:-1 group-title="Documentary & Wildlife" tvg-name="Investigation Discovery" tvg-logo="https://dtil.tmsimg.com/assets/s157811_ld_h15_aa.png?lock=720x540",Investigation Discovery
-https://drk6xq0vhn.gpcdn.net/hls/id_hd_720/index.m3u8
 
 # ==========================================
 # 🎬 Hindi Movies
@@ -717,39 +607,6 @@ https://flixhub.net/stream/movie/animal
 # ==========================================
 # 🎬 Bengali Movies
 # ==========================================
-
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/vpsMRdcrXE4iQpOasSNtlZyhgrN.jpg" group-title="Bengali Movies",Saptadingar Guptodhon
-https://flixhub.net/stream/movie/saptadingar-guptodhon
-
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/rBrcnPw6vuTE0jNAOKnDxuVSdkk.jpg" group-title="Bengali Movies", Madam Sengupta
-https://flixhub.net/stream/movie/madam-sengupta
-
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/uWsUaoTZy0YwNRGxw2JNRrSXOue.jpg" group-title="Bengali Movies", Killbill Society
-https://flixhub.net/stream/movie/killbill-society
-
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/w9yI1qXn3yPzQeAr72Y6QZeHZ5z.jpg" group-title="Bengali Movies",DeSu7
-https://flixhub.net/stream/movie/desu7
-
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/mV3N83F2bTzbaOKF7HEHTeA6UcL.jpg" group-title="Bengali Movies",Raghu Dakat
-https://flixhub.net/stream/movie/raghu-dakat
-
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/vUwK6raCjkY5x1SwN4PTdoFTTzc.jpg" group-title="Bengali Movies" ,Proloy
-https://flixhub.net/stream/movie/proloy
-
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/gasVnEUAFByENiAMUOdiI5CyH4Z.jpg" group-title="Bengali Movies",Vijaynagar'er Hirey
-https://flixhub.net/stream/movie/vijaynagarer-hirey
-
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/o9Vu4M5KiA9EuWRBxd3Xn55oVXJ.jpg" group-title="Bengali Movies",Dhumketu
-https://flixhub.net/stream/movie/dhumketu
-
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/yWqxcN4zIZUBkVA69Aly1JG1uXP.jpg" group-title="Bengali Movies",Ranna Baati
-https://flixhub.net/stream/movie/ranna-baati
-
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpQDACR0UmRo_doQhWSND9HJ-g9XrKULEOXqLwrLy84g&s=10" group-title="Bengali Movies",Projapoti 2
-https://flixhub.net/stream/movie/projapati-2
-
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/rupbZs8tE5h8SyaUEMFJECkIXvF.jpg" group-title="Bengali Movies", Khadaan
-https://flixhub.net/stream/movie/khadaan
 
 # ==========================================
 # 🎬 English Movies
