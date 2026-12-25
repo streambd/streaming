@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-25 19:35:23 UTC
+# Auto-Updated via Actions at: 2026-12-25 19:40:31 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -48,7 +48,7 @@ https://chatgpt.hereisman.net/playlist/63395/load-playlist-multi?&.m3u8
 https://chatgpt.hereisman.net/playlist/63397/load-playlist-multi?&.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Chicago Bears vs Green Bay Packers - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=N4odyKEPDpPVDakGy4JRtdMNi-GK4Ul7v9yefBdEyixRqLmSvjhlyW_ky2FuTp9Lm0cRqqlnsQZm-uffLVFDKjEuEZYgUlhpLjd2jL2RSgW1RjHrkDgv6AhlrRg878ibNt8K9jHvxmY0Uqc72_LP8IgQew3Ug9mgUd_mR1MIUGqN392tfu_fDPgNillMXcOdfzaoSvAqCQU8wscPPvZna4RGyRlBHHiILepZYNbTsC2uCjEFkJei3fw-irpQ0xC5oam1I5wyh5wnkdD-66BTUxkXvUub6WLfly2b9K0mz4nF5V8mvB8OzYNW820fAhCGII4IRXX7umBwNerahBj8_ZKgDopUu7k97mJUrV0om-fQIOZWvUG5sCTMDDpJdtIniMFBzOuxx6bvDVXOd6W-fw.VkUwLzcZjvlv0Npo-GgcsgQ68q2ccKggMbTzO3hWiH4
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=m3fxjWKKw9WhCp3TGQUexpNFZXvNWW_ZpbhyoERNJ_-BzAg3-tlzw8gMBQp6dWLzXZCZssEZIleCa5r_QjLX-ZBHmRSzLT43uJCwJw0-4V0oEStl2jEjuwWgYF63_AB3Kcpj5hG68IiDudgRq20nKsz_Ubx30waebQg76cji3ORe5i9eXHlyKj_bwVqXui9nbSo0kjiuoyXe10Ddqsd4KfiXEpFrHZBuGVZ1vUcqeOYM9a4w04P7w0YCiDdPm1YYO-DoAqjhOzeIA7duLDONmmYF8S2ytTm1VwyBtFBf6ufppo57__hmUQsPX84RDV8GFeRZft6RIHZt409H2vI9rSO7TlvwO1S3COtqg_hXya5I7h4dy_-P1PjBkp1yr5bbC0Mk4TA0CnTYgg27YKldgA.fcUzDH21tV_oM3cYquVq03EKXhaMGmIipauwmfLOeCU
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Chicago Bears vs Green Bay Packers - BBC
 #EXTVLCOPT:http-referrer=https://bosssports1090.com/
@@ -86,6 +86,20 @@ https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Boston Celtics vs Miami Heat - NBA ABC AQ
 https://digitalstream.nba.com/s/q/iq__3BPTdeyGa8xH81NxN2iZfZjDuGY6/rep/playout/default/hls-clear/playlist.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Boston Celtics vs Miami Heat - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
+#EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
+https://chatgpt.hereisman.net/playlist/63399/load-playlist
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Boston Celtics vs Miami Heat - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel31/off-tvc?is_off_add=false
+https://live1080.nyxelledgepipeline.com/live/channel31.flv
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Boston Celtics vs Miami Heat - SD STREAM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=8wD_RXtAy-IwiEDhagSjpZj1E9yNJw9XAZm70M2v1xVBlWA3WedjuoZVIeQGXhDX6vqGkaaQN8jOHHXAs0IFLGIp2v_rBIcdFHehGARlLLC2wdvCXp3gRMA9yrhAUzp4md3ftRbqs26NFspaa2Zt3KyqqhHo3gz0LgU7ZIXOFhoG5sgfrmzWdN8YKNm4FrgPGwlpXyaTe9ALi9vQ202qrktqI7mbvaJdzGqTN5tceOQ0tTaFDejiiLqPskqGno34NKRPGPAY2zhtXRwI1eB0DkZiGP583R2Kc_dOg5eQySlbUJEa_iRzkepHTDy1fMTyHX8CEUvhYIRD68IEpGu2cVotNayoHecAmDeCptphn2nd_PtPte8Ye9A098n4QIc3n97U8uS883m5tR8JBlqWLA.55lUBDb5wzgAJqgIT7p89WDv4Qi5FInK1S2QDLJPttA
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
