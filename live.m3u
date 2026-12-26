@@ -1,37 +1,9 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-26 17:05:24 UTC
+# Auto-Updated via Actions at: 2026-12-26 17:10:40 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/424/image/dark",🔥 Bristol Bears vs Newcastle Red Bulls - TNT SPORTS AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/424/image/dark",🔥 Bristol Bears vs Newcastle Red Bulls - FLO SPORTS AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=7b87c59bba50e62ca4fef8ba2f79b99a:417b7577df2477d1842a4bb9eee852bc
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5sxp9uvyez/out/v1/4484a71af5204219a7881175306e68a9/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/424/image/dark",🔥 Bristol Bears vs Newcastle Red Bulls - NOVA SPORT CZ AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
-https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/424/image/dark",🔥 Bristol Bears vs Newcastle Red Bulls - STAN SPORTS AQ (AUS)
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=fdf6f3290a623b4db172e095d7f76f3f:9b9728e7c704fdba3c6b8acedf3bbec5
-https://akalive.stan.video/out/v1/live/live-7472600C/CENCxALL/timeline.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/424/image/dark",🔥 Bristol Bears vs Newcastle Red Bulls - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=U80z2aqKFn337pIFFli5z9rMwG72oZ7F5Nnevu1NWV47CFsBMaeekb9ocCXZQFpsOjHVXKkVDHsFupxYWArq5yABiljix3-xevmXETrAvfEXt-QjMeUZdsUaqec4gt5RWg2X17CkZa5r_f3W__XzEAN68nnJDfQdPowOqX-IIKAa8SaAo50koNxAMOmpXhx17btb2hJ11FF1jJVBFxdXz9sNr9uJQrpRpnWqfhwcME-bzE6gxkTaljGHZiuUHCd3gk8_-jwlDq3IEI3_X2ElN8gT7PHU84IVDMX36w1ofHGN7EDmgE-mbahTlP_KVl5H23s0hSVdvhuY30tYiv19idGWO4viEs9wjcXvcuL01VZUYARoD0K7SLRjJXp4se8XfXry_w4sp18oqRX-lsvoSw.B93whEkAk0m83C6HC-7Sgf0036NVltJRIaVjQkz6Xt0
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/424/image/dark",🔥 Bristol Bears vs Newcastle Red Bulls - TNT SPORTS
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 Northwestern Wildcats vs Virginia Cavaliers - TSN SPORTS AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -47,7 +19,7 @@ https://chatgpt.hereisman.net/playlist/63423/load-playlist-multi?&.m3u8
 https://chatgpt.hereisman.net/playlist/63422/load-playlist-multi?&.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 Northwestern Wildcats vs Virginia Cavaliers - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=hnbLd5GAfOPRav-iAFOz9t-PBhkbA6zmlATqnb5K4RTfN6BQ_gmXZE4hrMGyK7EQfugsiXmAhIYXXPv1qLKm18R_chMvGYIDhyXijIC8opcBZW0lpR24qz5E4B3aCPgXgx_NaxkEGPOYGXwD0CdyuqKLfxPDgvyjzYxsHLVyH3jCB3mrVAod-k99VWb6GRKK8zFoNaNzKR7pFHvUBXDFCKMoH39H0ude6bNBK3cb_q8Evl4ZM6g0Mh7-0F99tKg0BnBRBm9ScOgqN3Hd2ZuLW1RjZRUo309n6GCpQuCE7rYkjAUX_Xrf8PETiWwvKNu2IvYN2U-i1SW-GTi96Id7Zo3zhn7e4ImBjkhHyP8uHYp0LE-f41Q6Fujx7WHdmxs0Gmy6AoVwoucovvQ4cngPHA.4b3XfSR1hz4DN49COU7-DhHHu5D7NkopclcwzgOPn3g
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=jWD6Q3-v5Hg7dACghx2DeStQQJeleNpdE6iJNLBedfbmOhB3m7ub2_2odwRaeys6KjsaZUtvhbE4oqElFvtebu38LxONPuNIjP931QIp9xksPu5O-WWbfBKDAnaYeLW6YpM4tw7yZ6wwon5PuRSFJjhTjnK00B6CuA_I-MlJaUeQ9jWUdDKAP6e4lLHT3-MVXerPjvERblVVWyqhKCd0Mf6ev09x_6tYnUYwIWfW_MLmHWwLqfblCypbLyP3jC2YWtyUwOOb6-bwhlQfVRZFMMXD1gj83rgqmXgj3g6qv5ihB9k8YaISoK3p5k4SFt6B8IhabXPl9gzqPffFRfS6_D-V9TyJQItUsEOoFVmepLMNvHbxXZsNrPv_HxabYJYGnUekG_FG7vfZw1r0BAeehQ.Bjf0e92Oefa8XjZA4ki2gmZ9FfF3zKkSmGPV1zH_tOQ
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",🔥 South Africa Women vs India Women - WILLOW - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -68,22 +40,6 @@ https://live.msnetworks.net/a-sports/master.m3u8
 #EXTVLCOPT:http-referrer=https://www.hotstar.com/
 #EXTHTTP:{"Origin": "https://www.hotstar.com", "Cookie": "hdntl=exp=1796888864~acl=/*~id=4d3b7de088eeaec2207bbd993c44dd9a~data=hdntl~hmac=e3e1580b087c153fee6a4707781d09c05b430a67bd9fecccf8ba1d625d0400f8"}
 https://livetv.hotstar.com/mp1/gec-india-1540065782/fce958099ca84fc3b980e651a4a668a8/index.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",🔥 Wolverhampton vs Swansea City - PARAMOUNT+ - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d690d63f40b834085d1fb43b3473bc5a:491a1d81299c05bede528fb4e27f4d41
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/66apoltmxx/out/v1/49b57b578ede4a30bf60dde4029d341f/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",🔥 Wolverhampton vs Swansea City - Live TV LIVE
-https://rrty-sound.hunbiad.cn/rrty/sd-1-4563779_gqzm.m3u8?auth_key=1798297866-0-0-50918cc615a00a3b910f408158acae83&token=a2206124247d9619&device=4&platform=rrty
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",🔥 Wolverhampton vs Swansea City - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel3/off-tvc?is_off_add=false
-https://live1080.nyxelledgepipeline.com/live/channel3.flv
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",🔥 Wolverhampton vs Swansea City - LOW SERVER
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=NKWa1Qx_HnlTp9WXdagZietOA4DZT3v4tMqPN0xBFKb1XT0nwt-FXFGCAexxSXX9NxMK7p-QXrHzLqzUod-WN8y1eHz3SJjdlpZG9a-1T6vpYg-KeoMSHfKdZbhMm2auB0U9VSElRrRuJ352EgXka-e14v4resOdjCbUdkfFGZOo6PfhaXVtRlctZysRj3ETORalcylv6XamYZY0Ss2rc5fJZGhi82-7crCKHUSecv5iPRyNGjjzXGB6rFLUGkrqSfQgeNqE8XBLtn0L_TBR_QAosu1S7l96d33zOMoTNSbPBB_bnRgXWIGu6GS5YZ-rPpMtR5wP-CqhFPumayNBjqJbmaCsACbZMpZmSa9e4-vAtM2MPT2AnMNPlTRf6XdxxrnfambDc5PpwROUwurYUg.og7DLh4DyGfj4boyCmEj4vfsA_Q73BhhQ-zfYFve6Xk
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
