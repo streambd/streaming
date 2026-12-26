@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-26 21:25:28 UTC
+# Auto-Updated via Actions at: 2026-12-26 21:30:32 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -65,7 +65,36 @@ https://cdn.ylpkooralive.online/live1/master.m3u8
 https://ez.romera.site/wwwer1/index.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Newcastle United vs Manchester City - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=4ZcxHE5DCy1Dc-wfur2UCSToZGZYefWLZqEP92wlG6mrWohGKNWknrUANTMsKkFz0eeetVph0VPGhugOFdJu9cdLWX3hih6lIFxjd1TBq0edv7tDTtH6uF2KIY-RzgLQjo2yO4Tte78JuszJWHLJbcq2zCAgg-N7cJg0qon0Ecpgxu7_oaGhqgCeUiR4ktO9_X9mrAaY2sflERWnWySwjseSQtTJmvNDjtrjwa0tgtG3SOmzfbksrr-tXarDRUsXZNbexXgt2kNfPeXaiR1Ei9QndJKc4ZGZsFILmPajImyvV0T1Ne4_FYRq5oCG6yXHpiRTdIp-JnRHX_hehU5ID7JLmzkTivcxSMgLPBv0hL2NisvQmxLTDnOt7l6hViSoWGpM52iYC4ShKRHNA_D9Rw.OvGz-86mDmtOHykRo9AnEE6gG8sYutnqY-VVnyH1gEI
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=N5yp843ePbWV0cFB1wsuvHSyqWJh7Gxu36gse4C_WgmHfvrDdkq-NQNwXdEvPV-0TatXAvb68xNQRkyb284RhmRmyf_x6DymclAn2RcdI98WcPsQqhaH9nTUDq_QaDKBH2OFOuaGyhtIVyjsb-NwyfQrk-rnCbFYz0X0iGmIRXAYDE6jfqBMqxQiK7WUkyWzGeUt0ApqwCUYKNb5MzZ42chvn7qoVVQmR4_-tN80Y-7Br97w2mgopt41oox69LM-tDhi7R7rdCX8VwU45vv4fFBlYfyZLm2-RqaAGJfS69QfNC-uZ4Bj_mMSkGMWMoJb62oUX5NNTJcDIf77lSONH5vMF-kg_Ju-BSm1ezczaVPArh2v4lsjI4-ZEF-dfdhXxztoxdmldLaTKuTL6ZDayQ.Mb2ZyxuGXZG1H5BSDOrh8MZMdQisr26vHAA9TfHLNNU
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Indianapolis Colts vs Cincinnati Bengals - TSN SPORTS - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Indianapolis Colts vs Cincinnati Bengals - ESPN DEPORTES - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7
+https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Indianapolis Colts vs Cincinnati Bengals - SporTV BR FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=51c0ef23b17297e5c01cd7f36dd0a6ce:8823f713ba6fdb9bbe0a2ad82d309a4b
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w8kwdfmlgs/out/v1/3aa321e477504937a439b602e078eb18/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Indianapolis Colts vs Cincinnati Bengals - SERVER 1 HD
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/63432/load-playlist-multi?&.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Indianapolis Colts vs Cincinnati Bengals - SERVER 2 HD
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/63430/load-playlist-multi?&.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Indianapolis Colts vs Cincinnati Bengals - SERVER 3 HD
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/63431/load-playlist-multi?&.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Atlanta Hawks vs Charlotte Hornets - SKY SPORTS MIX
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -85,7 +114,7 @@ https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
 https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/512caa87-1adb-4ddd-a68d-b0f9326e900e/master.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Atlanta Hawks vs Charlotte Hornets - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=lC2KYtgWPqCUCY7TbHOJgFvvx3cqbmzALoLwN2F3x7u0xFs6hvvJPTTyzql3fH5BUuF2v72I1PWqMPC3ltwX5RoHN6ClLU1OmaKozDKk6bVaRSXB5OFTn8yBFeXApDUbN4NqGV_AznbxF6lQSCJKcIXa1Wg0uGC7LFLFCAUilwiFBmh-zD7KZYhr7Jd98F7VzHn8xIjswdMcg6YeGZOuQThxF_4Hrn7pIpNFS5BCJd7lCql_cGf8v1vWgCPgtGohKW4-3jjuxRhr2XyTVQDrZCLk7qHU280BlcFfO7xEMdgmZlNHN_adonWFNuALP-tSfa4RLFxbXF2D6wuENgf_tKrxmM4P9Cl0S-p_Gm8_LYCV6vAz9UKs1xRKwBdzpe_ROAVJxvoUdIf__GYjOPbjGA.ugBWyfKTbwIaN2z0cr0ru-XBk6is7fywcsCvPsb6moU
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=or-eMULlHG7haWZFGL8cE_chWOD2eLG8kdl_lBt2UFrZRd6qZG43ynE5ySuF3KJ57i17lUyCQGGHjn2oVuwTEXFlGpXQnN8DuYk1oLPzf9kF9QbmtpOQEcWM2tQB74ly1c6ECPUjl_d88x7hFvViJdV19GePIqQLy0T4oARE64BPSWBxBVQmiSvKrHmgBc_TZ1QOCoY_8ULFCE1zLQx7jwoOfBwxK_imqxo_4e07VnJD3EuLmcOpeUB341IaVSkeIXqGbQiBQ8jhL6dGT3YSscYInXyy7G813jJNTHUYoDI4eIlCF4HgTQyr1So8bEDXY3fWmlolXmHr1JGS2BBnkbJ1m17Er0LpW4x3Y8A_PXIG9suQDfHJqm9E6JvneRkvF1HkaV6TVvMk3OH8ly9BVg.7jLKqOiJyHEb_ANZfYDi1B4x7CEFjs8QAvhkIC50TdY
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 North Carolina Tar Heels vs Illinois Fighting Illini - TSN SPORTS FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -94,7 +123,7 @@ https://masfi-tanha.la9730137.workers.dev/v1/play?t=lC2KYtgWPqCUCY7TbHOJgFvvx3cq
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 North Carolina Tar Heels vs Illinois Fighting Illini - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=HwlEMLqlBlVH6fnM84R9E_7zrM8fyQN9jgXffP0VEr5CYlKaVdkagzJLBxuwKt7Seel-YjWAaXRA2Y-9tNIGbdoGbO5vy1POJyMqGkcH9MyH-Aa9orS6T8kHyremTWaqq7Vl32oSgfFcGj_V51zaXhAZu2FECdB2au8KX6I9DuF3y2SDLau-tQPJoDw5OpER-loySdx4-tEx6q-4sh7Ro5lXVvSm3ZQNvFEmPrgRvi618Lx9Mk6XSh5XiRO3xjfqtCqVHV9oeT6T9wiWIUEc-PMY_uZbegw_qUUzUIefFhVUp2dci6c8aYazF5yTCV58PL97D1f3fdNMqerSTN6JxJ0iYDZWK4gGIzue0KuUwOEKcRFLJLPm1cGhy85nMAVyKSkwGZBeWlBhU94izzZ4sw.GLstQ6ATMt8xtHeIE38u4R-RGYs7ChuS-tP1v9Vwv90
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=aN1YZ5RcACmFLXKcZiOMHDwEipqU2DsmM2V-pM4dvcNvsnEcMdE2uooNI2D-_PhlmpToQNOLUWjcQsf5_hojIiPioHKFlMFmi4prosZp9KHuVZJmuJyKvTdHohdki_74DZ99pAfkblWjZl5ROROafpDCcmbjpcFmRT2YSsyQDpgxJjahs1GNEveZ4HLIwXJq26Ua5Pw3ol0xdr-uMuzsg274nAx5NBCjvnz_Vy8XSIJKSLJUH2bSpvq8bLIPZiammskfsrP4esyYz-ov6cv5WNrXQvIRMY4iUt2zB5IQ4Xf-aQRj7P3tXMWRAju129Hb7rfySJ63nMfPrJfa5iNxBktHIc-FwEcWYQXXlSYdDjxc_rCJHSXraWhfVFm6_qraUuqO8e6hh_2rZRe7GV05nA.IB2m-K7PImOpHy4BBP_jMRh5morDVYzh0bcMY6ha53Y
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 North Carolina Tar Heels vs Illinois Fighting Illini - SERVER 1 HD
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net
@@ -105,7 +134,7 @@ https://chatgpt.hereisman.net/playlist/63434/load-playlist-multi?&.m3u8
 https://chatgpt.hereisman.net/playlist/63428/load-playlist-multi?&.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 Pittsburgh Panthers vs James Madison Dukes - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=53Nh4lS3jRefpq43KvfF9JKySzPIu-04jdhLWSS4SNRz-NIdXjZexAWsn1jox4TTdtxTUAI_hodoweo0r0V_1w-TXp4XJQqQ6ATPX5qYpXifDbaE0swipsvDUD9YU9JMDaBNoAVYNI-jCbA4c2-LqmETddvbQ47uZgl22WvAt-XDuvMcO9V5cRHDsXc7S2t1XVysy3T-BMeOCzJRDHB4VqIOOWqTsIHoxjWQHcWNde769kghlAHb_-iyy31jU7ClElolDIXHN6fmlJEwUviUOJ6kEttGcN6XW95pCcKV4EaPrvEv3OugRmYZw2OF1rXoPq5zeqoJDbABqY-KkchQIqyGAJidBQ9fRKau8gzKPB3hWJXmwITGiSzEJbG4IdsJfaLbTRKX1qQx0sPtxcTQKA.CC0aBEaK_R6GQ3-2ltpEGQO55IjONrNrCOQNKD3Ks_A
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=GQ6I5Ron_-4PEFbqnL7qPbmLTy68QmRiY2aGElbh_e95Zbu99D9fwbnbGZ_qG_LPfN3-bp0aGlBcyFYefWu0E4FYCvxNJGyFxd72XYDfqKX6UaNcvKm7bLED4Dq2xMTFc8NGhaWoJyR3uOKKj5KCarKtM3cFo_lvWrSO2Uj3v1M1c8OZsUFO6Dx061n8BPidJ-AS7HZZ4xicHChH8ZZiPbC2B9zPXkb4bvQdaFCsLADg-k5VO1Izf0T86JWn7lR1oTfyGiXlwSe05i_yIPdDkG7lkeJV_DiLuR5qw6IC1kDorrc4A5V4yGQYOYKP13fHCPlb7M0YCLlahauT_ol7kGnTRijX2Mm1ET3Fi57fCgOmtvbC3FnOgcQ_uB-sFFScc6IWbZC0KYzFQyNZbDo_NA.d15lhtdLoCcLvdJOWaAYMpzMPLr1vFaxkE6JJgXDsQA
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",🔥 Sweden U20 vs Finland U20 - FOCK SPORTSU
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -120,25 +149,13 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1
 #EXTINF:-1 group-title="Sports Live" tvg-logo="",--- UPCOMING MATCHES ---
 https://viralclub.top/upcoming.m3u8
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",⏳ Indianapolis Colts vs Cincinnati Bengals [NFL] (27 Dec 2026 - 03:30 AM BD)
-https://viralclub.top/upcoming.m3u8
-
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",⏳ Utah Jazz vs Indiana Pacers [NBA] (27 Dec 2026 - 04:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/19209/image/dark",⏳ Central Hinds vs Wellington Blaze [Women's Super Smash] (27 Dec 2026 - 05:00 AM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",⏳ Brooklyn Nets vs New Orleans Pelicans [NBA] (27 Dec 2026 - 05:00 AM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",⏳ Florida Panthers vs Tampa Bay Lightning [NHL] (27 Dec 2026 - 05:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/19209/image/dark",⏳ Auckland Hearts vs Northern Brave Women [Women's Super Smash] (27 Dec 2026 - 05:30 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/19209/image/dark",⏳ Otago Sparks vs Canterbury Magicians [Women's Super Smash] (27 Dec 2026 - 05:30 AM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",⏳ Orlando Magic vs Toronto Raptors [NBA] (27 Dec 2026 - 06:00 AM BD)
