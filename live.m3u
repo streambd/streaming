@@ -1,12 +1,53 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-26 02:40:30 UTC
+# Auto-Updated via Actions at: 2026-12-26 02:45:29 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
 
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",🔥 Australia vs New Zealand - WILLOW - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=cb4dc7e6ecdbc8f0fdc2bcddd7ce39b2:29cbcb4fb22954deeda3b322f61b18ee
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z4p1lrfpcw/out/v1/656b3f4961274ec9b40c16453c256f8c/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",🔥 Australia vs New Zealand - TNT SPORTS - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",🔥 Australia vs New Zealand - FANCODE AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",🔥 Australia vs New Zealand - AUSTRALIA TV - AQ
+https://host-64-235-250-99.contentfabric.io/qlibs/ilibBFVVnZD2HsyW1Rmi5atMjddq2NQ/q/hq__YRuqWGD2JLNsyJXB4qFbfNi57AFGAp39ADcjLirwX4hd6mPkbWEo6D7DVHfNvdyL3anVRGRNuXi/rep/playout/default/hls-aes128/playlist.m3u8?authorization=acssjci6Lm16P8uSEuTzRTBgSUekxrsLZXRL3VT7HiW4itjgmaQaxqRrbyJzFzGzyAAKUKBhTJAXuFNQQSicZVyCRAJ3YeRTH7y7g2DVqbZsRDG76G8PTqXKwT5iX9orz5vp1xQynURJaTCyA6wXC4PMQKWmNiKK1ToTzwFuxbPZmoipDraUMwjr78xrLkYt1YBLMMsCiLn37Yjr2eX7or213ppEFCVbzZHWqzfEXWZnj4kWKomut6MgaZTPDy1AMuEvDEBVtzkgGsEqwkfQ2j9Mvg9ZtjSRkSG67kC5ChwKzJYbHshqGbffHsmVkZzpRbBTzjbynCqEeHyBfNW733z7TevGeAKZdpDuPguGkTnqEdvSYxDbKXJrpKfCoknttrPbxC7eqJ1PQyidseZTNdfa6g3S1ABUMeZRvfD6otrR8nhgJquPTkfJk1KeWPuFSL2LKd2CJyZ4aiyyKesL8Wrkvz5yoKZ3RGbsSfEZQY5nBkSgJkpwDErDxV9MA75nTy3NueHSYtgRpjb8v8viyWkq1YgyipDBp3iM3RVw9VTUHTdyBX2R4JbwDRog6ibVskfyCWG8V3fvWrgDm9KC&sid=BC0C454A2E3E
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",🔥 Australia vs New Zealand - TAPMAD - AQ [50 FPS]
+#EXTVLCOPT:http-referrer=https://tapmad.com/
+https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",🔥 Australia vs New Zealand - WILLOW SPORTS AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",🔥 Australia vs New Zealand - TEN SPORTS HD
+https://live.msnetworks.net/ten-sports/master.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",🔥 Australia vs New Zealand - PTV SPORTS HD
+https://live.msnetworks.net/ptv-sports/master.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",🔥 Australia vs New Zealand - FANCODE [IND]
+#EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
+#EXTVLCOPT:http-referrer=https://fancode.com/
+https://in-mc-vod.fancode.com/mumbai/4250961_english_hls_97d299f1d062275_2ta-di_h264/index.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",🔥 Australia vs New Zealand - SD STREAM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=6BLPj7pgplMal8Jp2PXRyDlhEbLsW7Y1T97UuFv3zPj56STzdoLd2Jdii0sRqysc5mjEt2lifWdm7JvJg8EMZQvKcYHVK51XjcFQqiJK90qeTAfn_CYgaXB3vMWc4611GZ-BlVhE08DeReNgVb1o1A.er8TT38GZECK-hqx9UV1aLXRwnUeQVZG93C64kgFcB8
+
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://pbs.twimg.com/profile_images/1383079031805972485/3sWoMX-R_400x400.jpg",🔥 Friday Night SmackDown - USA AQ
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=7MtXMwEO0qQY9mSi4eBO6Dj3ex1n83EIboMSky8M_qlX79zhBH-aS0xfB2JlwJixWxfmxl05t49G-PLvQRG8JtXZgXwMT9b-jsE4hMaTedN29Q4rcaiWyvkkcEL0kYgTnKbkEgL859RX9oUL038QTnYK-56I82sEjs6jDFp8NTk.7FUHWweAnCVDM05Z0B4kBJw4NzfeyS4ms38bnZGxs9A
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=T5mM_S8qYZu9ETkiDl6KksNNjqaWIq-UlhMfxsZP8ewJEM26mUCm425d4PRMWcOLUFvcZramLs4_7HAD456CU6Oi_-iuyMMlgJ0ZYQksP2L6Yoz3ig_s3RliaJdO0HPlw_GHwj6X-xdyCx1zBQ_8f4g65pTSy-j2Fj0FMIch4H0.jBZwQR9B-vftXUIQAdKbE1MDi_1EYmRgZxlHQ0LUgp4
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://pbs.twimg.com/profile_images/1383079031805972485/3sWoMX-R_400x400.jpg",🔥 Friday Night SmackDown - WWE LIVE FHD
 https://ubuntu.fromthyheart.site/dailymotion/live/playlist/4.m3u8
@@ -27,7 +68,7 @@ https://ubuntu.fromthyheart.site/dailymotion/live/playlist/6.m3u8
 https://jellyfin.fromthyheart.site/dailymotion/live/playlist/3.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://pbs.twimg.com/profile_images/1383079031805972485/3sWoMX-R_400x400.jpg",🔥 Friday Night SmackDown - Live TV HD
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=6-ssWfLO-ZI-WjJoiSWKEQ5SMsoAxIk09GsA9tzzLWKnbaxmk8v8mr5tNEx6rS3CoF-TE7B-4cLx1HG2hfu4HpMbXQxmNOQ_565xOL3JgLar8iWwj3lJ5OqM3gI881M7gDG6QbbzMu1whPDhx24rhbPquA2SP-79f3JGA0MH3XgBnl5PkmihhoIxIallsnAfh2rXiBrMYfIrvYPkSQWuYt9-lj4p0ODXjq4U7OoQiTOurqq-SfH0wnoLxyjBCgpSscsYMCHoX3UZmwapNZSu_d_j39EVjVZ0gLn2pVLveP4DmM9aJVx3x4tmUaiQ8bGrqL8M3lTf7uO3HC7-TYpOaf5r3V2X2gFFqwunjh9dMxqjFPisGQo7eiQu1nG97Ceox10wjj-z6Xo-Gzb0Mcz0jA.AwmjfMLqFOA-RIPhF-hzDZ8WmoQ3ukDgvdX9LEdDTuI
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=C61PsQzXBb3OY-ty1dfTVtXGtvTu0j16pKRiUz3NONg4Fw3f83f61ENhCrEbn4GBeoYKIP-kyQXohk2i1wbZka3B47byEFz4uCTWD1ahXKcRruIe9L5e091ZNRGtpO3OTzFRw7UQRlh8x1mtBe5_gVonQup9nNDGDCWvSI5LsFv55u-Ze2rI6gTVh9BuiiLtuU1-lyQ92xTmphlDZOroAVaI23Iqd7rBRKNlg5Ag6a2yAAVch0BXrlL5_-uu-4AcZcao7IskgczwrWXKSo300O6BLPLlrW16LUQ8r3xbFPvh5rI9wuqe0_mXHNssTDmtkZC7P1NrKjylrbrgM7AuTdBZDTPyUu6zWWuAoC3zvoQeGhTLjbjm5bQ7phGkcCZEimGSqViWVh-b9NJKi7w2xw.5__qxgE8Qmhh7Wf_cplUE0VZfo8FjgUOimE_JnAkzlM
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Seattle Seahawks vs Los Angeles Rams - TSN SPORTS - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -64,38 +105,8 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w8kwdfmlgs/out/v1/3aa321e477504937a439b602e078eb18/cenc.mpd
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",🔥 Australia vs New Zealand - TNT SPORTS - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",🔥 Australia vs New Zealand - FANCODE AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",🔥 Australia vs New Zealand - TAPMAD - AQ [50 FPS]
-#EXTVLCOPT:http-referrer=https://tapmad.com/
-https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",🔥 Australia vs New Zealand - WILLOW SPORTS AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",🔥 Australia vs New Zealand - TEN SPORTS HD
-https://live.msnetworks.net/ten-sports/master.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",🔥 Australia vs New Zealand - PTV SPORTS HD
-https://live.msnetworks.net/ptv-sports/master.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",🔥 Australia vs New Zealand - WILLOW
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=cb4dc7e6ecdbc8f0fdc2bcddd7ce39b2:29cbcb4fb22954deeda3b322f61b18ee
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z4p1lrfpcw/out/v1/656b3f4961274ec9b40c16453c256f8c/cenc.mpd
-
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Minnesota Timberwolves vs Oklahoma City Thunder - Live TV Live
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=yTEZl1Tu89jyvfwfJE2lnXiNtwoqroxhpuIQReTgN5zCMI7sa20gd3_wmXuccDnRFabrqTx63wz_tvSZ0KoaMe5IR_ssOvOFdyE55WWZwn27ZLyiRPMzckREDEC09p4hNA9jxgX0yAFQfkQbFPIz5lnMXO7o1DDyVWWeHh9tj8TxBsRZnrgmfWuW_gAwyhjX0pqloWcdOViVaJSYFX4Aixi_fmdl-n7WP_zc2s8aI9ugAFNJV288SjL2LNuHeOJzNDC8LSMxlUpTkc9xGRh20WZytsEbsXAJxtQF-dbilVf62knQOnDwxfYZxcQh2cSzNz9jVdkAhF2o9Hb-zw2G6LucXqpkIpXG7Z6cIvo0bLgx5k5w7CaMz-5gse-NyBn6txGD56KVKes3S0We56BT5Q.9RFGKjTueP93fK-pbZmHK1BoVgxp_dnl64piloX5YAE
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=jwpOfda9Tg3oQ62jcwAJSbgc0ysFIduPuTP6-8a9T5zKOwyYlUJ4aunCUUqy1oN6TEoI7ardn1tBOdHT93uGp6_zq2vng4zWDiaOowL_oc8CLadIvf416UftMakxrekBjCU0qXsK9Ulzvl4l8avyDR3TaVNf1jlywg1MHhrcEHaruCjh7BzG8vlmlzdUB7_f6kPa3BqOKGmtSAdxN0skWy6WsENYfOkC-RlR6iRG6IxJLVmxJKjud8G7VBv-FjomGq3CBmXJ_lJgW6z1tmiUl0nFi9DgW2ivrudexkDL5ALeViFYDVaceLNrVTxWE2jFWm9iAeShOON0pWMT52--fp1fqQxKI6TsMQerHsCaFg0KOcBonUPos7G53O7eFrN99m3cElXtSsFJAd44pZZQFw.kzJE8pjsxEaffkQuvQ1W-H3z7nUx5vrYsuqWfRh_GVI
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Minnesota Timberwolves vs Oklahoma City Thunder - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
