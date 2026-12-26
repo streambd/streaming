@@ -1,9 +1,52 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-26 17:30:31 UTC
+# Auto-Updated via Actions at: 2026-12-26 17:35:22 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Hull City vs Liverpool FC - FUBO SPORTS FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=73329c109c07e0c01a93a957d481b901:4afe000e122fa45a4ef8656401cf379b
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ws1cfg2j3a/out/v1/4f4679779d1b4c4d9ef5db79174645cd/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Hull City vs Liverpool FC - NBC SPORTS FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=36a385124dcdfb2f0969935065e03afa:ccecd65514dff22eae493b975ccf9a9e
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dx5hfbpk7u/out/v1/c14185a397544650b9761d43ad2e8e91/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Hull City vs Liverpool FC - Sky PL DE - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Hull City vs Liverpool FC - SKY TOP EVENT DE AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Hull City vs Liverpool FC - SKY SPORTS PL - AQ
+https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=eXsDq9RXXLqUQkamaHEreA&e=2075749056&scheme=https
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Hull City vs Liverpool FC - Live TV HD
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/63424/load-playlist-multi
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Hull City vs Liverpool FC - HD QUALITY
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558710_gqzm.m3u8?auth_key=1798309123-0-0-b53b51403578182637655e2b34d3081c&token=d289d5e2c19f2d53&device=4&platform=rrty
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Hull City vs Liverpool FC - BeIN Arabic HD
+https://cdn.ylpkooralive.online/live1/master.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Hull City vs Liverpool FC - Arabia HD
+https://ez.romera.site/wwwer1/index.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Hull City vs Liverpool FC - LOW QUALITY
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=SE2A7snfclsUr8TNCGwcycUUpLaanqdNKWmGUp_oXE4H9ZzC5zeac4HuoW82OObSa65Oci9-22rmY8qaCCUoIGSjZcRkfCH2Ynnc4cm4jAM7MtWrrGdP_t5P8KnAYmo84IgDPOILihIxQTJWLoNsKEIV1j7xfnGEICgdWcCR0V7U3punJF6jVH_-oidsi3Y6VJw8r7YCuC7fAEi5nJtSDWa_vmY9PM06zUTyAJrhK1r-L_QrT2yNjoYxUkypFBESfo0m8DZ255HsnPmzMD5IlYYHlK7zH3uYlsq82j9nx8nrfQOtNH2wrVuMCm6rZozKEGhON_kI3pMG64BPUb6Ev0miPeWNUROeXkiW9zRrPg5KmPRoIHbpYLb85m4-BeW8NsCwVOX-NKCldg9Tch4ngw.JPriZsYZppIPVkpzWqKbcpLmEkMkuao1Xybrx1JNglI
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/424/image/dark",🔥 Sale Sharks vs Gloucester Rugby - TNT SPORTS AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -26,27 +69,7 @@ https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd
 https://akalive.stan.video/out/v1/live/live-7472600C/CENCxALL/timeline.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/424/image/dark",🔥 Sale Sharks vs Gloucester Rugby - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=MKsH5LbuPTXfjRWVUnpQkvecoq0BAdiIBX-pEr1VVzSOiW0mQV3NsGaSpejfnhABnr2joAEeJk74DZ3MR9EhRKip9mDhHGe8RcjY6ZI5tqXlST2pqQ1FbGKF9GWsRMbEgUeHV-L4cQhFL0uHMbYvnpz1h1hwWifqmSmWwPusj_HGh86ysNUPJDn49Zl2HMGbXmzpWd0FZhT6VqIBF8lZKSiORjvUQy9BSgeCqeQFO9KNewcQQYLcMkkaRmkqXzN7adbg1icIJxR3OAJWyDuAN-rMeSYwgEQEF9jGBN5KMoIf764JXwbHeC2jroeM2qM5Shd3Zd4uL7ylh26V428mSveAA2ZS6_mHzN9mN35zSzmCJe6whe-315hj9MAzAQhOjQBkdUzDHqVxnQpCKfFURQ.ZkFTbfbUTCMMMGqD1peoUJxNXa18Qradqd4_fMCYrVA
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Hull City vs Liverpool FC - Sky PL DE - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Hull City vs Liverpool FC - SKY TOP EVENT DE AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Hull City vs Liverpool FC - SKY SPORTS PL - AQ
-https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=eXsDq9RXXLqUQkamaHEreA&e=2075749056&scheme=https
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Hull City vs Liverpool FC - FUBO SPORTS
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=73329c109c07e0c01a93a957d481b901:4afe000e122fa45a4ef8656401cf379b
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ws1cfg2j3a/out/v1/4f4679779d1b4c4d9ef5db79174645cd/cenc.mpd
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=sWIACHVlUuaamZKp_cpUVIPUSLuJs3NEpsKF5deaduX2WWT4plsoQCGk4RWFVPZQsZJaZRc7ekXTCYFVAB25fT-WkIUNDoLabyITNXl5hJFuN-T_jWwFf3W6a6krAq9jmU1ZoeIjNz6c4tbQxACKYMTLP1j1wFihixpDDt_jbEcrMutDuUtyx-9aT-y1QYB4yRjvIz8DvB5kX3c7LX-skToVawJycvAhZq9orFZw5TJa6S0KAS4mhJxWX_ayLXPpQfmC_cDz_WHN8R8XN0Ob3jZbaL-pLe3fRAIWiV5pU8M7CSAh641eWpGoleb3XHkRBlJBvDcLlO6Q9RWsE4srmdfQ9oICV9P7fMu4I3RJQdWo5NkkF6Dow0X8-ekB_aTou_NtDGDXH-6TUU0Yn25nsA.8ahFvtU2uHuLHlSUoer97QqE57syocFYmZ99ReB-1eY
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 Northwestern Wildcats vs Virginia Cavaliers - TSN SPORTS AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -62,7 +85,7 @@ https://chatgpt.hereisman.net/playlist/63423/load-playlist-multi?&.m3u8
 https://chatgpt.hereisman.net/playlist/63422/load-playlist-multi?&.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 Northwestern Wildcats vs Virginia Cavaliers - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=rj1g_eK7YoFIHE5jTWJRDNRNOv2MRbHAfgWzHs1yZoNZcUflIGCdi_l8OLWObMYF1RPRTUztcTPIhN0768bvBOlQWGBSzZ97fQq7xdUMNmkWeeKKcS2YZaPtJnui7VPSxZwWzfW8roQaLxPLlqpnOrQMVbnrvXG1cKeQL37HNmK9RxpP0YkE3Vgaowq2aaiYrhuy4oHcBXIUMx11_sJiZ1FlGoNub5GHfvkuZ_MenfR-AYoQdQC2tvnhFPsZlG9yMztRPZs9x4g6Ce2F23MMXtnnLtvCHePFey706cbrN-JUAl-XWpv7a-XLO1JPFwCC__eGYMJZ1Bn8D9QVn-D138Lc9cGjh8yuW6vrU0wjBUkYZVdvBUV_ADvy1ZLsLFFnj7FWbf0ICUIsSCt_qYfIFQ.DLPOYHvkqI3P8mrH5ZyhPf4XY53-phywqTZU9sMj-Ww
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=bQyRrZFMvXRI-adwpSr9ixRZR56Bqke1uGpzOLv2lIEJetRv2uzOut4D-fDtF3hBpSp5in5qNiwnbuzq-ea6wWBtKPxS-iatclAFSN4E4unO4Sm2RSIFuAHwPeLar4cYtlp3WlkpAA-BWBww3uWSQklzg2U6S9mCjYROQV2j3Dvrc0WsmDH30_cwL3x5v1KjhjPfXqKcICPeLkHmq5y6ubQ0clkRzE7Ny6AGDZAQsfiLI3Oms4oJtRZ8FhuNrru_GIuAPAjeKuIdmb8ldG166CG64ck8-r1vMJf7wvidMNcJuNQwFSYgL9EgnN5u4KBeEX9uiTpUp7mvQT-xBN4GVy1AybyARSdJ8PynlgKu3lq_8UgZmRLdb_d9U0XpTohFm_aCuXKd54E5OOZYP6qFbQ.qfZOm7Hc0qFQWu7axOs6x3DVPlfqm1EJUw13mo3f9aI
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",🔥 South Africa Women vs India Women - WILLOW - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
