@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-26 07:15:33 UTC
+# Auto-Updated via Actions at: 2026-12-26 07:20:29 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -44,7 +44,7 @@ https://live.msnetworks.net/ptv-sports/master.m3u8
 https://in-mc-vod.fancode.com/mumbai/4250961_english_hls_97d299f1d062275_2ta-di_h264/index.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",🔥 Australia vs New Zealand - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=URC9jHv6oZKHDWxtT0DjP-_WJZmTNy53x8U6r96Oc8MRrUn0lS6zJ_AuM-FqRSKnTUdI90hJDdoxbqtLZugpMEz-xtaWb_qzzS-lTT0OKImsYyD0PowI5EY-TkuTKZukABuXrGWfJXbcXL22IMPq3w.0S-cyjF8NsXpVA5blJp-g35ZwrKQxILmQVSyxZkMCNo
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=Dm2Upa6phCWFQ6Z67q5fLz11VW3wh5ei76EJAxOO3lS7ykNPTn87Qqvluk__eaUnbPE-EWt2SjRSk6OnJm4jR1i4inMgpJ0ZdpdHSdwD129q8wY7VMwhZFJvFC3nQ0ZIPkF8NXF3w0nFLHq7qTfgpQ.wNnseaWnV2PKWS_8JEy6ptsXpxkTSdRrBDysV0tRTTY
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Sydney Sixers vs Brisbane Heat - WILLOW - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -71,6 +71,11 @@ https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Sydney Sixers vs Brisbane Heat - SandBrix - HD
 https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Sydney Sixers vs Brisbane Heat - WILLOW
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be9191d8038f8ef950d321b2e66b8ff4:50b3249bc78bf3e3e12cad256dd32a39
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cy7rslmbf4/out/v1/2bc64788c50048ce9e139f91ec5b2282/cenc.mpd
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
