@@ -1,71 +1,9 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-26 22:15:33 UTC
+# Auto-Updated via Actions at: 2026-12-26 22:20:27 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Newcastle United vs Manchester City - PEACOCK TV - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=3e8b3a1fcca4aea8c6c48af1491554d7:f6a36b2dbbee45ace655f21eee8bfbc1
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/w04adoohf9/out/v1/bdcc6da7ce764c04aa8e00b8b87c88bd/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Newcastle United vs Manchester City - FUBO SPORTS - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Newcastle United vs Manchester City - NBC SPORTS - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=36a385124dcdfb2f0969935065e03afa:ccecd65514dff22eae493b975ccf9a9e
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dx5hfbpk7u/out/v1/c14185a397544650b9761d43ad2e8e91/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Newcastle United vs Manchester City - Sky EPL DE - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Newcastle United vs Manchester City - SKY TOP EVENT - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Newcastle United vs Manchester City - FUBO SPORTS HD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cj9ylmqsf0/out/v1/0ee8b60f8f9f4da2a4ef153a1c5df21b/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Newcastle United vs Manchester City - MYCO - AQ
-#EXTVLCOPT:http-referrer=https://myco.io/
-https://ml-pull-rtmp-pk1.myco.io/EPLBONGO7/hls/index.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Newcastle United vs Manchester City - NBC SPORTS HD
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
-https://chatgpt.hereisman.net/playlist/63433/load-playlist-multi
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Newcastle United vs Manchester City - HD STREAM
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
-https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558720_gqzm.m3u8?auth_key=1798316289-0-0-8d54bfb872b2e21cbf3aae89ce6ad16b&token=118a8572edabb1b3&device=4&platform=rrty
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Newcastle United vs Manchester City - BeIN Arabic
-https://20iptv.s3.us-east-1.amazonaws.com/bein1/720p/manifest.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Newcastle United vs Manchester City - BeIN Arabic HD
-https://cdn.ylpkooralive.online/live1/master.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Newcastle United vs Manchester City - BeIN Arabic SD
-https://ez.romera.site/wwwer1/index.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Newcastle United vs Manchester City - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=AFXl5xvoAAADxJ-TW4bcu4RCt7lzcAkq0pV0wMWCixMzQIjIWnGKxZMO64rJ6lBVZwLmr0FMWRk3DuPljGrN9myYvVB5Wq1HdFY-cTDijrsTqHhQPFLPhDgepCLOCxPn0DVsf_oAAaOHEwvNK1SyVri7Wrzg3-Q4XaFipHnQqVt9fe8qkfVys9zaozWZj36ZQ1QaBKxgGUIvzHy61VrpHvYkmAbQmnzg0_kWEN-1X6_qVje0sNEbdEFQgwZMw-Krc00bWEYYH2hY4FndcLtiDcG9SL8quojHCMmZmFChOswH1RevV8VzOjSrCgGFHP4kSN8IBw12d17-Ayfrg772H2UaKLKmvXVsuv9_csF5SblIA8eCtbGSZT7kdluO0mFUAA1WimlSHfJdeDwGcziqpQ.QhrnZ5J8PhLeNL8yMjvZoYCrTUv6ElOstpkf-734wbE
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Indianapolis Colts vs Cincinnati Bengals - TSN SPORTS - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -114,7 +52,7 @@ https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
 https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/512caa87-1adb-4ddd-a68d-b0f9326e900e/master.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Atlanta Hawks vs Charlotte Hornets - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=rInwNEsR30-6h59jUDqKtiIDSWdcohyHXEM2hvyvNZAm2H9wlLm3DphPzo_l2gntn-u_WuySDkrGipJgRlQaYzmNE1LUGMJHu4R5zu08pNRCO_8kE44ZtKT7p5xptOGvuIi7D83zEXdRQrjEVNBwsiXPvdLJGmJTAY15t1JWHUn3sSNhI16L1xj4qtPpgAuNyLe2GfmigVwEsUjBdb7KpIDCkfg18sGk5RdMm8BKEQ8OnBronEUvOT3OZMzf_NdALiMUyGN8jLh5FFJne6iHAVe8UByCSAGwUHf5ot8nMJodB6c4QWomtvxF3avunIZllvP3GvMIU_e7ie0azfdNWcS6W8rKncWLbRpxrz9TuaxeYmpDj4VlM81frvVh1pWVHukaNGfip3_VJeN-GVFsrA.BwG4WaIx15ydyTV5F3KS5v_KkUxFt70lyO8sMscPjJ4
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=E8tUTs1dMrzV5wj0desqABDlRb0Vj5D9upM_cwplv8ujj-BWq_MLOguQBumXt-B8XzNrdKJSkOi0wVQn_rKDA6f16sVn_7cNEWiHOT0BgO08FyLghVhXXN1OKPFZngaLanvwViB_ip9uVThus-XtUgL9mXWF23rej46HTrzac7-eJdlp4O6Qf_soDKd9xEMgoErbDjoPvkhT1YieKHYuT8GyG9ykPlvEqcGGN9WfNZcdbNbYRDG00ntBN_gEuWqAVRfTa5_ycfFBaK4TS1I12xfzoQyn7poDtDFl1ygCzseQddqmEgtIg8Rq2sIuRAoT5cpMxF8zjBtlA3ppiJSNk_MSHMXuJMn4qS08Bzq-3uNr_UGvcA3PU-Ug1jdrJv6sJa7r0oN_qzJ-_p2MzetVQQ.3Yv9LafvCrG8FzJug83WdMDwaE1o9fNA3xh4yzrRcMw
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Utah Jazz vs Indiana Pacers - SPORTCAAT
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -122,10 +60,10 @@ https://masfi-tanha.la9730137.workers.dev/v1/play?t=rInwNEsR30-6h59jUDqKtiIDSWdc
 https://live1080.nyxelledgepipeline.com/live/channel27.flv
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Utah Jazz vs Indiana Pacers - Live TV Live
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=mFLGwQZmNuVO6TFBTjlip_e3LlOnlY_1XPxAlXhXUEoMTdMOdyTFmFoh-qfIi-RQ8xcqvYpm1UQM2vvHl-HUSMY32b1HMgIGAwVKemcKrNxtvOTWGOrRzUtx4AcVgx8yhidVMo1NUvO20Mq2pWusXVqKQGyB21hJMyrsdh1m4rKVePgjv_Oh9AJsIkfi_hWDiy9RpydQVHg6M_VH6W29MvteU4bovXzifycMtcrBBK9VeWEryH5DadHz7EIfDfTm5QhAJyS5c2ya2IKMCJMMSOiL6zhiKqrZMs2pHrir-IvwUtksop5X81Xhkbr7rJcO0Uu3LP4zHF2zw-p46wPDbGHas6A84T93DGCGE4IF0uo-O58zsr7HVrvcCPAxE2baZppWYIyVoUyuAjtv1UhN0g.E7qu68qgqz1Naq_0hMrMQ1dOJWy2DF6D0Jq8HXF1RlM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=Fgdw_DMJfVB7ihidomvKLFJv4fRDETtUziKP8OT1EZ_1YN-dihCSKFXh5dj2hLAhyVMp_APyMtIZgR1XwkzrtOFsw0_Uz3aPljOcCNk30y1cTssgpuUANlBlpETDHlIspsOnQEjgdQWos7wP9YJ9uV1m7aOgTiFmXFJCBJf4VqrohoAbcIal57_D3Bwe6TthtWkoTvKSwxGJ_AHwgi3ZUU1fjZKbRkBjO-5KU9ZNrz3C4GgYyNtG1UaLAml0NFRNZHkqK2wHRZnFU5OmKADWQ1gWhEgRA3Lo3BDZynA_uEagHhbMa7GEjWvsiTDGr-xtRDfbc-TQAoVcVcRYrKoM5WUiRun_muqHbLl2cw0ABEg4ov3mZx8lswfgJR0LwZtsVUaQzGGS0vbL_0PJHSCvyw.-Uw57z1xM8czlwcqZYwH-98dyq9HtD27PM94r3mcCb8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Utah Jazz vs Indiana Pacers - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=1Vy8wP4an2lbLid0Rs0ew4YI9JiK43z4IzYl27GIJAtr_f1NI0ieX7KhMy73Y5TQGV0zDQ4zqVxKLaQG9J_HHtdS3-OwLZ8Opw4q5zis8LbfcUnzokq4VP_aA6r5KFW6tXGmvSqDWcsqi2joryL3tCM6UHiedgx4vsq2Ltxj7GGApQj32ZBLCmdo2njcnQ9vRDFuoXLz80eY7EsHFRamxKGHnNmv7RjNYeM21x4RQdMDakRTwURSo8KrVodhFaCb4UTPs3-YXrca4Z-2HG7Ymn5AHLsog3e11pdkpBlNm34kC9NywMSqSGfO5aE5g8dLUkZyWP9Zu_Vo7LoSU2U3utO59zBVX3yFhHols_npNHi2WNYmyp99gqdUAnPnm-2HPAjXkTZmAbWgb8oieEhUFg.11OxhutywgWh9_lP6DkjLLNQLf_JhANErO75SoY5USg
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=f-hFFrt2pLC3tDFsyabaUDkNwdWx1McpKXFnrTYuIzyMMo3oOTmbbEj5Rkd-MnoEXA3MG1cPik6yZV9JWQPCRan4NS4YnW92Dp1cs-SfrWH1UggaQH0S2WydnNq09Ti5sNMo7JYlH8KojDsMRBqKGF6KQxT9qGQa-BX-EkogTsIOdPqTcE_5QVIhDBPfMQeoPamVyvJpglcstQDAvaEQetLUgsDqkJ2PKBRwtLEIPvoGYMWEbUeyN8k5lbi8caPflxSkIAZy6W0Sq-ZJHLLLFM_uG9C-XyRzSaeNAy6HujP9uXAt-qwFd2FS7OOSagm0pNnyQjwVD20zMDC6zVC9V1X8oL1WOVaZYBRIA7dpLPW5gqBN9B-wQoqjfduZnJ4X8K-LzNR2OiLFLUQp_vB-vA.b11RGPKFechXCBKge2MZELz7AqVjQNhMREkMgET0sWQ
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Utah Jazz vs Indiana Pacers - LIVE 1
 https://streamer.st/embed/nba/2026-12-26/ind-utah
@@ -137,7 +75,7 @@ https://streamer.st/embed/nba/2026-12-26/ind-utah
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 North Carolina Tar Heels vs Illinois Fighting Illini - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=lJb0IAOk-ODdHm1AMNnqPS-xveSe_d4pHs3wuBZwSE6jkl9LPmJ7kzAuYVdqt6KxT9rC3F87MMCJGaRsXcC8R7qycXYR5vdbvRBQvvTFH-iCBaidFYfIy0Ed-g6Blk4L8jcI7ohn9-TSub_Ljmgl1WOvxHna5RBxpCvPWboqPyEKJVe5qBh5KO2xhNs_O3074B1-z7t9auH7t_inAciY8xBGaN68zTJbuvM8kTHq5xgrZDGf8uQ9WI2KZ16HuF3NKayg9fXVQRrX6fSg36b0OLRcPPkEVkKbwbwK-QUePq3HialBnQqfkbYbg5mvpGEMhm8ZhZcesNS_W-BgLfS66g8zqqy85GSZtaMnacogIEYz_uMj9Ko5BivTOZyzRZLCsZp5s6Jn7OE5RVlY3juSrw.EHCWf0X7SQGQA3mpHAkYmx5DH85d5G7VuGVA2mpguI4
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=Bo02h_6Pc19cOENtemEUPFb6XVR8oSTBlKKScyZtW1l_zU4gvjXh5AHA9ZNizRopEOclCz-qoPA8rpazC6Y9xszDeM-3Wf_gGOeFvDjZlf3K1xkRNrKNy9EbWnx6x12YIG-U4UbVVgO1nw9sNlK8E4yMV5aK5QyiEi8Y9a-ul80OA4jomX2OhKky9m45Plq12-7m0TcgaL2RYLrOnpgXH4RCfh5jyPsb0XEKTdD2vjA8s7_qEtF79m9n-aoF8zGREf84OVhhXc18dDCJSx6xI5n_pumdM1Fm9Kv90_afvZqnrR52brJ2HiYyam1mtXcRb7XI1C1uz4kJNLtyxDOTS2BUVha8cyBRNioNP4PXn-sgRuoHPjJhZfytO3C7t_qFJmZJ_bKi14zdhSp7Zgireg.9A0Sejpmu09gRpM30-fxpGVHmCwg6CPXW6unLS0hxQM
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 North Carolina Tar Heels vs Illinois Fighting Illini - SERVER 1 HD
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net
@@ -148,7 +86,7 @@ https://chatgpt.hereisman.net/playlist/63434/load-playlist-multi?&.m3u8
 https://chatgpt.hereisman.net/playlist/63428/load-playlist-multi?&.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 Pittsburgh Panthers vs James Madison Dukes - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=g55MWlMrOBZNGpKXCqvjfFcEuZ_8OEG1O8XmCp6cHsaGPIE_HjnQHHyfS3dg-DsTyEKfRDsodjjs3S9oOlO1sdiiRLxDZqGc1n5SkTvUNuNBtxCg5D9HJHYa7vu_1skiYhHs-Zz3_Fr3Mc5nDBEp8RkjovUGc-XCMc4rQsHZaokeTQgw7u2Jm7FtBAbIOyG02hDItzXObzh06tTBVK_KljyvRJTTfVUmmWjh4yhxoyc40A-AwDMS2GX2WaXJpACiYtW3gMAL2IuihGSY85vYGF2sSnd1xeZRV8WpLt0zPn3TJM8HGtFzjVMlypF-aUdjjrAx9ep2r0eQE0jFW8nhgqMyVkNg2zvvUUXBIFB7IqJMy8l1falJfto4qp20OnsjhHFhlZX0rgYUkJxeUTqHug.nzYugNJTI1HyogfSI_19QvIFv9746llOduD4TdzS7l4
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=bGo55P0Qwgyyg_I40viHqtByq7kOfxgQfIeUShv2z7JB6jYOP-eHkGr6fRraZWitIrduzbyy8HF8SYaiWicKCbbGhHNhN8UCclD9NvCaAo8623hzFJiQo3kfYPJbh1TV3oYyAsFlBjTKwPgQEjZXaXDmZ9wbBfcd6tUccs2VLLnXSVki2lTWAKHPq6w1o8z4IEeipLDtx1fmdDe6X1V1XSnMca7RdNrH4E3P7C6Ln7wuRrstR787kVl4JSbwsJf0fcEmEXo76hQCbzuVqTlBy8O_5eOYQ3G7e0GIWFgflbCUmGW41MaVFv-_pEea4YUh3qs6RimelhH6UFFcbNtL4bVqiLrRlCMAl5d78-2NRYKAFrUrBF76Aox_q4_tfry_FxBiMw3xu3MKGJI2U4_IfA.ZTa3W04MF4sIeYuA_1KLOkT4icPcLYEoIKftbwXG7iE
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",🔥 Sweden U20 vs Finland U20 - FOCK SPORTSU
 #KODIPROP:inputstream.adaptive.license_type=clearkey
