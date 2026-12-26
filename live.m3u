@@ -1,167 +1,42 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-26 17:00:35 UTC
+# Auto-Updated via Actions at: 2026-12-26 17:05:24 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",🔥 Blackburn Rovers vs Birmingham City - DAZN SPORTS - AQ
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/424/image/dark",🔥 Bristol Bears vs Newcastle Red Bulls - TNT SPORTS AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=9f02dd497f6e9000b8b3071ac67a4569:7f17f32cce1c034c543894fe57f3e0cf
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ybshfot6my/out/v1/52c57ce3836e424586019399509bcc14/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",🔥 Blackburn Rovers vs Birmingham City - PARAMOUNT+ - AQ
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/424/image/dark",🔥 Bristol Bears vs Newcastle Red Bulls - FLO SPORTS AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=2d3233004eae0b1f37014361c91e3fab:913d93a33feea22e91a67f2561540cf1
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0yj34fcf1z/out/v1/9ce3b61d85554af1b728b379a7c380b8/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=7b87c59bba50e62ca4fef8ba2f79b99a:417b7577df2477d1842a4bb9eee852bc
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5sxp9uvyez/out/v1/4484a71af5204219a7881175306e68a9/cenc.mpd
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",🔥 Blackburn Rovers vs Birmingham City - BeIN sports
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/424/image/dark",🔥 Bristol Bears vs Newcastle Red Bulls - NOVA SPORT CZ AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
+https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",🔥 Blackburn Rovers vs Birmingham City - HD STREAM
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
-https://rrty-sound.hunbiad.cn/rrty/sd-1-4563768_gqzm.m3u8?auth_key=1798297737-0-0-84eebb92fb0e82e68b15873006a65b3d&token=5cc4ff650df5d4f7&device=4&platform=rrty
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",🔥 Blackburn Rovers vs Birmingham City - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel9/off-tvc?is_off_add=false
-https://live1080.nyxelledgepipeline.com/live/channel9.flv
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",🔥 Blackburn Rovers vs Birmingham City - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=s1snizgj4Qm-JkLrYtAWmrgVWq9rOrb5dOw9uiK6WEAbQTA_-nJnhQSyylChbB6dEsjlWJVQsnnuS4c_LhgMa80MZPAGhrdYRgDsmLgGQQ4dKFG5i_u6RxkH4mdDUOVrFZRQyNo7jrlJo42pSMKyaVTWIiad2JYjM3N1Qa4dhEnycW80jRuAd6MRfcbDuDtuJ-FKIR8Q3hbNZ-7aK7BgYojR17NTiHPGCwDp5gfb4pbLJI0CQxtYflPJw2yWv8El8RPKOVuYitKvWgeFQ0-AYzvmx01f9SIfOqpSDxa2Y55iBjw5dJYio3b8Br3s8red_dsiYyglJk6X2MPGwyNE-acJmSxJwAJ5wvCb3jabkJ0vE1BdsOSZALUJqbTqRbrAFB3-wmEx1qJ1epFxWq8B8A.Jj0KZlX9u-w31o_OEfVT_CIsUwp2DnrY7PvzjzasxAM
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Ipswich Town vs Brentford - FUBO SPORTS - AQ
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/424/image/dark",🔥 Bristol Bears vs Newcastle Red Bulls - STAN SPORTS AQ (AUS)
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=73a998b36bfb6837c7e9a4881703f4e2:4d8c2ade1b96c86bb5a5c3d8c562ebd2
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/59wbkak6fy/out/v1/4da9b7d2b1414cb28afd976da2c3b840/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=fdf6f3290a623b4db172e095d7f76f3f:9b9728e7c704fdba3c6b8acedf3bbec5
+https://akalive.stan.video/out/v1/live/live-7472600C/CENCxALL/timeline.mpd
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Ipswich Town vs Brentford - PEACOCK TV FHD
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/424/image/dark",🔥 Bristol Bears vs Newcastle Red Bulls - SD STREAM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=U80z2aqKFn337pIFFli5z9rMwG72oZ7F5Nnevu1NWV47CFsBMaeekb9ocCXZQFpsOjHVXKkVDHsFupxYWArq5yABiljix3-xevmXETrAvfEXt-QjMeUZdsUaqec4gt5RWg2X17CkZa5r_f3W__XzEAN68nnJDfQdPowOqX-IIKAa8SaAo50koNxAMOmpXhx17btb2hJ11FF1jJVBFxdXz9sNr9uJQrpRpnWqfhwcME-bzE6gxkTaljGHZiuUHCd3gk8_-jwlDq3IEI3_X2ElN8gT7PHU84IVDMX36w1ofHGN7EDmgE-mbahTlP_KVl5H23s0hSVdvhuY30tYiv19idGWO4viEs9wjcXvcuL01VZUYARoD0K7SLRjJXp4se8XfXry_w4sp18oqRX-lsvoSw.B93whEkAk0m83C6HC-7Sgf0036NVltJRIaVjQkz6Xt0
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/424/image/dark",🔥 Bristol Bears vs Newcastle Red Bulls - TNT SPORTS
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=775ccd983d9c9836c098f487dea72059:e20cae91a855a9ecf63cde1428d76d34
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/yyfh2mu9c1/out/v1/1825c3132a584ed993356719bf603022/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Ipswich Town vs Brentford - SKY SPORT PL - AQ
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 Northwestern Wildcats vs Virginia Cavaliers - TSN SPORTS AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=8cd50695fb14e27dfd8908637f1da467:2bbe80619ec5e303ef1b79781bf3b757
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/hyp8tlzaqp/out/v1/995e12d465c24be991d3be61d911f3b5/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Ipswich Town vs Brentford - HD SERVER
-https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558714_gqzm.m3u8?auth_key=1798297487-0-0-a2abc67007d5aaf6bf93838df781b894&token=467fe22941f8c56a&device=4&platform=rrty
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Ipswich Town vs Brentford - LOW SERVER
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=w3YA7ioJdmI_5MaVbjGhFK7a2zgwvTR82SRMuvqI1a6EIwJ2hT4nHgSKhJ5jTWli9gmDas6SL5MVaPROBVuGt7m6hYLDVGsJ51ObU5wN22QWOdigADTTUAPTtnElyH4KBUDdj6iJ9YB92KcFaJfmz4on7k6tXQB9kivtHcu2qkjG4eKdloV8eG3yVp2gAAZueQODs_LR7oKB9ET2ru-_ePYkDcBQcaiAhnrHB0AP933N4eTmeTeH_SFnJMTxm7BdTjgoHiwq6Q9JVUQvrhEDvK4wvvsgZuyaUSFjkHP0ZuGOXPRnwuqPiwDbQCKV-YXXnlrh4qY25pbPTWNBy4WqMQYN1KRuFlc2a-zqwIc1nKnDyWXGLtFDLNfLozpgYLN5LUKdq5f7v1x6o3ycuQ3ciQ.ieJco1ZvK30SddUD3fW1snZx-zz81FFQxXsPCZAIneg
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Ipswich Town vs Brentford - ARABIA
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=jJDbXRH7pmpNTS6o1wT9-ZfNUJj4_jOZ31DvMNZyk95nNlx6OqAAzragAFXxt6m2zAnHISxr7O3GWUxkEGhcTSLfGnkrOnqjv9sbkAAy2-QwZAJeMMvZkAoR5hbfxBo1yAnQlfp7ka_jM70DutsvYQoEwBbiexpJNxL7VDuMDDo.Up3zzik1llWBXHmauOMp428CBSukRH0sCN-URuRd6LA
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Fulham vs Brighton & Hove Albion - FUBO SPORTS - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cj9ylmqsf0/out/v1/0ee8b60f8f9f4da2a4ef153a1c5df21b/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Fulham vs Brighton & Hove Albion - PEACOCK TV FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=9c3bc2e311f400ae8b6810080765bc26:09d3d16d53951a942a898194e921b507
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/5rs6kaxieu/out/v1/5939bddb7f5e485e900dd400ef29169d/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Fulham vs Brighton & Hove Albion - SKY SPORT DE - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Fulham vs Brighton & Hove Albion - HD SERVER
-https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558826_gqzm.m3u8?auth_key=1798297487-0-0-29f42404682eaa088eecc67b930e3db1&token=c8bae2648bd7f349&device=4&platform=rrty
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Fulham vs Brighton & Hove Albion - LOW SERVER
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=5c_bio2yGfFij_5QZG9A8_wMV3XJRsx_uvfqset3xjDhaqedzY3WXQF7FKozn2fxGbLSSJlKVd2_KE1WCYQxmk9R_8D261OuaIdH8vNINr3HJfSNoYV5rVzP9kFFk3QBXKgIUKLyfpVezmdq-VH1l1EYyUwoBzeuKE0kTO8uavwQgh5s3VpE-l1FoeJ-2bTZLr6Ba-ux3lWeEgChNeHoDz6ODMm9YQ8idgExoRLusOdjGBd_JLFp6XNYfUnIBIqBa_BStn4QEGxsrZ3xFkMGKlrXCumd7m3FPqtOeHd2iMbqr-4cVJBXVdk2wA3zAQjzDtGtvpZ15nHXb_LuiEUjfVtBRb7aZ_yt4cobbJXiI30GEw3am-ZfOd0Y_-Awqh4sxv4y82H4yk1gOwMo1TIF5w.CZso3M8X6eZhX_FHZ5GofANFdwu0WaI3R1Fnimix3o8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Fulham vs Brighton & Hove Albion - ARABIA
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=wN6JVrg5XbGUe2GJqH2thahfG2MTgCITGa8aXSbuI-x1x1Fklt0FU4uqspC4JTVsczr5KK-CCpRiWnahNxIc9G64WDlMnBZpERQJBTop2yhXeMKqEfRB71D1xpBabHmGDEEzdb7qo0ccI_1CC6xR7hQZyN15QemGKy7yitZdshg.xIaOFy-b-GM9_Hp8cUUCyAMzKvTMugGSRHdnynd4gSQ
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Tottenham Hotspur vs Bournemouth - FUBO SPORTS - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=3d43caebbcf1955df3349a72ff957212:19633621b98109c42cdcf82f56ef3b25
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/jeqazcoofp/out/v1/00d2828855a944ffbbdc15232c4157a9/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Tottenham Hotspur vs Bournemouth - PEACOCK TV AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=3f60c7d16722477ea30e2c06e2a6dbb4:3ce4b95b20bddf489fa3132865569c80
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/t7ddarghv8/out/v1/74c3d94f99d5471bab0dd3017b28b9bf/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Tottenham Hotspur vs Bournemouth - HD SERVER
-https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558722_gqzm.m3u8?auth_key=1798297487-0-0-6ffa9132cc0b2e3520beab25bf6716a4&token=3f55d82f954ff476&device=4&platform=rrty
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Tottenham Hotspur vs Bournemouth - LOW SERVER
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=4ai9GgKPlCSuinwKN_xVmDHfZqxO2TnsC58Bz09powxdiIjzvvsCCYubXtvLbSCVdM8fD1xWjqDhoY_j2gSESijYJCzal9VwuEKiZbo_L4DCjPLkyOuNytqCs1xzZViTkk1Y5gNfXCM8aIGrOQDpZ0q8QnLv5aT_T5qtSVcskbNZyaoomELYSCqvOkF2ASi8qip13932gk5Cjj8qLpb7QS7DOEbJnKadWHn-IK5s7rpzPzPTcVpZi3S5S-VFEjGqM09Hg1gshIMnaxEv1zw_rcs0FSLlhENCnttJgZ9BAu3jqhpgpQ96gFKN9jxKI2cPJdd4Yo0YLmVReoZSz1QPnJvUICIYpfhyJeseAfrQRR4A0ymCHcqpDujhihs6SL1u9We6czqXmEvo6BD9JFPJBg.1fzQzHTUUmAtDv-ES1ZdKvtx9rH-0m9CP4RVWN2XBBI
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Tottenham Hotspur vs Bournemouth - Arabic HD
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=TkxogtEzsTyCVQa5uf1QAVUH0FH0urmw882uuxIu9AOGrETEatEx1GgMe-g7d4cMcrdrliwsHjIy3pwNRuu5heenjaBVQ1U0J9HU_WjuVFa97Pud3cAkx4Vn5hdxgPF7fq4JOo_hSZcZ0U7Wk9iVnVETw5nHvrolDh4qFU_5Tr0.fHFH_FdGvRzu2eOcP5JM9W0jzHPR5vr8LM8trYWZkAE
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",🔥 Charlton Athletic vs Southampton - PARAMOUNT+ - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=2effd0f2277f5c7df0c163851a9a08a0:924c9ede09c42f89f7be983537c0baf3
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/8pp9irotet/out/v1/cb2daedb3b0545afa81b7b27643d3758/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",🔥 Charlton Athletic vs Southampton - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
-https://rrty-sound.hunbiad.cn/rrty/sd-1-4563770_gqzm.m3u8?auth_key=1798297737-0-0-6254f20aca1e9bbf96f07ca4a3877523&token=66bf43ee62c9a31b&device=4&platform=rrty
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",🔥 Charlton Athletic vs Southampton - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel12/off-tvc?is_off_add=false
-https://live1080.nyxelledgepipeline.com/live/channel12.flv
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",🔥 Charlton Athletic vs Southampton - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=6_qL0iXYApqyQNM2vG5B9xHQqqE_oOoljigUaUOh9mWn18rlzAuH8nh3y0kAT2-WwcF-5QTaIxvlGeeYXSjLqWRdHnN3do4M5jns-53qDUJRbTDRCkc0xT_lhNYvNEDQryXLe0dAJy9VTS_7TkwzbtjTkO53K-G_TZbqVcrK9MiKVNP_U0ve74PGtTHupFtJRiQAO0dXYwJNpiOITDgM-sr09YhFZDBD5nJbQHMRnfnkAgm6aC-M58mRmFpzr-JhWUqaPXMLff2AaGiDf94GP24c6sXubd-qpHwtN3utp7qfMhPYxWNMgcgxz6vw_z2pPbd_XVQxI1gr9zmgAEQKXog4_Wi9zrRr-C81ZT2CveqlmaGTB41ogYfmWdkgH8Cm61owqjHDAK_NezmZ3eZDgg.mYlQjFHDSI97hXLB9M6Gh6KeRrtAEhbGjcrMAxk4R8c
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",🔥 Stoke City vs Wrexham - PARAMOUNT+ - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=18f0f873aee3e0816f0eb6f89ab568c8:65174435c327b22e4bf05f96a0a854b4
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/dyexo9ib30/out/v1/df95e8d911614b95a2ef6d0d9295c43c/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",🔥 Stoke City vs Wrexham - HD STREAM
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
-https://rrty-sound.hunbiad.cn/rrty/sd-1-4563778_gqzm.m3u8?auth_key=1798297865-0-0-5010856911887f48fb5c2ae83c9c1ce3&token=766a05b007d6ff50&device=4&platform=rrty
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",🔥 Stoke City vs Wrexham - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel22/off-tvc?is_off_add=false
-https://live1080.nyxelledgepipeline.com/live/channel22.flv
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",🔥 Stoke City vs Wrexham - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=-1XLOVWblfCqqFvDKHEEQX1E9VDFMEU17ZBN_HvR-VFs98YpAiKUF9xfT7MBhAHoFSkecae7r9dMmncZU8FvnrqGwbEqVN3yH0azTw4-VAt3z2z-3UQutSjP5RrYstB4SQLarj3IFZTi4OSoxXFuxqgbpbqgosLDF1BwljAuQ0kX6jUMxqVrYn1U4ZIBJUnoJKYFaeBWDz_vYLvBMLa9u3-DnNjJG-HWDKCxvBWSv-3909NvSyLA20Tdf7eC8HghaMCGMIY2CvO7Whrhs7D27GZ4OAFEJe7fVGCo8XdG7o9GR5lpXUN6fNMeGx0RV1XgamdkhicGSYoHnD_h26pzC5XPoOhZsAkp6ggrlmro9Oqtnw_uB0fSTPsPRKYYoyozte5NnmbazYGadsryynxShw.lSkTHrGjMMJd0_l9SmV-N0ROWWypxWEPeeoCoQvnb7A
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Everton vs Sunderland - FUBO SPORTS - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=94c3a67072b83ba8d534b07a02847522:0f72e415a5937a8002dff48309d8f40f
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gmtva6tka0/out/v1/4379e830995b4993a974c6cd682b8b54/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Everton vs Sunderland - HD SERVER
-https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558704_gqzm.m3u8?auth_key=1798297365-0-0-571d703857f72e28aaf97319db4ef34a&token=1862732b68ff984f&device=4&platform=rrty
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Everton vs Sunderland - LOW SERVER
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=b4OhmFKmQj7n-SJh1lDHo_EVc08MH3WyKobJPkn-BKgw0VI-EMUMWSPZY7dLtoaKCIBYxlXjPMBuaSs6ZpJM834gu3w-CyN9SkgXZHbVjm2RHACMVv7NkIVXilEFpaEq7Wk3WfEsPTJ3r8IOJlAo-5JLej_sxiAThjAxuFqDu0ntp786zPlk3tdgFTaD0Fm0qSYCEuKZYorKmVjODF-pX7RwjOkSQGUrDUw_P-6xyYyHD51TigVEvYORHIiqxtlb4mniFzr-u4rQO3-LNksKPYYEhsHMYHmirRKNm1uF2ZUkIANGxGURMept4oQNS-eSrTrFoYaJJXdeeK3bihpWbLIWKVYraLOL9ah2ABADyVHC5tmg2y-w3qIhWxUtp5vF5eAzFDfMfCihbhMgEJF1bg.s35IR6MGyX4CMemCEAT-QzqbPquvqA_DMtm2aSrtuUI
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Everton vs Sunderland - HD STREAM AR
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=oBfBPUF8odi-3HOoLJH8r_VB4LVhNdE6q5hF6Dpbka2kjDAEvBQB86va7BxrfL6HKFmtCMv08853TJtGGP5iuL8cTXCrapWg1an0pIiiPIKoLLtoBJM1Std2EhhBbZKcdqAkss6Fax4CJk_UrBUtwnT0gNGTlpEbFViMxSE-P5o.uMwlMOzpl5QRMThrzNTxtV4NF5pJPfIFAmvgB-FVM1g
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 Northwestern Wildcats vs Virginia Cavaliers - TSN SPORTS FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=85b277daf5aae05833fe43a68f587968:d52d7e9bc0bcd98787efd547ac91eca0
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=66e14add60c30be992503fa9a0ae5e20:8c736ae52ce3cab1e918d5f9e8ed6c62
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/5xrogwf1bx/out/v1/d67356c474724ecc9ced667c7630dcab/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 Northwestern Wildcats vs Virginia Cavaliers - SERVER 1 HD
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net
@@ -172,55 +47,27 @@ https://chatgpt.hereisman.net/playlist/63423/load-playlist-multi?&.m3u8
 https://chatgpt.hereisman.net/playlist/63422/load-playlist-multi?&.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 Northwestern Wildcats vs Virginia Cavaliers - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=_Voa_K9G4KIZhIfF7GBZtbFsXKIVYgHmLcVPiM8-Ju33YMpZK0gfaGKGX6-WFzCafIQE-2nxN6Pg1jXKfQgTK1ZiMWe4QA3BKxKCV5hjbXmUzMzOK74Wh4twawHyJcaVJ572icZbt5zft3PFXkyp0NxeFDsbpa78ewvpD21vm874h8slQH8SOzOQVh0dXYNioTsFE4XCsWtJUGRW83MwRqnjh2LEmvnZP6676M5gGjrM74SacsJp1UV_zoWzf6e3zJteaODlC3GPQlK-T2luPPwlt0pOgg4FI1fkQ_lyGF0bsT7G8EKWjynb1a0_n_gnHIq8tHMv9Sxu215vnqrw1ojrufBsFbuJnjuCIsGBfx9pHlCOoJ8e_n611g9ON9T-Sg7LRrWaFnl8I84GaYU3uQ.MgvIi9X2Bz2IyXKYAeMrgtfIFddeVIth0p_rjlehhLM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=hnbLd5GAfOPRav-iAFOz9t-PBhkbA6zmlATqnb5K4RTfN6BQ_gmXZE4hrMGyK7EQfugsiXmAhIYXXPv1qLKm18R_chMvGYIDhyXijIC8opcBZW0lpR24qz5E4B3aCPgXgx_NaxkEGPOYGXwD0CdyuqKLfxPDgvyjzYxsHLVyH3jCB3mrVAod-k99VWb6GRKK8zFoNaNzKR7pFHvUBXDFCKMoH39H0ude6bNBK3cb_q8Evl4ZM6g0Mh7-0F99tKg0BnBRBm9ScOgqN3Hd2ZuLW1RjZRUo309n6GCpQuCE7rYkjAUX_Xrf8PETiWwvKNu2IvYN2U-i1SW-GTi96Id7Zo3zhn7e4ImBjkhHyP8uHYp0LE-f41Q6Fujx7WHdmxs0Gmy6AoVwoucovvQ4cngPHA.4b3XfSR1hz4DN49COU7-DhHHu5D7NkopclcwzgOPn3g
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",🔥 West Ham United vs Norwich City - PARAMOUNT+ - AQ
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",🔥 South Africa Women vs India Women - WILLOW - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=695142c933df9955483e85ffc8793c02:296ce53977fe3bc8e81d0bf08d299f0a
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0kuzxm1ota/out/v1/dce7c73b6e74427181bf7ca3580a8045/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=6aae9035faf4700825502bfc62710e91:6a4bc098e43a930dee0dd1cd71fcb630
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/51refcnnt7/out/v1/2407a2939d8347698554a169046d0b08/cenc.mpd
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",🔥 West Ham United vs Norwich City - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
-https://rrty-sound.hunbiad.cn/rrty/sd-1-4563776_gqzm.m3u8?auth_key=1798297865-0-0-948bdd0bd7f0e279e52d0ae8937e076a&token=1237314290e2cde6&device=4&platform=rrty
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",🔥 South Africa Women vs India Women - WILLOW S2 - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=6aae9035faf4700825502bfc62710e91:6a4bc098e43a930dee0dd1cd71fcb630
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/51refcnnt7/out/v1/2407a2939d8347698554a169046d0b08/cenc.mpd
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",🔥 West Ham United vs Norwich City - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=TQ8-FPA7mVgi8bFJtZpfFZJaNXVG2iM4V0ymyu-HcYkr2Q7-WLJxCawZRzbAy5ICkaeMMNwo199ZkSnhDH8jDjJfdkChvCPT6jMiqQHti_Mb-cXBJSf3c-aBOd6zbeD4o4XgSd3pDls58yy5YcOn4AQKMJ8IfFUTeFP4KamnUnx3CZ43-1_DWXcFaoBcCFNl4ArUJnhCMz7SZ7Q_fsSRyZEY5p6yBoS0uf-JxYowV9ls4QUb8Rqsb9VEjNz1C4EDnamgQKLpdCOI2NBL4EfhjEWE4wctZWllW7qc-XQShViWYi80sEm8nqca5uREFBojDUbJxDHuMOyxFk2_NIbVKnO0_2la048WMzLlCZyakaDJhKVrr9cVm3UYu4t9Pw_qN8v7T0rDhSBSr-nO1o2-UA.abG1_ocFMwMpS8G2sonO_fexm25-YuC1Fb_Brk5Z2-s
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",🔥 South Africa Women vs India Women - A SPORTS - AQ
+https://live.msnetworks.net/a-sports/master.m3u8
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",🔥 Lincoln City vs West Bromwich Albion - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
-https://rrty-sound.hunbiad.cn/rrty/sd-1-4563771_gqzm.m3u8?auth_key=1798297737-0-0-2340785160861db6e1d5f123f4f740c0&token=3524ce5c242674fb&device=4&platform=rrty
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",🔥 Lincoln City vs West Bromwich Albion - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel8/off-tvc?is_off_add=false
-https://live1080.nyxelledgepipeline.com/live/channel8.flv
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",🔥 Lincoln City vs West Bromwich Albion - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=U4I5rYvvFyFVffx-Bpg5pQjW5kwT02NpvDBTbe4S_4SbkIQgLy2dP_M0Z77rvxQ6DFsxUPz_4ZBmJ59c5ec3gy8mp2_9kYk0J-YsR53ffOnbKO_nHrWVPLLw3CqMmhkL2kqElPFDg_6KQnfJwBR8EDLGojLAJgUx8r3VLNjDh0kctWN1M-zR_kVF5EHAqLJMmzYWYKXOmn4NY1mxdvW-P6sfnqAGefJCeIucIaO_nM5rOCuWNtEkZJmRhR1oZDWIjJSrSpajNVu0DL1WoiPpidKheZBsgDanvNaFxyZxlk0nZaWUbt3aOi_3Rzgq4DpESM9Onuc-ysT5aVFku4tAyUTUCKyYH9bKO4pyrDdIQlyMelNuCbzolKfkW4u5mvKOjcgYiOqqa23D9jYQweSZPA.F67NjtNizDgLUeroy9caC-KM0PzH-KxPBq8poB2hVms
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",🔥 Lincoln City vs West Bromwich Albion - HD LIVE
-https://rrty-sound.hunbiad.cn/rrty/sd-1-4563771_gqzm.m3u8?auth_key=1798300128-0-0-b298f328c3d477e9b0d087df37642343&token=e29afec13bc283d5&device=4&platform=rrty
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",🔥 Preston North End vs Derby County - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
-https://rrty-sound.hunbiad.cn/rrty/sd-1-4563773_gqzm.m3u8?auth_key=1798297737-0-0-807cff66d7faa15020ba47c7f56edce7&token=00d77089a01bd4ef&device=4&platform=rrty
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",🔥 Preston North End vs Derby County - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel28/off-tvc?is_off_add=false
-https://live1080.nyxelledgepipeline.com/live/channel28.flv
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",🔥 Preston North End vs Derby County - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=OPppoRJN5zE3zpW2WmlZRMa_DZy2OhkYuLDtQWx4HrHBYlEV4_6kr9wNKdOEJPAnqE2lJLBf7SlhernizzkyEYc-EwJES57YSTs79ShOZVK1IVfFy7336jy18nG42Z-71op0WHIgliCABtVoyrSDUXsB_OPgv6yzmKwaR1lgInh0gvPE_RT4ICW8ABxSEajUupS8AznzY-Pi715BpmgHAOKJCpPZ7BXhv2N2kbRtP6sRBabixvksc9t-NClxW0ONcmt8u4bf4FOw0Fqd5vFQLE7fEyz0YWDxOhqe8na8O_x_YASwBLlJBzvbYyuDg5mlr-ByugHZfUz-cMPRl5M1lO8pIqJVm8RbGN_pU9Nxk-15ZvYnQburxE4I0XY4vBS1F7PaAeBVQASUT0zDl69i3g.-DorbJe942upCUYBSQkK37RimczDID2b-uDCogO7ncY
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",🔥 Preston North End vs Derby County - HD LIVE
-https://rrty-sound.hunbiad.cn/rrty/sd-1-4563773_gqzm.m3u8?auth_key=1798300128-0-0-13a9275dee31867ea5977d14834a239a&token=8a12762524b4436b&device=4&platform=rrty
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",🔥 South Africa Women vs India Women - HOTSTAR (IND)
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=b7cdde012ce04e90a08b90622e020000:13603245acab444faef6cab5198de55f
+#EXTVLCOPT:http-referrer=https://www.hotstar.com/
+#EXTHTTP:{"Origin": "https://www.hotstar.com", "Cookie": "hdntl=exp=1796888864~acl=/*~id=4d3b7de088eeaec2207bbd993c44dd9a~data=hdntl~hmac=e3e1580b087c153fee6a4707781d09c05b430a67bd9fecccf8ba1d625d0400f8"}
+https://livetv.hotstar.com/mp1/gec-india-1540065782/fce958099ca84fc3b980e651a4a668a8/index.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",🔥 Wolverhampton vs Swansea City - PARAMOUNT+ - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -236,66 +83,7 @@ https://rrty-sound.hunbiad.cn/rrty/sd-1-4563779_gqzm.m3u8?auth_key=1798297866-0-
 https://live1080.nyxelledgepipeline.com/live/channel3.flv
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",🔥 Wolverhampton vs Swansea City - LOW SERVER
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=Y--s1pPnoQ52xfCC9OqVQI0puH4pAi4XHKxQBAm302mnbjrPMX_jhVKj-KBXUMHa6_4r6wF0Vnk-vjzC2v4Lp_WUCXNBQJZj7IxLsBgQZ8HRXF_0cQoTWaPBDkR-u4JtTABUuTWYCKAOxbkOgGtXcX13pKs_6pYfpYgrLJxdgmTgXEtQN9_RQ3hUAr9KqQVEN597LQ3j3rvbqj2Mapj0guotjckB-GGfYYQJDI46A7Xf06Q_pcS0Oq0Ze5m8OY8t3IPcBZ12Eyw01Q7QD9Xqbpn_3lipkOxVyOHWaT6f3nRfsvUy0c8CuTQBSMu7eqXdhw5ZKi0Gu8yzYfCctOukCM0Kk4WckFeVDTrKcnAOfDAxip8mFmOJY0feaBgvAqF3roMH8gqIFkR6XyhpiMjwRw.0SPh7LoQa11YsMC52SIcixByeQj-wQNwGOsZsrqkACo
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",🔥 Portsmouth vs Watford - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel17/off-tvc?is_off_add=false
-https://live1080.nyxelledgepipeline.com/live/channel17.flv
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",🔥 Portsmouth vs Watford - SD STREAM
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
-https://rrty-sound.hunbiad.cn/rrty/sd-1-4563772_gqzm.m3u8?auth_key=1798297737-0-0-d03937fe4fe4b89d6ca8dc3efb3d622a&token=1d85e0618a2e5fb4&device=4&platform=rrty
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",🔥 Portsmouth vs Watford - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=Itnv0ej4WpT-oo90KL_uabJOvBkCurQffW2wIKNQRxq07qcFL97iRRs25dYqeZqo5eje5VjqKskWWkij1W00bU_EoKafgiNYBFNw05C4s_tCz2GVWszYVyF8PDr4NlkmALPDmYZ7C27XxyA0WWwhzsX6G9RmsCF-N_GUqHr6ttRrCPSIE8Qxy5vLmBscjlz7kaPAjn4zOsC0dUsjL_fVLZaNdEJU1MdsV0ynoOgTnUMLWAn_t4ZUCAKvAH0sXIMdqFTs-A89sQaVQzZfGsvvQ4H59IoUvLpw5HFUX7O8KdlfZBNVQtjvkXpTQ3AgUNrqO45doGZOh5mc5o2qNzkevXAtJRcCVy8xLjquweoZBrsboWmekSRwDbUsu1-vdQGBBPPVl65rMbq7bF8rjQ1Qjw.pani_bv9s3GwEqq7nuE4z06mQc40sC4R5vaZMxLAma4
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",🔥 Portsmouth vs Watford - HD LIVE
-https://rrty-sound.hunbiad.cn/rrty/sd-1-4563772_gqzm.m3u8?auth_key=1798300127-0-0-bbbbe5c7ea7730b361e8d1d9bb65625b&token=18f1b5dc9d25d346&device=4&platform=rrty
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",🔥 Cardiff City vs Millwall - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
-https://rrty-sound.hunbiad.cn/rrty/sd-1-4563777_gqzm.m3u8?auth_key=1798297868-0-0-8016c0b9f0dabfb6f0ece62966765f57&token=d04c72f1bdf7cf55&device=4&platform=rrty
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",🔥 Cardiff City vs Millwall - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=T4b3onaK5-83rN9ogXPcRm89Zr8c1bCybJnlGAD4GXbIcr9WMBgoJU6kkUsely1CDlJt0NzFPR6bcPPrt-jS3N-Q7oWBA87KYlvkLQnjlDn3ZpCzEFS6R7S-sbfJjHd5hBeMrZPEmnHHMxJ5BqKuBuU-ubrV1tXpm_KDuGHM8jvsI4bZofvFN-VxEp-_WwZUpg-C-TLktVtSh3GxqVnEvlvCDEw2zndnspqjf3nInuWLHYeYf74Kj_fn1gx1YZ10exHCo9h3JzyALzZRGrgD-pBD8zxTLPP0EQYjPv4nYP1tbJvqFA3B8ESiGexK3252hQVXwElsdqw_rjevnMLhLJYq7gKsg6jUurtgqHNv_dAx5KfIfBEWh0lkVXxbQy4nELCqDi-Y0OfqwrCMEovYBw.T2XOL9cT8UeA4D3DzHBOlnpJ1Ux6MXazHKq0236YnFg
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",🔥 Cardiff City vs Millwall - HD SERVER
-https://rrty-sound.hunbiad.cn/rrty/sd-1-4563777_gqzm.m3u8?auth_key=1798300005-0-0-64c4c77bc0404c1caebfff9e63e2d930&token=dac073f2cdb60e6d&device=4&platform=rrty
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",🔥 Queens Park Rangers vs Bristol City - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
-https://rrty-sound.hunbiad.cn/rrty/sd-1-4563774_gqzm.m3u8?auth_key=1798297865-0-0-323a2a9ea530ed07fbee7518de719682&token=09f71d573a25f833&device=4&platform=rrty
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",🔥 Queens Park Rangers vs Bristol City - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=ftHo4APBPKhBZ5vACIXEgbggJwZa2k6uDy7BWFoQmmHskvq45jj9ZnYapmAVRkdOhZZfUye3TYKjYGFuyFmVj9CZpFdpgD-VcNhCW4ZChvR1Y_7FfEkH7SsncqMgr7a4XCKIYN2HOeAOKZtZAQPuT5P5SwwkkXeol--IeIF_oYEEfNkrRXwDC44agHr3_YSsPYTaNYZZ5GK2PkU2R-l4bgL0N-fNl1oR33AC3uGdzKPlYtQqc4gpFuxgsYGMt40KjniUbnHRv6XNTgaiwbQ1hmnfIH0Gblzaqw-2ZP1d4emjsFOVUq8dyg9ly83KfGGoyYwzJXsd4VVKUGlPPPt-xD5WQGkIx3_vWciNporWiKSMD38PuITv6udS2piou7p94jw_jkzFs-hWSwE1OZmXtQ.4zFx6zerxpORKno1lTOmYB1fp8fpWOQHiFsL93fBE5o
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/419/image/dark",🔥 Dragons vs Cardiff Rugby - PREMIER SPORTS FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/419/image/dark",🔥 Dragons vs Cardiff Rugby - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=6Kwm2YzFoRCLCFRjnla5MKNY5Hkg3rLcciPa5JMZmXaroRXtQ5m1J2Ubq7qvk7pLNPBCduzoj6kj0xHOeS2DBeL-Z3jGMOH9ILbJIcYm4eL3gZMgwwW6_4BBhB5nJ7kSmu6mtI8W7IYZ3BvelcYUSby-gSQ4XwULMnyG0l1XY7a-qdGqyc0GRPsmZ77GmQQy_xrOSazS_dUUkoT30sNLqxaXsX5u5Oiyb18Dk2Hj0kNEA9dxhRVboT0VGmOjex3Sj459aeiatvlYBMNAkyDPtHSwbpr3vsjaYnivyrURfqnLPpRWU9vOcd4M8QHibiji8c2NBeUZVlxvWJScSleqisQFkfPWk5r1OzyVsAtkTMjPvz2Ku3s4CqeATpZMLJ3XTYbdiiatESHXcmfDZhxNyQ.cJGfZMQucjCkDI5ofz4K_LdcQtgJN67Domsr57C8Sk4
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",🔥 South Africa Women vs India Women - HOTSTAR (IND)
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=b7cdde012ce04e90a08b90622e020000:13603245acab444faef6cab5198de55f
-#EXTVLCOPT:http-referrer=https://www.hotstar.com/
-#EXTHTTP:{"Origin": "https://www.hotstar.com", "Cookie": "hdntl=exp=1796888864~acl=/*~id=4d3b7de088eeaec2207bbd993c44dd9a~data=hdntl~hmac=e3e1580b087c153fee6a4707781d09c05b430a67bd9fecccf8ba1d625d0400f8"}
-https://livetv.hotstar.com/mp1/gec-india-1540065782/fce958099ca84fc3b980e651a4a668a8/index.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/424/image/dark",🔥 Bristol Bears vs Newcastle Red Bulls - TNT SPORTS
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=NKWa1Qx_HnlTp9WXdagZietOA4DZT3v4tMqPN0xBFKb1XT0nwt-FXFGCAexxSXX9NxMK7p-QXrHzLqzUod-WN8y1eHz3SJjdlpZG9a-1T6vpYg-KeoMSHfKdZbhMm2auB0U9VSElRrRuJ352EgXka-e14v4resOdjCbUdkfFGZOo6PfhaXVtRlctZysRj3ETORalcylv6XamYZY0Ss2rc5fJZGhi82-7crCKHUSecv5iPRyNGjjzXGB6rFLUGkrqSfQgeNqE8XBLtn0L_TBR_QAosu1S7l96d33zOMoTNSbPBB_bnRgXWIGu6GS5YZ-rPpMtR5wP-CqhFPumayNBjqJbmaCsACbZMpZmSa9e4-vAtM2MPT2AnMNPlTRf6XdxxrnfambDc5PpwROUwurYUg.og7DLh4DyGfj4boyCmEj4vfsA_Q73BhhQ-zfYFve6Xk
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
@@ -775,12 +563,9 @@ https://183.giatvcdn.com/giatvplayout7/giatv-210419/tracks-v1a1/mono.ts.m3u8
 # ==========================================
 
 #EXTINF:-1 tvg-name="Sony Max" tvg-logo="https://iili.io/CeW7rwG.th.jpg" group-title="Indian Entertainment",Sony Max
-http://live.balajibroadband.com:3500/live/476.m3u8
+https://drk6xq0vhn.gpcdn.net/hls/set_max_m4fb8dz2wp6kr9s_720/index.m3u8
 
 #EXTINF:-1 tvg-name="Colors Cineplex" tvg-logo="https://i.ibb.co.com/CKdjfpRG/download-2.png" group-title="Indian Entertainment",Colors Cineplex
-http://live.balajibroadband.com:3500/live/1763.m3u8
-
-#EXTINF:-1 tvg-name="Colors Cineplex" tvg-logo="https://i.ibb.co.com/CKdjfpRG/download-2.png" group-title="Indian Entertainment",Colors Cineplex [Backup]
 https://d1rc86nwwc9fag.cloudfront.net/260723/smil:rishteycineplexukdev.smil/chunklist_b1928000.m3u8
 
 #EXTINF:-1 tvg-name="Bollywood Old" tvg-logo="https://thumbs.dreamstime.com/b/bollywood-cinema-vintage-indian-movie-cinematography-theater-poster-welcome-neon-retro-d-classic-film-posters-board-gold-logo-118624129.jpg?w=768" group-title="Indian Entertainment",Bollywood Old
@@ -788,9 +573,6 @@ https://vods2.aynaott.com/hindimovies/tracks-v1a1/mono.ts.m3u8
 
 #EXTINF:-1 tvg-name="Sony SAB" tvg-logo="https://img.favpng.com/14/9/13/sony-sab-logo-sony-sab-logo-in-orange-and-black-Fhr0xfHf_t.jpg" group-title="Indian Entertainment",Sony SAB
 https://drk6xq0vhn.gpcdn.net/hls/sony_sab_b3rt8lp1kx9fm6y.m3u8
-
-#EXTINF:-1 tvg-name="Sony SAB" tvg-logo="https://img.favpng.com/14/9/13/sony-sab-logo-sony-sab-logo-in-orange-and-black-Fhr0xfHf_t.jpg" group-title="Indian Entertainment",Sony SAB [Backup]
-http://live.balajibroadband.com:3500/live/471.m3u8
 
 #EXTINF:-1 group-title="Indian Entertainment" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/sony-pix-hd.png",Sony Pix HD
 https://drk6xq0vhn.gpcdn.net/hls/sony_pix_t8pz2vb6gd4ry1m.m3u8
