@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-26 03:25:36 UTC
+# Auto-Updated via Actions at: 2026-12-26 03:30:39 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -75,7 +75,7 @@ https://chatgpt.hereisman.net/playlist/63410/load-playlist-multi?&.m3u8
 https://chatgpt.hereisman.net/playlist/63412/load-playlist-multi?&.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Seattle Seahawks vs Los Angeles Rams - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=wu-IcaSe1XpTqxi6PcVrhuk_DIFtvwsrmUIlsSJ_iocg5ApADzNTdotjQF9-caTKctstJBX5uEbYZv59S7IcY8byVxQjcW0H1G1qc7bQ49yW0X39KPN4FewWlkGOFHJqNG90tS6Z0-Fc61JPgGlxAnYT4CKl5tw-mZw3bkcyfGJEmyOEdJ8eUoga0veuRb1tjACIeH86EIZNqQs0ZGwXrl63oKQrlr2QYfbWDurFoGzbwKzBDm_H3diPumUqtF-I13bjpFuzdokYEjJlyCDm45dKP-7tP8A_c-wnoNEiNNQTho2KZzTTaOAJ9xLVVmbk87SjGDxVPD8ZJv6IE2awTUsUz82Daapby0zaLFbfov4KaZU7Ytod-gTk7FJ8Ky2B_5U7B25c7fe7Rn7B9b5IMg.aZ6fuPX6UHKXK1oWI4vf9fW1cg5s2xpO_Q7qsoGLcLs
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=m1H46h_FGXJjooQLHgE-LgjCEC_c7QLyGZp2S8LDwKoyURUZKCucNmRYu0iV1_YYMMBwj_OOClva8M9k0pZ_UI4tPD3Gq-CKkMKPnpywnCsMVgr653B3Q-Uz573Mi0sVbrqmVYA9yKJzsiYL4xPAtG2QywYXyzvrNTnsI6oax_3CgekI18lgL1dL9dVlS1ro1xyS5B4-5cgPcitFGnqXfLWPb82e3E1Il3Ak1ZPSRnpZ4gtp_zZ6XczDg3YAJO2lqUS7yEdfeN1831QsRSCFG_mTskScqq8JOIAXEwSkF3m1PcpmfBuDDt9vhYt08M0j02ZdSeLh69LJp-1N4WuCcFtCCFyi4dO_f-oe4rYqtA6idrPpMEaCdsAxsMGFVPi8Fw5oRHKcqfu99l316wmNsw.QzCw6pTRqrFJd7RguQhToMS5eKfqyUIRhW9_dm1JUTY
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",🔥 Australia vs New Zealand - WILLOW - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -116,32 +116,40 @@ https://live.msnetworks.net/ptv-sports/master.m3u8
 https://in-mc-vod.fancode.com/mumbai/4250961_english_hls_97d299f1d062275_2ta-di_h264/index.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",🔥 Australia vs New Zealand - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=oVOKs7_l8x1q-nBojbKZeMy-urQfXQHQbif2fIKAvWLTXIubPkY_aG9I6uSgDVT29HiWEXkxgrGsFfEKhz1KKq7zDjWCM0tR2PlexLtCleDj-zZfcs-_RKx84p6KR_QSXKpXZiv_DlixHxA38UtRnw.pNwNvgKJkEIFcKY8FY-o3qnXE5YQMtFEpPt33r7RJ5s
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=kcpTHfoVYBQ1I5Z4VR0cWuqLGPpeEcm28QHV1bM8XofWdqCiRZcyc5VqvdPowARE62eJ4d-gWMNlGulehHe_-KO0qgEzzZJHldmzYYGodzmWNEhllIGLZKOTADcfazx_fqceIe4D6iqPOIC-T5CzYQ.PsPdqiP5kZIBB0z1QoWsKosKpAHnF6t80U7YS8AXWGg
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Golden State Warriors vs Denver Nuggets - AQ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
+https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/47e0e314-1345-422d-a5be-5126d103cb48/master.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Golden State Warriors vs Denver Nuggets - SD STREAM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=Ii_W2-mUOA8hNyrhHUUV3AwC1047CrNk9m5OczimVpczQgvBH4Ecgr7857VTguD1UmMDL2kJRLql44GyTS3Tk_yhMUouRamwmVpKaaovFIe0wKrSn9c-4gpB47tFsaMttyyMaTQEBWDkyrbBxCgR2WOw4vvyL48KORrrhlnfh8WFlJXKrx8lhiSp9ezxibhLsbB99pPlS7KFvEv0BDz4ST94ngmYFKAJotgmJI_NVkyqYZgHrLz5HL2SEQFM6YbCn3eIj7IBYjvXkJm0QlcuZ70t9363RUGJcOUKAU1AOBAqDsWwp0-893Sb7RQciQpSp4S-YIWXDeVSk4GWJB-fbrOtSv8g18vAi6-JEBq80DNPK5bkn1GlU8IKF0X6GYTLqE5vgGn3hCm8TtW7C0LqyA.oxyVhS8yc2HCONodhXwI2D7iJlDjiip-sZOalVpH55s
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Golden State Warriors vs Denver Nuggets - NOVA SPORTS
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; Pixel 3 XL) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Mobile Safari/537.36
+https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Minnesota Timberwolves vs Oklahoma City Thunder - Live TV Live
 #EXTVLCOPT:http-referrer=https://sportslivenow.top/
 https://live-en.aisports.cc/moviebox/4766399508068590160_1_5604790670574634240/playlist.m3u8?sign=3a6123ae1d00476540141201cf47ec0e&t=1798249975
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Minnesota Timberwolves vs Oklahoma City Thunder - Live TV Live
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=Kn0467SZSmYh1LKXxYSE4Dqbw1i6ljV_ISqAoLC8DKID9UzVgxsWOEXgeT03axaWyOcGTGKz1bX4uQ6OGl9esbkd0kHmRQ8FZUtsv0eYwoAbClHdp80k5LOQBWwPGyg00AGsKO1sYUwD_EJ56xFBjd-tsbWk6cs0cJTi9O3uVkOEcZJXorHFJfOv-7GncF27tI9smjwIht3e4YhdFd0OSFDxDXd0aLB46OOLsoDWmResHuGjw2yZZYBzk3-GNgDPEmsuNW9kmab1SGSQt8KcwVkamoSmyCCrJD-ZiYZxm5uxibma-2fJxOIJKS1xt8vGrKg9Xm_j-gOCTCXRqmdgLYxe8UDAB0kx1mk-R4Tzo4AamRm2zLGGIFS4EchcXVge6Pc4D4q6CvJfT5ROSGxxZA.U9fPgZmfnTS5fn7zoS5bcqkxg5LbkHcgJPYypifAyVU
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=hBN_-tEY7BypDPh4ZRE7Dl_ANZ2OM0Td75XWAzrupoAEWEWFI0efeFQ5fVICmITrerpgW2ciDiWBur0g5EaT00Aou78-WHos2nHsSO8Mt31_TgTDKjRJymHfg9wuG5ZMOUl9eOK9Fdag8RX5HvYqxCR54V90WfbnGXK0lipybnrflw6dFKAlRbCMefbYgVQHsUU9yMmJUd-9KwhMYAwEnwgmRAxlRrzKllPPQgxD2rm8ma6YcuHi4CMzfFIYNztmv2EOJLS7r8KwLhP3n_1uyx3s1cRUUU9uO85GHJAzuMVuDIGVe9xkJHDIRp0mrphHOlChzgEYNZ-LKLVhx2qO3WqINR67L_c9Kn--RgM9qooOVrDSofszJrn8_WlWHk6mLZvIKBNnDsLQr0D4KPVvpw.K46D_vP4T4yMSX81nez4IEH_ehWA1OaVK3XdXhjcJjQ
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Minnesota Timberwolves vs Oklahoma City Thunder - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel29/off-tvc?is_off_add=false
 https://live1080.nyxelledgepipeline.com/live/channel29.flv
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Minnesota Timberwolves vs Oklahoma City Thunder - SERVER 1
-#EXTVLCOPT:http-referrer=https://player.on8on8.com/
-https://live.vivo155.com/live/hd-en-2-3931245.m3u8?txSecret=17978034a6e4abf792d5730b91b8b38a&txTime=6B2F2442
-
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
 # ==========================================
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="",--- UPCOMING MATCHES ---
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",⏳ Golden State Warriors vs Denver Nuggets [NBA] (26 Dec 2026 - 09:30 AM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",⏳ Sydney Sixers vs Brisbane Heat [Big Bash League] (26 Dec 2026 - 01:05 PM BD)
