@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-26 17:50:27 UTC
+# Auto-Updated via Actions at: 2026-12-26 17:55:25 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -46,7 +46,30 @@ https://cdn.ylpkooralive.online/live1/master.m3u8
 https://ez.romera.site/wwwer1/index.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Hull City vs Liverpool FC - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=9RQMOTOcy__7z-Ao7WRdHDzr5POix22ooQfcmpkKyKAVmyo_7La4an-fx6zp56CJEMBXAC0Zx0Y1LvvCXdG1znvQ_78vo6dH_7Nb5ej1zu1T9q_HJ1jhH-XRsFUcaf8cF_ixl5GI_NLMjnNYXT-8urCDxFCoTCosJ8kbsUZrhCALA9eg_XJGWMf5CAZy3vGmfxy_M7mCkJYZZn48BIEQqAO_pkmmb2KLoddn1nO3tw0Osc723T13Yct2zxKGINkfhSd8Ap3_T3GVTwJ6rmmj8PuABQG-UP_lejKh72BNun_EtqlHBiO4d_i6Zy1Hb-BRom8Vfkhqo8cVRsk5G9okuIPRX1ijsyxRdg-cQGZDSw-JS5YL9nxjPsXhRgGzCrKKBrLxwOTbMDI6nc4NtOlDLg.k-pLzmmIp2L9RqCOgQy6-JAwiHXbdecfuGNGpq6dTP4
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=Gzz68NtB_LcdGEPv93FxM2Fppq9KrBFpGSOqx6cHWnhZPznpotbh_wvi0TmmZ6hdJOSUjN-lajfLRR-RhzOCZf2NAWZ2LVFAoAMZHaEkY49nWtoieguDam6jAWTDpHAVrFNiQNDa4X4sRecHvYeBpBsWxvT-JKlOuFTxYDTnnpybjnJKutnJQTKZzClHaZuiZtApBJlyVbPLh7pvib9h3W0eLGRpIYrj83sq7NypdfMdwhFalWnUfeH3W6Xlw5PyI_piMPLBR42b6EUB-Xt1yff8IIlffmqETNac-fnbZ5PPsUt_0rkmI1ITJVlVFcnYm31MonkI-OLk5UalDqSqnjc1JrkA4ApkHizxHjFXDOQ0YcNEJ5p-3ANI7BEgfQAJfssLeonjH_ur95tWGPQRIg.WBh6y4ExqblfsEN8tmTndJ1uo7fMXd4YlimwBYTw_v0
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/36/image/dark",🔥 Kilmarnock vs Rangers - PARAMOUNT+ AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=a54bdae71d5ed91642c44f97fcce2c99:90fa5f4b083227fa1515881f422f8cae
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/dokr6phrao/out/v1/dda297b5e2c6459bbe5cd36650a946c1/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/36/image/dark",🔥 Kilmarnock vs Rangers - PREMIER SPORTS AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/36/image/dark",🔥 Kilmarnock vs Rangers - beIN ENGLISH AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/36/image/dark",🔥 Kilmarnock vs Rangers - HD QUALITY
+https://rrty-sound.hunbiad.cn/rrty/sd-1-4557672_gqzm.m3u8?auth_key=1798309123-0-0-0d3df23306aef7097c8bd8e61d325118&token=b6285f8590c689a2&device=4&platform=rrty
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/36/image/dark",🔥 Kilmarnock vs Rangers - LOW QUALITY
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=RZ8dp8IdZtwKouGzK-5Zj2i6MGiXVUzLIbOLYevcgqjscgGc79JOk4deDVzy3Ja68-5IOh5zx1X7d3J1JQPSFu2c_htT7HCp5AC3oNoxySIL7nzvwY9MzVewn6EKO8o7nVHEY32uZchIXMnRhNUeuE8_a-8-siBjUCgbhsfGAbrtw3ylXA1BQppVIeA7toevdHvUJkR-MJgVLCorLuUesdN1KgZ3zIRSSW75A__oatgPTCPj0GJq_LviEgBzrO6lr_dFbY34Mz_mv5JRedlmutVWmq5wBN-RdYuJm4RqH60kukvozgMuh2w9sXil3mMGGxjr0KGCXCnvfEey170cG-LmG3t8h58W2mjMSA_ZDvcQNTsmg0X9bccCTRzcbOxKQpsHrqk-guL-koPLCfRZXql4K3gR_QlEG73YIrPUChI.g9j8qsb0pWkiTngnAI3HZylWKfltg9kHQW65fZelEU8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/424/image/dark",🔥 Sale Sharks vs Gloucester Rugby - TNT SPORTS AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -69,7 +92,7 @@ https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd
 https://akalive.stan.video/out/v1/live/live-7472594B/CENCxALL/timeline.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/424/image/dark",🔥 Sale Sharks vs Gloucester Rugby - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=X0nDP6DmYGzKbIBgNCfZ7V8CvYKo5fyDQ82swQzRznmA6jz5-ddb4-w3g34AvDnQopy3nRSv0ozJInZn0qSzXevUGVhBEYVJ52TZhqtubBF-kvwTiXENaCx9fjw-PrGqzeWgjZqDX3haWB7KaKRVOMonviwhFNylhM_IXMolElfzuYIeaw05B96FP9XhbxTVlHW9XrCBaIEXR6fIYX9f6EHFwukjigsfqkc629xrDAFIkBloKieHKsShbLe1KXtLC7s0Ib4Ez2vy9XvbzGRwuO2HwejRudxtc-4gy7zZzhF_hFMeJqOmYTRgTCd7pV3pktvae5EyKFJTKnbEez2XeZW0r1le7rAcAob-tgtOsZ_LX_jLIJVfLRDJLOYQ9jMo1zud9IeiLFvnl2Et8G7x7w.yAQUEh1woE-qVHp3e0rqJGDxku_MiKHr2PmSY4GgWAg
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=fGIp7atWgLFHTyui2G6DBIPo95-IKAvuX9kVTzSpORwRKQ9W4s06DyGS4KGPojJivYqyNpoUtqInWDDBHopK1r-ruZniwNEVFt71kmAnsE83hrGD78dbkY1HycZKz6ycilnuqRDLJ08rqnhfMKEAktLA7nGI_DQVf5gNhJI6oWmv_OyOIe8umXXZIpuVr0IYotf8OD29_IjYJj8C8WAIb08yqOsUiPoOvpeYU5D2OGb3A9XcbzRKy84aBpClyumUmaoCNop4phvUO9XR0xfUeVz93aFYONxCQpWXWnwgwLArHPz6jo7sLW2dMwFz6ahhH8_MwjWoQuM0G6O9BsTb71K7qtCAw8g4Hwdhbhmi21LY-7lY771_Iyc7CdlQdV6aTSAxJXPpoS7-g4agRtpuZg.cpfB4tp2bKsjjYLo0ELX-fq-lt-aaQQ7Qzn9sMVbZ3k
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 Northwestern Wildcats vs Virginia Cavaliers - TSN SPORTS AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -85,7 +108,7 @@ https://chatgpt.hereisman.net/playlist/63423/load-playlist-multi?&.m3u8
 https://chatgpt.hereisman.net/playlist/63422/load-playlist-multi?&.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 Northwestern Wildcats vs Virginia Cavaliers - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=Tzz_YkwRgJ3HpLrgyrnC43OcXCL7OcTMaYRuQLZXutRuwzEMnygIQXoNHG47xBILsfdXeMbB-DDYKvdayg7S0pJ_qMw34xIyfoPSmfCdftobhYhKqaBprdn2GhLWgzgAO36I2kJnD9h-l6nv7N7NxNp0PU-rmHr0BfYOjoN8KbPqXAAmocFE85ltvx7tQjJxbOIXkFfdGH306qu1fqi74MjkvLG_64QaNR1-raoadRSSe5GFWB-daMrd7pMJ9AXBVR8CsQQ7ZmEDk5dMwtR5-lqlexQlY5w1ZRfctI5Hgu3n7NFecUAVSoHgzXEjcMvGy3GWNHZUS917ZV4k7KTm_9lq7R0YgswOtKgodJlksfDFjIdpr9r96RzGbML9uw8OcnL-hyBrqYL03GxjUeDa0A.PYRZslXttnHQJedzgRLgiVRRJehvNCvsfNEvRd7e14w
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=BYc6slDv_G0Na2x2cRO_8FrodnqNfefKK6UZbwPnKoRzrBk0ouZVrSoUZVNSmKZpHrRJERZxruzt1vwURuwAwwqRllJLqxiwCvJ6wA_9-VSfDA3xTkcoQI07e0Z35mr5o2PQ8xFY_Hx4hciDTFDatxraJfIDNj_Gj0EvBJ8SO9E56lXmsn6NhgkgMpz-1mulUu8oP982e81VWyTnX-B_u5-Z4rnrEVpQu4bNS4tqbU-e7ZIkNKAs1FmDuylo1jl6goPJWO4_dKtUku3VIAv-N3fjDPncptZrWbmJj-rGl7xW1375uOyGaOatdWWSJE5y3PmLUEsTg3Xqfl39WZ1NS0gjn89iA5QavGCTXaT_iSdI3O0NnfoDKEIRyBVaMr8jQY5z-9X8H0TUE_oy0o0x7g.WLFKoZ29ScYw09X-BAmcbcHEa_n6_71KkUkxsLujL5M
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",🔥 South Africa Women vs India Women - WILLOW - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -99,17 +122,6 @@ https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clie
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",🔥 South Africa Women vs India Women - A SPORTS - AQ
 https://live.msnetworks.net/a-sports/master.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/36/image/dark",🔥 Kilmarnock vs Rangers - PREMIER SPORTS AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/36/image/dark",🔥 Kilmarnock vs Rangers - BeIN SPORTS
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/419/image/dark",🔥 Ospreys vs Scarlets - PREMIER SPORTS AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
