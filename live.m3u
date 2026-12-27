@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-27 17:50:28 UTC
+# Auto-Updated via Actions at: 2026-12-27 17:55:26 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -50,7 +50,51 @@ https://cdn.ylpkooralive.online/live1/master.m3u8
 https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558717_gqzm.m3u8?auth_key=1798390191-0-0-14ead0b31de757872c503febb2154875&token=b6c38ec54a50d6de&device=4&platform=rrty
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Manchester United vs Nottingham Forest - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=144PpC8QC3nFVLeR8arccVxKDahfMBprUsRpqge2pLHXwxSEy3PqosoaudEJiKZp5_Cs5ceNg70eTvKqFLRbLJwxTzEzSezao1MBeGSZcYsBrBzlIjkyuaQBwZGmNr6Kzy2II8S-5t7L8ig1phf9aM27HXGMvLnwdXPCM_a3gJGatDrFAvXwqWiTMIjyln7YqWR9XfxTJopKRQc7vRBj3NSusHHQxhwqfK5CAsNQ5wAuyGdPwkNH4EiNMFYxnVAaXVauACPF9sM1DI-1n-7JRK2Kc--Ig2guzX4v7KaPQheawx3yGcOmfWNPRQNg8CgWh89OyZS3y4kyLKKTkFLes1rdx6G2zyuphf64iEJzhYXcHkp8IEInfL7KYPV46sa4TZnjQWwDklpmWsrD8ekv4Q.BjzW8JNon6IS9I5K9GJcdiygSpxooslfKDO6Jf27KDo
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=D-irMSXVSCKkuLO0TtuZV45TIRo1Kp60uzIhswpzWT4OMPJUTZDTvaFltf8l81U5ndg6n0zE6_OYX0ZsLjZbz_mc_bXjv19LIbRm8vG3KF667d2Djju2rNlrM3-AopXGANdPxulWy7s6u7M0TK3HhizUB88PQ7_zvDwlGaZZeHLYXkNBISeo0FJwDBvdhEgvVznQnWuNlGM7BQJ7izihRDNuUdjidKCwyB3-pm8QSkysQgEpafSNHpShFu9vZ5aRQC0K2hWo1Sxx6vsRYVajlSPlPiAexpR9BwuN1jd4Ay-Kmnr2hDfP0gwrVdPo1Dt2pI2Dqoy3P4-4x9lj98PUg4L-piB5PPrgAQckfJktf77q4IwXBn7zcd4yolkv5cimxLCeYSGwsJxgKdUs3IdS_g.FDDkc2IG2Kv7TtV9anCkUgqTGu-mWXgkCQ3u-c5FeKs
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image",🔥 NFL | NFL REDZONE - REDZONE - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=85f340146e46533b39d1415d90746352:448aafcc613ddfd448f14d9275eda19b
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/dash/enc/tppdoitn9n/out/v1/9828b56372fb434fafdcf88c72052d01/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image",🔥 NFL | NFL REDZONE - REDZONE FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=f60169a33f5c94aca22d7d93079bbfa1:888e18968c39f6e3b7fcada59b87e857
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ym9kbji9jh/out/v1/fddb9964cee64f9a9f5bd97bf0ad668e/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image",🔥 NFL | NFL REDZONE - RedZone - Week 16
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1e12b6e197572af405ba509abcb5d8c2:35010e0ac1e09b1dccbd343820e84079
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3vcrspaelo/out/v1/4b0ab5d8d6574e47b578f1d4e97ec096/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image",🔥 NFL | NFL REDZONE - NFL Konferenz - Week 15
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image",🔥 NFL | NFL REDZONE - Live TV NFL REDZONE
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/63490/load-playlist-multi?&.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image",🔥 NFL | NFL REDZONE - SERVER 1 HD [USA]
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/63468/load-playlist-multi?&.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image",🔥 NFL | NFL REDZONE - SERVER 2 HD [USA]
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/63469/load-playlist-multi?&.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image",🔥 NFL | NFL REDZONE - SERVER 3 HD [USA]
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/63470/load-playlist-multi?&.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image",🔥 NFL | NFL REDZONE - NFL NETWORK HD
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/54923/load-playlist
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/463/image/dark",🔥 Al-Nassr vs Al Wasl - AFC TV - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -83,7 +127,7 @@ https://27day.publicvm.com/hls/2/index.m3u8
 https://live1.zelvarmediatransit.com/live/channel11.flv?wsSecret=296771534fa45cff233bb1b95d04cfa5&wsABSTime=1798428780
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/463/image/dark",🔥 Al-Nassr vs Al Wasl - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=N1ZPsQbij6IPzZMU7c0vwJ5o7dvb4pMYNiyyNK1bLweC1vqLXI6NkJ9pLxsQB1CLNAIJcUOggSX4xWF8VPnuDx8MS8OD4TYsm3QEhf04aeavGp76_3L7BeaaJXQ4nCnzHDheT8XavEDiw2M4SuHdhXUZQ40ZWPOkMh7KRuzDkYi2VzgbSy7TwfC7QXfjwx5yI8AQBm98PIC-vCaP5_RkP29RwMwJnnbBB-NvA4dyfiY0JEthUu2sxRhA1FMf3WV6-iojjhdt97hh2wmfG5GydBMlWnvxYDhS0Ie1KMS6gB6txmvaBtiQn6YG3YI2vRWa__RSKqfoYWY992ZsYa9VNw_Z-fmLL1CI2Qn0ggnP4p8r-1iyTMjCS0h08fPj4GPXa6E6F2o90xjK1hcJhwmgGA.9scvBoUn6YRVY7Lh77wKQ0V7srQIQ7NGrQ5hCWToFPA
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=jUSZtP--7eTek1StjLea95urY5a3IFnlg383m6iaFYz5G2-uPwRXam934xbZJqVmYbnl-oMO64FIe6b1klwNJ4OdTYyBqJagMLrKUjj97KmgBzHW-FUSApSDn_nbeSucKsW2zpHREXALEASr6rHdZUFV8PGcZiPcml5Cc0xLpsdkTVlbY7WJ9E8IY-ET13LR2NqKpP7LenQzMtwHi08XYPO1gGtSC8u8kxc_NjIv0euj-17fvo_fTbQPc4I2shB6l7cR8KSmB_GpG1WcLh4nHWsYZs1MmRtmwwSToCeqPCDiWbdiX8q4skXxVqyopZ9U62CW4w3TjXf72FoazsAJ79O08BfTGf86AAuMC-z1Ov841vtKL5cqOBk8freBacQjz0DVCC00Uj78mCrihe3c3A.6ucrAUJUpHsrL0akH5kqgvkuSnsabQ5Fbt2Tboc_JYQ
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/53/image/dark",🔥 Cesena vs Pisa - LAB IT AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -92,7 +136,7 @@ https://masfi-tanha.la9730137.workers.dev/v1/play?t=N1ZPsQbij6IPzZMU7c0vwJ5o7dvb
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/rm2mc57aw9/out/v1/f228b08b0cd344d193e484742a127609/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/53/image/dark",🔥 Cesena vs Pisa - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=U33lvviWCUI5jaV5mUXN-pO-gB23ppGoMXwl10aFXh2O_E8Tn0TFL07RN7NKincUr-iHPTT05sW1DyTz5MCUTBfRLNq3vDWfSq5doHOt60EuKFw06jqM2G2sGu9qQWclR-73ghOAPE_lsAsKqfgasbVZ_sBtMLf1y5qddlb5nCHj8SZfPV2IlAxEF4ga5X_tgGwEPiSfF6_xjfqESr38y9WaLpvcV0uPcpPo8zsajd06NESAft7seHeHSIkxvQZGrh95RKZUz0iFvCg6Fm8bEc7QAEy2-adZVvrcfuhe65S7QO2H917tRAXZtxUBJMN7rAewrgwCfG-cEj5Q02mOIVwmq_l00R72m4tCsRXfOJUqybzy7WjRfz3b4MAFtsVb_jS8t3VVcLVeHOcgFTYzTg.VkSheaBXNIdBEp8rdjsNhmjy0Ey3V0oiDnaC1iWUk7A
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=iyA2vJE_SIZiYraOQ3TCKIlEcD9psO8HMZCserQjb4IybVGNoVc5dBTwTP1jn0UQvw-Bd_n8EPxnvgOlBEUXQ_0P3KrSPzo8_Ut1EVhbkqVmWQnQmFh-RlXvMjhBNLOlabCyt2dICOTLi8d-Gq-ucV5hN0x9CWFYvtKZBHhkc59R7aS0vPICOyNrXI2aCU6ot6LxAaBTTeuyTY09fM58ofw17655-oFwIRwuR4pthT4pVSJlNNveqQDj-VhBBktGZPMMkwC2HuADnEeGiza78fv4koawAhNzZxHFEQja9wPmd4kaPaRsKlRjLt6RR3MUQ_cszi5NWp9ZX-m1KvMEYMBAtDK0O_VQron883HXbcn2rt0bsj1rzOpL7c6xid4-NJues9YmhsTE9-52FKDm2w.wUW5LC8QqF0nr5OLIo5m3NLfWvZ_a47S3kXSkz4ybAU
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/419/image/dark",🔥 Ulster Rugby vs Connacht Rugby - PREMIER SPORTS FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -101,7 +145,7 @@ https://masfi-tanha.la9730137.workers.dev/v1/play?t=U33lvviWCUI5jaV5mUXN-pO-gB23
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/419/image/dark",🔥 Ulster Rugby vs Connacht Rugby - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=h5QBjRZAmxLYI5_9jZEZtnwTukLToyfQGSmIbpCNjdzT7E2P2D_3AB6SeT77H-zWAA8u20aJvzzFARYTIWD8x4mtzW0nTpC-ibziZ6tB0r1DIQ1bh2i_wwzVq0npnHzxxJfCzxM7e_SU0dy14qkBk7LNC7OSjeWvcAcJfzYd28iO_Erypts8rW-SxhP058Jw1NbGUgKB8rR0ylBj9cPonNVq6ggWoBglP-qZ-3cIoPRw1XxzZytP3nb3YvQUsw3vf7j_I1WVPixXG8bl93MwDs1E24dc82wrBHKalQ6Ml3RrMitYgLYZmpoz5BvtRRGeokk-Xmp-IDN8sKin65xr7ceQgybvEQiSNq0pLxdHApDvcPP1LhgsD3gGGQLB4YM_v99GYPCZW1vKZhQnt47F3A.pRP8iPEa154hpwLhkqA3OR8Zv_4K9mszmITfXvecJpE
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=fV_CJeHfgAobZzFQHZbd4MDA2XmIMzCl6q2AnJ-mzrFsgkBfE74Qe-V9nUNaIwpBnFba_-J_f_RvW2XdAhz6ThYfmFGxRzVgF3sEo68ktVEtrpPgByvWrwadA0W-b4aZQm_miVLeA78ve1k04b1p5nHZanCOSwqX69Kul7Po791Ws12ZY5xKQc5JJPsjGf_jF-DVoNs6_q-3xEa-yTnSquCNufUWNc2aYa92ORtZqEc7V4HmJV5xj35iht8xsnTrOLKvbdilikaouPUzCShTKBLV7d8fQYJDbOwF_wNnM-QTv7ukP0YoOku-LoeWYtf7mNsuB6d3W8SWebuVIV7KNMNzEjk-GQQZ96iW0BATvUX6FzT52wdqhHZTQscVTVvbbGlkx_4Do6-v3X8m5CC7fA.oEDH0plPRUOM-3QO1E1IU8XJW30Nsgt6mARyAkYML2U
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/420/image/dark",🔥 RC Vannes vs Stade Rochelais - PREMIER SPORTS AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -109,7 +153,7 @@ https://masfi-tanha.la9730137.workers.dev/v1/play?t=h5QBjRZAmxLYI5_9jZEZtnwTukLT
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/420/image/dark",🔥 RC Vannes vs Stade Rochelais - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=Plb8syGVxrWM6-9Ny1QeIC3inZsq1rc1ZWc1CGCuu4bFbo75F4BRFTludSTFyIl93UNPHUadfzSOKWV_jttC5Tt2_sM8vKoMW-qQk6RYZnvK6Z9yl9Z3Tmi1c9yOrH018L_fV4ebB-1JbLMfY_5VZEz8fV2AdtSPwxwdHkLLa-OnRYSlRj_ZK7j8j0Hqy5mIVsw5K8-zldqrakldcdU3dmFNDTHhaXJgDLxvcwvrO_i7jrwCROy3vqBGVoIkzANIoyrZFcWy6_VaYesHwWpTqozgw0-CVwsTcfVv_lOsG5aJqt7NyF0Swz0Ocpwh1MYwmiDpnIxiSD-of6On2FwrqusKduRusFP71Pq17zE-mp-dvNbkD7CK_RkJhYhn3XNcJhx2Acc0rZuJm4JrqBbKog.bfA-PeOOlB2xdEDMahe0ZKSynrHlP4nVVgcUxX5-kec
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=6luHLj-xzU_N3eut17erG8ZwSvqGvOXt3r28O-MLg78pqNaUjQ84S3LcWlMBu0wVJ5ozCUOR4vy-QD-xOYboX55kCPZ9we-KYBb9JTiB1JIHS-X9JakhcsUykLkcAaufE0YiHj2vQI4idYKZGe5ZNXbLLkhYSltwQShWf1wCvlGqKi5uWRsPkjEtX5HwG3aXwUvek5xe4MzNKGidcKdBsyMNQJmM560sCHc-rcQlqumzynadMvlaVXtrUmzr5ZjDxQYjrkqaI54PswdPIAQjvYXzZcdk2ScjKNUAvzQIi3c85Wla1shJ4_zn8ckYflTFioSfgV7NqogApFT2QJ3z9hZl9O9hB5Yob8bXNEc2-2ZowOs9FYamWqljhfEqINTCw6dIhPEUtzb6UHoA4l0VDg.L0IvWaQqkn1qgixyzT6ZVGRumTiY0UWZhYXsxFimk7Y
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/424/image/dark",🔥 Bath Rugby vs Leicester Tigers - TNT SPORTS AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -121,9 +165,6 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1
 # ==========================================
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="",--- UPCOMING MATCHES ---
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image",⏳ NFL | NFL REDZONE (27 Dec 2026 - 11:55 PM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",⏳ Miami Dolphins vs Los Angeles Chargers [NFL] (28 Dec 2026 - 12:00 AM BD)
