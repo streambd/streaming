@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-27 00:40:27 UTC
+# Auto-Updated via Actions at: 2026-12-27 00:45:26 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -20,7 +20,7 @@ https://host-64-235-250-99.contentfabric.io/qlibs/ilibBFVVnZD2HsyW1Rmi5atMjddq2N
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",🔥 Australia vs New Zealand - TAPMAD - AQ [50 FPS]
 #EXTVLCOPT:http-referrer=https://tapmad.com/
-https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
+https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",🔥 Australia vs New Zealand - WILLOW SPORTS AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -32,6 +32,11 @@ https://live.msnetworks.net/ten-sports/master.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",🔥 Australia vs New Zealand - PTV SPORTS HD
 https://live.msnetworks.net/ptv-sports/master.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",🔥 Australia vs New Zealand - FANCODE AQ (IND)
+#EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
+#EXTVLCOPT:http-referrer=https://fancode.com/
+https://in-mc-vod.fancode.com/mumbai/4250961_english_hls_97d299f1d072153_2ta-di_h264/index.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Indianapolis Colts vs Cincinnati Bengals - TSN SPORTS - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -62,16 +67,36 @@ https://chatgpt.hereisman.net/playlist/63430/load-playlist-multi?&.m3u8
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net
 https://chatgpt.hereisman.net/playlist/63431/load-playlist-multi?&.m3u8
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Brooklyn Nets vs New Orleans Pelicans - Live TV Live
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=RLRfXiDmDgMjGgpNYhqwYk2qZeIkjJumFZB5tRaOjKaNohMRtPFysDmJoI7dbf7xSVbpQhubhsbZTgIwJw2U04nXujOmmCD3KhHMgdXKaYjgOSWU3XWQDmIF3vH8gEswx8dmw5HMcdPEchzG5v2VhlpyiRMQcR6fDsEFvpsM5yT5ZjkyDuJOF4Ldrw9JPAGDOnUwrc8Q9MXdmqUg2dh_2RG9pTHVwUvX3wbQg-VfZDrBCU9OvXpbkqlIxEnhGL8odow4WqpNoEFh0Pi4ZES7ZQvv9I1Aj5gt5j2Z1kipgVI0dbfufok5vJ41g5Vw3823M4w9nOhfGeNmYkKnO9sIuq-c8ga87PbNmvgzM0mCewSbNSN_remWLU2qFIgJ8J-hcojEjE7MiL4xyFp-3VHOSQ.H0ercPb8W-hAz1hXAgc029hwIILYclkQ89Wgo9nK6aQ
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Minnesota Wild vs Winnipeg Jets - SPORTSNET AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=8c26b8371485fea59e5dc664af6cec09:981917f15d021b849b0b37e0b601c55e
+https://otte.cache.aiv-cdn.net/pdx-nitro/playback/m/0ywm5zjcen/0ywm5zjcen/cenc.mpd
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Brooklyn Nets vs New Orleans Pelicans - HD SERVER
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Minnesota Wild vs Winnipeg Jets - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
+#EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
+https://chatgpt.hereisman.net/playlist/63446/load-playlist
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Minnesota Wild vs Winnipeg Jets - SD STREAM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
+https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/042cbce1-db63-43f8-891d-d98f97e9566b/master.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Minnesota Wild vs Winnipeg Jets - LIVE 1
+https://streamer.st/embed/nhl/2026-12-26/wpg-min
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Utah Jazz vs Indiana Pacers - SPORTCAAT
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel41/off-tvc?is_off_add=false
-https://live1.zelvarmediatransit.com/live/channel41.flv?wsSecret=d005f08ea5e753f7ef2d00e433156ed1&wsABSTime=1798360341
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel27/off-tvc?is_off_add=false
+https://live1080.nyxelledgepipeline.com/live/channel27.flv
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Brooklyn Nets vs New Orleans Pelicans - LIVE 1
-https://streamer.st/embed/nba/2026-12-26/no-bkn
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Utah Jazz vs Indiana Pacers - Live TV Live
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=P-3IWxVTcQxCuc3q0oKPwR23d2y_2AB1p8b-AmalyZmfagdq7ebyWMJ5Qr0qC9xI0fQMrOZWjmXoWIIpHmvOeC1_DTMMP3jTTnA5CQsEJWuF7qQqKp9VsuiUi19EFFsAVP_xiocj5TJ3kJG4uDLTNiYpvLg5xWXi_qzXe_J9EHlUHBNcySTjsahBOmCPFFYV4mlY2msorn8jtW9c9WzLvyohmSwCnipYIe1LVmdzF20gxHgywWC3VThIUJdc61WlvKUsyEu8nmxDnNQZUd3y3oJ1pswnrIwz_uLQ1IhT5NRFCrSU2BO4oTKCnip0KSmc9R_7CkkAiFaySQ3otbZDy9wLHua-sTlDnTdDIsBw1QLE6DGKiQxDKr-idpqxfrrJdMEtPQ3CCJlFlu6NKJL8xw.opuxcd0X5OxWaUcoT2JWXzOm55hGrzj7gajDwFKC1kE
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Utah Jazz vs Indiana Pacers - SD STREAM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=rbLn3rWutCEgTZUllIUITLOKNDPiwP_lCo5-NqPUVCl1bA5JnZqnzS-cMXlKTCGiAdBII4CU3brE7IPp7L6DE9s0h3I-HfSZnQmoNCRsp6lciS3GOTch2YOePMyfTr0ugYN3UHLGK_k1Xw4kTYnzXndxN9AIMQSfJPp2Op3y9-GbqHWMNawm5EJrYpNcM-HQk4WjitRf63fJmBI70bBceko2ifzYHshNzgAGB0uuVZF3Kw3np7h0uus9h8GhGpXaNXtYR7OqlrhZkihEHFrPMCD4QYaD1J3tb_4hdWdaAjg27kILMOzuXVFcN6BGlerMTUOQ2et9iiG6mR4qKzwnhetnW6tbg5vOTK7GqwACyoz4rI_J6Jh-YlCpvKu3wMIaRV1PmCnlDAPEmc4iK_Y7og.o7wRiUOTcja7yxwYRfXnUMRsfhmPxY0ksuPEfiVQIZk
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Orlando Magic vs Toronto Raptors - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -81,22 +106,25 @@ https://live1080.nyxelledgepipeline.com/live/channel31.flv
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Orlando Magic vs Toronto Raptors - LIVE 1
 https://streamer.st/embed/nba/2026-12-26/tor-orl
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Utah Jazz vs Indiana Pacers - SPORTCAAT
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel27/off-tvc?is_off_add=false
-https://live1080.nyxelledgepipeline.com/live/channel27.flv
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Utah Jazz vs Indiana Pacers - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=trcEBlVYtd0uCGx9WvObuZfDeTZ1FS2xZlbKTbjr-dcXFAxxwAXzuhFDidw9b_A6ndHBmxG7f04KsZFJvMcrpo4bJXEHhHPwE0F7Lkn-iOyPnsWdXMa4NWluZDJB6k5HK55OYJY23Bir591kT-8Bw4uc6Q2zixMpjpIuIs4rU921ZbaDamdWibd2QQytCnID9qgGMsqR6k8WVf-naxp99hNQsKrLNrEUUn3dRdGAPeg-60QHlBbfMTl-mtNzqSK9U8ghvM4_cNLiiknHJtitTNcfwHp-OeVFFT9pnh3UPwvTIlRY-vmwfk2K-8eixKkmaTae3xKHgZhByeyl6bhvUKWH5oL1XNQwbS2VeoYp5rnMfVdD-P_klxjLDDy-G1apSUKDrrbGSVnyDz7khhXEfg.VGkW-jVfK8RShv6QXSPSBdlvSi6Wz9FZ8GSFk9qA-Js
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Carolina Hurricanes vs Pittsburgh Penguins - LIVE 1
-https://streamer.st/embed/nhl/2026-12-26/pit-car
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Nashville Predators vs Detroit Red Wings - Live TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
+https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/f555626f-5aae-426c-933c-0577bb8dabb7/master.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Nashville Predators vs Detroit Red Wings - LIVE 1
 https://streamer.st/embed/nhl/2026-12-26/det-nsh
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Minnesota Wild vs Winnipeg Jets - LIVE 1
-https://streamer.st/embed/nhl/2026-12-26/wpg-min
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Brooklyn Nets vs New Orleans Pelicans - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel41/off-tvc?is_off_add=false
+https://live1.zelvarmediatransit.com/live/channel41.flv?wsSecret=d005f08ea5e753f7ef2d00e433156ed1&wsABSTime=1798360341
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Brooklyn Nets vs New Orleans Pelicans - LIVE 1
+https://streamer.st/embed/nba/2026-12-26/no-bkn
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Carolina Hurricanes vs Pittsburgh Penguins - LIVE 1
+https://streamer.st/embed/nhl/2026-12-26/pit-car
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Montréal Canadiens vs Toronto Maple Leafs - LIVE 1
 https://streamer.st/embed/nhl/2026-12-26/tor-mtl
@@ -112,12 +140,6 @@ https://streamer.st/embed/nhl/2026-12-26/nyi-bos
 #KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; Pixel 3 XL) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Mobile Safari/537.36
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",🔥 Sweden U20 vs Finland U20 - FOCK SPORTSU
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
