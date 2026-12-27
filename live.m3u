@@ -1,9 +1,39 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-27 08:25:24 UTC
+# Auto-Updated via Actions at: 2026-12-27 08:30:33 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Sydney Thunder vs Melbourne Renegades - WILLOW - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=00a1ba7c260c4f637d9c86ca5cfd5b97:d6530d50db607308672bb0c080862ea0
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/etbudqxgbi/out/v1/3c9f9e81cd3a423cabb32ec6aa8fb4d4/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Sydney Thunder vs Melbourne Renegades - WILLOW S2 - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=00a1ba7c260c4f637d9c86ca5cfd5b97:d6530d50db607308672bb0c080862ea0
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/etbudqxgbi/out/v1/3c9f9e81cd3a423cabb32ec6aa8fb4d4/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Sydney Thunder vs Melbourne Renegades - TAPMAD - AQ
+https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Sydney Thunder vs Melbourne Renegades - PTV SPORTS HD
+https://live.msnetworks.net/ptv-sports/master.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Sydney Thunder vs Melbourne Renegades - TEN SPORTS HD
+https://live.msnetworks.net/ten-sports/master.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Sydney Thunder vs Melbourne Renegades - SandBrix - HD
+https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Sydney Thunder vs Melbourne Renegades - FANCODE [IND]
+#EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
+#EXTVLCOPT:http-referrer=https://fancode.com/
+https://in-mc-vod.fancode.com/mumbai/4251280_english_hls_ad752d62b997409_7ta-di_h264/index.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Sydney Thunder vs Melbourne Renegades - SD STREAM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=N_IDzbKG9nnGe_B5y7g4jznsF8U3kglERY6Er3kz73iRPhTiQSydikP8PSBL5UwoaiF82LIwImMSk1ojfajwwREF_HfrAP2rkeOHdnC5YVKbuCgHnroAN1zulzBNRdszVFJHmW-oZvQWYifKM1NXZwvNVYgbO6C7zGd5MdRDHfhBnYYHYNO4973zMB1H5pOO352OlY0P-NeeoVK2pHq5IBa7LmaPTE_7_uSjhaKLBnmuHvlEPOLP0kngLRd6XyCU7WdINXJzryVTFpo-ZCQFLOiMvIvdAlZqMjmJM3g8Tmti9RbPjCxyMi_-FUpx5LraeFczT63lJTqIiqXlLjVi8xhbyC4lwBJGjgOAZbbeKifn4Ll1rWPRNiY90SobHZ25JSdyIg6sCDw1FlDOmcqgDg.QNUSs1BSQn1FdTBsITV5b0Xq2hhQ0GiunicY5bAxBAk
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",🔥 South Africa vs England - WILLOW AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -33,7 +63,7 @@ https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
 https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",🔥 South Africa vs England - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=cGNvelI-OoqojkLkNbLizLXkN0PVqYBsZglPpeguFnyPNZb6QujeN_Ns5RbVKJAOuEHIThTWS3Xln7BvQ0-Y766VXqYhoumHMyYLyOU-TAkGyeNUAKWtv0xmBA4akXBtYscTM207vaoKwuw6_E8AKr4ML5kBTTxhlPvu1TdxDmYWcqf_v2S5z4SD5FTmfLsgoK6VSyB0P7YgKQsXwXXjTNb31Vg9Np7y1yH7cOD03mHZt5jaDnE9K8GxBI4QKxiUGbkGp4fECyulZMbVmLgMHnyZVkjtX_7Yv1uEnkYfJQBNymuNgkw22D3PXdBlnrkL757-wFBGRdALQfOkqtJ41HiSb0IgbgBvtF4lsXSA6lV0O4xsZRz8wFoj56cZ5r1tsOHWJM8TFx8VYrn4-UG3ytDDC-8h4jTPa_ddO1n6vxM.l0S_gZNHd2-L5fHYqtqx5Z7vwNqQadjsic5xEL8Gwn8
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=xClghEE9UDuAthuXSD-s0hV2lKUfIibQkqL4-PPBvnmhZJeQ71HDJ9Y1odIqmTCCS1xbk1mt83Jq2xqR1zjQpqsTc1_K8znSH30QcL8tSkn_z9Q3MJuBi0M9iqlRNz0pjU03V_gKxq_h1AjxzfM5hFd61XrlfSibWhIrqwJIrbXSFQgtFGLkNWsl7NG3wPAAv3JeHKjDPW9mmMmG5fD4h0S17gB_rHx1FMy5ZcnL3y7avH2YfjS9JQRPbA9oGQzgz3NL67g4Qpf3tcKoDbkOfFHB5R3a7L3sYOsmdD5CYGIiy1WWlybJ59gLuFaD0YKPYcXo2kOSiWN2rjjlOJeuw4XylXh6DS_Xz-LgFc2ctktmcMLUvDP1f54V-acFRV2bfEs2OZFN1q1RcAgF-6enHT3aSxxY4fFXNx1EWAiOiOY.yr4WCrS7ozEGTrbRdrDyswpyqJxct_jad0-sJJ65mAU
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",🔥 South Africa vs England - FANCODE AQ (IND)
 #EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
@@ -51,17 +81,12 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1
 https://live1080.nyxelledgepipeline.com/live/channel19.flv
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",🔥 Melbourne City vs Auckland FC - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=_QPb8agf7Y-EcF6zceJfOmzHbzFKn96CdO1KtTQ-4VOQHUhsveEwkDXu_7vcPuEFIEeyJ4312gn2ZKBO3UapZQvgfS4aLycMyS9ruOhDSyt3VrsZEaIpens1E_NLRLAPybRDNDxxjURroMTPksN75oJVdIrLE0AWP5KWufnGzGEqxXn7EuaXvcPIygg3rccaM9lugDyOZzl5JWQakgKpKOOpmGaA7XJIoyZNZ0IbIw1GXwHY1qMiimTKqqx_z27fFI5ZLfcI-UVcRGzmmMA8LuRmk8969VmjkGjVCM78xAgoQHHL-fHQMWYXbsPDfoGAmGMjs-eRuzwPsKyn1p8vYmNasan1Sq_674L3t82rGoEIpMSiK6J7F26vCCcVS6F-RtdluVuP3zRBQzYqOmwk7g.6QKYIVEUGPO_cdntEIu8goGeMn9uO9ZevQm3jpr1Y5c
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=f1KgTea4EIfW39nGdvlRJxdCFI5GkMYifqmg_ezyHLDjGS1-aM0VFR5VOhZBzXqRL-RQ0rxupas1tbChNYh5kRmH94Ri2KKLepFRzZrKkvaQQyEMEbSi9S6EjqqbYHSDTQDQulkC4F1d1yN9aqdIf3TcB18xcYNJc4EoThuEb3nn3wG5qh0cp1l9Tdi7fc9_FRwjs5R3aTUuuW_NZuA37r9oWQM5ULjWdvgwHS_QjzM9Sy6Y8zLWuYPKbUZa-rJ9HDZ_3Fo3_TnQX1_wjo7spq3MCZfSAAqXz2fA1fW1R6_WBegAr_FTMBEqhaNkzReZA-UqGcRf0iVDXTBpBHwfR2-2sMeTzkpdaJZ7VKRz9WiTJxv4UUYyp3BDvWpFJzRH4rGVrqnJgPTOSb4b6wbjVw.0eX8SVxxsf0xUlmIlBFzIjwlLRR0e1aT1jJFPg0VHTo
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",🔥 Melbourne City vs Auckland FC - FANCODE [IND]
 #EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
 #EXTVLCOPT:http-referrer=https://fancode.com/
 https://in-mc-vod.fancode.com/mumbai/4249881_english_hls_e64675073576642_1ta-di_h264/index.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Sydney Thunder vs Melbourne Renegades - WILLOW - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=00a1ba7c260c4f637d9c86ca5cfd5b97:d6530d50db607308672bb0c080862ea0
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/etbudqxgbi/out/v1/3c9f9e81cd3a423cabb32ec6aa8fb4d4/cenc.mpd
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
