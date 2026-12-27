@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-27 13:30:31 UTC
+# Auto-Updated via Actions at: 2026-12-27 13:35:24 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -58,6 +58,11 @@ https://livetv.hotstar.com/mp2/gec-india-1540068334/3468fd902b12418598cabe63585e
 #EXTHTTP:{"Origin": "https://www.hotstar.com", "Cookie": "hdntl=exp=1798460395~acl=%2f*~id=2e157fc049ac34d67e5739d576f78ab2~data=hdntl~hmac=1daa93d399e79dce9101e222b1d506eb4520904f8a3e699ef1b6c5d23e889e30"}
 https://livetv.hotstar.com/mp2/gec-india-1540068280/e8c0ed405e544793a1f827c477839581/index.mpd
 
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark",🔥 India vs Sri Lanka - SKY SPORT NZ FHD
+#EXTVLCOPT:http-referrer=https://elif.eromaxe.com/
+#EXTHTTP:{"Origin": "https://elif.eromaxe.com"}
+https://pdg854df9gddsfg59xfcg5695df9g85s9fdgsd9f5g95d5fhg9.pokemon596.store/tflix/secure/b9113e6c0e0e772c7536a499ffbafb792a07865e6374f0c8667c0ec5a37f27ce/1798387522/055555415dsky2.m3u8
+
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",🔥 South Africa vs England - WILLOW AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=8e8e70f5411022dc34734e5dfe401af8:449987f913af5afbaebbb1d0eb1eccc7
@@ -86,7 +91,7 @@ https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
 https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",🔥 South Africa vs England - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=YKTY-EfIgWUfvRFSisykoHo0amPgyf7ZqPBmc8eoC5_A3PnQGAdaPWgHFexKIRn9RFamC36-E5jC-FwN50Jy2gRZmEi55DTAj6tD5dtnSwrQyeJgwFnCKucTx2Rjzno8RUh117FqQaQ-flg4zYtdbRbvr50mdPrl23j3kZzmXbuzI-WorHMca_Occa3pdz5w5xEb_rBQB2mZecq9pprdZyPnEp7zZvsYug1U5i-H94_U_PLavWyLoyO5zGKjf1teXuco0W2dcJBFyPKeftLpXEIVA-Rf6qGDCz22yH43Q60plCB5xpz9rR687bgmC-nlOxBetAISsxaD6z9_Tgn1Tl7nlPshCIaylingTD9o7QBu07q6fWYeYBWlt8RBR61unOHTycOXeyEyvEiLY-Dwf3uEeGi5Lg2tqXyQgwijjJw.EQrUGzdB3zuVTFyNKRgtxrxKXINSXP7pkEweMwbwSAo
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=y1mwUhgDU7nd28sFouJlpsmyH4gCJqf7zY-B4hjk5clbbPtY55ttTWKjMpJ5369w7MVLf0ZB3A8897puRq-6G1yq52kMTRuDVfU_hksjZSA7h6SrAR7d92QNk-dFR6d_Ji9kSjR3O2RnRcRymA6HGU87RKmdvuvwyYkHH543EzgT1cRX81ojLKG8dN4nFmPgnD5Wk2qjFtDOZvBHWpfrti2L05U6E1d85OJyVQpN6BcZMc8JsibsEKyzAil9iL_OefkexXQCMiW_78RgvC16hgNt5apVAXtVJz5Uvt_s_WyvlrLbtPlbGcWUgadKi_NCANf-iqyPECNAm7Lg2w4BFfHDpfc0MZOh27HGUD1p0vhW3EOIraOc9UDvqQHXvnoimnkzZEDmC6vvF0S0czNJyGi1ofOJESH_ZoY3GaYjQJ0.6y8t2Rtvl_9yMDrMlSQxkWSnXmkVnxg36OIc8CpQXpw
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",🔥 South Africa vs England - FANCODE AQ (IND)
 #EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
@@ -110,7 +115,7 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1
 https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/36/image/dark",🔥 Heart of Midlothian vs Hibernian - Live TV Live
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=5m_dkoSW1Ib7JmuLj79NJxOV66c4C2AXFHpIPRqD23vwFb9O8Jnd17U91fNdQA3nJc7Gjw9277Br3jNBDu2oK8u4qjVQtGaWaORvuZbzxuoFPleEe_QHQCc6Y__uCVrELw-nEd8xcf8tJfxWmTVFexLjisQJro4BO2QUK-Wo7bN5bIo0Mms-C29TGghFA6R19oXb2rerSfqmZE-zhl1IgSspDFj0qsVwarTns3nvVPL1HMOTM47y1LKbiFCNeWBVZZ54uK-BGsXIkM28y0h2nmxkCnvfE5nQmCV4KQoYVqdaDNXoCVJvWrrSGYyiE9BFhzfQR0q5KXuoV478EFXSyMAccRLIAxYFLzDP062VxpC-KNgPWncXE4yrYLOWGwY2OigF0pKw7aytvboMnHC4R4-iUyw7kGABfo5oZb4CpC4.WCHc4_jIrbNVkvBo77Tal_gnGh7hPA2bYsIVGpuuVnY
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=yafktlvn2SdLuV2EYJlBdyU9tP4HU1th654zrXPFZkbJsEDsiHfs2S-ntTDW33e6M2lJwkUo_DvUFn-Xh6orJK-h4nDuMhEeNhldu5AhLZ9yhchw5x0QnvOpxrftzSOy6EnQz-ksHjzImHoutgoCdj99X9IK8PQMp0JOK10ROdaPNMKa7OD3UWCyCjUNI1p-GQtWQLyDBekm4dVPKqQx9eColgNWhgKXGVFvNTw51HPoyKyoAJXbHXuy5Fhv01UWL2jGzNccfQ29Vzirge92Jm9CFzep4nGC0jOsDRoxbOFL_uRdrafxtNSOM_kfchEhu6-JCEPDsyS9fL8EsjI_CDEuNR19Dg-THyHVpA6WO_oB338WzxZhJmtkJXSqmsIxWh8HUEjCYowJPTHiarTxbHDPP5wdzoUe5KPlemLI1zA.57fZTlrtcbfeWalQz9npkG6uVOl-6BCI9Qg_PpjvV6k
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/36/image/dark",🔥 Heart of Midlothian vs Hibernian - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -118,7 +123,7 @@ https://masfi-tanha.la9730137.workers.dev/v1/play?t=5m_dkoSW1Ib7JmuLj79NJxOV66c4
 https://live1080.nyxelledgepipeline.com/live/channel9.flv
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/36/image/dark",🔥 Heart of Midlothian vs Hibernian - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=tz8GK6-IM1KEz8K6vrD9TUUwhaLaQ65YXqahDlA6kpQLMV90T0Dl5_GvJXYHsnQt4KInLb2Ein9e5pRpcfiQkRA9EBU4sEv_ECqg1kBJqxTC_Ibo9tQ3OR-Dvk9PVza04PNnqhnPrOcZX96uOUP9RFfaLELXjkOBqcPpKvwQC2PzMMeKZ06y6RY1RbQr_6eM0ZIPFACV1AKRt1jBvRR--DK7mJ08m01tC5CmN8KGmrD7tPt0wFI4fK1FMp-Nyh1cDUq2igYGBZu7qmSkbAmCBwChMhjxQ5Aty5eVhYe0UbNAfe11GhP0yVjGvWxSD4obyvwac1SaVJsi0sM-xWIfdXuPiLLcwS0dhNHskAXRrDMqszzMKC8ZYtad8F3_3k0G9-F87CQgLgu5haFSUgfbLjDTumyNxCNCjPDycYXQomM.nfc8Ju3Ff061R9m3w1GEEAO2SEPWpjewdGIRzmsPkWM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=8PXbH5TZ4icYCMBR7IPL0DMhn6Sc4ArkHS3hbpguNztHl3zEzy5dEMCvh_BAWtTT_Xht914As-vYSkh3l8hkG5PYHRHkPjgAN8zxIW1jlWk6zh5uXfQJZlDfursCQhVVT6gR0GCeIwCgPKEzzpHlK76JthFfqr78SsneWjQ3GpL9x49d64LQMm-zhS2lpblBMd-W75Z2kvweD7SyOEC5Its5IxJIds5goqoticE515M3Mccu7AUCwLXiTekOtg09wJtcasEK8zH-L6ZkXzOSYfJ8oSf1ungmBogHom0Q10h5A_KEkKyowy9bKJHOkWsW4YDcU3MLNYfgseuZBpY12NU7cIp8006qnehekzjWnQpzNuzz-RB_G9FQqnrPK6cYAj7FcS-xr3P9gIq6kaxXVdKDT37qG7xS5r2mRGpdYDM.cqMoUlxpFg5CODVeKPgFUR_LfGIySOhfz9N6IHjaFPA
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/36/image/dark",🔥 Heart of Midlothian vs Hibernian - SD STREAM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
@@ -147,7 +152,7 @@ https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd
 https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=IBuMblwPk3-vVtfeOmhoSj7adm-RkAimxz9CFnAi89j9TzZ0g8ISOq5Z9_h-UevNUwXKZa-4rRKKKht9JX4lskL8YyMV5miA8fmnuDyhjtmu22DI-G3XRv1iy5Mg9g3jJesMjRxr7VhA0S0Od2aP8lnPUeb0SGIptqCLhxMVS4e0vnz2T_oQY6MH0cm0Mo9P8ityQ8qv_aKmzkydm0br6sGSTzz1E3piHFwcWpQQjhyJ-oojfusAsj86hPE7Qqx39ZnPySpcPB5WexzFQqLDzIdG-F1UxcRrVy9nx70Dc77549DHmB8FJPae24IbUGIf7vZ3nNu1Hte8PbIU3okN7xhEwE98scG_X_rNiiw4ZWRu_DSGsdZ1bxKtdT-9p4RNBlqulbaRtewZJo-_nDhV5w.EsFalq4JfhlTnIjXoCFzyg6udLL6gG3myz5LcPIvSnw
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=XsE0AF_RW6r5Zl1zKgs_tF5sGKZXhC9AEtLX2gqUdeloV3vggDNGuQxCM4wkApCQ57t2r2buKmLmlF7SoC2nSX5rnP3pkKTvmvvVxuRue5j2wZZnRAPiNUqAQkBIArD5B-pjnCuOuWVsNcCNZ2X0HLFoIiwAdO4R2OIZO5b5_WMxP4rwaGhkNUFvQPeY6zynNjkgneSTEEAoOSZffJUOg-BLHi3UqL8CnYwBfQsrLzTmQ2apU6-dgEAtDIT6G9104GsiV-MOZ4EmvwK2GmsE4FiK_LaRtgHR4b6FtrAhOlKEfH4KtTUcksiCSBm4dshIjB9eHVSnsEm5E5ghh6W_QVx8bHiuYUstn5zaFTRkVwlQ_y6T_XN1qgB_XZxV0wwznQTRfAmG84MEJOa2wh3ilA.d7Z7x2TzaCQqNBWnVY_hepTmAsUWPc-vSccFHuyQegU
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/53/image/dark",🔥 Modena vs Palermo - SERIE BKT AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -161,7 +166,7 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/vusflsfolk/out/v1
 https://live1080.nyxelledgepipeline.com/live/channel13.flv
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/53/image/dark",🔥 Modena vs Palermo - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=Tq4SJQj-9YNaVnBiRIXbwKNg2RoPTAOQafCtOqIsqk2nGFWTwv6BtGIQ9O_O9UdRw0Jug0ZlJQTknnqUheFLJsY8ahC3Zne_G5MZ3P-h2i1Bx0TGltJ3dfVpicUcr5CTdDcUBKUo1V_t8DQ7Dn-k8C7p__vVB737lrzQM_2ZIDA0eHmFMOuFV6fOW3Q1H8v59X6HQUTVByCPPofTUDx2X-YSHXLCmi3FXFcBME3ilYG_y4dL1TCh5Iht5h8j_E8EHuUiy3IkebirCu7JNsr8MCCv7LgsrbYJWK7oCBNZcCQhSmz_oMFkDsY5Eud2gE_PdQeveNt6EKb9NynHWLJ3EHN1YDIhIFsJjLKF9E9be1VoEMc2PH4Cm7A5ehfcRSw4NcW2bOzcRW9abzTLkvslEA.xSVV_R9QP3awoik5nnlkAmpy4dTLKbGIjgZDM8EqZMU
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=Wl_jSaBFRtrl-zrSASFDqMlxlbV7ZsGAIEu5AY8JZSGOaUevzzxqS-1fL0bpKOijoWocwEFJy2LsM_4EvfygnACRf1jIJ9x9D3FrDkCjAaA84wQld-UCUYlQ1KunXS-GU-zw3JvvbKSFOyuwfBekloeCaVGc2LfeeQlO0k0jVXaxni7m-eX2xfboOQPaznef0jmi9pp2VAVJwyZo88KvCMipbz3V_3J1--BhLSdnlaYEREY3I0O0anY6ANvVGSAoZLMi-HmTdCoomKMY1_24stePUNRaBMIip_zUctdZ5AHFMTS5BVMbsXEL5K7fYeen9fK4ACUzuzODLnvRucZ0kayJi-0MTroolb14X1J1JmoknTjqYEFmjxtZ-aNIrkMSOhah58ijNdGRMQptjnaevQ.PMuKjghK7QSEYqYb2XXSMIvgTgqDF4tpKD_cbSo99P0
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/38/image/dark",🔥 RSC Anderlecht vs Sint-Truidense VV - HD STREAM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
@@ -170,7 +175,7 @@ https://masfi-tanha.la9730137.workers.dev/v1/play?t=Tq4SJQj-9YNaVnBiRIXbwKNg2RoP
 https://rrty-sound.hunbiad.cn/rrty/sd-1-4558978_gqzm.m3u8?auth_key=1798378078-0-0-47295b8ddfc5705a68249af68f5ca4f4&token=c6630e9e92a6fec9&device=4&platform=rrty
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/38/image/dark",🔥 RSC Anderlecht vs Sint-Truidense VV - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=ulASTON7HvltaAE88ooeWZLBeHpSy0EQ0kbaR2L4TTT71MsczoettORba6Jn7fJAcuNZllDev9WFjzvI9jDpjnB7jWO8nWsPPimwYcOfWCD-5B7bJg5XvTRs8ES_HUvMKm_UQUvMMrgyDQBx2BshWSDCspjpmF8h6svPv9LSyVxAY6jFuq8Ikh6jzUnyhEQABbpDf1g8zI7UZ8_PJWq3sjuTTdsqlWMfoIQ4fP9yXeSSfwJw8FulTdh2km94n_ow3Alqhst-HiP9QkEn8L6SvpW84IuwK9oFuZHM90TokB2fZ8ONL3vPHFCIndgsA2K0E1gtek5W8_88hWz7eoRTbboKw2MIuzaaKE4Oz-YTd7Cpf6xAA0sRpzhZZe1HS6jDtS2uVPmamcv_Z6sTcIr7elMCfGY50iz2SqLDdGtySmk.u9LvcSv0dSmgrQ50iBpl6CFR4ogWvaJEMWQJyZqwc9Y
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=Wv275Pi47_Q7DGNQlpCqZJBjt1-0fkrTxMx-u5SxbH95bv7kQLNtEpxPdKpqXgP1P0M6b6PeW3BE1_Er9n-gUDREmLkbiIbVU8qWfcO40u-OFqOrukG_e20i17Wdqaki--zPmBv7CLZz0cmI6qwhPVrqmiwXPqxM9VEE53jyo6xyDGLnyEx5Is5C2g_c_zht2KMfMDCAJAoxHfMNO7b9wA-kQRSxEvkowKTCETRn-Kg0xs1HiFR4N18sSLAFqtBm_i7ZZiwqouBipayUtxErmhNrCLm2kir4YEU38KAMjf_U9dBFY84jdsQdqgDIFoYWgXg0FdtDE2qEHx5Vq9TBw2qHmSCQLGIfig7Ed9uXolWftKMZxKUL1TqLZ1yhijBP7JkdVz5nP-g2hUvgFO_e1dLRVdq-9urHZHywmxJS6Xk.zaoJwHdSunkLjLYtnTEWyuxc9MTfqkx3R-2IKaFAwcs
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/419/image/dark",🔥 Benetton Treviso vs Zebre Rugby - PREMIER SPORTS FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
