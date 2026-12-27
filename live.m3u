@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-27 21:30:33 UTC
+# Auto-Updated via Actions at: 2026-12-27 21:35:30 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -44,16 +44,16 @@ https://streamer.st/embed/nhl/2026-12-27/phi-chi
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/t5cdscxxqm/out/v1/ce1f4f7e64bf457da18e7fcb838fe344/cenc.mpd
 
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Kansas City Chiefs vs San Francisco 49ers - Live TV Live
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/63504/load-playlist-multi?&.m3u8
+
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Kansas City Chiefs vs San Francisco 49ers - SERVER 2 HD
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net
 https://chatgpt.hereisman.net/playlist/63499/load-playlist-multi?&.m3u8
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Kansas City Chiefs vs San Francisco 49ers - SERVER 3 HD
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
-https://chatgpt.hereisman.net/playlist/63504/load-playlist-multi?&.m3u8
-
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Kansas City Chiefs vs San Francisco 49ers - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=9K0LgfUMfCDthVfT8-3PQmFjmFmB0gdmdaIgeCzT5_mUMHx3joeTA6sv_9NGi4eZsJPHqNXRTrOtemsZaWLgSYR1rFRehG1r9H3AuwV8ucKhq4IpvbUSuU-ME-OUt_LeC1fjWPwqaGFHUrMpDeq5J70xOlDKdW47Jv_K_BBoYwVdAdVA80-JL_nJWO9rdZgrFB9dOTp3U5mx30lrU7AOEuozJ9_ncVaelC1F9Y0y6lAL_4UjvaGZ72o98pJZl64-Bsg0vCdVNIR0joO-pIKvqFbjErSYUqSlN6BxJbJofdO-AlkhgibyDmRzUqyE7STDiSPfj2ZXk2MtjiyXvcog3IYPhFe0tJcS2vy58_uQiD5XJLbvZzQXKHRDC9LAfP9ItgWXrtSKjcg9zU5wE5vZVQ.eaLi6o_4Kb0q7uA3TE7pvUfJ2DQe8uy_ybf5KXD45U0
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=IarDurA_xh0rXSNoYvzbPLpKbXV0yc_UztT9KaMJqDcraLlMKrCzFCg71rAFBw5glDfN17wrqTave6VeaiwWZyQ4Cv_ZDE_P8IGsiwU15pw6UWSSuF5TNqs7h7dsYUVLHJQoPI2iGGzyaBHGcTXC_OZ7_lr3FtQx9knnQ5O5yn3Zsny110lqpwP-XV1f26VtrLXccpIxX5VNLLE3aiH6Y_3ptvgoaTuBUya0fgUDYq-FU30X3Pr2FjRScFyz4Sjt2xqiksWfwVI1PUR_2-ccHi_yri1zayT2nun_yYDr9MG3Q7Of_4QujMdFHXxlZY2hiDv_IkGCG6zZbhqQp5yV6KXt69nS0pLzYlupRrm9G4G67IeFeEFEuUD-QZpxT25rdD_9FEJNWBxoWloKdlS9tw.V8FONrZGSwdLCfQnd4W_SqEp1gmzOc07RqM33S1GDOQ
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Las Vegas Raiders vs Tennessee Titans - TSN SPORTS FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -100,7 +100,7 @@ https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd
 https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=GmkV2ktwDgGT0WQjcnfY970cVTOp4i360bZXufAepL2uRQr3O1q8cQNQL7gkg8txd-Ml3GhkwSPisOW0gC5Dl0j0CTRI7bsvLEnZeJR8G6bbdlHXf0cxaePfLZL7LnDGnNP7euAXFQ74nfUkQklgpbdj5S-DlbqjGjrvpuniCV8Exz8Kv8O3dSniqzt6DU9pyNFfi5IE2h83jDxCuFPVTY9g2IxyxNsNgNhHMsnZJ661-qWFVT9Q2B8KLaKzF50-BdWGBuwoEfwRV-Rz9fbMZxhQlCCFDDD38FBHdwrIWLR6ChRidxDkpIJXhcMQDxOzhySyMh3iNCtn_wI5R-BZXtonQCqbeZ6Gbp6jqfXpMQLtnbmK1YfRkgTHhqv66Zo9arJZihRs39Kmyb7gtvVGkw.rUKN-PrlBZQaoE4spuQrPpJnTn_WvVGeNhd9sSueln8
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=DcARrmhVSAPV-eDtViyfP7RKvFtrovZvtGRSACsi1rW0nkj8qXQT3jhn4bATiL12ej58RTdpZbXnxK9YqHqQocanLQAmIeo1mp9stQajP-VaPByNM-g1nQIApmLB36ZQUAqY7D7TQhAGrDB7NW3ZRapZsBRwebCS7lcbMFIrLUq_BFlLgGfEWL_2GKpoYxNlIsoHfijV4X30ruBCZw1ElY1zI0kl8CA1Q0ZQyh2Zl7F0gNKIhSPYY61TE0jrZEF21QNuxFcGbulyvV7NT4nTtj-Yg4bOJj6DYytB6QSzGswVgu7kC8zbv7hny6A9kUYTfA7zIY8DiGSEjUcZEgw-3COnT-f9nIbBR-2qGsQTGgwLVItWoN-U5c6ehNFVAEsPWNEq3mwcalQjl0KkEDEmiQ.zPrjowWQorHD_WpG1UgsD6z_IxublfyRY-Ifzy4Mvqc
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Houston Rockets vs Oklahoma City Thunder - AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
@@ -114,7 +114,7 @@ https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/cbcd64
 https://live1.zelvarmediatransit.com/live/channel49.flv?wsSecret=5966123b13ac788d3bf3c90e2edf3c7a&wsABSTime=1798439687
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Houston Rockets vs Oklahoma City Thunder - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=teSBDzxp8jFF8VKrCZohsWvOf5g24PC-mfh6RSO_YXMCh5SHfJQfbzm-kPofos_-5orcSKjz9yssHtyzXW9lz8HG7BakvIjRUutHmyv_29ZyM_NddECAsQt2hpDxZejp8YfCQfKifyPozoNZk7I4tVaCIyRMpds6xoyIt_OCpmIT92B2H0SjzucqD_kUWwQ6LUCcTCq32KgtD0dfZAY7pCrTPfc8Ecyw_35X13deNoHj4ie7ajTxPhaq7HVo4Z71_Tv_9S4xQREp6o-EQURJHG6qzDkH2MAaN0yGSVM3RCRgml8sJvWHTQgLsDxKxUbpO8LCExztIo3OyUbM7oF-ynsbgvWGJIUiQlqCYoCaI504LwfCZN_N8OTMhFpkCpSjOGfyq_5m0BFeSW4vCoaLWw.HLzFHrUF0srZtaDLymWaITkYG0LyFN7EeDkEN9AtEr0
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=tQbioDbj4HsJG4Yl77_DYQnJnaKFphdw_gTzX2zxykGJTUy7iMbIj3kj6inD_O9kkK0LbBEOJB58RNOx4bE3gG6RSSItpsl0MbvtMzubjWTecumHMcxDIeb6HZO9ORZvKpVdDewGOO7irsK7xmXHtNUtb_giMHHDr8_TP9yLmVDPQUOc-6V94906nQ0R1JB5B2Xihrrtu4pAhz60AOEubjnjBGB6c54oZY5m30RJ5j0iK6k0KwQEwlTOh1-Lb-RK232-pI2-A51sHuZX5BKu7i5fE7dC8-OAZwswU_fgNlrnBdiwc4NNcUFJX4X3nbw7KniqqVullel7HA6a-P6yv97NT7MqLwr_NuWGM8vHTi8r_zFT7Hl_lwSmzGWRQmpvwX2lTFRbKhvlLgJoCUbhqA.kpxUuQWMqBR5KDOLcBJN6elLwPJ9TkAqNxHJD82Imw0
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Houston Rockets vs Oklahoma City Thunder - SERVER 1
 #EXTVLCOPT:http-referrer=https://player.on7z.com/
