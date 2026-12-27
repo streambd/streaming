@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-27 23:35:28 UTC
+# Auto-Updated via Actions at: 2026-12-27 23:40:43 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -50,7 +50,7 @@ https://chatgpt.hereisman.net/playlist/63504/load-playlist-multi?&.m3u8
 https://chatgpt.hereisman.net/playlist/63499/load-playlist-multi?&.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Kansas City Chiefs vs San Francisco 49ers - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=AWDr49ce_IUJydAGG_r5LrC6_-y8tVQ5fTet4r-RGMKyHqBwSO5WbS21bw6A8OM4Pp1MPEw6In_EkdTwCHHWh_1HR2i2jTNoBIkz2_-qWU1tGvBSN2iHdPuJzNl86GmR70Yji9CDD7Bba8xB8CqBAiLAaX9-nPxsysrNiVjH4u1eqqukd7C0poMdC_Ip0g3JEZnLVSOOCLym-HrzYbwwjxUEIaic3Ez8AFLXOV3dGuXEToa67gNVRiqQikyqWut3p52VtuhNVmndConaFGQGo79LRtQieJdK5b1IXyREFVPXFodt9oFvZelJDtTzC-LRHFdUDyVayX7DZiTimK2Oac6rcBCpaEgRl-VI6mz0rstkLQdsL9VX4grCVGZbHnXLBw79WZ5DUbYXJqEDPLFXDQ.Gdsrqe8Yp_2iL7jnxLUFWtDoteZMPX6RuIsq3CnALGk
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=IXojt3tLRsBjjKpZZCyzXDpaHZzw39ipnOKjCoQwkWEybLklBjeamxAa7T1lnCyhWP5foU--7OsvbtfF1vXCRZ7GZJCvoNoRU6F6YJcx9BOcBevvejApzE1JugjIhOrtmZLyNF5TBw6znuOm7MCvwFOpsOLancmFJyo6xRYzzj9Gy-yN7ovnWrtqZBuNBRuBtZ_b1Qkeg5hLOh7AyLUjmWMk4xGRnSBH-NBQvQWfstn27oKolr_JrtYtrmBjIB-gO_AE7BugFWXIE5ea04MujMrDiqBUUMO33q_y64v0cA1C7_jrXsg2pgocbMTp0EuAgPpv1p1qBtPP5tWnQcIIUdsPClpFbP7HpOA4MJnLppEAefEOC_B976Do4zlWwSiuzES40kaiUelhVq1zvAPJsQ.-0NG2RmDZ7tvlv-B0SQK1fTTolk19CJnOo8KqCo53nA
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Las Vegas Raiders vs Tennessee Titans - TSN SPORTS FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -127,17 +127,6 @@ https://live1080.nyxelledgepipeline.com/live/channel29.flv
 #EXTVLCOPT:http-referrer=https://player.on7z.com/
 https://live.vivo155.com/live/hd-en-2-3931890.m3u8?txSecret=232898a172f3f9905c0a723e0f6eca93&txTime=6B31AE98
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Columbus Blue Jackets vs Edmonton Oilers - PREMIER SPORTS - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Columbus Blue Jackets vs Edmonton Oilers - Live TV Live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
-https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/564a8072-af9b-479c-995b-8016ed820fc3/master.m3u8
-
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",🔥 Slovakia U20 vs Sweden U20 - TSN SPORTS - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
@@ -151,6 +140,11 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Cleveland Cavaliers vs Washington Wizards - SERVER 1
 #EXTVLCOPT:http-referrer=https://player.on7z.com/
 https://live.vivo155.com/live/hd-en-2-3931889.m3u8?txSecret=6b5e09154a0b4cc2565f1aaca547563b&txTime=6B31AE98
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Columbus Blue Jackets vs Edmonton Oilers - PREMIER SPORTS - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",🔥 Switzerland U20 vs Norway U20 - TSN SPORTS - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
