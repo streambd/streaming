@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-27 07:10:36 UTC
+# Auto-Updated via Actions at: 2026-12-27 07:15:36 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -33,7 +33,7 @@ https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",🔥 Australia vs New Zealand - FOX CRICKET FHD
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=6topUxXzqkEx4JpEtvDIBJo9RLJzgJnR3I_amZ24Wt6O6Ut-b_fao37i10CLDX1rbBgh7e-miSCkPvrT0S9GwXxTMJoMUpKpMtwQ0Rr4R2evvHZY_50j837pxDFTABGdrCiDbp8EnNPNj5ael4GmYhO0OB7rC-rU5PfMqxoiP8zrncUpehKLS7BeLjtUCT9X9yu7Ye4taM1k7FpXaaceBMkTvagjzUnoq61iw3NcDEt5GxGAlHpY5UhN19g0Aej76V5DdqVsGbBTtNDa0iTpwzYOaE2LgTbboqDqhCSKVmID5kSe1n_sdTP2xD7R7NS5a0UDPoX_Jtsko_XZdJRNw03Yk_7sW5AP5m9oY598DJL0KojA_yc7PBN1X_EO3JbDv6ja8E8fn_v8ZpBKpBS-ReZjkH0gDRmD5htJ85aLhql2nVFQdQjaF9OPlYGiOM4OAYerK9Ym9stK7tFZrjGYxcay5xAnfxuc9iQ68BjFP6rTZn8bSeDuuqcimAsUOx3pXrBORDcEG7Rew8U8PbMieMUlzBV22FhSCAi188s-SpNGkx74iIspe0YipfdwW0LyJgQ947kB2sWuemgRrEQ7dw.3yzd8rXiVG-KPREZX1RlLwbomrbfHzKnvwAs4UQ3-bo
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=EjOCoEdISAsRjYg7UEaYeKTJQrC7u4ZUkRwhmPedRwP4PXiM63pjo5MFI-0b2WVy0iqHu4ZYU3NogLBHf-B5ubyL2ujnek8D8GiflNUaDdIlYU5xQIiUrt2gfRcoV6xhAdZCA-k6r-oOxC8AMxPa2ZK34CEMrhQFhG1B9Tdr2h78Fx70WDXexoRpTPP_wshNIGaqvFlf8rVn6Sal4D0LaRAKu-nj2lQmAenVYrvIiVcH1WYqS4iy6ywJZ3x9lb4Iy6MrNryJaH6kstRF0GBBMHGXeMpjRK4oM9iQ8F-2oDsn4E5DuiaCh_Z0klDpjFHVk8sSfsNvR9eQaHChJu5El7yZyWY1RreYjVJF7uQEY3ZawD9cqY69n4bsFwOz9cWKoSsSMcphldq6gRCRVDNe_HaMukuieZauoGdiMm9mYNRXat6nJjhyDYBR6IQ2scSHrf0b2lUf8yD8YnzGEy9QLXHJ5-bsuq7tKCvjC90G7_47l5mx8U2e7v5VvScNOcIFlv5U6DsA4uu91oKvGDdY7mYW7H8bm-cLlgf1QJIP3ARO6hN3GxtPTxlns9XD3ee-_A3hvzYChrb6tmRkIsccAw.xc8tcYmHoxGxGAxOTb6blaC4ajUD1UqwlVv7kph0J58
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",🔥 Australia vs New Zealand - TEN SPORTS HD
 https://live.msnetworks.net/ten-sports/master.m3u8
@@ -50,6 +50,19 @@ https://in-mc-vod.fancode.com/mumbai/4250961_english_hls_97d299f1d072153_2ta-di_
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",🔥 Melbourne City vs Auckland FC - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel19/off-tvc?is_off_add=false
+https://live1080.nyxelledgepipeline.com/live/channel19.flv
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",🔥 Melbourne City vs Auckland FC - SD STREAM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=wj7IXRaGDMW_NiSp9iYzFl8NCJRdUTcoSk_ORpeA4ly71sM3BQjPOt49hkQbhchwvEpVCfoOKqi0czsxB-LpIbo-REznpjgDsWgnNHtRwHdYs-d-1dp2hCpe1mngHUvT8lQMcYwBiJNK0mlkvnT7KXCDpAGFgivofSM7NqL8Mh9Dceysf_mCq58ro6TBec2abxsSZMa8tBmIza3iHlc4WBZiy0thLboIVUKrolgxJzEls8WOaW1OVR5pzDSjRynT_4rxRhy4B4UOwh0BluBLTcCgggzG87aCiVQ7bj2trXNSaYvSzVpGqlGjn-hs4ipSOqVPC5_YKRv3AK-YRg7CAtWh7sXwtf1nKbW51GvjwLHFXLsRZGYG20iAIBRVoFvR11CNi9eEi-7_0qxd0V-z3g.q6uGvPWS4nlduPrw0v1nTe9RdcH47utB8cZRQfFajB0
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",🔥 Melbourne City vs Auckland FC - FANCODE [IND]
+#EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
+#EXTVLCOPT:http-referrer=https://fancode.com/
+https://in-mc-vod.fancode.com/mumbai/4249881_english_hls_e64675073576642_1ta-di_h264/index.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11166/image/dark",🔥 Central Stags vs Wellington Firebirds - SONYLIV AQ (Asia)
 https://sonyeventsglobal.akamaized.net/hls/live/2120299/Criclive2612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798369251~acl=/*~id=23146646626043835200727300616233~hmac=b8a5ed1b23168094f6472c2b2af36d85f54c441b29014fb21dafd9a5ae8def78
