@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-27 06:55:28 UTC
+# Auto-Updated via Actions at: 2026-12-27 07:00:35 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -33,7 +33,7 @@ https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",🔥 Australia vs New Zealand - FOX CRICKET FHD
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=jmaG4BB8LZ4o-YGTKXOSLzQq1HHOodr2jIc5EESKyvHQkyaymzzt6934tQ9POo3D0taqRBSil6lbVuBao8FJqD8ys1P9UyqGXh0JLcq42CPo67qOA8faaSdshNp7boIeNVgklZxQ0pmrKkFdxuVf5exX88nZvPnicTwZ5qQ8ha6MGHyxBaySoUIEiP9LQVjHfMotBhWDWhPv3Yuk2J2e48Ch1eLDtoOGxz-7ME0Gyrm1sn9vw8mEzC9NCu43SwjZft_Uh3quHYYeS0faR_hXZHgmKSWQgIKgzBDoL2gO_Y8248pwCv-CSB9MM1U2Fsyoo5GyBHgND6NzOopq_28WLo6w2d0dmaDBcmEvXdivZ-fyDi-0fUPTi-k9Y2wMm-YamV7vlu4p5IaGtHD8DArAeQTuh02e9UaZCkvTw17YnBtP9K7_KmQZSZfcGG-oiLWAsY51J9XvXgttNtn3y6rYmKbfGYM55kuFPizC0F3RR1ekDOe5j3Kfm2ZwlbFHvlFzlYMRTaGbj7PBXuH9HoGfs9LBcIj2uFp68MpMaES5mfC37tBqPA1aBMCrUuh1wrH_AqAKkMiHmwwNVo0-57_t7Q.yACoXCDDkfedT_xHgHc4eOzS0_duGsBbJBSZakzt-mQ
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=L3hew06NAk_1rfkq68OCu8I41U2eoKOaH-Uxq-M1JjTOsXoZWzm54x6dIKXXiYHVwhNTF8aKibQFhZSg81KHxNg8WzwRYCMqXkqVreihjpDf_P2zrI25BQ1As6K9cf2SmPjR1U0dM_S_g6Xb_AiuDqOFReZ_ykwQodH6mvAHdG2E8h9tkpv_FOf4stJld1zFqpV6JzBSo9apYRlOAdctGeRb5CdCpXjK2jZ7QcJgw_T2wvqvetyiFXHbOZqqS7mCAM030i9w1cRr6VNmzr7qxW6xqCjrBRMGj7G3REBFyH9Rtnyfu6f0rxGbPEs57iV4w10t_oAbx0j4Yq01Qlq1uE4IK6zr2eQuxtMrLzcNu2q2RbJ1RkwlfB8hYRQ7o1SWkg5XsmTRzdvEqDjTpm5Xv8NVaitDoihr-6ZdaRmirUaAjRNkxVMxlKkISiSmvvZC1sy6KIdOHyMFYssnOPRZGvzJXwj7vWdWlT_IEGMjAb7F7WUl5Y_GrL22PtecmIboDpegQBAmG4P6PPrUCdEnQCQdenWQiZObkhm7RvYlQLCQ9I_ypETgWEN7Ehg3aX5UBAk6V0IrmcBJRKjuNu8Wnw.hM03u0RILjl3im1EO5lMhxcfzEyweDhXUk2si34QqGM
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",🔥 Australia vs New Zealand - TEN SPORTS HD
 https://live.msnetworks.net/ten-sports/master.m3u8
@@ -46,6 +46,11 @@ https://live.msnetworks.net/ptv-sports/master.m3u8
 #EXTVLCOPT:http-referrer=https://fancode.com/
 https://in-mc-vod.fancode.com/mumbai/4250961_english_hls_97d299f1d072153_2ta-di_h264/index.m3u8
 
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",🔥 Melbourne City vs Auckland FC - TNT SPORTS
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd
+
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11166/image/dark",🔥 Central Stags vs Wellington Firebirds - SONYLIV AQ (Asia)
 https://sonyeventsglobal.akamaized.net/hls/live/2120299/Criclive2612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798369251~acl=/*~id=23146646626043835200727300616233~hmac=b8a5ed1b23168094f6472c2b2af36d85f54c441b29014fb21dafd9a5ae8def78
 
@@ -54,9 +59,6 @@ https://sonyeventsglobal.akamaized.net/hls/live/2120299/Criclive2612/ENG/std_lrh
 # ==========================================
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="",--- UPCOMING MATCHES ---
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",⏳ Melbourne City vs Auckland FC [A-League Men] (27 Dec 2026 - 01:00 PM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",⏳ South Africa vs England [Basil D'Oliveira Trophy] (27 Dec 2026 - 02:00 PM BD)
@@ -68,6 +70,12 @@ https://viralclub.top/upcoming.m3u8
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",⏳ Adelaide United vs Central Coast Mariners [A-League Men] (27 Dec 2026 - 03:00 PM BD)
 https://viralclub.top/upcoming.m3u8
 
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/36/image/dark",⏳ Heart of Midlothian vs Hibernian [Scottish Premiership] (27 Dec 2026 - 06:00 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/38/image/dark",⏳ RSC Anderlecht vs Sint-Truidense VV [Pro League] (27 Dec 2026 - 06:30 PM BD)
+https://viralclub.top/upcoming.m3u8
+
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/419/image/dark",⏳ Benetton Treviso vs Zebre Rugby [United Rugby Championship] (27 Dec 2026 - 07:30 PM BD)
 https://viralclub.top/upcoming.m3u8
 
@@ -77,6 +85,9 @@ https://viralclub.top/upcoming.m3u8
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",⏳ Coventry City vs Chelsea [Premier League] (27 Dec 2026 - 08:00 PM BD)
 https://viralclub.top/upcoming.m3u8
 
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/38/image/dark",⏳ KRC Genk vs Lommel SK [Pro League] (27 Dec 2026 - 09:00 PM BD)
+https://viralclub.top/upcoming.m3u8
+
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",⏳ Santa Clara vs CF Estrela Amadora [Liga Portugal Betclic] (27 Dec 2026 - 09:30 PM BD)
 https://viralclub.top/upcoming.m3u8
 
@@ -84,6 +95,9 @@ https://viralclub.top/upcoming.m3u8
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",⏳ Manchester United vs Nottingham Forest [Premier League] (27 Dec 2026 - 10:30 PM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/38/image/dark",⏳ KAA Gent vs Royal Antwerp FC [Pro League] (27 Dec 2026 - 11:30 PM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",⏳ Miami Dolphins vs Los Angeles Chargers [NFL] (28 Dec 2026 - 12:00 AM BD)
@@ -102,6 +116,9 @@ https://viralclub.top/upcoming.m3u8
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",⏳ New York Jets vs New England Patriots [NFL] (28 Dec 2026 - 12:00 AM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/38/image/dark",⏳ KV Mechelen vs SV Zulte Waregem [Pro League] (28 Dec 2026 - 12:15 AM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",⏳ Crystal Palace vs Arsenal [Premier League] (28 Dec 2026 - 01:00 AM BD)
