@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-27 01:10:26 UTC
+# Auto-Updated via Actions at: 2026-12-27 01:15:33 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -42,44 +42,6 @@ https://live.msnetworks.net/ptv-sports/master.m3u8
 #EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
 #EXTVLCOPT:http-referrer=https://fancode.com/
 https://in-mc-vod.fancode.com/mumbai/4250961_english_hls_97d299f1d072153_2ta-di_h264/index.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB88iK4_VDCc8OWqAQ-UzYdZLl4hPmZSxXRaHiHwyf-g&s=10",🔥 AEW COLLISION - HBO MAX AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=ef3fbae11fbf2f1dec8609f5b80d68bd:6047f758c1eb74d16ef5be5c2cbd9784
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/6ckszo93wr/out/v1/276915e30a674f279fa23d2d051cac89/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB88iK4_VDCc8OWqAQ-UzYdZLl4hPmZSxXRaHiHwyf-g&s=10",🔥 AEW COLLISION - FOX SPORTS ES AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=9f327d24c66fbd84e15ab5c9ead7c7a4:83837185529c0c4048f81386c2d36426
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/fdx74zqzhu/out/v1/7d7a8c6981a842b98a683e9fbfe51d17/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB88iK4_VDCc8OWqAQ-UzYdZLl4hPmZSxXRaHiHwyf-g&s=10",🔥 AEW COLLISION - WWE LIVE FHD
-https://ubuntu.fromthyheart.site/dailymotion/live/playlist/4.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB88iK4_VDCc8OWqAQ-UzYdZLl4hPmZSxXRaHiHwyf-g&s=10",🔥 AEW COLLISION - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
-#EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
-https://chatgpt.hereisman.net/playlist/62986/load-playlist
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB88iK4_VDCc8OWqAQ-UzYdZLl4hPmZSxXRaHiHwyf-g&s=10",🔥 AEW COLLISION - EUROSPORT - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814
-https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB88iK4_VDCc8OWqAQ-UzYdZLl4hPmZSxXRaHiHwyf-g&s=10",🔥 AEW COLLISION - AEW TV AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=90ea3ce17c88e287c41edc55f5d08073:99542fa51629e7ece3f934388c0e954d
-https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/m8slb42wwl/out/v1/2670a89c18a64dba9a38e6985df2ce85/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB88iK4_VDCc8OWqAQ-UzYdZLl4hPmZSxXRaHiHwyf-g&s=10",🔥 AEW COLLISION - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
-#EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
-https://pl.playlist6.space/playlist/62986/simplefuturetower92/caxi
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB88iK4_VDCc8OWqAQ-UzYdZLl4hPmZSxXRaHiHwyf-g&s=10",🔥 AEW COLLISION - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=n2ixAQQWBTeWA8AmrLwfykWr5tjr6081UqTBku0EL-7LN7FCfEOKUdBSHxmIShyJBMczuqP0FhQ3M3tVl2NWYmaJeO9EeN5bAMrrr_aPtp28SR3j_zHgqKNuGPjK-GZqxpPXMZ_OQOLrm3yqi-ty_Zth5FFzeWqaL57sAOxoid9anlT37eSYKQ62xoWCjNHGa46K49CudnjljvhqYC-bhg8eEBFhy8weDpPjtf_jv6v-3601OS1zwWAI-n4N0OntqvG95u8uhcXMnGmgBsXezbiFvtJYNeDzr8ML2w0MJmol3hRrEaCLbdO4CJIiSV-2-tcLRjfFgjyQ6OHwt4u0MchOmJToAkm1S7eAJWbWenKSZh_hBD61Xa8L_sYmreP4zRvNcoTSsUm6V3p2-a7HMw.wYHP4HhZ-6nM3mMrB4Sy6Gihs37fzKSWc1CFPBKDKj0
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Minnesota Vikings vs Washington Commanders - TSN SPORTS AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -128,7 +90,7 @@ https://chatgpt.hereisman.net/playlist/63459/load-playlist
 https://live1080.nyxelledgepipeline.com/live/channel27.flv
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Dallas Mavericks vs Phoenix Suns - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=eW-PGV_GD976UkkGURuECh3WvVTjO2CuXXqrCPMhPraW2Yas2ULBCtBWu8Et3RKmyYlG_3skr2P2v5HwG0IN36qzmuG4rvhXVG4kJeWuFtE0fKGlhGK3u0665Pfi3Oo5rKC40F_-EHzDGOFWy2Jn3Qnw4r0ic48volsL8rY8XSsH5vEtcU3HlD-7sHMAkRHMm8dB9zhT93qPszeqLVx_ufvi8tBkp1LREwmUkbVYwhJMk_orYfn-0wkiPZqT2mCq4SA5hKQfbycV6er-YYxfP0Vp7pJ9BroeHge0Qcuhy2rWK8CHBr5urVeRS5MM3WbPzYvBL29CHRnTDh34Jkty_wHj9a0mA-XRl2tO1uywNYsaScKQnfROd6AIh59anYSNnhjFrGSc4k5-qA_8MN0j4Q.eL3qQRq7FmEZQeRj8bgMCuQWoLGxN7QG_gzT5zkaEGc
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=v8pPxDSP2cm_S0mR8hQh2DBxhOEAp5qc35PUBDVuAJ63KsvP2NiOCxM4k1gUmzzbomrPeW36S3syPdlyAUwBbRjBBPnRAXfWq8UtXHICDiDxN_y3TkddjOo97dBFrg_SDieAm2n8cU3fe3eFgx7PZ_um5aRPiMsrKT8YTaW8UbBMvOpk7xulJ9vFVWmoB7HASXgKId6Ak4hWnLG2eQa3iLvmxPZHZMWFUhAfyl3t6Qa-LF_EO-7CGZng__XeTW7e1RRGOrxKouFNR8lqNFQshhZlqMT5LjzUch-b-uyW-oWaNSjkuPUrCAAGSPoXEiQEzdZNu4Q-TMOif6N_rM26hYWSU2TCjLAxuTHDizHaU7R7Cl8vC_W5GH_yHyZtNnmYox8wYvHe0AyReDuK4PRnKQ.BnlI6tB0h29mvNZGjQDoHkfjbPRGQr2Q0i_Nm9N93BM
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Dallas Mavericks vs Phoenix Suns - SD STREAM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
@@ -139,22 +101,35 @@ https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/453c05
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Dallas Mavericks vs Phoenix Suns - LIVE 1
 https://streamer.st/embed/nba/2026-12-26/phx-dal
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Chicago Bulls vs Detroit Pistons - NBA BULLS AQ
-https://digitalstream.nba.com/s/q/iq__3h7AL9qGKeYZCJh7XiHsUCnRyh89/rep/playout/default/hls-clear/playlist.m3u8
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB88iK4_VDCc8OWqAQ-UzYdZLl4hPmZSxXRaHiHwyf-g&s=10",🔥 AEW COLLISION - HBO MAX AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=ef3fbae11fbf2f1dec8609f5b80d68bd:6047f758c1eb74d16ef5be5c2cbd9784
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/6ckszo93wr/out/v1/276915e30a674f279fa23d2d051cac89/cenc.mpd
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Chicago Bulls vs Detroit Pistons - NBA PISTONS AQ
-https://digitalstream.nba.com/s/q/iq__3Xs6tg8VjVFo3H3xzQA8pgrRsC3c/rep/playout/default/hls-clear/playlist.m3u8
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB88iK4_VDCc8OWqAQ-UzYdZLl4hPmZSxXRaHiHwyf-g&s=10",🔥 AEW COLLISION - FOX SPORTS ES AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=8836fb04d62dc64c9f8a39ef8640d5eb:d4f05ce56c5231b7cdf53455bea58621
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:90.0) Gecko/20100101 Firefox/90.0
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tepjqej1ys/out/v1/c9c9159baee749a19612b1598495859a/cenc.mpd
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Chicago Bulls vs Detroit Pistons - Live TV Live
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=MbRlAPqJ4aCtt9cS4ZSh3GS_RCGApGRluxQfRIgS6fzlAVAKDpNOKm0Z1F4CWrSk357l3R1KyYuMiW9hPzhKF5Jk3qiwrZj9ReoiKfdf8EggCf23taTelrWAOxX4R2KIpgN5xycjmchEmpZzyfVRwp7UG6M8egv1rkCsCVreOWuajRYSho57hTOaaUg1GNR7q2DoLplt6Q5L0EOMmIB5cLgiIRud4L2l7lpvrReTcYG71K-Gsbs8pvjylEajSvXTU66tm4NgmsIabYNLoSYO5jml7FnbGQOgJfcntOa9Jo_q-CQPxfmm6pSc_q4LDPoT_cxqaMfxq9GYQ_LKCC5xiL0yEg-JqfN3oLyq8eI9s_U8ssuLfoGphzrILrJhcqg-I4Ni_mpY3HLDmx-39J-z3Q.kTk0TbZLpAOL7HknfUTJmpi0onXKz73VEzMN4rp4WFM
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB88iK4_VDCc8OWqAQ-UzYdZLl4hPmZSxXRaHiHwyf-g&s=10",🔥 AEW COLLISION - WWE LIVE FHD
+https://ubuntu.fromthyheart.site/dailymotion/live/playlist/4.m3u8
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Chicago Bulls vs Detroit Pistons - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel29/off-tvc?is_off_add=false
-https://live1080.nyxelledgepipeline.com/live/channel29.flv
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB88iK4_VDCc8OWqAQ-UzYdZLl4hPmZSxXRaHiHwyf-g&s=10",🔥 AEW COLLISION - EUROSPORT - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814
+https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Chicago Bulls vs Detroit Pistons - LIVE 1
-https://streamer.st/embed/nba/2026-12-26/det-chi
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB88iK4_VDCc8OWqAQ-UzYdZLl4hPmZSxXRaHiHwyf-g&s=10",🔥 AEW COLLISION - AEW TV AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=90ea3ce17c88e287c41edc55f5d08073:99542fa51629e7ece3f934388c0e954d
+https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/m8slb42wwl/out/v1/2670a89c18a64dba9a38e6985df2ce85/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQB88iK4_VDCc8OWqAQ-UzYdZLl4hPmZSxXRaHiHwyf-g&s=10",🔥 AEW COLLISION - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
+#EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
+https://pl.playlist6.space/playlist/62986/simplefuturetower92/caxi
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Montréal Canadiens vs Toronto Maple Leafs - PREMIER SPORTS AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -180,6 +155,20 @@ https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/09a44c
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Montréal Canadiens vs Toronto Maple Leafs - LIVE 1
 https://streamer.st/embed/nhl/2026-12-26/tor-mtl
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Chicago Bulls vs Detroit Pistons - NBA BULLS AQ
+https://digitalstream.nba.com/s/q/iq__3h7AL9qGKeYZCJh7XiHsUCnRyh89/rep/playout/default/hls-clear/playlist.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Chicago Bulls vs Detroit Pistons - NBA PISTONS AQ
+https://digitalstream.nba.com/s/q/iq__3Xs6tg8VjVFo3H3xzQA8pgrRsC3c/rep/playout/default/hls-clear/playlist.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Chicago Bulls vs Detroit Pistons - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel29/off-tvc?is_off_add=false
+https://live1080.nyxelledgepipeline.com/live/channel29.flv
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Chicago Bulls vs Detroit Pistons - LIVE 1
+https://streamer.st/embed/nba/2026-12-26/det-chi
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Minnesota Wild vs Winnipeg Jets - SPORTSNET AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -268,13 +257,8 @@ https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/b100ae
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Buffalo Sabres vs New Jersey Devils - LIVE 1
 https://streamer.st/embed/nhl/2026-12-26/nj-buf
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Orlando Magic vs Toronto Raptors - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel31/off-tvc?is_off_add=false
-https://live1080.nyxelledgepipeline.com/live/channel31.flv
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Orlando Magic vs Toronto Raptors - LIVE 1
-https://streamer.st/embed/nba/2026-12-26/tor-orl
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Brooklyn Nets vs New Orleans Pelicans - Live TV Live
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=S9xLip05oUtZQzC6EK107FhS3EsYiJc_Z9pLWHD4s_ggIkMef2EM0-46-wPcrj8vQYDeFDUuUos7-BB5RJveKAKYvlaDMCTM0Xhd23yWO4uM1S_X0MjjOsQDL1BMaVCA6gehzy_aq6TMcGOWx3V0eS7m-MdiPhSUA1lK94hO_kN3rNIOfYwIC3p6QJhvAPYKGBogOzKspAuQLIQZHKy1QmHYdoLWpu3Jg_DSCBvzP0mD3nfK53XiXoe7PJeXx7xpTVlCJPv5HRYrlK8io6jiof8DQqwI56SqH-CIGk5EIe58T4BpvRq3r1BkLMdGyhaFf_r-PsYDPi-KO_ilSY1R3USU8MxvJBDR6Jv9-Oxf1y2r1HC0WDqi_AL_z9IRGiyL-F6v-ph3mGpjr0_QIu5BDg.chLq8AZel4LwY4EnSmOlJBMKV9xIpEhRXuiEfjSOeow
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Brooklyn Nets vs New Orleans Pelicans - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -283,6 +267,14 @@ https://live1.zelvarmediatransit.com/live/channel41.flv?wsSecret=d005f08ea5e753f
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Brooklyn Nets vs New Orleans Pelicans - LIVE 1
 https://streamer.st/embed/nba/2026-12-26/no-bkn
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Orlando Magic vs Toronto Raptors - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel31/off-tvc?is_off_add=false
+https://live1080.nyxelledgepipeline.com/live/channel31.flv
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Orlando Magic vs Toronto Raptors - LIVE 1
+https://streamer.st/embed/nba/2026-12-26/tor-orl
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Washington Capitals vs Columbus Blue Jackets - LIVE 1
 https://streamer.st/embed/nhl/2026-12-26/cbj-wsh
