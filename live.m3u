@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-27 23:20:27 UTC
+# Auto-Updated via Actions at: 2026-12-27 23:25:29 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -50,7 +50,7 @@ https://chatgpt.hereisman.net/playlist/63504/load-playlist-multi?&.m3u8
 https://chatgpt.hereisman.net/playlist/63499/load-playlist-multi?&.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Kansas City Chiefs vs San Francisco 49ers - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=0GhL4WmUasOmgk13CESGWCcrCeLuYAKTFvQPdHyXKzSC6beGEkskKvYBv1uYOTi9hh1A5FhAfmwgLzANQJMMTQL9zEq4koSaJwVwSyd3T0lh7cEcxlOQIYCb1x74Xbkhc77qqaEAMn_MB-lOMzv5q9MewT453YoTW_z7vtQK3AJ8Rpb2105Sj43ZNebxrEpU6KIf0f6DfLaQ1MOkVw0O_mfWOtauCItQDsx5L-8pWP3ZQMhxw-OUHnLD6ffHL5V_FbktPIaJsn2zPnSpXb_mT15wi4rLkSCqdjlCGRCPbLMgWxmrF4PMZJVie0g08vL1MitGfBUTHNBd2E77EmMoQGXl2S16Q8qCWeggBeK8VoC4aqwLGLsZKqgDaTzWvj8F8s7VKdC1XNyU5maagiQAtQ.1oijdcl_XURRA2mqc_VdL6i9jx51xfthpodXnbpiAkM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=KMPWPEBZLj8adkLQ-CA4Yzgz8llM5fWAOhK6SiCLjcwbAotIVUss_3hb4QRIqv_dusGeDuWPrC-MGWDTFHPqkeZ2G6wlxAz9ozFn702vkXWJx_8B20mzwbvXK0s3fYKNkQecTkwOfhzM09Yw4M6aOIUnCCNLbJ8E3JswRtby4iruLowiR46uNlVCrLZIpkijIEkUKTEQS0TOxpaao4bTwBrFVu23tb_GjQtTLwoNPhC63AI6ofYT1w6vgVXL7fY3eaPTSUJcuD5oqONe2D8Zhnl7gSYYObLyboIu67PFpKbPQFv4MeDBDEd_G58oRQqpbUleV7lKCmIjzHc0zxN0E2uOENIetDDGTgBUIRByrkv5arDJrKCRu0-1ca9rCVzsY9ooudSnv8Ac-6CMZsyvLA.B4g66WlUKjyzkmljWkdhkkqUykjT-HtT6Dv9a15EdQw
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Las Vegas Raiders vs Tennessee Titans - TSN SPORTS FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -74,8 +74,17 @@ https://pl.playlist6.space/playlist/63501/simplefuturetower92/caxi
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Orlando Magic vs Milwaukee Bucks - Live TV Live
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=8LNs5XivAqdkoU1wv9u6Bp5bzJbLwhZ9BEUtzl3WLO1jno5LcelVjlse8HxbCF20x_akqbmPIE0FSp0uZ8XK-tlYXhEZIlfxlhn1MW5OVN1Um8I6qwBnYygjTyRKGjoDQAQ22GoJAMGZV94Kc8S_zn3W8GjRWc_6-KAtKoyLa8xdNuocbeZuw-KdPqCFMKzAXWOzVdNjxgohp3oBQo6t_Lfi6Tz5P2vmdRqamw_2uvKlsnJ-VzvXiJQobM8LGkRhgWZRA51TJIp25PGMX5Gi5CNVYICBNxnfRIpW4BcTUDPIrclj-6d50ofom-i8--BuiQ-2EdRb5ndjlS7d5nsD01ojr9wxjIpRA-vVJVpcc5-kKOpbr64BDhwH1bYw_tyi7sO9eyOc_KGteEBuhWh8ig.HlfTc6_mncW5YwIE0mC5msAimo0d2JetNQl0XyywGAc
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 St. Louis Blues vs New York Rangers - SPORTCAST - AQ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
+https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/05a5a492-7458-4574-9e72-34bd05ddbdf8/master.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 St. Louis Blues vs New York Rangers - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
+#EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
+https://chatgpt.hereisman.net/playlist/63505/load-playlist
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Orlando Magic vs Milwaukee Bucks - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -92,7 +101,7 @@ https://live1.zelvarmediatransit.com/live/channel46.flv?wsSecret=3c63b26b4ddec48
 https://live.vivo155.com/live/hd-en-2-3931892.m3u8?txSecret=665586e4d577723556fb285b08738b5f&txTime=6B31AE98
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 New York Knicks vs Brooklyn Nets - Live TV Live
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=OXMuVTl78YmnfSN8zOsgn3Zs8bsVrXf8G0Hkeirj6j9jldWAdqo-_Xdxqbg8jEJu9mO90Bs_4o8HLwe7EUF83L-gl89n67lgfwDFcfvRYqankWzKHYKx5NqhvoVN0S8_BQbsugHEtb1jNxJIdCZlpuqHvfT7A7pv84DCo_MOTKKtlkt3zVZFLzXXr7FGyz-TcpiDtY9KiwSCbQDP08uE5ImlQui0ZPESOmTuVwONZcQlQl6CfBhslc5vD_xZSUBxlZ4S-9PL6NMWag1h67q8w1eJCS0WIQjEBnHJrU8QXtfnNlagqt-3OiHfTMklTg21IIvBqdTPfiquuiwO892N84bO9jQbh2BGveCeft4kQBNfNjMHiPeYom8ZYAmpZ6zpG9a8sqGtYlntqVA55b8TRA.AZMMW4saY1uhwJ9e4gA34G6qN_uw93fFR8HMLkQBQik
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=YzuXTXpy2RlEzr-kmH3vvxhVJT0NPzVGLYZ1pXCPI6uVx4NN-7Agus5IztN8kFvi1jvMZi7vH7Q1XjKHnJybT0Y26WohfoZvTRMe-voSVIzSkQKt_1Ni5GXK0uHl0G6aehIsbc7Gnu-TXvy_g4OpR1tlhZ5tWJlKWGfDeKN4OO21vfDhok6Rl_3HG065TD6e6ZSXH11kx6Be8UNB6y-GMdhXrMEpBbzMP18aA3ApFKXR-h8ZWUDl_Hed5kPT1nGMHlukssanXhitGPH18YsT46BxIdJ_eGNV3L9KyLdvDlX7ZRvDqIRXHG0Y4lIUlxnhJRV7N42wb8Bk-bqKxOXoR-DToZGm23bAJfzeaYfvOPndKUK-VM--40YAuJTjN7vV7UgtJj-VhMXF1wcdhgPBtw.x-a41cv_w6AcpD74bBTvkDgLEPy7lCNgUQ11K_nIScU
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 New York Knicks vs Brooklyn Nets - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -102,18 +111,6 @@ https://live1080.nyxelledgepipeline.com/live/channel25.flv
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 New York Knicks vs Brooklyn Nets - SERVER 1
 #EXTVLCOPT:http-referrer=https://player.on7z.com/
 https://live.vivo155.com/live/hd-en-2-3931891.m3u8?txSecret=4578e9dbfe5bc31a91ceb018b4666463&txTime=6B31AE98
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 St. Louis Blues vs New York Rangers - SPORTCAST - AQ
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
-https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/05a5a492-7458-4574-9e72-34bd05ddbdf8/master.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 St. Louis Blues vs New York Rangers - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
-#EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
-https://chatgpt.hereisman.net/playlist/63505/load-playlist
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Houston Rockets vs Oklahoma City Thunder - AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
@@ -127,7 +124,7 @@ https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/cbcd64
 https://live1.zelvarmediatransit.com/live/channel49.flv?wsSecret=5966123b13ac788d3bf3c90e2edf3c7a&wsABSTime=1798439687
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Houston Rockets vs Oklahoma City Thunder - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=AXA8M1gpvFlEmrZT5Pj4eXEsFu5YquRf0GL6a6B27bXHNeusZ96eqd1g2rRQWKjOBMRyhOIl8-gdKGlw4tgV53AbB0otz-e7IbDvynwXlRqWMtIEfnOh2WTJHeQ_14vbAObcghnTJPS2q7BiZM8SNyn_r5qs_zepujEzt2GyebIduVkljelYVKJwSe2QUdzUyiOxpeZAEt_T_QxHJIKgINngQ2P8WaqpuOtmtq96zUIYrPxbzNgm9EH_LG83yU1Ev2S2Qw-ao493eIztj7FApzNV1_sa3LbWLd2-EFTG4zNS5jE-CMH4zoDNejOggL7vn_gcT-MTzt8PthEwtFPTT2iNAAJNP4Uqytd4xSMq-UOgAniDnfN3BoufqgKrOMZOTA_O4y84gIOH78YbigrAcQ.IoVFEkVPXiuKSABEHWqq1CeNrPFQmH1M8PvWWcCtcfI
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=itWHfrMd_T-TKNfFgNX7kFqCrxqey1GZlbGNSCCecVnq4Aho8g1kOcyZ0D07OP3mCqrsQh0fG3XrsWDcSmnJDTe2a76JRM9GQFTONKjPwQYLlL3189ozRpcgzSxrh_Nv-V9oJaVr6J5sKpCCVmzbqkT5VL2Uq3HpsTjm7UoQL7pEPFhK-7p1cdJmJ_kBaUQmrxvfcdpGzVCjUaU0rLkel1w40u0SML_sSskCbepUjn-G63G8dcjOx3S91nuP6fRptzGYkKVVvT3XQpo87ohgVuki0Z9_a_U0EJqFp5g3ke8x9UAzDer7u4yIngUGYlZGoNbNZASUqLITX967SGp0PVsM7fl6Oa3km9y34ymRyWjhbqKwwp2RDl-1rqq2nN-EA-4QSOfRTMi5dvxIg5S5IQ.35_REQomEd2eOXMna0y9WpCtuNi_W7Z7EhhQZIjwrDs
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Sacramento Kings vs Utah Jazz - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -450,6 +447,51 @@ https://m.mxonlive.xyz/proxy-5441/auto_proxy.php?url=http://alvetv.com/moviebang
 # 📺 INDIAN BANGLA TV
 # ==========================================
 
+#EXTINF:-1 group-title="Indian Bangla" tvg-logo="https://iili.io/CEtU2af.th.jpg",ZEE Bangla
+https://d1rc86nwwc9fag.cloudfront.net/260723/smil:zeebangla.smil/chunklist_b896000.m3u8
+
+#EXTINF:-1 group-title="Indian Bangla" tvg-logo="https://iili.io/CEtU2af.th.jpg",Colors Bangla Cinema
+http://premiumtvs.space:80/live/1Aoen7elp5/IgMJ60tmAa/98882.ts
+
+#EXTINF:-1 group-title="Indian Bangla" tvg-logo="https://iili.io/CE2C1G2.th.jpg",Star Jalsa
+https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b1928000.m3u8
+
+#EXTINF:-1 group-title="Indian Bangla" tvg-logo="https://iili.io/CwNMSCN.th.jpg",ZEE Bangla Sonar
+https://drk6xq0vhn.gpcdn.net/hls/zee_bangla_cinema_e7kn3tv8qp5lx2z.m3u8
+
+#EXTINF:-1 tvg-id="019de785-399f-7d6a-9f41-dc7f834b3300" tvg-name="TV9 Bangla" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_4c08302f7fbe506a998e74c89fcf08ac_playmist_tv9_bangla_400x400.jpg" group-title="Indian Bangla",TV9 Bangla
+https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9banaen8yq/liveabr/playlist.m3u8
+
+#EXTINF:-1 group-title="Indian Bangla" tvg-logo="https://iili.io/Ckk5qiv.th.jpg",ZB Cinema
+https://server.zillarbarta.com/ZBCINEMA/index.m3u8
+
+#EXTINF:-1 group-title="Indian Bangla" tvg-logo="https://iili.io/CwN1YYJ.th.jpg",Enter 10
+https://live-bangla.akamaized.net/liveabr/pub-iobanglakp3sff/live_240p/chunks.m3u8
+
+#EXTINF:-1 group-title="Indian Bangla" tvg-logo="https://iili.io/CjpIwzb.th.jpg",COLORS Bangla
+https://yupptvcatchupire.yuppcdn.net/preview/colorsbanglahd/800.m3u8
+
+#EXTINF:-1 group-title="Indian Bangla" tvg-logo="https://iili.io/CjL1Wnj.th.png",Rongeen TV
+https://server.thelegitpro.in/rongeentv/rongeentv/index.m3u8
+
+#EXTINF:-1 group-title="Indian Bangla" tvg-logo="https://iili.io/Ce1euqu.th.jpg",Sun Bangla
+http://27.124.71.27/Sun_Bangla/index.m3u8
+
+#EXTINF:-1 tvg-id="019de785-39a3-74dd-8ef6-fbe0295e1222" tvg-name="kolkata TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_067234e427ca902620258631b762cea8_playmist_kolkata_tv_400x400.jpg" group-title="Indian Bangla",kolkata TV
+https://tvsen6.aynaott.com/kolkatatv/index.m3u8
+
+#EXTINF:-1 group-title="Indian Bangla" tvg-logo="https://iili.io/CwOJwUx.th.jpg",Sony Ath
+https://drk6xq0vhn.gpcdn.net/hls/sony_c1kn7tv9qm3lx5w.m3u8
+
+#EXTINF:-1 group-title="Indian Bangla" tvg-logo="https://iili.io/CwN0v0g.th.jpg",Bangla Plus
+https://live-stream.utkalbongo.com/hls/livebanglatvstream.m3u8
+
+#EXTINF:-1 group-title="Indian Bangla" tvg-logo="https://i.ibb.co/GyDcpFZ/Aaj-tak-logo.png",Aaj Tak Bangla
+https://aajtaklive-amd.akamaized.net/hls/live/2014416/aajtak/aajtaklive/live_720p/chunks.m3u8
+
+#EXTINF:-1 group-title="Indian Bangla"tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/images_c7e1c6e2ec548dee61a1a754955b76e1_playmist_india_today400x400.jpg" group-title="Indian Bangla",India Today
+https://feeds.intoday.in/hltapps/api/master.m3u8
+
 # ==========================================
 # 📺 MUSIC TV
 # ==========================================
@@ -565,6 +607,12 @@ https://g4wlkwx8l23a-hls-live.5centscdn.com/HUM/271ddf829afeece44d8732757fba1a66
 # 📺 Pakistani Channel
 # ==========================================
 
+#EXTINF:-1 group-title="Pakistani" tvg-name="HUM Masala" tvg-logo="https://yt3.ggpht.com/a/AATXAJxoVpGct1foR5mXifBQfUwKDEOfGFQESSBYEHg5=s900-c-k-c0xffffffff-no-rj-mo",HUM Masala
+http://38.101.217.46/HumMasala/index.m3u8
+
+#EXTINF:-1 group-title="Pakistani" tvg-logo="https://ev-img-cdn-lb.shoq.com.pk/prd-peg-data/default/images/logos/live/ary-digital.png",Ary Digital
+https://cdn4.mjunoon.tv:8087/streamtest/84M/chunks.m3u8
+
 # ==========================================
 # 🏆 Islamic
 # ==========================================
@@ -616,13 +664,277 @@ https://drk6xq0vhn.gpcdn.net/hls/id_hd_720/index.m3u8
 # 🎬 Hindi Movies
 # ==========================================
 
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg" group-title="Hindi Movies", King
+https://flixhub.net/stream/movie/king
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/x0RUPvba4JlCCkyyEZGlQFIFVuF.jpg" group-title="Hindi Movies", Pati Patni Aur Woh Do
+https://flixhub.net/stream/movie/pati-patni-aur-woh-do
+
+#EXTINF:-1 tvg-logo="https://ctgmovies.com/imgcache/88/889e0d127f195f5581b5286c98c666e298d38222.webp" group-title="Hindi Movies",Maatrubhumi: May War Rest in Peace (2026)
+https://ftp.ctgfun.com/Indian/Hindi%20Movies/Maatrubhumi%20%282026%29%20Hindi%20720p%20HDTS%20x264%20ESub%20%5BDDN%5D/Maatrubhumi%20%282026%29%20Hindi%20720p%20HDTS%20x264%20ESub%20%5BDDN%5D.mp4
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/9m9v7NKW/images-14.jpg" group-title="Hindi Movies", Scene 2026
+https://flixhub.net/stream/movie/scene
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/18Lhkc3nf92bY1cacQomXIqihhN.jpg" group-title="Hindi Movies", Sigma
+https://flixhub.net/stream/movie/sigma
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/AmrCgmDPEJ6QxllS1rhjYwgO9Wb.jpg" group-title="Hindi Movies", Border 2
+https://ftp.ctgfun.com/Indian/Hindi%20Movies/Border%202%20(2026)%20Hindi%20720p%20WEBRip%20x264%20ESub%20%5BDDN%5D/Border%202%20%282026%29%20Hindi%20720p%20WEBRip%20x264%20ESub%20%5BDDN%5D.mp4.mp4
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/qrDFJdUBAqdiwcd0e0ajGpWtUPo.jpg" group-title="Hindi Movies", Sumo Didi
+https://flixhub.net/stream/movie/sumo-didi
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/upwdEyhhYZ7pT2hD535fr2MGfpx.jpg" group-title="Hindi Movies",Jailer 2
+https://flixhub.net/stream/movie/jailer-2
+
+#EXTINF:-1 tvg-logo="https://ctgmovies.com/imgcache/9e/9e9de1112c6a9068067be2c51ec9476f8cd41003.webp" group-title="Hindi Movies", Little Thomas
+https://ftp.ctgfun.com/Indian/Hindi%20Movies/Little%20Thomas%20%282026%29%20Hindi%201080p%20HDTS%20x264%20ESub%20%5BDDN%5D/Little%20Thomas%20%282026%29%20Hindi%201080p%20HDTS%20x264%20ESub%20%5BDDN%5D.mp4
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/lD3J6zTbWkVtPYuSUuuBwpuKMCO.jpg" group-title="Hindi Movies",Awarapan 2 (2026)
+https://flixhub.net/stream/movie/awarapan-2
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/u12uWdDqpN64oLyM7ylcBhzpo1c.jpg" group-title="Hindi Movies",Vishwanath & Sons
+https://ftp.ctgfun.com/Indian/South%20Indian%20Movies/Vishwanath%20and%20Sons%20(2026)%20Hindi%20Telugu%20720p%20WEBRip%20x264%20ESub%20%5BDDN%5D/Vishwanath%20and%20Sons%20%282026%29%20Hindi%20Telugu%20720p%20WEBRip%20x264%20ESub%20%5BDDN%5D.mp4
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/yyWYi1VDg15mk9JlWldmmR7yf9C.jpg" group-title="Hindi Movies",Drishyam: The Conclusion (2026)
+https://ftp.ctgfun.com/Indian/Hindi%20Movies/Drishyam%20The%20Conclusion%20(2026)%20Hindi%201080p%20HDTS%20x264%20ESub%20%5BDDN%5D/Drishyam%20The%20Conclusion%20%282026%29%20Hindi%201080p%20HDTS%20x264%20ESub%20%5BDDN%5D.mp4
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/zqFuriKJ6pYDvf72kXNLONnuE8k.jpg" group-title="Hindi Movies",Fighter
+https://flixhub.net/stream/movie/fighter
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/4IJObbE9c3rO0bZxMwMtt5n9g2n.jpg" group-title="Hindi Movies",Devdas
+https://flixhub.net/stream/movie/devdas
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/gIClWRv5OSe8rl5Koi0AeUcCZ9Z.jpg" group-title="Hindi Movies",Drishyam
+https://flixhub.net/stream/movie/drishyam
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/q1wkN4VQuBTj1AeyTLLz2w6awMA.jpg" group-title="Hindi Movies",Sanju
+https://flixhub.net/stream/movie/sanju
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/mmFMgEsTRCAGAtwffGpuo3mJsxN.jpg" group-title="Hindi Movies",Chak De! India
+https://flixhub.net/stream/movie/chak-de-india
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/3zJLnrP9g9LSMpX5C1wau49gGUv.jpg" group-title="Hindi Movies",Dhoom 2
+https://flixhub.net/stream/movie/dhoom-2
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/oIQmtByV1LtEQSwM4EpdLTyoSlM.jpg" group-title="Hindi Movies",Cocktail 2 (2026)
+https://data.ctgfun.com/disk10/disk10/MOVIES%201080p/HINDI/Cocktail-2%20(2026)%20Hindi%201080p%20WEBRip%20x264%20ESub%20%5BDDN%5D/Cocktail-2%20%282026%29%20Hindi%201080p%20WEBRip%20x264%20ESub%20%5BDDN%5D.mp4
+
+#EXTINF:-1 tvg-logo="https://ctgmovies.com/imgcache/4b/4b6d2abd2f25cc6f8bf98efdd30c0253a8559288.webp" group-title="Hindi Movies", Toxic : A Fairy Tale for Grown-ups (2026)
+https://data.ctgfun.com/disk10/disk10/MOVIES%201080p/HINDI/Toxic%20%282026%29%20Hindi%20Kannada%201080p%20HDRip%20x264%20ESub%20%5BDDN%5D/Toxic%20%282026%29%20Hindi%20Kannada%201080p%20HDRip%20x264%20ESub%20%5BDDN%5D.mp4
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/nh2UoBEmP00qQKb1b9pIrLcGIsT.jpg" group-title="Hindi Movies", Pooja Meri Jaan (2026)
+https://ftp.ctgfun.com/Indian/Hindi%20Movies/Pooja%20Meri%20Jaan%20(2026)%20Hindi%20720p%20WEBRip%20x264%20ESub%20%5BDDN%5D/Pooja%20Meri%20Jaan%20%282026%29%20Hindi%20720p%20WEBRip%20x264%20ESub%20%5BDDN%5D.mp4
+
+#EXTINF:-1 tvg-logo="https://iili.io/noSf8Kv.th.jpg" group-title="Hindi Movies", Last Man in Tower (2026)
+https://ftp.ctgfun.com/Indian/Hindi%20Movies/Last%20Man%20In%20Tower%20(2026)%20Hindi%20720p%20HDTS%20x264%20ESub%20%5BDDN%5D/Last%20Man%20In%20Tower%20%282026%29%20Hindi%20720p%20HDTS%20x264%20ESub%20%5BDDN%5D.mp4
+
+#EXTINF:-1 tvg-logo="https://ctgmovies.com/imgcache/78/78d8c25996765722a1d53b836d81370191eed42e.webp" group-title="Hindi Movies", Sardar 2 (2026)
+https://ftp.ctgfun.com/Indian/South%20Indian%20Movies/Sardar-2%20(2026)%20Tamil%20Telugu%20720p%20HDTS%20x264%20ESub%20%5BDDN%5D/Sardar-2%20%282026%29%20Tamil%20Telugu%20720p%20HDTS%20x264%20ESub%20%5BDDN
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/2mLyHeWwU0Ocv9Jvk72IDqZqT7G.jpg" group-title="Hindi Movies", The Family Star
+https://flixhub.net/stream/movie/the-family-star
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/ptTwQES14pr5c3aZvJg56YlYgb1.jpg" group-title="Hindi Movies", Dhurandhar: The Revenge (2026)
+https://data.ctgfun.com/disk10/disk10/MOVIES%201080p/HINDI/Dhurandhar%20the%20Revenge%20%282026%29%20Hindi%201080p%20WEBRip%20x264%20ESub%20%5BDDN%5D/Dhurandhar%20the%20Revenge%20%282026%29%20Hindi%201080p%20WEBRip%20x264%20ESub%20%5BDDN%5D.mkv
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/llWz6LbVpGPChnNnhAiGJyPMDwP.jpg" group-title="Hindi Movies",Gunjan Saxena: The Kargil Girl
+https://flixhub.net/stream/movie/gunjan-saxena-the-kargil-girl
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/yHKCsn5FteTI4UyHPvFE64ua6BT.jpg" group-title="Hindi Movies",Main Ladega
+https://flixhub.net/stream/movie/main-ladega
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/riEnSoGJ1WubamfrNpj4N0wVdoW.jpg" group-title="Hindi Movies", Ittefaq
+https://flixhub.net/stream/movie/ittefaq
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/vhlliI7HZZlWfo5d6CiyfBAGLrW.jpg" group-title="Hindi Movies",Bajrangi Bhaijaan
+https://flixhub.net/stream/movie/bajrangi-bhaijaan
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/ngDEH7YqVaMCAD4LpNxRl6ScJnw.jpg" group-title="Hindi Movies", Meiyazhagan
+https://flixhub.net/stream/movie/meiyazhagan
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/9XXABbZY62OWkkjUDPVysMTs7fc.jpg" group-title="Hindi Movies", Viswasam
+https://www.flixhub.net/stream/movie/viswasam
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1_T0UL_6Se2RavH3ulleUD8E3Ubwr6yzzw7-x3wbQuw&s=10" group-title="Hindi Movies", Kabhi Khushi Kabhie Gham
+https://server3.ftpbd.net/FTP-3/Hindi%20Movies/2001/Kabhi-Khushi-Kabhie-Gham--%282001%29-1080p-BluRay/Kabhi.Khushi.Kabhie.Gham....2001.1080p.BluRay.x264.AAC5.1-%5BYTS.MX%5D_reencoded.mp4
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8S-5i4wL7PVHZrmFcab27Q0jaM2zVPfXCcOOOWu8HmQ&s=10" group-title="Hindi Movies", Hum Dil De Chuke Sanam
+https://cutt.ly/3yJSQmKg
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSwknTty0Jpl5V4wQmKnVNuuwZgdrcH5nfoxlrn2zp5g&s=10" group-title="Hindi Movies", 3 idiots
+https://flixhub.net/stream/movie/3-idiots
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAxp7zi6TKNvrY48-HC8I4ggfEk5BDRvb7EA0XLbXpuw&s=10" group-title="Hindi Movies", Dangal
+https://media.ctgfun.com/disk3/Hindi%20Movies/2016/Dangal.2017.Hindi.1080p.BRRiP.6CH.ShAaNiG/Dangal.2017.Hindi.1080p.BRRiP.6CH.ShAaNiG.mkv
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/oarT8LL2XE0aPU9kXqrD249Z4rM.jpg" group-title="Hindi Movies",Sultan
+https://flixhub.net/stream/movie/sultan
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkFyLHJT8lyQBiNupyMyOGNj83cFowiqJiGjDgv-syc7nPXGRidjdYEp2H7d4UPVMRG6u76hMBmiE5S3FEUpPgh-QNmAFP17ea0TnXGNFgKA&s=10" group-title="Hindi Movies",PK
+https://flixhub.net/stream/movie/pk
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8bPtZ7Zr6o6ERGAkbLdFo8Yu5cx1XAkRPNCiD5srHuQ&s=10" group-title="Hindi Movies",Swades
+https://data.ctgfun.com/disk10/disk10/MOVIES%201080p/HINDI/Swades%20%282004%29%20Hindi%201080p%20BluRay%20x264%20ESub%20%5BDDN%5D/Swades%20%282004%29%20Hindi%201080p%20BluRay%20x264%20ESub%20%5BDDN%5D.mp4
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/lEAEzpAfSyBZc5sw1NBnWr5TeZU.jpg" group-title="Hindi Movies",Hum Saath Saath Hain
+https://www.flixhub.net/stream/movie/hum-saath-saath-hain
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/j267YqLvKAHeyykTflxzpgVgviQ.jpg" group-title="Hindi Movies",Veer-Zaara
+https://www.flixhub.net/stream/movie/veer-zaara
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7E4Xbp-lAPpKPAo6Skg78Vsrj2zIVe2CgurT7ZbmtXw&s=10" group-title="Hindi Movies", Main Hoon Na
+https://flixhub.net/stream/movie/main-hoon-na
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/5FmtHHDGPofW5Zjns1EM1D8503c.jpg" group-title="Hindi Movies", kuch kuch hota hai
+https://flixhub.net/stream/movie/kuch-kuch-hota-hai
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQANAZkIaaAmnr589rWcsUHKcbKQb-qRNpgNmAtY1t6LA&s=10" group-title="Hindi Movies", Animal 2023
+https://flixhub.net/stream/movie/animal
+
 # ==========================================
 # 🎬 Bengali Movies
 # ==========================================
 
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/vpsMRdcrXE4iQpOasSNtlZyhgrN.jpg" group-title="Bengali Movies",Saptadingar Guptodhon
+https://flixhub.net/stream/movie/saptadingar-guptodhon
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/rBrcnPw6vuTE0jNAOKnDxuVSdkk.jpg" group-title="Bengali Movies", Madam Sengupta
+https://flixhub.net/stream/movie/madam-sengupta
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/uWsUaoTZy0YwNRGxw2JNRrSXOue.jpg" group-title="Bengali Movies", Killbill Society
+https://flixhub.net/stream/movie/killbill-society
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/w9yI1qXn3yPzQeAr72Y6QZeHZ5z.jpg" group-title="Bengali Movies",DeSu7
+https://flixhub.net/stream/movie/desu7
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/mV3N83F2bTzbaOKF7HEHTeA6UcL.jpg" group-title="Bengali Movies",Raghu Dakat
+https://flixhub.net/stream/movie/raghu-dakat
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/vUwK6raCjkY5x1SwN4PTdoFTTzc.jpg" group-title="Bengali Movies" ,Proloy
+https://flixhub.net/stream/movie/proloy
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/gasVnEUAFByENiAMUOdiI5CyH4Z.jpg" group-title="Bengali Movies",Vijaynagar'er Hirey
+https://flixhub.net/stream/movie/vijaynagarer-hirey
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/o9Vu4M5KiA9EuWRBxd3Xn55oVXJ.jpg" group-title="Bengali Movies",Dhumketu
+https://flixhub.net/stream/movie/dhumketu
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/yWqxcN4zIZUBkVA69Aly1JG1uXP.jpg" group-title="Bengali Movies",Ranna Baati
+https://flixhub.net/stream/movie/ranna-baati
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpQDACR0UmRo_doQhWSND9HJ-g9XrKULEOXqLwrLy84g&s=10" group-title="Bengali Movies",Projapoti 2
+https://flixhub.net/stream/movie/projapati-2
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/rupbZs8tE5h8SyaUEMFJECkIXvF.jpg" group-title="Bengali Movies", Khadaan
+https://flixhub.net/stream/movie/khadaan
+
 # ==========================================
 # 🎬 English Movies
 # ==========================================
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/21U2jwl36hoTHsXB3fDuIQkcchu.jpg" group-title="English Movies",Baby's Day Out
+https://flixhub.net/stream/movie/babys-day-out
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/tw8XrwnF/images-15.jpg" group-title="English Movies", The Blue Road
+https://pub-fd72f01b06fe43029ee6b13b5a05ef22.r2.dev/hls/moviebaaz-com---the-blue-road-s01-dual-audio-hindi-korean-nf-web-dl-72-527a491f50-v4/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/2E2WTX0TJEflAged6kzErwqX1kt.jpg" group-title="English Movies", Godzilla Minus One
+https://flixhub.net/stream/movie/godzilla-minus-one
+
+#EXTINF:-1 tvg-logo="https://ctgmovies.com/imgcache/d5/d5ca16e71db1eabd68d3198e527dbda554a0c321.webp" group-title="English Movies", SpiderMan-Brand New Day (2026)
+https://ftp.ctgfun.com/English/Spider-Man%20Brand%20New%20Day%20(2026)%201080p%20WEBRip%20x264%20ESub%20%5BDDN%5D/Spider-Man%20Brand%20New%20Day%20%282026%29%201080p%20WEBRip%20x264%20ESub%20%5BDDN%5D.mp4
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/lFKA4GMz36dImEy3DQPdPF7G4V9.jpg" group-title="English Movies", Matchbox the Movie
+https://flixhub.net/stream/movie/matchbox-the-movie
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/yBKMAIj7clP42UkFejhGDBBoTpb.jpg" group-title="English Movies", Runner
+https://flixhub.net/stream/movie/runner
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/ulcAi4dKpAjHwYGS08vNyx9H6I9.jpg" group-title="English Movies", Mad Max: Fury Road
+https://flixhub.net/stream/movie/mad-max-fury-road
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/hba8zREJpP1AYhaXgb2oJLQeO0K.jpg" group-title="English Movies", xXx: Return of Xander Cage
+https://flixhub.net/stream/movie/xxx-return-of-xander-cage
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/qvktm0BHcnmDpul4Hz01GIazWPr.jpg" group-title="English Movies", The Terminator
+https://flixhub.net/stream/movie/the-terminator
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/jFTVD4XoWQTcg7wdyJKa8PEds5q.jpg" group-title="English Movies", Terminator 2: Judgment Day
+https://flixhub.net/stream/movie/terminator-2-judgment-day
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/onTSipZ8R3bliBdKfPtsDuHTdlL.jpg" group-title="English Movies", Home Alone
+https://flixhub.net/stream/movie/home-alone
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/uuitWHpJwxD1wruFl2nZHIb4UGN.jpg" group-title="English Movies", Home Alone 2
+https://flixhub.net/stream/movie/home-alone-2-lost-in-new-york
+
+#EXTINF:-1 tvg-id="" tvg-name="Mirror Mirror (2012)" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-27/tmdb_content_mirror-mirror-2012-poster-eYWiew.jpg" group-title="English Movies",Mirror Mirror (2012)
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Emelie (2026)" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-24/9e1bdc2a8f6f0fb6b3bb8558d2fab9c7.jpg" group-title="English Movies",Emelie (2026)
+https://vods2.aynaott.com/vod/movies/english_old/Emelie_(2015).mp4/index.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Coffee Shop (2026)" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-24/a4ef47746aa177e1567ee7f49828b193.jpg" group-title="English Movies",Coffee Shop (2026)
+https://vods2.aynaott.com/vod/movies/english_old/Coffee_Shop_(2014).mp4/index.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="A Novel Romance (2026)" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-24/7e651523c0e07449a07ebc703da4c968.jpg" group-title="English Movies",A Novel Romance (2026)
+https://vods2.aynaott.com/vod/movies/english_old/A_Novel_Romance_(2015).mp4/index.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Lady Chatterley's Lover (2026)" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-24/71b642600e1892f587c5ab48b00bf589.jpg" group-title="English Movies",Lady Chatterley's Lover (2026)
+https://vods2.aynaott.com/vod/movies/english_old/Lady_Chatterleys_Lover_(2015).mp4/index.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Prism (2026)" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-24/eb91af13e653cef02d6740e1c1f07ca9.jpg" group-title="English Movies",Prism (2026)
+https://vods2.aynaott.com/vod/movies/english_old/Prism_(2015).mp4/index.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Poker Night (2026)" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-24/6c96869ae4d6a87b6642dd1fef4ffc67.jpg" group-title="English Movies",Poker Night (2026)
+https://vods2.aynaott.com/vod/movies/english_old/Poker_Night_(2014).mp4/index.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Mistress America (2026)" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-24/41c904f99e5c81a33458466c9dff236b.jpg" group-title="English Movies",Mistress America (2026)
+https://vods2.aynaott.com/vod/movies/english_old/Mistress_America_(2015).mp4/index.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Mississippi Grind (2026)" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-24/83ac0869f4a9940d070fc0175b6a4b77.jpg" group-title="English Movies",Mississippi Grind (2026)
+https://vods2.aynaott.com/vod/movies/english_old/Mississippi_Grind_(2015).mp4/index.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Kingsman The Secret Service (2026)" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-24/c313cee89f97a8b365580d2370193089.jpg" group-title="English Movies",Kingsman The Secret Service (2026)
+https://vods2.aynaott.com/vod/movies/english_old/Kingsman_The_Secret_Service_(2014).mp4/index.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Seventh Son (2026)" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-24/35f51eb964aef636f45799c3d6baa789.jpg" group-title="English Movies",Seventh Son (2026)
+https://vods2.aynaott.com/vod/movies/english_old/Seventh_Son_(2014).mp4/index.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Silent Love (2026)" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-24/576830faa0002c4708151e68d4a8e290.jpg" group-title="English Movies",Silent Love (2026)
+https://vods2.aynaott.com/vod/movies/english_old/Silent_Love_(2024).mp4/index.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Selma (2026)" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-24/06f47605836be1e09d396e73c32b93ff.jpg" group-title="English Movies",Selma (2026)
+https://vods2.aynaott.com/vod/movies/english_old/Selma_(2014).mp4/index.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Slow West (2026)" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-24/598eed0e71406a82605439df90ef1eec.jpg" group-title="English Movies",Slow West (2026)
+https://vods2.aynaott.com/vod/movies/english_old/Slow_West_(2015).mp4/index.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Sleeping with Other People (2026)" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-24/bf351cdd2ed6880a4a903621b33d6445.jpg" group-title="English Movies",Sleeping with Other People (2026)
+https://vods2.aynaott.com/vod/movies/english_old/Sleeping_With_Other_People_(2015).mp4/index.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Taken 3 (2026)" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-24/6df3adee368770523a411f76de477901.jpg" group-title="English Movies",Taken 3 (2026)
+https://vods2.aynaott.com/vod/movies/english_old/Taken_3_(2014).mp4/index.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="The Girl King (2026)" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-24/d0374131168daaeefdb57e7ebbc86154.jpg" group-title="English Movies",The Girl King (2026)
+https://vods2.aynaott.com/vod/movies/english_old/The_Girl_King_(2015).mp4/index.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Tell (2026)" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-24/743bf43574d441347636c79f6282a168.jpg" group-title="English Movies",Tell (2026)
+https://vods2.aynaott.com/vod/movies/english_old/Tell_(2014).mp4/index.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Spare Parts (2026)" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-24/f15d67bb3e3b49d69716c026e37246ed.jpg" group-title="English Movies",Spare Parts (2026)
+https://vods2.aynaott.com/vod/movies/english_old/Spare_Parts_(2015).mp4/index.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Strange Magic (2026)" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-24/7b59fc2c23e7f3c9acbba74a65eb40f3.jpg" group-title="English Movies",Strange Magic (2026)
+https://vods2.aynaott.com/vod/movies/english_old/Strange_Magic_(2015).mp4/index.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Everyday Miracles (2026)" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-06-24/d2918281bc9438b375d93cd6057625d1.jpg" group-title="English Movies",Everyday Miracles (2026)
+https://vods2.aynaott.com/vod/movies/english_old/Everyday_Miracles_(2015).mp4/index.m3u8
+
+#EXTINF:-1 tvg-name="KALLYAN TV" tvg-logo="https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg" group-title="English Movies",KALLYAN TV
+https://github.com/Mrbotrx/Mrbotrx/raw/refs/heads/main/IPTV_LINKS_VIDEO.mp4
 
 # ==========================================
 # 📺 CARTOON TV
