@@ -1,39 +1,9 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-27 11:55:23 UTC
+# Auto-Updated via Actions at: 2026-12-27 12:00:34 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Sydney Thunder vs Melbourne Renegades - WILLOW - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=00a1ba7c260c4f637d9c86ca5cfd5b97:d6530d50db607308672bb0c080862ea0
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/etbudqxgbi/out/v1/3c9f9e81cd3a423cabb32ec6aa8fb4d4/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Sydney Thunder vs Melbourne Renegades - WILLOW S2 - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=00a1ba7c260c4f637d9c86ca5cfd5b97:d6530d50db607308672bb0c080862ea0
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/etbudqxgbi/out/v1/3c9f9e81cd3a423cabb32ec6aa8fb4d4/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Sydney Thunder vs Melbourne Renegades - TAPMAD - AQ
-https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Sydney Thunder vs Melbourne Renegades - PTV SPORTS HD
-https://live.msnetworks.net/ptv-sports/master.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Sydney Thunder vs Melbourne Renegades - TEN SPORTS HD
-https://live.msnetworks.net/ten-sports/master.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Sydney Thunder vs Melbourne Renegades - SandBrix - HD
-https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Sydney Thunder vs Melbourne Renegades - FANCODE [IND]
-#EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
-#EXTVLCOPT:http-referrer=https://fancode.com/
-https://in-mc-vod.fancode.com/mumbai/4251280_english_hls_ad752d62b997409_7ta-di_h264/index.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Sydney Thunder vs Melbourne Renegades - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=PPLb38xTbDxP8ETioo4xfoLrZ0wugIX1u7Jt2BSqfD3pGMiJFIJz9vgoXwzz9FieGRIA7qsSIQE1dQbEkV6AvuPYV0FXLh-mjS_mHgj0_gYp_v0JwbE9FnhQHd5LiKUAABlsM7BbM1zzePh9oQl_WSajoZLRjnGlQDKHSOqpEdejMBuxhT41kR_NCpNoXTt6bNHUX1PFjxJdpqz3lvZy7pLqoh0ktdDFWZoDJGpLYnRPYWTMoGaAlu6ZNXbFHe5K7XGOq7iXP3plF6gIFGz92VC8_IBoe6jpnZ1Wbmjw-cUklkhONfVqShVuQidkTtimIgcuVZKqpVzeI6bMmxGTAmpr5aYibC0wcctjvC1rgHS2V6VsSEjrt8T32sGK0t38SAYM7d99h_B_Jlsv7T8OUA.-x4G67FcaToSnB3VtH8_Zghf_deyzcZe_hG035w-TPI
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",🔥 South Africa vs England - WILLOW AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -63,12 +33,39 @@ https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
 https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",🔥 South Africa vs England - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=ADL-eg-99gxQteNACuH3ogORjsqlzIG7O6bfP7UAIFJFbJz3hSFSudi1XU53fn7mcZkh6ZuXL-MxUar4yq3qaskPr0nZQKAdNRHFVY1gYQdOd2pP60eNfu2PoRZpgyj-uhsthHDCCJKAsYj1xXT08wbH4TjxydCwyqdnW-X1muqIusFefVrh8U5Bz-9UbR8loZdL_EhogxqwpuxQhpuSUii5m-BgwTRBwdJjjRiMTUY8lqaSpJxsw-wOy25iivhe8hWCHMSCqairSgLPecd_m0xTvEfkYpG3J9QCyILin9XCwMeB9RjlhWbknzHvcLJB__9ssO6EAbm-NhoLs1qCc_53HmE0N2Rr1nBQ8ATevXEPKrqSyzp8kUdJb8GlqPwo2D_y5TJlmF1GOAjElPbKb_eeIrSj6utyFM3cMyPpHoE.JwSfGvHJmmGB_RPMAkveQwmCT9AISa2zuOFUG1081bQ
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=SF1zQ3I3Z6fvQtsgrNA8_rUxGccnML-jbnzoi26-_gVjAFPzGqXw645z3wYPCQX7jEfdGb9200ap3jgxX37tZDIY7QmGMU9SaGxkHTjy6sR8Q-nlfcRCgn9yVdKId2x9-CiZbgjrqdoDI4XTeYi1hjTjnq7srxymdRvEeZrnT-LwGiziEI3C8Wg32JrQDDgdPM0WlXvafJ3GKjxzJRbkLAr7LiI47_3GXOMgYGeYngpSCv-urmLvvNfI_u1bhdgUBtcJQt68wd0Nvw8InQfJKaFOTbl0OPxEjOsj0cd843HAF60aoBTud4vgdE7AGtKK8mg_qXhXOvjS03DUgH0LX1h9fX5FiqSC7mvr6EKq89U9it8Ir6tF6gHYaP3PGT3_xi3kppaPfxobrvTdlVep9aOa8bAPbXf7SakoB2WmvVk.KXc57wHBLF8RQpo1NRmnWvAaUw_W6cwWdf8s9bdDLKk
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",🔥 South Africa vs England - FANCODE AQ (IND)
 #EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
 #EXTVLCOPT:http-referrer=https://fancode.com/
 https://in-mc-vod.fancode.com/mumbai/4251129_english_hls_cef01bc31755798_1ta-di_h264/index.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/36/image/dark",🔥 Heart of Midlothian vs Hibernian - BEIN SPORTS AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/36/image/dark",🔥 Heart of Midlothian vs Hibernian - SPORTDIGITAL FUSSBALL AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
+https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/36/image/dark",🔥 Heart of Midlothian vs Hibernian - Live TV Live
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=usTax_AoP_7hyJx6M4yneYJdnaxtmSl-83-DmB6qdBc9KUcKA4EOefVuIcvMZ_dKNZLkNMQadDjS6H3u5zoHe5aRV0qb_9NdMyS0GBEjrRX6ekJFHZnqEVapLnv3kODHiQootiUPqDAjIFtcK_N7-QG0pkgnQiiMXTGttJZmKlQhnvBjvJoKABJT-Ki_IUiIql13tNQs5ip83vccEmB3wtvmN1OWeGqO4xR5AVGVct2ec3yWkQC_4CFvaVssbd6Y1qotJQRDqqE2QpDw0fDN2PP9fz02H_7J8pW08mUKrSc5xWvKFZnHZ87-J2-RRHA8EyPDewxJmpz3EV3V-yqW3ZT8giQ9rA3Et34xJoC3q01Se5xbTDShSk6Z0GNnQseR5R7wg5MI6nZfdzVJtY3WGxtkpekycBJ2chCYPOv6DWA.xgqEzKGHVZNbm0xdOnvKPUSX2ttvU1fknKRD214t7fU
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/36/image/dark",🔥 Heart of Midlothian vs Hibernian - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel9/off-tvc?is_off_add=false
+https://live1080.nyxelledgepipeline.com/live/channel9.flv
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/36/image/dark",🔥 Heart of Midlothian vs Hibernian - SD STREAM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=t_l6kO2mcooRzwWW4KI_qFEYh4tHdXsVpnbjzfrJfa6X7forsEgC_8NIu8PoUiFqnQQlqIbO0eDFEEPwTfw8M4o2AszavPicYbm2QYM-Ku-RoUS5MvwfWDoftAgWSzUMDmhHc7SoD9ecydWD0YFqEv-Vv2pMCNz9VmTf5Y8KkPP2gcE1MnHpG-l26zUZwx64YaMIm0Y-FTUc1YdNZtC8j-S-u5V5rsIst2EKGClRmFflNPwN3rBqwwikhlmOZ9xPLD95BZg_OLT5ZQYiKd_dn_xuQTvLIkaLTY5aroKlmwk4Lt09N57Axw_QUHyrm56slDyID1ExFbu8vCmBJxdV5a6EpAHrfvXjZTdbJI_CbACU6KB84KMO87c6jl9_aCsM4EqrrmnNkQtvQN08Y5diBkxwlYxjViuz52kCPdrmWF4.uku6DiTQlBDgZNno18dJtVuI5petaPhH2XO5a7CuUK0
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/36/image/dark",🔥 Heart of Midlothian vs Hibernian - SD STREAM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
+https://rrty-sound.hunbiad.cn/rrty/sd-1-4557671_gqzm.m3u8?auth_key=1798375697-0-0-7d202be03f4b7fbd30a1db5d18c2b665&token=94fec84b75be40b8&device=4&platform=rrty
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/53/image/dark",🔥 Modena vs Palermo - SERIE BKT AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -82,7 +79,7 @@ https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/vusflsfolk/out/v1
 https://live1080.nyxelledgepipeline.com/live/channel13.flv
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/53/image/dark",🔥 Modena vs Palermo - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=zJOHgEvkuNDcE278fKs_VexDkGnd5DGP_TukElxih5E3ljW_HMS8QVA7kePYQreDLg5NhUvnVn0xPKr1T2HQGc5_r6mOtsY8RIm33yCeswa-ruvdNv-Eqa5jUDAL9sW7Ttb2ETa7N0b4t_3JjuUoP137Sq_dqO8fM98CCgQN0myzi6cDNHBsuRc87czmR69bugaNd7sFBNm66U1QaEUVsBVHGfxAUeimgMq43lFgMhYm5JUvXmW3PrjVQ_mI5vZd5n7QbdDsAWW51rOljg0Fpv1tHA6-4k3W64-ifw5g5QZOjM-hDVApYjexAsKpFbQynKI_I-K7PUOu9XN4l0maEMAjGQo7TWOG0Vx3ISyjcNptfGGaPihSXgQKt3RUVx5QTC3FTpU8Lt04MzmajS9AUQ.wClMFfYlsyRBUJGwAs_PStrYKnhD5aipmrfPfbC30dM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=bIzfOZRma3G_c1quo4pdw9CCAYOxtRQdgzPdiUedzzBUm_HsLYjcdjWs-XxLm9mIve8F-r9Ae-Hp1LFLohXnwLNrk0hxCoRnpif2o3S-tp2e_5xzXf5hIHFtTeibGluNm1EMvTrJZ3ZgUHPBxrc2tbSZRzCOnWsIpXWoIR1kwdCDnxK1vk-RYIK8uHTFsgZMcC04G19JKzVP_37Drm2Q8pZbED8hX-9vXcjmOAry_kzRxj1zCwOlUuXLm35O9Xmyum92KpCDVlriljeze0jsDbJZRUxtw2evUywtI-czgqjHqBtno-ks88o-jwrGksJFCjFi-UbAXVIgRus-Uh6HidZZEjNR0MhK5Uyv_U5xGVUV_cxmMaDYbAdzxvE9qLgoXRRdmTozuNLkL3oNqi5DoQ.x3awoC2XKTpMgVC7JK5lltnl1l6NVqF6hb-yVIjhPK8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/53/image/dark",🔥 Modena vs Palermo - SERVER 1
 #EXTVLCOPT:http-referrer=https://player.on8on8.com/
@@ -93,9 +90,6 @@ https://live.vivo155.com/live/sd-1-4594779.m3u8?txSecret=55937fbf70e60140e4ba8ab
 # ==========================================
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="",--- UPCOMING MATCHES ---
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/36/image/dark",⏳ Heart of Midlothian vs Hibernian [Scottish Premiership] (27 Dec 2026 - 06:00 PM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/38/image/dark",⏳ RSC Anderlecht vs Sint-Truidense VV [Pro League] (27 Dec 2026 - 06:30 PM BD)
