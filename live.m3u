@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-27 14:40:28 UTC
+# Auto-Updated via Actions at: 2026-12-27 14:45:28 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -30,6 +30,13 @@ https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc0642156
 #EXTHTTP:{"Origin": "https://www.hotstar.com", "Cookie": "hdntl=exp=1798463271~acl=%2f*~id=35331c98bc92e789a0a2db84c80dfea7~data=hdntl~hmac=5e167e16effed984247ebf3d311c002c824f2dc936c17afbaf8761205eabe218"}
 https://livetv.hotstar.com/mp1/gec-india-1540068247/9a6e7c30f9194cc1a6a6250cedb115fb/index.mpd
 
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark",🔥 India vs Sri Lanka - SS HIN - [IND]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=a1ce6b9514f35174bda80ddd425bfd88:5c5e158724eced92f92ca8286fb28fd9,dd2fa604afc45e528f8a2283bf3cb628:bf01e6e8ff74797fb5215fead779e8b9,209975f6753d5de1ac26d604dace5313:1c54093eff75aeeccd30ebbc53c0e5a3,7bdccdb3dd015c37a0c3bd70675c8e4c:6f1b59376090d1f7ce33cbd264e87c36,11073b8f426e5092a2effada3bfaf721:5d1c59a8052956bd056810f260161e5f
+#EXTVLCOPT:http-user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+#EXTHTTP:{"Cookie": "__hdnea__=st=1798379364~exp=1798400964~acl=/bpk-tv/Star_Sports_HD1_Hindi_BTS/WDVLive/*~hmac=73b2dc1d3e1d1d88d9b44a7129fad08d798e9801574b52cb425f99a07b048397"}
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Sports_HD1_Hindi_BTS/WDVLive/index.mpd?__hdnea__=st=1798379364~exp=1798400964~acl=/bpk-tv/Star_Sports_HD1_Hindi_BTS/WDVLive/*~hmac=73b2dc1d3e1d1d88d9b44a7129fad08d798e9801574b52cb425f99a07b048397
+
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark",🔥 India vs Sri Lanka - HOTSTAR HINDI - [IND]
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=b9f1cb8a1361457bbd8097f8c2590000:1960274b7ba344cb899eba2e80916774
@@ -58,13 +65,34 @@ https://livetv.hotstar.com/mp2/gec-india-1540068334/3468fd902b12418598cabe63585e
 #EXTHTTP:{"Origin": "https://www.hotstar.com", "Cookie": "hdntl=exp=1798463271~acl=%2f*~id=35331c98bc92e789a0a2db84c80dfea7~data=hdntl~hmac=5e167e16effed984247ebf3d311c002c824f2dc936c17afbaf8761205eabe218"}
 https://livetv.hotstar.com/mp2/gec-india-1540068280/e8c0ed405e544793a1f827c477839581/index.mpd
 
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark",🔥 India vs Sri Lanka - SS EN - [IND]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=45825561f4ef516691a9e16d1d35dd1d:3951fe7fbf4b0b33e6246fc401f76797,bf95222d9be85d85a91281e796e99481:bc932276031b3e63758cf67b147c3557,f217e9fe133e5b948c323abef1e39b47:63640dc4430d14003def0c97a2dbab4d,eda3132244745c10920b01536bc8a75b:2b5f8bdba279032943a040078bb22b35,06dd6287c4b956419d15d6c8e513aeed:a82d6b850b5c281c0054fc6d55e1c6ba
+#EXTVLCOPT:http-user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+#EXTHTTP:{"Cookie": "__hdnea__=st=1798379364~exp=1798400964~acl=/bpk-tv/Star_Sports_HD1_BTS/WDVLive/*~hmac=fc036b81938e185f36293be9f411be8ddbe1eea153c5228aa6a664090b537008"}
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Sports_HD1_BTS/WDVLive/index.mpd?__hdnea__=st=1798379364~exp=1798400964~acl=/bpk-tv/Star_Sports_HD1_BTS/WDVLive/*~hmac=fc036b81938e185f36293be9f411be8ddbe1eea153c5228aa6a664090b537008
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark",🔥 India vs Sri Lanka - SS TAM - [IND]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1e9099af7f025ad6b3fd363bb2db8faf:c45a762695c40f6675b8b56ac50e97a5,8d89858c927e55a2b03faaa98fca9eb2:f74858f329157adebdbc5556d0417f47,1e6246cad111577f90bd2082378b7ed2:976e4e4f92d10b8d1702559a9babb5e0,2487a38f900d5fe1ba98eed635d96c6e:58e2099b555b7ea59dee0b957b694cea,439d31fa05525a99b856e852d035023b:83728b98188b1fa8bf69509e1796fb27
+#EXTVLCOPT:http-user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+#EXTHTTP:{"Cookie": "__hdnea__=st=1798379365~exp=1798400965~acl=/bpk-tv/Star_Sports_1_Tamil_HD_BTS/WDVLive/*~hmac=ecf36248513da50637fbe0bc4111b3b933cd3f71e060784499b86e4c56b6a33c"}
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Sports_1_Tamil_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1798379365~exp=1798400965~acl=/bpk-tv/Star_Sports_1_Tamil_HD_BTS/WDVLive/*~hmac=ecf36248513da50637fbe0bc4111b3b933cd3f71e060784499b86e4c56b6a33c
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark",🔥 India vs Sri Lanka - SS TEL - [IND]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=a56a509011675303900ead16165ba38f:c4c4c7aec0ff4a3fa0c6d8cb1ae56c30,45bfaa5f2e8c5723a8da41a5c9cd38c1:672fa31cd32888671db2daf259479d49,2130ba84a11d58cb8cf1fae897c241cf:f812838e18377db5fe72277934548d83,c7ecbd81d476502b9f25e08bfa07b842:52e369879fd23e08a6158c8c1224c4dd,a2bcadea362c563d9a9f68dfb2557087:5f4370e02e5eea8c9771d36a27a14afb
+#EXTVLCOPT:http-user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+#EXTHTTP:{"Cookie": "__hdnea__=st=1798379365~exp=1798400965~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=542bdda7fa3ca47ef7975acac6af565ece8a25e74787bebd2f63f720fd9cf99f"}
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/index.mpd?__hdnea__=st=1798379365~exp=1798400965~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=542bdda7fa3ca47ef7975acac6af565ece8a25e74787bebd2f63f720fd9cf99f
+
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark",🔥 India vs Sri Lanka - SKY SPORT NZ FHD
 #EXTVLCOPT:http-referrer=https://elif.eromaxe.com/
 #EXTHTTP:{"Origin": "https://elif.eromaxe.com"}
-https://pdg854df9gddsfg59xfcg5695df9g85s9fdgsd9f5g95d5fhg9.pokemon596.store/tflix/secure/b055a68622e2cd1da2f48fdcbf4cc4b8f5ceecf34c55717692e014405e7a4a0b/1798391424/055555415dsky2.m3u8
+https://pdg854df9gddsfg59xfcg5695df9g85s9fdgsd9f5g95d5fhg9.pokemon596.store/tflix/secure/bf1610574a3cc49127cd7e11afa29ec27eb3f925b2e561b742e653028c0c2c71/1798391725/055555415dsky2.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark",🔥 India vs Sri Lanka - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=aEENUfLbSYhZYmGE1VfKKJnbPMBV4_d-ghpvc5WVuW-mu0howp-k1ThD6I6NrXKPQbDg33rtMG2mTQegt2XPBKd6M3WWSj-P_vAsog1rzJNPokSWmrecOyCJ4XdAkOhmlkz_FxLVr3eTWXu8k9ZRDmNRLLHbDUP5uHUyflOONynuItuJR7j7IuNM4HsDLP-bX3iaZ5-mm9CCPpbG2F2mM88decZLWtoPFXUazTvqr6Ir8dp5wMMZGue81Y5Hi70rdz4fhLQet2uMkMEnyrPdBtGKY9K0GT1GUg7D0PM-V4S33raFPjnTliejKvZRRI-1Nq3vcSh9Y2EIHhfhoKf6ssRALf2m0MxB95T-lcrrgrdPV1zlnx4sOLzoUsT0OaIVGSTR6VV61Clb0nYxuEMzkw.9WYxxknhzLMa6CaNTvceZZIHDxpaLJsXCOTuwoxUxt4
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=8_R6U_vCbnIjHtNDoDwhzU422CXdeFiT22TnAUBJ1K9Hy8qSisJQhu4rn03muMK8HTIFmZi8AuWbQkAUdk89e76zsQ9sF9UsQcQaWRuMoP3ThAnQqiIeX3ztk7EpwvRWTIY_qC6Ytr3SBMau1Dh8n7KX9HpQHSddKdxCr4b1c8pPhg8J-acBmgKq51dWPkjRiKP-apN1L-Y1SWA9R0Rvp1fDu3mWb3IzDvGH8tOnhwthP-DJJREeiNzJAqKYLT2CG3kpxSbj-Ezao9a5Tg1OFV2YJ3SUZczGafzqQ-zxfHf7Uhiy20wf2O578pUdEO7Yu96XuBccayIbSrsU17cHrHYK5s3vZ0vKR-UykcStdHiNv86wmXTFI_QNPfl7cd1dF7oJJosD1Gywt7SsBwILXQ.yvFE1nLlz921POdCJ1UIB2rxUCUnrbKo5uC7RXYXFjU
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Coventry City vs Chelsea - FUBO SPORTS FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -99,7 +127,7 @@ https://edge22.358598.ir.cdn.ir/hls2/bein1.m3u8
 https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558697_gqzm.m3u8?auth_key=1798383115-0-0-bdab582bfc3b7f0caa3df4f6d12d8f55&token=af844403f56888c2&device=4&platform=rrty
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Coventry City vs Chelsea - LOW SERVER
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=hK1WQXxZyNwlBme_F5av_fE9U-PrlFTPyZaCBmYV4DgbtlgfoFv7fSk2ygxomi-I7qJ5ALHOumJC_tKl50al5OopCnaRpRDDYT5tlaqb-x23FiGmR3phcKPJX3U6zwfVyUMWKnIia8H-w03jaZFb71c5Zla__cWVvzgfzfHSBVjIqtCvBFjnMWYxBC8jQYE_9rkS-Z-9_A8kVT0ZG34kOVrJIC64C1d5kbsRo1RO6iL6GjWeMd2dmHDWwa8jzScweByS3dppcezt9IQwDmjj7GwLyw3jbDyW-WQ6qmTeOxibaLuF7ey6B-Hk8TLD3orSy7XqLcuCy7rLHARtfWpudn6TS3jlyNFixpnFkmcPUF3vj0wMYJphjsSz_b6PaF-D3YHbfqll5CewTkb6w69txQ.LLrbC2P16QCYSGJu4ikEd0i4Fi3cbH19H7WFD7BcrfU
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=shqsHdbN5aYNCLQ42FDAiAsF4EEvhwEqSDCu6Owg96XWDbJD79C7w3bwo8b1wHITEjxyfPK0cWOKFhnuY8jktuTcPXWhDF5pyRXOCIZV9rcUe0MwTmsQ_Q6LaHH2sLSXUtgVEspGIKiRBHt_UJqJZiBUUcsWas3NXRb2yGtCDZdGL76xzDe3O0YepGA-nbgm96PmQBEVE_rMmasHfRaLPdlpTcerXoiuGyAAOppZirevX31CagExOAzUYKA_5ViEZ4eDt_ot1Bx3pZUb_9TMFPqSr8XxdBWJi9MSDATC1HhEH9V1banUvxfW1ZNObQnJF5-qnPmztIai_d0p6uSil1Ny43v_cbFPECv9_6eOOq0aBcyW8_jeS1YdTVIB6EZ9GeBBRXdPYV9cnzejOzmuzw.t7wdj8K_aUV170imgUd_bDd2229zoH9exA8PKtrcXG8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Coventry City vs Chelsea - FUBO SPORTS
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -134,7 +162,7 @@ https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
 https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",🔥 South Africa vs England - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=LE901Gq6kMbXBeXWNcL0UrgviXrQJmU4jSW1-pI6RgYfd5ZO00jHnUyErEdfv40b16lm6AtQ60qcg7Sz0Epp8ZoBWhgYD7USla6VVeSmEiCYwRdeT09qzaqdv7FAT3DApkfB5F2v0lPNcoHo3duEkdAy-esNGJG5WbrKHe-6_3C1bnC4-7qeaCRtOuiEhEGJhFXqnLL74upe-MpifH6vYjpgTHFCGsDvrDnoFW79O9eYbpe8aF16lEUe1B0VcpwNTvN-WXj0D5NOc0uvH3OG-DzWy_Iur6EqGnK4tRzLVT-Pg_wpKqfsN1S6csbiqKfs_n60LpW45VBAvTIbGNb9Bf2eL8E1qoWUrJMxW7PYFMF0kNwC4Epco8QZZTJ_mgjFionlcNtDpYkbffeA1WlQD5k4iaJI3Sahw99nMqMBwgA.cbXcVFl6dyUf6NvbTzEcLLNpHDhbmg2BoNUCt7vPbxU
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=gbjbpe6CxTXG7GfNqFHlgNu9Ppp-eapCRYTKD_twL76l9fJWuNyeVDjpMwQ1jACvi5PrzXiMshCY8mGStgoe_NZKr-wGaFqGamT2RFWFhmglfuuXe_Yo84rl72nd3vcCr7xXDS0WwHSwmGOua43W-CBRSxBeMB7dy6nK5vGccGDuBJzchLDs-R0_wwAavAPh4tpbfsDRHDOlbmj_THmXAJ0ZIlNqkdJFXs35DOISWvDcEmRAOydaidjlHkOdMMgMcUhGZnxvjDEV7bPv6gvNdc21rppdYRewdJw2u57xU-TiIGwKlA1ZFQY_VK2BcYpbfviaKQjYSDJUHzTqmQA6KWNI_jhSaL0DvU1mpXH82mXY_xc6fm9XwiXrdi5ncoD6sjxn-3Zh0UhuDZj9X4he30nVN2VKtEkbt30kRapvNn0.rmWwvdXZSNb61t8ep0ILPtlBqrWKiRHP37sq_fJyR9I
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",🔥 South Africa vs England - FANCODE AQ (IND)
 #EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
@@ -162,7 +190,7 @@ https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd
 https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=lTf7bmGZ-_urcr02zqDrSR6goIz3k-IqJAE4MjnM98M-3xmotaSjnXXgK_YNdKrYiUFk51RnNK1Wdn8ccdOggIA_qYJKs9hC_hKTqojChADBLHCawq-Ywh2GaYEH6D704F4VDVkqHnjnyR26JoIVGjmG30w19ENVax5zEDLcTGjbkcmwEV16e77vyWegt4gVNgoMyYjtU89s16lS2Y-HVHvj0Y-_tvxSXt56K_QYXX_3ycwKW2RLFKK5GbgoJIjIQ2JJsieQGkU-czz12gK0J3-D7Do1pb_1OyRAsfSC_ncJ3F4J3AYVq-BbQXEsyH-Vjzd9UPGuH6lOCupNhmMJ8aNjyM8NRjUlEgrnfXvymzSenplXBPahSWfVaB-olHXa9Xj7itEC0q9rrUGNS17KvQ.FPUaEZH961xC_Rr4ZJW9xM3vvEYrJOSVrhEDW1kqI74
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=Sc0cV-PBJ8GDHT2QmKnmr43VuHkLUDRle8mFuKZtZNvteT2zOqhkilQXTbUkNUtd43fnhGO-qKme7g1mhVjuBEBLv4ogvLFdd9NKuHWfJAsjfH55-A8Y4OopzwFoN1LKqNL40EVfXOGnamofq4wFIVNpuBkx6uIVEXJA_KPu1AWwU5kyCnsGHtKrJvrHxPR_8pbSoDJCxptkupZosg80HkzJcHpRLmoMQK_NFaieW_0chnBc-SV6kHePsKNosIFfnMF9GU6QheihGtSszKSteFGZOUFcCa1fCNc2_BvI1sTDmtIhfpa8ZUk5TBLj1168EKH1l0mBABH5H_UwmtA1qHM6bxhgUaW6k33dIafn2-Xs5IIoOzE4HB8mcDKyqjv9I9pvf12q557W8R1qRcn_gA.OWFEjKFJILbLJHq6yB7Lw5dQP2NVz7ZkOwj1y3xnagc
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/53/image/dark",🔥 Cremonese vs Ascoli - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -170,7 +198,7 @@ https://masfi-tanha.la9730137.workers.dev/v1/play?t=lTf7bmGZ-_urcr02zqDrSR6goIz3
 https://live1080.nyxelledgepipeline.com/live/channel7.flv
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/53/image/dark",🔥 Cremonese vs Ascoli - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=K-J7_ZDr39EjZViADfpE5cN8ACeGcli1YAzpw-lF1NIi2vc1g7anZ_Y3RomIDCmTZE0ijmdbZ3B8w5scw1JRBAtKHGb2e8dz91NYOMF3uhmuMPCo9il3l0NZO3q07laGXasP31k6e_YR-pNxWarUpzXt8M8oyXgj01mWrF-lDRn0kVILLaz6cx6PtjqeRnwZnSWbv4SMReVfcBr4BmvzghVglaU_pe4u8Q7_9J8-TmilzMUJnG87vJ1NnljAYE_UhaG1FVe1Oo9ItQdKuHhTcOabUq1wNpCnDY4D_ZDCV2MgrQP8sUv6cG9tBLuQX1QAgfVhLhF0b9M-zKSdGHtJRTCOlNd-5D31hvdJhXNYvugQiBaJ6QPdggljYqa3YcD4o44ENHOjYqrtr6E0GVk6FA.6jwrGCi5lNMcnHZCuWmnrdLz9e9GSVI94qO3ZUM9PdU
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=WBBWglp1BMIOarUrgCUuhFcybsMuFbGPOBhkCgoe_oiUcvFlZrvSKIGet6XKQJuzPGiPpy9--N8iVdbsgZ2wKYqtMKgaRX-YJY6lWa7MoS2ExqafZZu6sXYu1UoclgMRM4Qvs7cPv60H7Hm6y6CdmA1kX3VV34dubaoQdAysFpWwzYZY02DgC1KBywLXnfRwANwXdlpvsdFFS9f0yh25qBqEdAlbPA-RoM8p9A727M5H7L5QZP-MEL0rzTuEo6I8DCIJ8fRWD7izYVFHSmXyEzn-f4g7yrlSHO5qtuBm3tzHqWwy2SU7vs3bJbRyy6RPCvb02ISWy8F5Y-tWvISaRkrKD-d1V5iRfzJ7mbv3RWQCMAP5OGGxgBUKDro1hRh_QzgALOpJx_L0TTunumOQmA.cUox9kkAgTEYXT8IWL_eSg9jAxTUgw9ApdSBEbkD35w
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/53/image/dark",🔥 Cremonese vs Ascoli - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
