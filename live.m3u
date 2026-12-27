@@ -1,9 +1,53 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-27 18:55:25 UTC
+# Auto-Updated via Actions at: 2026-12-27 19:00:39 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Crystal Palace vs Arsenal - FUBO SPORTS - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4zomejgnew/out/v1/aaaab12c95924d80a77f87f7c745782a/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Crystal Palace vs Arsenal - NBC SPORTS FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=36a385124dcdfb2f0969935065e03afa:ccecd65514dff22eae493b975ccf9a9e
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dx5hfbpk7u/out/v1/c14185a397544650b9761d43ad2e8e91/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Crystal Palace vs Arsenal - Sky PL DE - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Crystal Palace vs Arsenal - FUBO SPORTS FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Crystal Palace vs Arsenal - SKY TOP EVENT
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Crystal Palace vs Arsenal - BeIN Arabic - AQ
+https://streams.thefoxhole.app/live/198994/master.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Crystal Palace vs Arsenal - BeIN Arabic HD
+https://cdn.ylpkooralive.online/live1/master.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Crystal Palace vs Arsenal - HD STREAM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558701_gqzm.m3u8?auth_key=1798399469-0-0-3c29a8d0521b36dba459568dff50463a&token=c705cb83f7195bc0&device=4&platform=rrty
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Crystal Palace vs Arsenal - LOW QUALITY
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=l9xqzwYUTbhxHO9U6UTf4lizKqYVUFR81OnLzooV_L1g1-Z1vCpWcvTiyfNT3LvV_xf5hp-_nVq8Ruu3TV6MA70KSXrLML_laxMfBZDeMo3qWCedtSUcjbxtzHcxz9XxJJMOXnjkt-3Ilpqlfr9Ri2xiHLR7ZcaPaJaA5kMlanJa9foUpFHs3AzMsf3yaCi7Gha7CKqTvoFlMLe-f1-MIzIfktPbCxGggpPZklFSUXTGZ9ksnDmZQXhjRQ0o0lZjLUYVPNVzWHJLRnCS-pN1RM2cOuEbdlgYTPQeW2yfJx32h_qUX5wkYNfV2Bb1dvC5IYfbVY8tjx4qnoqjtnjKoppG0Me5YCo36H-yXhLAqxZ0vMntqTLapzJoLKMjdmkFDzjOwkNquowPlx2-Rv22Cw.XjMEW3YkSjmdYHznT4uMcgGxqb-LaJUegAZqcv1c7sw
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Baltimore Ravens vs Cleveland Browns - NFL GAMEPASS (Multi-Audio)
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -20,12 +64,6 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=798700a18af95d60b6666837e9626ac3:12c95ba927aba800551b078917fbf4ec
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/thk1uysp9g/out/v1/64a3b64ebbf74023b21bec502b736bac/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Baltimore Ravens vs Cleveland Browns - SKY
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Baltimore Ravens vs Cleveland Browns - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
@@ -46,7 +84,7 @@ https://chatgpt.hereisman.net/playlist/63475/load-playlist-multi?&.m3u8
 https://chatgpt.hereisman.net/playlist/63476/load-playlist-multi?&.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Baltimore Ravens vs Cleveland Browns - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=dahZ6Qgwas4k_noFzZ9SaShk2S3gSTBMhWbAkJ9igMp-64Zwn3AyrmO5y1_PVwFaZmxLTmE3S_a3R12Ksvn7L7ldnhL-7c8ykt2eiNDujfyG7Hvi9WJhHu7vmaj4r0acCEucAUbrU798dRmOXZBfuzLGYxSYcruZB8UOpsmZx04_y-Qm18zME6NeQXTfWt3Fmf6dRi7rWojEBLdqlXwVzFZYjyqslZo0kO85d6cnvsWjaeSTy6AjungPEbuWoUpTaRk-C5R_sbj-gT1YqASZLIuTZS9wZuST-7Yd8t8JsHwj9hoIEtDtHMXTqjpi32tIytAwOCb9Sgh7shrGBO5GyFzunjiE16MjQVPbqMMZ8ARGucoKUriv440XWypH1MsqANjXTbMJm-z8dTeJVcXAiw.YTgCYaFeKFCzmc3OEDg30nEm4hNrLIOPrHo8VpbWmuc
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=y_iGlS3LY9FL1Hq_5_uRnlJmplhMhW24gEMzRwrRkUgMcrkKPdKEJ-I1HK4k3iL_8mK-bLqJrst5BLs1f8VpPscX0hDcanEw7NnpxZsKfSSHKLEKaJ7P7165hhYXg7Cp9VJ_6ztkLPmv5nJbdjRBcQzpTbeZEb_EiWxcGYgACtua88kGyf6aGbrlouT9-sFOD-JBNZEQKN2IJrp1vlfhTQIkHBNdFEtRD9D0_VyirfInkpFZZ1ViXZePwxeeF6Xmjm-9jPMTbaz6rlwtBf9CnmgvLO3rKhMvi4WlGAQX3sJoF6XINqCE3T8_fkgti3Ub4rsShKOMzIWfM4UIinud4bM7NGZ-qQ9c686TlltK_ftzuBxoc2BHNgVuwgJDF3kZl5GdDQFWx2uKHqdmnY4_3A.33qP4P6ZjsSAN86cptko4OyyPav_GakzSRXTz2iqvC0
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Pittsburgh Steelers vs Carolina Panthers - FOX NFL (Multi-Audio)
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -89,7 +127,7 @@ https://chatgpt.hereisman.net/playlist/63471/load-playlist-multi?&.m3u8
 https://chatgpt.hereisman.net/playlist/63472/load-playlist-multi?&.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Pittsburgh Steelers vs Carolina Panthers - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=My4ae3IQ-UU-uTbROgXmC0Lpil8p-hYEOW233wI7RoZlWcX1Y3pi0M3M-I-hjxC2MeLQ9QRLcWY5gko4RBzTsQey9OwvtywIFlMZs1zdNIcWOH2NvpdK30WKcR8rGhBUmQPFr_rIhVTUnYNtFLL7QrwieIbiFq9jM1KB-wc8j8oiYFd94GwQ36pAnUTrliIWRlIxalJUHm0ZcHKF61Hq_tKOqroM9M2_4sqdHXVGOzg9TJpl0d0OCNZLsupc-MHp_TRWToPSlFbCdd_qBs30xNBJjENtRlnw5nDnsfCv80YxGHXc945K0f0sK4RSDho-zWi24zmfx3EG347NpTd1wJxHbsHHfoKcY_ll6wv6tHjiXXJWW8G5YeUlV9i8fi024aIpGd27D_lfEvR90hikcA.Dj-5_ZiFiecD0Bt9bmnY35-Zc2D-QxB_OgD2Tmn357c
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=bVA_mQhQB-DgWOTn0akODfNQM56FwxBV6ypKtnFuejKv-ZjstF_h6smKS6rFTAMRDdQErDvqE5NEF1BObnJQDNQbTwkB5AYuO1P2O2rXg_7EYTDcIFDKxEkABEzMTPWd6BCUXWVYQ-2UILPaIFptBxFchCrQp06JVNz5LU_2Wud8Sx5nW3WA553iYns1g11BDpFSjLc8Qy3b8ihvzcTvfThkBwPFg5PQKIsx5ZCzu5FKHFHy97EXPZZIJamWRUw3MhcvQKYoXl0GNEc7pAdrm-u7YS-aH0aqoO_QXhSdldS4V0S5lCt_v89eWWEfixsjQfJIiuh27KiYtBmor9FvLv97uCs96uG_MPzGLrtUm5L3nzkJT32Yoh9K5VbpUK9bInyXA9mqT9q65FJH5WqTAA.7RQjxsA9yY0d1NOOVXirpvRTxATvQ1sxyaOTaQAdTbA
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image",🔥 NFL | NFL REDZONE - REDZONE - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -170,7 +208,7 @@ https://chatgpt.hereisman.net/playlist/63477/load-playlist-multi?&.m3u8
 https://chatgpt.hereisman.net/playlist/63478/load-playlist-multi?&.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Miami Dolphins vs Los Angeles Chargers - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=B0lsBTRS6JkpDoBjXUQgLTxqxp4ZA3l4xHTK7j_RUCqrHCKY3ZFpeBetniDjvZpuojQzf73bmuTb8q7Iam-PjywQ00Wj0Q1yp8IBx9NlhqVL8hfYPVAySvVNPJHKMGm_5Gsst2th5vL3CPHBU07PQafltOOrTOhMWgk6X4IhpAUf3O9AevnuP6iDn0BywxW0P7972DG5wSwX1kto2_74glSpQzP5j8f8KGT6alKv8GWTHYDIokuDnzdvJGNJUMTBid9c0k0Kv5uq83_1TEa6UQOaFpJ9b0Cj6jAg5BaUTzyz8XpAxrtK9GnldRPMPTG38JWLQp_3u4bLhyTFUiEnAwThT-815452J9lZHnrmoFOx1iT0LPhoothH_vtwHhMz5CU_99LnWVMhKcOJoXbkoQ.6LCEFV0RQWE3S34NQFiz1bYtVufwQvCfcAKOahf6IBQ
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=tVnKlWvE8l9IpwSjnw1K7lCBbksdCbzi7DSbuX1Avfe1f-RgviTLf3wxRwIwK2sqs0GI2kAWIXRP42BeaUznpbnrZwbikttEM4Qxt4zggpZGw1maHHmjA_Vz2iL9i9f8boBDDhx47oBwPKRIjAAo3llBE1ivD8w91hbX1JTolcxbfzdiVbQFWvdHDjWqxq1q3jkPbucNFla4P6nxKQQXfAxuknrA2zGE3j1CaU3_peQi7Tljumbs7TwTQ6K8uIaPQkI4PScI7hEOR8NY-YXkyxI4VnS03jBwBu4wrJ7zVEdTAi9zZg1OxoXHDqbBdUn0P9qR4wWDRvovmWlICfYp9YZzSCgKpUNElJWQhueUykyfQ7oJwpFaQW8x_DbE2qvvTFXjhR8-h4h3I8L5rl2XVw.-obEx6GP6WBC7UTJuyh9xP4Vu9FS9gsg-GghepOdSAw
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 New York Jets vs New England Patriots - NFL GAMEPASS (Multi-Audio)
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -208,7 +246,7 @@ https://chatgpt.hereisman.net/playlist/63479/load-playlist-multi?&.m3u8
 https://chatgpt.hereisman.net/playlist/63480/load-playlist-multi?&.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 New York Jets vs New England Patriots - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=g4FjvoL7pZFfRNKzhuTx9RK_RKsH-AhLsu1rTFoTgrC5BdR8IxuF9n6UW6ryLgztykT7j03hlJ3Cx7HuEMrJDsSFpDDciSBTxHOoTgZXNqVLbGf4XZQJAMG81qrLYagaAUiP8Hzk9ZbnPW-ynuWjS4LCJu_TGAI3o4BynOP54Tp7koTaugYO0ESJNLcxkTIkIHaoCSti_EEeIEp1cKij7vX_9LXfDtVeX3-EjJH9_tRO3wbYY_8-Ud28Qy1Zl7SKMabg2p_xWLckbfpzWqSHSzxXWMxEva8UuIP64Qd1Sg-juu5JVwjI8NaygAstbPIKZ4JBXvN9y83fyX7lTyLlLzUDLSo_EkiS3FlJpsffDzCPqVUrhOpwjU-XXT21wqd9dAAWHjFCi6wNDlr_VCyEBA.Fw1rdH6xyJJ7JvPEpj1suLdlBba-AFjdu3Z24ICFMAE
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=sd-Vtk7Xqpo2jToGlzXH4jrwpTiNz0KqNFQuhp0sWu1UJx0Gf51Pbo4QudhtYbVrrlYV0AFam_C5joeAiudTUJk-TjE8k34wgg-JLAeWMVxNDGbmaeUJ3el76oKJWZybwUfab9HkGSp4eGLJZChvpHsGnzWKJ4uH0hxB-9HHKpzcsLIg__jPUzrozuBrM1Mghe0bXGE-pY24a_VVz_Y11p9UU4ewgahLoouF0pWMuslb9d7-H__bQM8eaysq7x4gmZpcPz6xikWCI1E39Ji-HRewt0FObXi9l2f7C9zvMhaxgSEUIpSZ_wMLkbm4krF14DCUrWInQk9oerCvxUurKfWIqCxnamejFTYg7fvAnlwDI5lqe-fJwqjgY1wB7lbiPshD4qbqev2lZasQqoUJAg.iZoCT1o3GGoGqnC31XEvIutGLs4x-VgRkQhs2lieuLo
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 New Orleans Saints vs Arizona Cardinals - FOX NFL (Multi-Audio)
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -240,7 +278,7 @@ https://chatgpt.hereisman.net/playlist/63482/load-playlist-multi?&.m3u8
 https://chatgpt.hereisman.net/playlist/63481/load-playlist-multi?&.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 New Orleans Saints vs Arizona Cardinals - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=pfSW-GGyn0caajEzorCHIYLNmYWv3NVhD3D1fx1-KbcuSqZkNIhOzDEhTymvmbKety8WH75Pko2sx8FFww_kFZloQG73ufoYY2j0k9k5JjhZzwRMhLA1KkNCtQHR31u2hxio3iz-cFEL7QtAMrv0ruCd6WVkgyO-NhJKcxxrIycK3uqeTf-w0GO6d7kRXiU-9NNmtrhJ11HIURKGRgWYAojV6Bi99Vy9NoSiP9ftLX0aiX-aWLUyP-xvNWj0h23Ti-T3NbIZkf_h9rK-GIvIjxsb2LKnV0lG6f1cF9e6YewGRr1qRTvlucsgBqfkBi0G5SX9vFAH6kxEBbJXqiprHdeF4h2WKEzmKAoBZxic8jxsQDOb6Zl5DDNAdYemY6iUbQh-b6PEAwkcKwdHSZAbnA.Vpq92g2rDuBRGz9G4NHJIxHl8KCzZDVCVkXxFZVUV7Q
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=pRv4hr6kqLWXqBvT_FokB7m6VC5Yb8Cil0E3V8Wj7SiHLrz1WgVmqLlrBJeAe1xm9ikg8d65xII-uDcYQrodtZU2GIp-HnPu4rMrjlS7uBdxeorzJu8LSWXNO5COK4r9dm1xXpY0AzRFBCbg6bzfQLAz0AWxaXjdwjVxm7Cg6VfIzJUmb8gCb9dqm99nweIMdFoaAibU6XyQRcr-heBJ9r1LMA2MCpH4hJYDMoDRMTOABmXZYQhWeJJZKlKkCCaouzje2g6BvnlzBh6qV5-l5HkXSsg33Jl6OLZfB6xVq8T1i3FLeUcWZX20IqgaA3AsMBoBCcXGCPsdtthGQdzL4_iyqhkyerL91y7LucOSrEDeopcmD9Z9gPSCDq3wVK9D_gIRKRu1HkHLqjIkACaXFQ.8YHGfbOAEd91mQuY50cB7aLE9czjSdgD97JKLj95FyE
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Atlanta Falcons vs Tampa Bay Buccaneers - NFL GAMEPASS (Multi-Audio)
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -272,7 +310,30 @@ https://chatgpt.hereisman.net/playlist/63474/load-playlist-multi?&.m3u8
 https://chatgpt.hereisman.net/playlist/63473/load-playlist-multi?&.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Atlanta Falcons vs Tampa Bay Buccaneers - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=QdOfZBNrYhXYgeTRXpYl-8ybfEkSW1qUpSrapi7DyVemh7AQx4Oqwqy6Gz0pFMIGjqGeFor6cbvUlU9bbdZwCd3HTsJLhqs-3kOYBM4zspWHBUyoGEyCJhx2DgFVdHwzkDiFXeoa4SoNQIoPTm2_X1R93NTyb1iBGvUNyG69kpgM2tupGLePGVy_fvknBj9c92A_MFBHomdWclG1P0nQ962Lk5wIqZXz8tQ2vImDgN9t_WIOB7PsL1d6X1hZuwMZcufEeM3wwssYdarqW_n1xoJ0BW9yzYPeMpCMeW9moWhJsEDNEWT5ZCH46p6XwICIz9EGv1tn2UDV0zgkBTjFbFr7djnFARv_BV20m0-zLUelrHTnO4PozAdePsWEBPVfvtYAyNwy0dr50Y3sOB1SUQ.D9fHmhar9sVDHrNWcJlJLLMLjtHrVo6VySQ6NBEiomc
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=F1UM7K42fmlyUDpjNhGxGWuA7fhJwdSI39KBWXTayHvsyxFBdnTotQC_cPEk7zuvCwP71x2GkJA3u4oIVTILktjnqUmVYaeMlIsni1Msa6RwYKZMy4FWylFhqhcQlWYekAC9SEIRHRF11V_eYYtstRhxpnwV3zzmaGOjEmVH2WZt58tXWG9YgsbDDY--cs_k2opNyxZejd-XxEQIADN6K0vpBAX430d-OQUw8obhXPx04t_alHvGKRpVd7QUNth7K9FFsrdvN-_KLT7bDuGxMrbf47vdzfZ787Csd5DTeP-ABhc164lhXWyRTCftztTpSPp-piX4AEAKYfvq9XrNBqaazOXzBKjkzBk9S_KfD7gxNV72_ssZ7TwqAlh1Aw2AxCoOeMs5f69OxQ0XpRCnIw.yDO2C97KuRunmmohjZY3ZMdMGcnXIPxce0vUJ7JIUfE
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - DAZN EN AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=e2b684004aad1a78fa548357704f3616:e220cc0c7db52cc753f42e768a94ff37
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/jsg6p1dxkm/out/v1/46e5384f71c148c4b05827636ae607c0/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - DAZN DE AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=bc7d02c34c4c1869c32d3e1820fa3096:534789196847089a1fedb927b22d01fa
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/hvit11hsax/out/v1/6c8f083a49864937a63ae371544b70ec/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - SPORT 1 DE AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=98f2ab49605f0469a4b97de40277fca0:7ed06b6908edc372f2cb8ef2df2615d0
+https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - NOVA SPORT CZ AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
+https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - SD STREAM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=FHc7UcDskH_h9y_bH5v0QbMF6bgtwaoRVFgGLR_ZmzefofKIoxWWopAQl3-kY-0fBMFqa36POKMj3giVJsrrSr8bbTDN-06nxF0D6Ibwz9oCawTrWOmH86wYQAnd2vq52XorkJ1RI0Ya7aRs7cbgBwfGe1VlwR1KQfXtDpDHSuZ6qa622oO4T8XIXSBaTVqgyq7qf7dTusJ0Q77HoZTqDPE5fW6GaSGWsBJMKZ935L687jjQqf1StswVeJzoMLXFGMIql2farVroF7ik68qh0o1q45_nhll9iB45SWbe-q0oYuYMd-Lll84vtM5roFL0AGaD23RR-BHosOS2cEyEbDmbCSTFeEiEEl_ZF9VhLsbC2TGXU7A6F-q4wveBwu0KNmlIGrhBE3gdKIYO6nZqiQ.WDZ_kLvMd_KFJIfBPQt3VAG4yypewE-fE62_WdcVfO8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/53/image/dark",🔥 Sampdoria vs Hellas Verona - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -280,7 +341,7 @@ https://masfi-tanha.la9730137.workers.dev/v1/play?t=QdOfZBNrYhXYgeTRXpYl-8ybfEkS
 https://live1080.nyxelledgepipeline.com/live/channel4.flv
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/53/image/dark",🔥 Sampdoria vs Hellas Verona - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=d1oKIDCJkU9jkXQHu_OxxynE2TKqRSKxlmwRQ3UsBi686EiA72tv_WtHs9Hv5axURYNbSGjQ4tSaU0Is19q3AZunUN-C0T8KBXsBoKaSxuiEe3Z8heQDO5-UBja9F5gpAsaMrvaYhcCdvTiLb_bDvC2ry2Sg_bRc0OxNEixRtU26UOgLfwLKl4TTEYdZysjE3oRDlQpgy94p_ShiJHt6cOBP2RAXPxVeue7Cuot29OePdmd_9C4LB1UiK_aAUczzGoPuK1nIaQqXMSem7EkyS4-cWz2OpCR008THcI-7HalCE7PLiEKTfNHxZU8JHgmBXqJGs8Nbyq0dZ4Xxa0RUSmWIPI2f15WOXh6sirmaHx56gVe5IiIeYkLYaJSBAV43Iww-FEQP4FM_8ekmhtiyOA.M20Q1aYxMBXMwy90QpF5S8C5QyHIi8_YqXhbl0srt0g
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=3VclmEMO_09N08A2o6CMS7Nf9gTUc7Lf2H04RBB9KWxqu3h3wgutT5gwYB_K8WF5LQh7HVBGOAD2QO2_9AnI0okojR-vab6CTwz-oFTAREriyOlDri3OWCq4To4MdywTITK2q2CV638YatLqGxOqP5FrhIaOSbmAcDgIJ9zJm-wB4FEGTv1fZPpE7AzLMSVurZX2MPqMNNl3Szi334WqHXEDohiBOuHh5P7wuksinmKeYKuO7E--yCBgO8IsWD2aWkMRMaNnWQRNPIhdZ7HEEy_HAg2C4VtD5eZLTC7FVY5EWDq9wZoToXq3DC1Z5XUTfgbWHDD1foyZJWkV5kJ0NYAQFvHCxL3vZViGah0HQzzn9iRH2fCBtc41DybM76RjsFSOShVLYVWHFht9nIkU9g.qhPMH9bYagmbvlnx8bTYEyelRl1Ic9ddMViFqh0zvC0
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/53/image/dark",🔥 Sampdoria vs Hellas Verona - SERVER 1
 #EXTVLCOPT:http-referrer=https://player.on7z.com/
@@ -293,7 +354,7 @@ https://live.vivo155.com/live/sd-1-4594780.m3u8?txSecret=976d856053a06bbbfddc78f
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/419/image/dark",🔥 Ulster Rugby vs Connacht Rugby - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=-ufIaR8_7kDXsjPoNdc4-UAisLIv_pxz0AA7wKueDWaDOU9koU10-aL5NNcK0r9qPQNOunO5g-qhR3ea8n_7HflysA_jzuNGTPnBrhUcz1jY1EjaynUFi4svO1-JgW0HW2FdT7U7w6Nbwylj-RQEJzvjs0FYYNuZHw5ZbAETbuI3wFgNK_YuaO7oklIBmdSVDczy-SeDUxkOxTbAr1E_3foGzveUW_McGz2cuWfYl1D2fmfl203JaGv5TB9IyIbjmHSgIWa5mETCpJ-tke5k5_QTNyKLfVrKF-dEHOnfHl5LfB7RpywTOTgyvMXFYF8eBY7Vfs_v58VcqMckDHiSliLpDrQ3UOKCvZsiatijXEhHekR4Q4T0nbOrf5Br9jAJeq2tgbue6drxQInGUnTE5g.0NaYdnim83POYqaQIlDzJdN3nK8D8vSVaruEFXnS-J0
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=dvr27YiZI5KJUzmTsbTXOfb-SANT595ulX9vx71hwjuxKLg1EjSW6U4KD6yzi5QRwvj2GCIi5-Jr64p2MXtFPitVa5H0oxA65soBQZNEpgeSUjyPlPVNpieHs9VA2Euk_gxTPY3B5e_vYRQ0dZ5szaBgkp6lTRXimP-oCGoV7131impfDWwvTc3-_PjhF7_ExmBhhZ_X0x4PIn77aVJyIKDMmXAN8LaZoSCzrw0wGm0jQjeuZ7Nvp98lJGOvO6GzR3-uEtbnMBlwJZuSIB3GLLaEodelF5NAn73WABqxLtL0si6ol50cIeVzlvqz9nqrRSh3wE8_WvdyLbvbWh2ECqr3NgkR3DlFEJePk1AjTYupQVpLoBU5B_bRHX7WSzKp-d3hJJS_82wF6glMQ0lSsA.DbTQPTpWOGMO2ex-7-1iRYg594IsUMCV5D-uktJROp0
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",🔥 Latvia U20 vs Czechia U20 - TSN SPORTS AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -311,12 +372,6 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1
 # ==========================================
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="",--- UPCOMING MATCHES ---
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",⏳ Crystal Palace vs Arsenal [Premier League] (28 Dec 2026 - 01:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",⏳ Darts Live - WM (28 Dec 2026 - 01:00 AM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/419/image/dark",⏳ Munster vs Leinster Rugby [United Rugby Championship] (28 Dec 2026 - 01:45 AM BD)
