@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-27 18:10:28 UTC
+# Auto-Updated via Actions at: 2026-12-27 18:15:32 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -50,7 +50,87 @@ https://cdn.ylpkooralive.online/live1/master.m3u8
 https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558717_gqzm.m3u8?auth_key=1798390191-0-0-14ead0b31de757872c503febb2154875&token=b6c38ec54a50d6de&device=4&platform=rrty
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Manchester United vs Nottingham Forest - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=tJJHTjqnxH8V4iekslHhbLftvYZKUjvHJb2IC5kWV6KaQIFFxS2LU8rdzfP5PAIEsIypaHOYoiaNg44nMG4gjikSs1Xye-A4_2gstJ7jNVKJUQUNhq8-KpKovArkHVHcaH413SP5wXm4tkapTjWVpGHL1deXKqJ9JC7QmXZD_3EPWQQLv0484jHO_uQN9IqEEmhKgZQHsqL1_2l040aqrJYm6ajvm2tDEAC5mjydbkiQqDhT_bFRRqXPvk6kGLbYGZlTb3k_M9c6mm3EMyV2aAk55AO2mYMB_h3th6FD2LGCPLoUPvGuxGN-UYFS8FKOR0dVw43NMTj0k42YoP087L5CQnfYQWoEHq8TP8UqbtsnlrsJnzm-anApfIaxk2XCxAdQtQIa53_k3OWrMUXcmw.uoNkLjR8devaaWh3gM47-oaTz39kaXaLVkt0BkCPzD0
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=t6zYvDoSIh4mSnugH-magpwcOt-Yx6a35XxkE9d7Sj__Sv-jn4dgiRSQrOvLqiVkh8bboLyuvjgfjjjwqqaMEmf4MpvhmiOPITUtASlNukG03IQ90oNBsmsBhh1EPqyEei7pkBXND2bmTVWm6oPYN7ZldzLhA6CabJ2aWnw6a3uWhbQLvPcPMag8kqBMOuVoC7hZvGKu9VQvrkQeBnQ7pEPDdlqORJyr66dtmIm2WF0BxBcaMGm4J3Ol0hReiorTeC_J_KD5MvgLGRtFPQ6YeM2Lv_LQys_mM9pnYodS5d_ZciGBoYo-SpcA6rX0sPnlHRyV6sUeSF-KgEoFWaYKH6tfgol3JoytnyXtaVbwIag3z1OvtPv065AS8cuGCjTwtAAsXHvT-0pT1z4W8npDoQ.Jdp1eyPXM0LYnpzM4Ci1a9qshH0pcNLC91MwmuuVpjM
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Baltimore Ravens vs Cleveland Browns - NFL GAMEPASS (Multi-Audio)
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=455a61cc109f31cf9883b2a194e30d6c:f423d74013f83b7ec5701fa28a553dfa
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/fjwdgrkh01/out/v1/773c83fa495d4ea8bb8fe0b14b4abbe5/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Baltimore Ravens vs Cleveland Browns - TSN
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Baltimore Ravens vs Cleveland Browns - NFL GAMEPASS - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=798700a18af95d60b6666837e9626ac3:12c95ba927aba800551b078917fbf4ec
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/thk1uysp9g/out/v1/64a3b64ebbf74023b21bec502b736bac/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Baltimore Ravens vs Cleveland Browns - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
+#EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
+https://chatgpt.hereisman.net/playlist/63486/load-playlist
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Baltimore Ravens vs Cleveland Browns - Live TV NFL HD
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/63486/load-playlist-multi?&.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Baltimore Ravens vs Cleveland Browns - SERVER 1 HD [USA]
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/63475/load-playlist-multi?&.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Baltimore Ravens vs Cleveland Browns - SERVER 2 HD [USA]
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/63476/load-playlist-multi?&.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Baltimore Ravens vs Cleveland Browns - LOW QUALITY
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=H3YpX_DYxZLilEXlDz3ypNdR-lhPZGAo2D_WFmrRJC0UQK8FJ4LaN-JBtVjCycJgC79bQv1fH1Y1vRXleFEOdVLA4IALDujsnpJVIHXJeNPN6WjU899symaLrVCxA9Y6dnXqaFJck33rxS_xQ_jG6luMisEiAOcRvNxZrybqTaQ-wdVkwBjYjz33CDNJA3NFSEpF4ziTlt-yhiIo56Or8hc6XuYYExu92dLwrQUb4TCI0jkrYF0Z6f9ZcB3X2SlaoDkrvphJsHJ3eakC_Axt1GI2lH-OhhrKWn7R9EOikjoF_M2sATcxgpSMnQAh2P7kA8GZBg51-fb_mlBYBc6rcS6q1Z0fOuiN8ADtEzRjsOHDGvoTmBZ4gIMmuVko9MyhvhzahnMz_4lyhFRljiXkdw.RTa1DPfVwC-vO0x8zAzjPLexLocRsj5XWdEbFAhlEBY
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Pittsburgh Steelers vs Carolina Panthers - FOX NFL (Multi-Audio)
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=6e62565b8ad515bda2276819bb90ca8f:1508cf9581782cabf89d89f8f326653e
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/kpyweccdwl/out/v1/d83f4f18f99a4aeeadb0bc17acf7b473/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Pittsburgh Steelers vs Carolina Panthers - NFL GAMEPASS - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=e5513bbf04f3e60e8a18cc340bd491d4:d7e057394dcbca1ed48b6727e4c1defb
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/khutjhakmg/out/v1/3d7c1bbb7fb545848b961b3ca9f0e876/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Pittsburgh Steelers vs Carolina Panthers - FOX STATION FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=b5826153133e128a0de085d35fa1f512:f90d63cf1233a3699781a9b95d125834
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/pdx-nitro/playback/m/l7rdyhdyxs/l7rdyhdyxs/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Pittsburgh Steelers vs Carolina Panthers - NOVA
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
+https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Pittsburgh Steelers vs Carolina Panthers - Live TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
+#EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
+https://chatgpt.hereisman.net/playlist/63485/load-playlist
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Pittsburgh Steelers vs Carolina Panthers - Live TV NFL HD
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/63485/load-playlist-multi?&.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Pittsburgh Steelers vs Carolina Panthers - SERVER 1 HD [USA]
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/63471/load-playlist-multi?&.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Pittsburgh Steelers vs Carolina Panthers - SERVER 2 HD [USA]
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/63472/load-playlist-multi?&.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Pittsburgh Steelers vs Carolina Panthers - LOW QUALITY
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=ciZA3ksts86YS2ZK0MmXI_7X1ZRsJnarNaCydKyiKE37Cshg353yu_J8bqAbxNRwI3K7tex75hHsaskWtISY9XK6qOGMhkEmhC7uRUPrS7_Ojf8yTge4ueLDZPOKKG259V-Tlm3sQABDuL-8UWWk0dFkbg-W91TqHtGxDXxZRbF5gXUbgBRuU2hzIhZtoAXv8fQ85qZ1Wdf_H9Cwil41womMPH3HkDRyF_vDTL03MEt1-4oRuZME91_5gWYl5grAnciMXAyBb5paSIiHkPks3P4lpl0mAZbC4wQ6hNoMVgAOhQeUBBusY7ThuWx80UefxtHprErqd4VV4goNjfzAN-3_ORIvbM33nFY2aROEi-cUb7klPB_sFCdE4EkLo_aObEZWbMx5v-96Z1mzQBsPpQ.52Bl_WXMAYsJm38LF6Y6FWzxUpU1MkgLiEtAZOOGqLw
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image",🔥 NFL | NFL REDZONE - REDZONE - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -96,75 +176,42 @@ https://chatgpt.hereisman.net/playlist/63470/load-playlist-multi?&.m3u8
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net
 https://chatgpt.hereisman.net/playlist/54923/load-playlist
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Baltimore Ravens vs Cleveland Browns - NFL GAMEPASS (Multi-Audio)
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Miami Dolphins vs Los Angeles Chargers - NFL GAMEPASS (Multi-Audio)
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=455a61cc109f31cf9883b2a194e30d6c:f423d74013f83b7ec5701fa28a553dfa
+#KODIPROP:inputstream.adaptive.license_key=c0ac08d0227af6a4a174dce33f582035:79bf1770e37313bc00e0cc5651c3656e
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/fjwdgrkh01/out/v1/773c83fa495d4ea8bb8fe0b14b4abbe5/cenc.mpd
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/okssden9et/out/v1/1fc43acd0e3242428ee20872337dedde/cenc.mpd
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Baltimore Ravens vs Cleveland Browns - TSN
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Miami Dolphins vs Los Angeles Chargers - TSN
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=85f340146e46533b39d1415d90746352:448aafcc613ddfd448f14d9275eda19b
+https://otte.cache.aiv-cdn.net/iad-nitro/live/dash/enc/tppdoitn9n/out/v1/9828b56372fb434fafdcf88c72052d01/cenc.mpd
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Baltimore Ravens vs Cleveland Browns - HD SERVER
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Miami Dolphins vs Los Angeles Chargers - NFL GAMEPASS - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=f39f326349332c7dac504d7fb43cf9aa:b11d359b3f1158e3d4037df7acaffca2
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/k5eutgnvnf/out/v1/14460498fbfa4d3096ae4ad2730c5f39/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Miami Dolphins vs Los Angeles Chargers - Live TV LIVE
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
 #EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
-https://chatgpt.hereisman.net/playlist/63486/load-playlist
+https://chatgpt.hereisman.net/playlist/63489/load-playlist
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Baltimore Ravens vs Cleveland Browns - Live TV NFL HD
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Miami Dolphins vs Los Angeles Chargers - Live TV NFL HD
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net
-https://chatgpt.hereisman.net/playlist/63486/load-playlist-multi?&.m3u8
+https://chatgpt.hereisman.net/playlist/63489/load-playlist-multi?&.m3u8
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Baltimore Ravens vs Cleveland Browns - SERVER 1 HD [USA]
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Miami Dolphins vs Los Angeles Chargers - SERVER 1 HD [USA]
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net
-https://chatgpt.hereisman.net/playlist/63475/load-playlist-multi?&.m3u8
+https://chatgpt.hereisman.net/playlist/63477/load-playlist-multi?&.m3u8
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Baltimore Ravens vs Cleveland Browns - SERVER 2 HD [USA]
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Miami Dolphins vs Los Angeles Chargers - SERVER 2 HD [USA]
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net
-https://chatgpt.hereisman.net/playlist/63476/load-playlist-multi?&.m3u8
+https://chatgpt.hereisman.net/playlist/63478/load-playlist-multi?&.m3u8
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Baltimore Ravens vs Cleveland Browns - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=c8jedt7n-vB-uwIyvKE5IwgMnCjy2qLOpYpYGQvUiTv157ZBqdHJtlwKzmOehksdqs8tJT9n92yk_6Bv2r63wGUpODquuNZamTiUdUDaFTGafNdomD0RME3IShO8noTctq4aA_ECJb-3YEHOvTQFfOudTLlGn58edQk7mAlsWIKElTPJybWiSg324Lb5p41mM_2LskyExJSCNh8DH8ZbJbngKSl_BNDTXNICIBa98zc-0O1fAfcTqSgD8Bdk7vWccW5Aqo7JTZrK_bkbwFgTsbC9iKr2FZJih3dGLSSLYsCFk61VSOZBQxlbyzWczQxGLQ1_8ogfdm7p9NH0NdQ-vgIQEFkIyKlvspRlDxXsB8rF_w2rswqgYJvxcgateWgZuZHgzD9epqBBxQ_booFVvA.bVMJy6DFKNgJlHp9iypxMqFAHTAAUw02DRLxXlfWb5g
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Pittsburgh Steelers vs Carolina Panthers - FOX NFL (Multi-Audio)
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=6e62565b8ad515bda2276819bb90ca8f:1508cf9581782cabf89d89f8f326653e
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/kpyweccdwl/out/v1/d83f4f18f99a4aeeadb0bc17acf7b473/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Pittsburgh Steelers vs Carolina Panthers - NOVA
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
-https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Pittsburgh Steelers vs Carolina Panthers - FOX STATION FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=b5826153133e128a0de085d35fa1f512:f90d63cf1233a3699781a9b95d125834
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/pdx-nitro/playback/m/l7rdyhdyxs/l7rdyhdyxs/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Pittsburgh Steelers vs Carolina Panthers - Live TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
-#EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
-https://chatgpt.hereisman.net/playlist/63485/load-playlist
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Pittsburgh Steelers vs Carolina Panthers - Live TV NFL HD
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
-https://chatgpt.hereisman.net/playlist/63485/load-playlist-multi?&.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Pittsburgh Steelers vs Carolina Panthers - SERVER 1 HD [USA]
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
-https://chatgpt.hereisman.net/playlist/63471/load-playlist-multi?&.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Pittsburgh Steelers vs Carolina Panthers - SERVER 2 HD [USA]
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
-https://chatgpt.hereisman.net/playlist/63472/load-playlist-multi?&.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Pittsburgh Steelers vs Carolina Panthers - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=VxKIWAwjKhsLG9RyiVaCZuVvVY11KL2HqJf8OUxEBRfo_yyTrAR0IHsS5mHxoBsT0aOGnzP6ZDtUH6Xdy1oC9EC3eML4AME50b2Pz7TgBkBTRBgX19Mkhj8aEzWTIhexYESx2I1qtJsCzKLl0zZcRjRpwHvZ1xpZ00OdFdUCi4kuHEGXNgB7oGnS6pzzMxIgtL2cPUxmbN1UV9Er2x1XEbSo62B0SopHrZXb8xXmmIQoSmVI_FujLrP4ISuTMQkTZTJuYXomSmMNNCWmMZBswGMHzD6soHf-jSNslfCt52If3vTwhlQV9zIcdxlP7x-WxAjBIJU04zeVEwua1isL7Toepm5lfjTMhSY75NllUncUhbq7kRiI0bdkPCAb6pLn_eGO0eFeecSr5lpRmV1aZA.aru_1zvpRs0ffq_v104zcztTbQmDfpdaJDCmM--Wms8
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Miami Dolphins vs Los Angeles Chargers - LOW QUALITY
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=E8cq2nY3ZxjfUodQZdC2VaPHMx6QPL_FbZSSt7VQSM2-Xd-j94sLgV3i_9Lou1StMmHk_efZqbku4marRqwThbomFaSIGM4LHHLEcYUJIj3qkREDts2H9GXY9epYwBcpAtvX6RhpaVdoq7LznAbWdfk9l4nRFTxTHXiXopiGhcwRGnf-94HU3TCQAGMo8vkYEMGftwVRUL8Blmvqj_gX7klh0HX31VYvXTpK3cSTfYSJWD7FaeemZhi7euhAXUNClmQHfpChLJB5prHEW8dOSu1089L2VD8D-Rfuu4SsMGjlaSOlFoW57DggsOFCSVuOMGjKlT4sDJd2jzjUtmATc07ZNxL5HAqeL-5tQOjnJoJQeGc2DXJATwlJ1dejZyq9I43MUJ4bhNyYzfFMCCY-7w.TGpBw8THd3ZbrGyYHXDvazh6LpuE3DaSB2-KyeS026A
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 New York Jets vs New England Patriots - NFL GAMEPASS (Multi-Audio)
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -202,45 +249,18 @@ https://chatgpt.hereisman.net/playlist/63479/load-playlist-multi?&.m3u8
 https://chatgpt.hereisman.net/playlist/63480/load-playlist-multi?&.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 New York Jets vs New England Patriots - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=Q0ekEP6qLJHy6TJlm6jDIgJABmqGg6s5HAVFPL0VI4CdiHT200WWZi1kS0DrTVG4pmqsNI2T36mXevD77Qpblix5dWekIM6UMG2REYxO8nmZDum8WeK01X8X218Q95-ikkEZFTkT8zb9LObYuDyFZO3M3qpGyTKedYZXrC5-axLwQTdCKaXpaxb0MdV5Oz2doSUHosD2TtmjMxEgM2n4WTy3G4-kt3mdu33UGAYnqVvJ_JpKGkaJO7zeLvWy0aCVhygjYMzZ1gluXXR-x3BgHn5I0xpGX5-h2jcticO8wZJkVk2hCAb7Xx5Z9gOPfWIeEHY3FHwpNhhKy_Hlz3xNMEQP1wkxuysKw0TwK31uCM5GD_MdWPp65UAwHFhwQ8YgtYFsPY5fHsx42QRREAjbAg.H1FxnUtbb_z64LqqB-GSdd8r8byJ5-9KRMVrAA6Uwgc
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Miami Dolphins vs Los Angeles Chargers - NFL GAMEPASS (Multi-Audio)
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=c0ac08d0227af6a4a174dce33f582035:79bf1770e37313bc00e0cc5651c3656e
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/okssden9et/out/v1/1fc43acd0e3242428ee20872337dedde/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Miami Dolphins vs Los Angeles Chargers - TSN
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=85f340146e46533b39d1415d90746352:448aafcc613ddfd448f14d9275eda19b
-https://otte.cache.aiv-cdn.net/iad-nitro/live/dash/enc/tppdoitn9n/out/v1/9828b56372fb434fafdcf88c72052d01/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Miami Dolphins vs Los Angeles Chargers - Live TV LIVE
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
-#EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
-https://chatgpt.hereisman.net/playlist/63489/load-playlist
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Miami Dolphins vs Los Angeles Chargers - Live TV NFL HD
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
-https://chatgpt.hereisman.net/playlist/63489/load-playlist-multi?&.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Miami Dolphins vs Los Angeles Chargers - SERVER 1 HD [USA]
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
-https://chatgpt.hereisman.net/playlist/63477/load-playlist-multi?&.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Miami Dolphins vs Los Angeles Chargers - SERVER 2 HD [USA]
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
-https://chatgpt.hereisman.net/playlist/63478/load-playlist-multi?&.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Miami Dolphins vs Los Angeles Chargers - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=vQhPiVwZFaWFaeB4iAHZVXm8QPE9OoKbKd5_cTx2VmOPpNVn84hE6ZS3AoDZNFIB61YDDg9pJWffVIDD5MlylKOUhJb8mUUaPXY-GBckNWcmaa0LzsPPMg5VY8J_QhRPGO-tymlSAiAnVxZA7r70Ax97BlRUSnkcL-tyvh2gd-tPKf4YhJ48OqHLKFB_Uvd7SipvgA3xC1VmfvC3eP8bKEgrjASiWjI6qXS_zpkcry9PWtwq3NJs6J7E8sNFhaxSg0qV9GoEZYryiN8F1OjQLyxbZOek4fr5DZzafL9KTX7-oHKNt5iMp8AlXYfg1tfpiEVB4P6r1b6nBlLFAg0oJ14JtfUeMb5SADnfgxnZHI4RunF3jj6DghxuDxHewVAZYSNcWCu78PmzTC6rFCr3dw.On_bTnSrv8rGnBTdQeOvCuaFRJGlammTuWmsPLgrPrU
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=JsIPJJtkiIi-gC_zkXtxxri_pabWqScb8Abz9crwSksnYAiso1ClMm3jDdbCZwlekDtbk3n_gBRsimMgzRZZomYCR-cvExcrLW4-8QctIYrZuw7woMfSA-7_ImJvCCb3ybkEik1bpfzgKdd9fM3c89d-m7RZoLxRpTic6s40smwhmc3Zh3xvHk92ERKQLCZvgXFyKCYNV6JzBisx4AApc8SDmcLHeJUmTicnK2-yQ9LR9UPNyVxhXbmOBIkORgtCZ1kVwQdWQKksUulbBehrZhbZGEdAvNnAX_qYnKGa30ApFk7CNPLiTWKH7xLocJ1y-55QVXDxEyyDpHukQK5L7D50z4TyfuOgZgPNoJYPpJoJWhoJD0d-EifxhMOt6E5pmFd0IfHIyDdLqXVD_Utt0g.cnyroyzgkpHa1XyApETKxtl8F0zlevv_6CpmnuztBRo
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 New Orleans Saints vs Arizona Cardinals - FOX NFL (Multi-Audio)
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=b089235f64a17017cca8cf32d83f070a:94fe146490d5a144e9be26ad7591feb5
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/0ovn3akrng/out/v1/962edd7a263e4fc280b39519e192be5a/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 New Orleans Saints vs Arizona Cardinals - NFL GAMEPASS - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=e29df6f6cc012166e2dd66991a85d22d:846c35aeb8baa55def83cb5da8a16c9b
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zfkjv9vzgn/out/v1/68c9f5e2171c4b5a9d04200ce2eba02b/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 New Orleans Saints vs Arizona Cardinals - Live TV Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
@@ -261,13 +281,18 @@ https://chatgpt.hereisman.net/playlist/63482/load-playlist-multi?&.m3u8
 https://chatgpt.hereisman.net/playlist/63481/load-playlist-multi?&.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 New Orleans Saints vs Arizona Cardinals - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=B9bONVe42ehEZ1GDjt-_fjlYVZbmNmrfqDXhb6KroLduAWz9_V57uD9iZ4XqY8Bvm357hYwNoJnVcYJNZZIihNDlLv4utUKliCR0aIkMcJfz7RnguTysynYO_uuPatbDQAMPoAfgxiBdWTdEcNLMQo-v-jx2RlJHVXRjiderELkwgQZK4KacQROTpaskWDnEGkbBTREPJw_YIQola47gLjDe7WzBc6lMY_PwRAp1abPC2LMvIWpwH7OzMDuItJWu28uNq9TGoVtfUWaOLrdTNAnAv_0bdOr9Xr1eNnT6Yefbx-bYK_C5umkdht0Cc6ZOYG-Fk2_LjcLxUb1OEdGdjk5ApsIzu9DTTXueMycyO-eEZyMtVJZk7dKqnstQRCUmsBkXE7XsK6Dy7NZfo6uRqQ.4Pd6A9w3J3jr6MJJ5_7mjJ7YWntUs9NzP_Dc4B-lj14
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=fKsuYlC2D6EeaB3wh7-Z9LA82Z0iBgrZUCHgTOW63JwoRJwjeA7pa8Lkc0INmvCL5u1B-aaqhUS7_ioW8laI78GemjoOK5-kOr5vfSJ46kF_nGr36aoN0ry0ZKJ9RZr3DbOc6kNszMhJcSMPDf1XDaVcKb8fH_3xYeTmGkVPQWL5Vt1tZCnseG1aUd34B0Gl8dHS0O1hSwv1TtrDz0NBwwlhd8fqLUEbQKe7pNSvAtL9m3UpA80ZFer7cncAxNfuvnTlvbI9Ky-1I8ltIRG5ru3uDnRI-6EPvCObWvyJERiEj5K5C-OHRJQSVFLGL6s9r4RlrPVXXEFtGCFsvCmHTBeTesxy7xtAnBz7Gebi67PVnkAsbEhag5TUBPg3s5nmTll4m12-O9vTqUC-IF9Q1Q.kK_tkGUP6eHjM8oAisqyUTEvyIAFpe8tb8uRdX1qavE
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Atlanta Falcons vs Tampa Bay Buccaneers - NFL GAMEPASS (Multi-Audio)
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=b393410d98c169735dda641fd0e814b7:aa9a0bb592eb382a851b294c84fcbabb
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ti7msobtwb/out/v1/686f37c905aa4ca9b05ee43605ea5104/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Atlanta Falcons vs Tampa Bay Buccaneers - NFL GAMEPASS - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=14f766d6f48e6b84794833d41823e802:908488182e6281b7c65b8e4ef855a87a
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/dqrexwdnws/out/v1/f5a53bb7bfc64f86b9c6905d9822fb6d/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Atlanta Falcons vs Tampa Bay Buccaneers - Live TV Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
@@ -288,7 +313,7 @@ https://chatgpt.hereisman.net/playlist/63474/load-playlist-multi?&.m3u8
 https://chatgpt.hereisman.net/playlist/63473/load-playlist-multi?&.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Atlanta Falcons vs Tampa Bay Buccaneers - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=xTuHMZQByaQxIRdd50-p6IwmfhC2MkE3WqiVvN6lqymtf6P3lwloO2UTNz5ngYDOG7xaxtL68PNS1V1Y2tlLBtMMGkycfC-qOEO-MA9UOVkIFXN485M-g9mK2LTVpawdC2DGrD_DMbNRqM4b3YX0SA5bNX24CX-FeAdVMlzKdOQNSrWfSnzNTN81-fJWNsFYBQ5zRJb7wL6uCU8mImhSfMqaLtUjU8OEI7BPT7sDvDCKtYkA0wDBLCXRiAb_Z_x1l7wkhmkYL_1CUp26gPJYXlPB5URnSD142AGhSl23gHM4JRk89RKWldPRdj1Rqxbu3Yc6kyEP0GZPekBZy_r9gziK8lL01Sn83IMOaM4pp0gWDFyGxXhbjtSxdHFCp3woO0S5jTarl2eKYQuFgyWD2w.MApZhRerbyaedfrHd5i_qVDBqvY-PhWtETkVnQrj7aI
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=rq-LBZK6ErVBIsyChL5XF890OO_oQu11kAdpL4-Be0BpfcMK05pjz5YU_h6IYGWTOYnwDu9zUD5jpz8QMYy-WeLE-NVtv8xvwX7x_HKGGSdCPzXXsKWP-v-hGlgVHs-TL-Ws8jLGWw2Sz5HDp0X9C3jLW9tMmKMJ5oDTYtT4Nl6TEgUshG-oPd75fKZoR8_64LtVOHfzjbTGYHPs_PKH2D8k1TJoO60gZlodkGpktdBxGfaTQQYHtPei-nfZiBpZeHZBfdwYp8vM1EW6BxzX2qIqP48mcBSUi3ci2T-AvVcBlCeEPkplR75yU07GAVu1eMDerlKGDnBKaB9UwHOfm-0TFTlxINBauOoodOkuid13oSxUZTBwIDS9NnuYkCdFf0oUQaev5MB_h5TH_vzP4g.oPsMkN_hcZLbvhR-xm8BvRC_LozUBV219hyPNWbnwLo
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/53/image/dark",🔥 Cesena vs Pisa - LAB IT AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -297,7 +322,7 @@ https://masfi-tanha.la9730137.workers.dev/v1/play?t=xTuHMZQByaQxIRdd50-p6IwmfhC2
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/rm2mc57aw9/out/v1/f228b08b0cd344d193e484742a127609/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/53/image/dark",🔥 Cesena vs Pisa - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=enXzdsaTLOwcENwdCwiwBNIy8e9w-oPT8L02kft5HCjcyy_kCIn4H8bXWzgh3jd-DR6IpAosogyOM6LuE1H7d-1oob7eUyhN6AyFkFYUJZQS1EbEPsb2wpBQ9ntpislPHtzBoetVQtsYCIH4ZRQItSq-4Kny0UNr35-BXhgjBDv1dsEc0OE1IAn14lAwaQm_G-tBoVyc0kHtY26a2sljm417GQaCeL1JxAOyjAGHH5pKRaz08gNI3CLuB5xyr0c3UC6OeGwxK0ZS3p9C-RBTaCmY8dj5JsebebXbu4ozPIaobet_I8IceuU6n10AIwZ6A6PKBdXS6RnHYjQ1T1-fFYUBLoxTLnhClWfvZz5cME4x1kUCFVj9S84r-HYcEbiKZXL3W0zlqmxJeL-6oKZoxw.D2iPt2sD66QnO_YPi3wyqtfESvdXAvguDbM7PL0slyo
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=Qn7J8V0HSt3-Rjoic6-0Q86k_91c5WQudOYG1b-TDQM5Wk53H-JkalaK2RExvqUk753RwGkvJsKK6eIlpsQNuVwYSc2nvX3EaCznyoWLQsK84BJJBnxRtBc9egKn1u70Rh_0lC49Ih3_VPxIzNWfh19A7-zCuPV1ofBDjZ3eHyAQHS4DJFOeJw-gw1XCGjM7LQRvmm5ffGQACbyZedZu9U_ZiEmy2BAWW7LEwIRq7OapfiIH3Xo9hnT-_JkpO3NHaQ48d_IASkubUE6CGJYeP8E9HQwIZZjgq3I7ZV5O7uCIZWkn-eY48X75q7eEh-q0oDGKiIIVqLv2Xww3Xmmb2U05Y-r0Sk_swzUerA9ElOkZQ50huJrK4oGAQ871LvexI-EE7GzWj6lHDJ_H_uFJbA.lIc4Lu1UCGNnBGNEBlvFlPojPXISgA2VpuIHGkOmID8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/419/image/dark",🔥 Ulster Rugby vs Connacht Rugby - PREMIER SPORTS FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -306,7 +331,7 @@ https://masfi-tanha.la9730137.workers.dev/v1/play?t=enXzdsaTLOwcENwdCwiwBNIy8e9w
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/419/image/dark",🔥 Ulster Rugby vs Connacht Rugby - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=-J6PRPz9TZp4LNjxqsqxGmJcZ6pYUVAgnxN_veaaz50-SZm9vx6DYixUBqrgWpHV4yLNoR-r5Nasyh3tZr299xXRcsi_M5-CmkHIPYNecUu6IFmLf1T5DVhOMuLwHH17o_5JJ_zb8YlcbDFlkC4DKFHZcQ0m76AGCy_4CpzeSOmpgKadVbWS2A0FbLe6Nbk3owxlHH_81uDlM_xnWL6rgAa6ODDKq_gHiD9G3rRwboHafmlj3qHV-3bkp_SUu6KRaJIbfTXRjwdODrSChX_YGU40eY7OUYBIFPd2UpvpqApLRN6KnyKDj7c2eULR_5Ds9aEQYaGHqhb3seUe6tNntDxUTBpn1AVNHxDp1I_TT9JWy-helPK_sF1b8RZFmzsgybmhYCeyLu-lwKxxC2zGvA.0kLK67VOqq4T-hhhAo-lzSTANSyGXaWYO8E1ZJxS2N8
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=jIZkN9Tizd9nfrAgiimvBU7k9HBn1ZtyY82Sd26LeGswXTLkqL8iW0UGEOh85RtcUV_QvGHbHxEB-NT_YGWbCBHpuAqBGMi79oCmZIvQneEebj8etyUrs6Obz15xP8wCRZdHXxz5kXPqCkOR-Hba3E9xWJjJRgzUTNqa-Zf7TeCrCCFRgiVlikkP7EDp_KQUlGxWDwH7aVwAEQrK-rpo1KkSDcFWjzvwVwGFGsjxi0m6bw6C9RViJLot4O_8o61lxI1c1nWBh5BWlvH8_q7fzdl1hFak7MKm-nqlijuGi5EM1zv0wTR6V95VNPG_tQGeLoi-27slMhcIa6oCxI4taK_lY9wFXiIm46FbkUXq3ewQkCnwqsUYJJZ3eS5N62rW9cioLwNRQbQv4fi_0AVX5Q.tFXTp3LNIPfwNQqPCN3mLUcSmSKm5AmqerBb0GK-fzw
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",🔥 Latvia U20 vs Czechia U20 - TSN+
 #KODIPROP:inputstream.adaptive.license_type=clearkey
