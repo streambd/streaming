@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-27 06:35:27 UTC
+# Auto-Updated via Actions at: 2026-12-27 06:40:40 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -31,6 +31,9 @@ https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",🔥 Australia vs New Zealand - FOX CRICKET FHD
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=p6vh0KV0fUnIn6zMsyh5C1Xj2_Nd1Nt-ycbAzIDOv8nIRhUxjcNpaWzQKkYovDPFFgCXeoBUsgX1ZKzFmYEowHYdJNasD9YZUYqlhDwCkOjCGYQM6PMgSGCDlTaTfPWKUp3AsI1uy8Xbwbjj0AAvYXvZkw3V7NvFoO_7C4XJ87Wq8BEDvHEV9TUyM_hkpUhK257P2S-xpUqgClPU5B8MgLyEBFY83m1rpJ6zHazTvr02sNUaJ6-h-xN8PgqZZuD6O_PZkLvRkMCIRl5ia4d_De9WG4d0MsRY9mtsC_NtEW867L2HobTpG5zrVFY1FhR6pM4HzyE6ib4iilNAlaCxEEBnVbHRYXuKJnMElgRT5TQx5C1qebx5AVaS4YXAG_KSzN782uG6DtGLV1sIFfNinYmEWDFdN62HGJ3KoSqA-nL383sWkt9UzzMaJvAtjOfJZm77aYWuI2WTz6rsYAoTT8K1bu6LmYoBHpRys2KN_W9aTELWQR51im3oIFoKtjHk6Y1vqWBq21wNdc5hPx3S9W3PknAoIGyyrSQGJPyU57pWlv4hn3s2hVk0oGimIsg475FR9mEJPeCcDLJcWjGxIw.hkAxOvupdnMWBjsncDjXQnsb1Ax-OlZBJFljgsqVrgQ
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",🔥 Australia vs New Zealand - TEN SPORTS HD
 https://live.msnetworks.net/ten-sports/master.m3u8
