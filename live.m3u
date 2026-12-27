@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-27 02:45:46 UTC
+# Auto-Updated via Actions at: 2026-12-27 02:50:28 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -43,35 +43,6 @@ https://live.msnetworks.net/ptv-sports/master.m3u8
 #EXTVLCOPT:http-referrer=https://fancode.com/
 https://in-mc-vod.fancode.com/mumbai/4250961_english_hls_97d299f1d072153_2ta-di_h264/index.m3u8
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Minnesota Vikings vs Washington Commanders - TSN SPORTS AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Minnesota Vikings vs Washington Commanders - TSN SPORTS 5 AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Minnesota Vikings vs Washington Commanders - ESPN DEPORTES - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7
-https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Minnesota Vikings vs Washington Commanders - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
-#EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
-https://chatgpt.hereisman.net/playlist/63455/load-playlist
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Minnesota Vikings vs Washington Commanders - Live TV Live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
-https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/89e71c87-3871-4e2e-aa0e-19599c779bb8/master.m3u8
-
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Dallas Mavericks vs Phoenix Suns - NBA SUNS AQ
 https://digitalstream.nba.com/s/q/iq__iJgknxVZrxzM54ti24SftDujU3c/rep/playout/default/hls-clear/playlist.m3u8
 
@@ -90,7 +61,7 @@ https://chatgpt.hereisman.net/playlist/63459/load-playlist
 https://live1080.nyxelledgepipeline.com/live/channel27.flv
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Dallas Mavericks vs Phoenix Suns - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=pGAUss7UvqJsrIPN5Zrwih9nryztTZv-bh0HlhBwTqa3ABCi7LCXy8EQIyX5qPzaBMNPBI1bR-0xj97_oQ69YvXcXCWui4mPW04G__FMMccNfGQBmhNH04Tj7CpJ7KCzlTovdwD_s9uAr13syrbYEdje8o72dvwF7ih78IB0CO0J7I6Aqax9gdysQtUjv_zieRXFDYGY33Pg8k6ybL_3Nl4JPL0kRqeBnyqLAwd9xFddfXEffPOmIULUe8SttLixYofzRBq7NpPeJJLL4_rQafllwDq9dTEhbz3rxdF3KnprUMbuZDKsRsPe8mkMF7UHBZmaG8EyXbjyPMTY8B3rZt-sFdJOVVNs2SMSVIUhG5n4JajPUXLkvxF_11GZUkUvNLc5lct-lSPt8tN4vAwKVQ.hp9vzgiBzBhPWub56pum4U84dN9Vq3cAcX17aK0vd20
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=6ExjG_a7FZd8-N9MjEkF6n4L0qRAkZRkB3UjCRPrzVImKanOpp6ijR_u5rUKMrekadJGwvHp2CSOoFnJHglaSP-uOjWUpJy6m84gM8QvEuRi0wl3J7O1Neqg_9FrZ6_NSaL4IzDZ6ED6M7xXgL2LKDnC7_tudCad4bfNSCniegPODIu0MKPAtZI6oVkkD-kty-Vvr2oicCVFUIULaUcRDcOAyUUE1FcLDpGleQ5J92VPTonOBgtLq32yVe1omzE-JaL9KYb483gKBpce6Yqnee3iWIUYOHDvTNax0anafxLgqiJw9Va-EtrSpfUIBrrzhCICIAr0MWXOCXbMXWGePlLs4ZrC74QvyN9Tg1CZNOIEqlVVz6xoRkzCykldwpvkVrJh6URD-4I4gL-0yIc90Q.eR4vJpc473Mmk1g5ucP3Edv0thaYa5VRglZPy2Y8rr4
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Dallas Mavericks vs Phoenix Suns - SD STREAM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
@@ -131,6 +102,52 @@ https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/m8slb42wwl/
 #EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
 https://pl.playlist6.space/playlist/62986/simplefuturetower92/caxi
 
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Minnesota Vikings vs Washington Commanders - TSN SPORTS AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Minnesota Vikings vs Washington Commanders - TSN SPORTS 5 AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Minnesota Vikings vs Washington Commanders - ESPN DEPORTES - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7
+https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Minnesota Vikings vs Washington Commanders - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
+#EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
+https://chatgpt.hereisman.net/playlist/63455/load-playlist
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Minnesota Vikings vs Washington Commanders - SD STREAM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
+https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/89e71c87-3871-4e2e-aa0e-19599c779bb8/master.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Chicago Bulls vs Detroit Pistons - NBA BULLS AQ
+https://digitalstream.nba.com/s/q/iq__3h7AL9qGKeYZCJh7XiHsUCnRyh89/rep/playout/default/hls-clear/playlist.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Chicago Bulls vs Detroit Pistons - NBA PISTONS AQ
+https://digitalstream.nba.com/s/q/iq__3Xs6tg8VjVFo3H3xzQA8pgrRsC3c/rep/playout/default/hls-clear/playlist.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Chicago Bulls vs Detroit Pistons - Live TV Live
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=7hfrXKo4DxddjZ5IjUPt5qqK3i--siy1wEIQSwFQhRKAFUHpsfJgv25DG8RqCIIRNtnLNDjwM7Q9v5Bl_1-V1Arheq8Beq59mdP6mCL-yN1POIhPp4efEeQBzXjsz1KBfJTKGXeyGZXI6fzgrRTMh9qh7CZJJ-dJi2zAy6Ld8lA_72hJJDKiNhcEWDAadPO2Oz9j0W5IcdBlmPm9Vd1l_KgvomwB1l8V1pJ6DWL3X_DLkuh_DXrfmtunFSp8JO9XG1hQn4ssXxt3VKBISWX__8X4RN4zFN6psePEfcqYcJEYxdRx1njHNFeOPXTkPGxEU3l-UQBkVyr3KZxDgMtHTxC5c67UP8PWV52nanEUkRHvSWtdnTm8lxPRHWLa9wxhXHYGBAOtjL2mF_HS4jt3_Q.RGQTY7xHrDBAEEOPUKhq2TzlSvuJxKfXPCmu5dSqL7k
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Chicago Bulls vs Detroit Pistons - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel29/off-tvc?is_off_add=false
+https://live1080.nyxelledgepipeline.com/live/channel29.flv
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Chicago Bulls vs Detroit Pistons - LIVE 1
+https://streamer.st/embed/nba/2026-12-26/det-chi
+
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Montréal Canadiens vs Toronto Maple Leafs - PREMIER SPORTS AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19
@@ -155,20 +172,6 @@ https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/09a44c
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Montréal Canadiens vs Toronto Maple Leafs - LIVE 1
 https://streamer.st/embed/nhl/2026-12-26/tor-mtl
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Chicago Bulls vs Detroit Pistons - NBA BULLS AQ
-https://digitalstream.nba.com/s/q/iq__3h7AL9qGKeYZCJh7XiHsUCnRyh89/rep/playout/default/hls-clear/playlist.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Chicago Bulls vs Detroit Pistons - NBA PISTONS AQ
-https://digitalstream.nba.com/s/q/iq__3Xs6tg8VjVFo3H3xzQA8pgrRsC3c/rep/playout/default/hls-clear/playlist.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Chicago Bulls vs Detroit Pistons - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel29/off-tvc?is_off_add=false
-https://live1080.nyxelledgepipeline.com/live/channel29.flv
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Chicago Bulls vs Detroit Pistons - LIVE 1
-https://streamer.st/embed/nba/2026-12-26/det-chi
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Minnesota Wild vs Winnipeg Jets - SPORTSNET AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -236,7 +239,7 @@ https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/b100ae
 https://streamer.st/embed/nhl/2026-12-26/nj-buf
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Orlando Magic vs Toronto Raptors - Live TV Live
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=TrUZ-j7fb7W94q05Zd4Uiu45uSjUbAgK59-_1y1NnlOyt9a6zs8ZFYMta0dXCse9ONpRGZoHQyu-xPPLNI5M7vykA5W_4tUDp0cUsOdtj4X8PsehxfzNTEf2p-Q42p90oycIVPHji2rxsosqsq_9bDp8jBAilnmihC2c301lOja_fQiPuKpqxd1kxPD4ZTUntqX6vRllIjsqz1TtGc-nhWImqYUS9_kMbivTex90U2VuzAO2ZfjEmTA1oCK67qyXbqJAvIQ4BwZbucXZav9xIWVomS7f3fd7KpU7FBxBUtb56V3M_sV1nt4GpDJnrsCbJ-loNkMHSFCJCtYolOTmO85x6FEri8QdG_cAHQewij82pGVp-t7jz4wjkavcKsAVxUxwji-ZWKtu5unwOCEZ_w.raZnlIrh-cY_qgtXC5viyJl8EymQ55z0ugxgPw7-gMY
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=IuqyWiVAZ6QiPgDaqey-APROElRPI9NhRk8RphWnT9il3P25K8P3Vh9Dk9aOLe5VzSZ-PhQsqdznmdvTcy7OhLYIJXAcdJgqdKhYdIdfVgtyuWAxCXIGnf7CggZ1jT7fnnUsqbsbPTA4SfVETZ6CPYWLULPoi-vwxh1vDWwpdddlfYmHcykV17rt3W5KC-a0kb81Gxn9bOPAFH1x0f7OOOriovqoEq1s1HhNR5CEC5EAjAYcWKK5Q2SDW2TYTfcOz3Z5uSD8jHO58VuKPkrrge39M98HNOZR9GL6SLSv12QrgG2AVyDcCEtqYMR8ESnHBdpnmzVLhOT26BIlWFeaWcSjb5LDDzzFLkXmS3eEDXlZKksw1ZTXI3i55GsnM-yGVWPsPKa58Fp5t-dw1ikxTQ.OUhWesizZoq0mo7OfnMTlzG9gpzSRd_arC5HnslYpdw
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Orlando Magic vs Toronto Raptors - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
