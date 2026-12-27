@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-27 16:30:34 UTC
+# Auto-Updated via Actions at: 2026-12-27 16:35:27 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -89,7 +89,54 @@ https://livetv.hotstar.com/mp2/gec-india-1540068280/e8c0ed405e544793a1f827c47783
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11191/image/dark",🔥 India vs Sri Lanka - SKY SPORT NZ FHD
 #EXTVLCOPT:http-referrer=https://elif.eromaxe.com/
 #EXTHTTP:{"Origin": "https://elif.eromaxe.com"}
-https://pdg854df9gddsfg59xfcg5695df9g85s9fdgsd9f5g95d5fhg9.pokemon596.store/tflix/secure/6815c7805a8909403e469107fdb206bb98f5b64ecaa8588e38516db7f0ffa64b/1798398031/055555415dsky2.m3u8
+https://pdg854df9gddsfg59xfcg5695df9g85s9fdgsd9f5g95d5fhg9.pokemon596.store/tflix/secure/212ac897e744c5f7dd9da29b5328043b6d0d048504e32c6a5047996b21c87d27/1798398324/055555415dsky2.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Manchester United vs Nottingham Forest - FUBO SPORTS FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=33a514cea613d87ff9d66a631f479375:25bd84bc83618efcff6d3267bc578cc8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/8gucsct4dc/out/v1/59a70a7d623d49618c91bb0cf936cb69/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Manchester United vs Nottingham Forest - USA TV FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=2528301d406f268338c28689c988c81a:e99eef5ed70837235073405367690635
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://vi-cache02.atnicdn.com/live/edsche/usa_hd/dash/usa_hd.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Manchester United vs Nottingham Forest - SKY SPORTS EPL
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Manchester United vs Nottingham Forest - SKY TOP EVENT
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Manchester United vs Nottingham Forest - MYCO BD - AQ
+#EXTVLCOPT:http-referrer=https://myco.io/
+https://ml-pull-rtmp-pk1.myco.io/EPLBONGO9/hls/index.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Manchester United vs Nottingham Forest - USA NETWORK HD
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/63483/load-playlist-multi
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Manchester United vs Nottingham Forest - BeIN Arabic - AQ
+https://streams.thefoxhole.app/live/198994/master.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Manchester United vs Nottingham Forest - BeIN Arabic HD
+https://cdn.ylpkooralive.online/live1/master.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Manchester United vs Nottingham Forest - HD QUALITY
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558717_gqzm.m3u8?auth_key=1798390191-0-0-14ead0b31de757872c503febb2154875&token=b6c38ec54a50d6de&device=4&platform=rrty
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Manchester United vs Nottingham Forest - LOW QUALITY
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=jSXweUQON_4umNGT7CASOUIOraNcE4cc1_HQ_DHj-TDmxc9h2f_fBquEhX6gfLHeQ6CP9NFkLRwhn4T6l8vP1PM29HUJnE0PXTeapDYc5--QL0wk8tRoKdyHt9oxdwYedZg79AeeLm0xB3cQOBzYxnBakKMqYQNrF5zb4EQt-dlE8w2IGHQEu9zLQAyXmLdGk0w4ydyKzAD7dCgu5WOA3FMoFQ9xldmFHP-ASYLkbvAJx6Ow37Tts5O5kAm4RM8FU64pkYKwL8PeulIB_r6JkD_vTMvjuL6D16jCm60EoC29H01T4iJLmyJsflDPqNrp3wyEw5N41hGNomCl68R4nABdwVBml6xS6FjKnI9iUqxh0JMmsbl7ExerfivKgNCwgX-61OEYNfO6AZdx6ETI7w.JPuMo7hPj9c07q6HvWBjf34i9sWy-fbT-zXSeHxyCpo
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/463/image/dark",🔥 Al-Nassr vs Al Wasl - AFC TV - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -122,44 +169,7 @@ https://27day.publicvm.com/hls/2/index.m3u8
 https://live1.zelvarmediatransit.com/live/channel11.flv?wsSecret=296771534fa45cff233bb1b95d04cfa5&wsABSTime=1798428780
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/463/image/dark",🔥 Al-Nassr vs Al Wasl - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=YIgvQwua99kkeBKEDnhfhuPO4CuHBsQRxyxbk1J5sUv3NlBiVPWPp9cGGOt64n8HX35bAc7fZH2OEq7TiSnJr9YZZJSGwfuPD3mCc2gLaMHsW5UkkmrgFgTJdLVuNH6dpYSSHasamgO2Bx3xwP6Hqv7kJBRwRvoORN9wraMxHIIqV-T4UAXVDggu1tfAGL3KQ7bHa2uk1cDSpdJlzyDIMdxUiQ2pTHEWH7WOdGUyzdmOonGm-r5wl2M1no7aK6OX2Y3sXtzWwcm9bxOqOGnod_btYEa1Y_zngU8UbLOVideSCubImRQSSeK7tkFvXNOXcBBWFeU_Vl275Qi7g_iOMwqO8rDg0-oIzt2I79ltpk2pb_j8VPUQU_AfMO4MJBXcUuo1UAHueggnXOUju2Zi9Q.1w5eCBXDouB11VMkxz7IPevmB-P2WLaZB1RCEbXOL9M
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Manchester United vs Nottingham Forest - FUBO SPORTS FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=33a514cea613d87ff9d66a631f479375:25bd84bc83618efcff6d3267bc578cc8
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/8gucsct4dc/out/v1/59a70a7d623d49618c91bb0cf936cb69/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Manchester United vs Nottingham Forest - USA TV FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=2528301d406f268338c28689c988c81a:e99eef5ed70837235073405367690635
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://vi-cache02.atnicdn.com/live/edsche/usa_hd/dash/usa_hd.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Manchester United vs Nottingham Forest - SKY SPORTS EPL
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Manchester United vs Nottingham Forest - SKY TOP EVENT
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Manchester United vs Nottingham Forest - USA NETWORK HD
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
-https://chatgpt.hereisman.net/playlist/63483/load-playlist-multi
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Manchester United vs Nottingham Forest - HD QUALITY
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
-https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558717_gqzm.m3u8?auth_key=1798390191-0-0-14ead0b31de757872c503febb2154875&token=b6c38ec54a50d6de&device=4&platform=rrty
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Manchester United vs Nottingham Forest - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=l8yv11nEx5NzLtsCovLNkD8e20d0_iLwG_Hk05e7Io3QaJXsvnJZ5illOdBHexBKWptQagwfWN-F_unoaAsrhIEJP5uioiJe06lGz1-cd6nJONwDZGHVS4M_vyftgEh-nU19kOdtyE7gBuBtIbZGYEK1qd1b_nLg-DrkaU3FOD129-vNFN3pmkU3gNds5ZtP60oKU4VkPc3nlOdy3XkXgSORqOgex_r5e2NO27K2qWdAWh9n3Qje8Dhqn5z_M63C2foHqSZaltyrxN0DDhdh7LefT-kQzhk_wv9VchXiULMwZi3bS3I8yMaGrQZV1yTK7aaFd0_YiJUTgxVOwoPmB6oY3gxscdxTBcPStjqEsS-HnNTyDuHqkoqkXnF-4zhFi4cft0_6KuD6x3qsoihjOg.D4MOKEZhUvo8L_eXhre4zjayUKpF-g2uRwDDFgXOmjc
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=cBxv-hRfPSIzkFcsyKBbUHWstNiLWx1467G34s_QZnp1RdRwu_vPANZgzBHryJEsolc_pOehkTBNyWZU-_ZTybQGpEGEEX3ezRSGmyd2PDmkckNkGxT-9kXWAYxgR9-uzTzD-RaKE7dhVjGX1SYi5BMFWLOj2h0nPtUTUEVYFZ0VVNtzhzQ0vBJEK67Ku6HKgEFSidCHq55Tl7O-n5eyvi1zidtBs9ehJcHBfVXkONAnV0KKd6EaatGMPQt-xZaV9-zp_s2gS-L0QRgzqRZvb_1tU_zQu55LysS3SfzWrGX9wjdo61ZKk552MLOqKWOhWNahc8jGe0lvIa1J35pT8f2T0K80mmX3vj3D9qmUZloEXnqA-RSss9-qkOKSaOSBuSFNUG_RKmm1vdHEkqO4Yg.7IQuq5M6eWKgwhUoFtCg0DKRn7CNJCdaEEfMFqBObRU
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/424/image/dark",🔥 Exeter Chiefs vs Saracens - TNT SPORTS
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -172,7 +182,7 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1
 https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/424/image/dark",🔥 Exeter Chiefs vs Saracens - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=QlR07IyONg-qQcVj8bm4-mwdqF-taatVbUtlWupIw1AN9ZbdFLOg1I0Zt76dyOzmc9Qi81rnHvyFFt3LrW-XEh9UotLj357UajpAjBqSoZCNpwgP0SBV5JAYxqF-GbbXqg_lOK-C3C_NNNzI5WoESwNbDMVQeOuodk313bk176Kcf5GBL0EccV4rVMLeswInFT-k7DMFuCuZ9-NzuoChYx2bVhUhqF24WsggqmuwNy9te2oRcpVpFw2rQgqfvPxdJaV5lqj1gySgDZPd6UC24C3COkfPI_xasAOd8tMse3BXEXa3WW2i5ts0uKsFzQ7Pl046PPlMfKpXIiCrg-IjQllUKLHq_b6Yi79mokdmnxrmCFe8WXmeHcW-99vLHVB8KSqJ92_1w5uMh5AWd2wRKA.yaedaSq5cafgkQeBZe9NldmcSsWT8MXGinNu7_DrK68
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=waI5S9x5ysjBBHtyDAMdU0RxmKd69eo6Ee1jtPB4_qLWbt4ml1JAbLGWDwi2CDNnZ3RnwBv5qLywA2PIL_0IJ-gARn0mW0oym2D9dQuo5BEAKGR4MOUk7O_1AXjEdbPWBEaP2wV7U_xv3EfTnW_rhO9-5hIIiW7rzYTtFwFgXpE0mRc6XXKrSE8oN_L9lLCn6E3JBzhCPALJ1q_GTE1hNc7BpJzRj1Ii352HdxblE9I5g1AC6CVOH6EgaZH7NADMWRrNJb8-pEw06LhhaFBlleLalo599zArM3z6Wb6OngPpKmjOpuwEq7wO38JGfMGuLCvcbCVdguUPys0MWLJZAbKfUpE2M6DdxbBLWpEPrdDE2zGSMeFQ7wjmU7cNiTR4JzhzOROzzw-c4qRUt8H8Ug.fl_ztxiZr5Q5wmMbTJ91KkQ7R3PJkOTT3WgArgwZGSY
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/424/image/dark",🔥 Exeter Chiefs vs Saracens - STAN SPORTS AQ (AUS)
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -186,7 +196,7 @@ https://fastlylive.stan.video/out/v1/live/live-7472604B/CENCxALL/timeline.mpd
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/rm2mc57aw9/out/v1/f228b08b0cd344d193e484742a127609/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/53/image/dark",🔥 Cesena vs Pisa - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=DQOtWpfGgFMnQCdYFB6XNgFkrUZ2j48GIU4bLU2stEJWaChTbqKU-eO2oLvya0eNKSXE0J4WLqJovk5IbTefzKXEMRTNyT_CyXEs0EQCdzLDnJ1jB3I7KiphYxXRamC-veTdsn3-EnI_SiqzJ2iiQEdIiUuHnG7mZ8JcwldoB7k6bFf4J59yv5L6nEnvrvLkLktAsrvipmjByuGQDUhy-CuH2busG2Z7bhowok3caagPncofOvg_Sp_L7dJ4YyeYP7_fWRqbLEyv8VKNt4Sw8axwjS2NCGQVlvtN646ZfCtnlvIcrsQQj7LeZzmhfHwYvTkYFgkNlTAOIKNcLzfyJ3uXPKWW9YnWHAOlyRS-BEjS-Evx5haB_0zhlhYf9o3bmufSaC9VhPUSJdezJ28l0g.2c98fg-EO4PxEiT47-WQkAYE2-t-kRbo2ZK8krRZGsc
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=qAlgogPvclKLdT9ZdQ833GZxhEkSe4ILuqkv5ywjnzTJxQ4pNmfjI9iOVxadjzTKuLxdKt3rBBAXvB0S15un2FLkqot-4g7HrZDmljHvYAAF858wq1p0mCiQVYnB_NB13wy1RyS7w2yQPZ_Cd-f5emo04uu6bB7ez7_099ZFVHTeTgYxY3TKPHdhQVUUr8dV7d--ufu8uwRL3Fwb7SjC4SK4U_icXrp6n95YANk0jcjGmUMMUqRAA-FCgI13B_CrCN7lTqIIDzZU95b6ivN99yoUyyqFVJh0vDiwJwN19N0cql96gvi-0qXNrvJ9Q8YNRAjEtorig17TG7vl105lvARNGP82vpZEm1hLwB5Um464SrUP2qijJRlX2Sq10e7bMF_AHYno28ffMWIeHDN_aQ.C4cD4_c-J4Fdb4FkRlLGDreR8Re7ZxQ4t8075wyczq0
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/53/image/dark",🔥 Cesena vs Pisa - SERVER 1
 #EXTVLCOPT:http-referrer=https://player.on8on8.com/
@@ -198,10 +208,10 @@ https://live.vivo155.com/live/sd-1-4594775.m3u8?txSecret=c2600e19ad2519a767710b3
 https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",🔥 Santa Clara vs CF Estrela Amadora - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=r-wv_HyF6HEfKsYSbtwPxVn6XkRFa-MRvhhnSGU9MJG1Bfej9H1jV1E_5iJgUP2XJiXsUxZj9rKgr8TLLI3YCaykPNMA5MKxUrWt4ehfdiUYMTxnnqBFcVwKh-aBUMcHyHyzPamI4Pd2KvLDyHetXZDjnVrf5y-TcQQt-8ui5ngtpLQEvS7c-GJ-uA1TJWPxK5oSS9iB6lO6rGolWqGUtc33_FZqSmhvs6UArm0q31NqmsatGUoitt2_LVNp1W0iUW6aXRqv6jk_ctMpGIsthuNwdVqfE8Rg-Z-uO88DG4xeqthe8Inv73NT-ybNfyHSSplgArY-JQXTM565uA778-pEp_CDZCYUmkpX4aJUDk2WNa727_iOA13BmF26j9Ndj6IL5Hn5Mgw8avsD3y-jQg.886iiYTVbe-DQPjX4BXEzuCY3P9lkgMtDaLLoA0730U
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=DbUBuGZoHSoJAf862dz_ISrMtSo54dbjCwf4qHfllkIeCQzqxM-cPAPllZ3pfpZIFBDh7zLXyTRKxpfP_d81neSscehBdmsrcI9KXaGSe0_mF1oUlrPkneYokFlWG29qumjqFMp4ttLrnUe7N6PmEQfzfIHYvDNqCcwCQcNNBJzK3ZUqT9xjwTT7M-P3F2Jf589ZxB5bNh7niqMQEtcAyy0YrrwJS6drTHRe7LGS9Pvq31dMS4EtN-GdDILK_89y9jEVL3KFtjbd1co3TcuK3iWVGg5CWxQKceIFf46z2X-gYbNV2CeIN2YhUBCAfzRxdtZ_GMYJxpkBzSaTQVuADfsFi09z6_ZICX64zPpNKNs9Gz9RWHOTsYfyAtv2ah22y8SVkjITtQeMkmckeGaw8Q.ndqxgL7pHqulpuJJ7-mNOYDmP8vBVmOsHR5ZZiiPDVc
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/38/image/dark",🔥 KRC Genk vs Lommel SK - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=2CjSB2Olac4V3mFyLhL3COy-nJL32gNZMFqvGSOcpdzKvbKeO7bsRKDr-dI0R9WKQoLgMGK31RwWVAuRc-aHI0kzU8FuVI8SZwDOPMCtgweFtomJZkj0PFqXri2lpLMhNIr4GZ7rA-1vy3cx7olOqOIf2Db6nKJMY_IMoZiKmkZYvEknzWM5HQr8iGhTM_KT60a6LNNPzBBiDh69_1eKjwUUA2GBYPeopQPaOoRAFwc_xc8j8V1nxvwC2k2bSvtHBM70EeSgjnjiOkc48auLpsfV7n-wuATH_w0cAelNaJ3-j6t2St0C9rHahnqMJMj67HCGL3Q4kx3gIAxFWKW_R1eKPweRyQIeN_V2o3VjmT5xwo-qCKuj1_K80RE369vrVg06t0KfxWxLaWyjuZvoEw.lbHDmJhfUuYoXNzMnGquD6sCe65Uen43YUsQeRan3KA
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=d2_6INKy9w7pw_45mmwuaEOyQ887F44_21GrvSGKitItBqnOu_fcAcGoMC2yON6FUP6V86k0ZVTQU8olGeMLPbU3Hf_ASFCEnOxSz3sWcwA_8_Psw9SGnzJBWgBoKGKiy6-mjhHiUv8VYbdnUn1oOIELoHfusqSCm-3w71yZT1Ok1EGzaZ5NfmAGuerAwUNUCiy7A9qIea-vBU5xFlepTkhedmVCc0mcOPdq0hVtJ65f_thNz42w-ZsXU81FGBIVpLTDRV3InHDti7OhWXGWwnSxDga9gFsfy0vmELQA8o2ZDnM-Gak4JFf-oxsSN5_MaJ4fuz2-_z6b8blmX7zLMvPIIEq-1TYLAKm4ithuKMXcSaiJj-C5gkZ8CHhP56TvaBpxD0rYinSlVZODVLFPDw.u80AWeN_jIh27-0qfa3Q1kIMmBVgdE66VXjqtnLuegY
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/38/image/dark",🔥 KRC Genk vs Lommel SK - SERVER 1
 #EXTVLCOPT:http-referrer=https://player.on8on8.com/
@@ -214,7 +224,7 @@ https://live.vivo155.com/live/sd-1-4558979.m3u8?txSecret=7b58d20f2d4a7ef36211aae
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/419/image/dark",🔥 Edinburgh Rugby vs Glasgow Warriors - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=WoqJ1cAUl7WUcXHN-WOwXo-dVtXtNCAyy6CICYQt00pOivubOQKXv87KZ96BqJN_AWMLoDXhGgdew5fdAVV9o6P3OWXVLFaoCz-fsxHfFEsg6Po_XJP0tskCOYDA15Vvoc9y2vH8fwWHlB3p1m6v3dGUd2_CGlDUbh2EZWfYL4kb5jscnr-rfsK-PEzCW6Lq5kuK5I71cenPQ6vpPB5sYbYtN0USJFZMNttmsPkDiaUvnJXDGCt5ZZ0A9Hu2PqRJK2nCByLD7s6eY444j60DGCuoCJx6IJ216vJgTfiC7dm6J-0R0GW8sa91kCs_VTjBGCv23KhPtpkE8d4MVwAXD6vl8rj70IAxkvpdwUICOgKQ6U0JD197VCQ2I-ytmQWNI3HY95QuvLEoCtZ3y5fTbw.UnlnLrf8fzwnNXexeXhzQbcRbaXhzTleD-7zOxMM7D0
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=OSwO_MN5je01MmA6xTzFDzA7hyy3QlATs8aEeOwiYPuGP4F21-lzLvyozknMeaj-Hz48u__LISC1UaKVpZeEjMT0NKJjUZrPLwNYag3OJNeop3hKBoVrLZHhWUX9v0XJ1EdIBE6wwQJUeQ5LIhk8hIuyn7cFkdQtHu2ShLi4oWYSpY54oYSEDumY9Ih3tu-4CGNHDbkXzCkOJEDDqPKqS12FwgNabsnxj68dHiY4guyjrpdPO1ikcDGDLSC1CpYrnDthfXJi9HgNDr0YVcIwK3dBLur15r-twi4pBOor0jVnHW1qRzq36zZ5y0bJSzEnZi3jY1O1ut2oMM0U7u9EDPEvgRLnMQP6mRS_3oFeGrlpVmFp8biMcG3j8CqHBX9LnJzNsx7H916ryYfq_bnYPw.lOrJbkWGjEyi1OAnfkUODeOiFZ6sM7IEEgdjsawrLSA
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/420/image/dark",🔥 RC Vannes vs Stade Rochelais - PREMIER SPORTS AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -222,7 +232,7 @@ https://masfi-tanha.la9730137.workers.dev/v1/play?t=WoqJ1cAUl7WUcXHN-WOwXo-dVtXt
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/420/image/dark",🔥 RC Vannes vs Stade Rochelais - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=yYQrQ23kR4m79okqR-P_FRYHl2rJ43NPGT7_uNRGZD6__zE3XBEp4LDf6h_8d3xF1EdWYZrpEEAVeFSODJY9IvbPw-LZK9AnnXNb2PPnCht8-eLpbjdLvDMoZUyR5MFRn5FudEQoxbCwu48pxBX2Rocx6OVYXYfvAZeBp7ELzEGqdhUTsGhGpVoMHo0Hx22TobAlecWJNReQIHtrLiwkjHaiIGEWOqdwh5ECtl3tvclW72MxfoRTr8DTNupebhNP8dLPnIoa_ViPqICa66nJLKB4srD9GAf2dFUKt_g9EoiEAKCuzm6UBwOjffMHfmuMMS4gm_5Ioz8osSAGNXwioYALTqHZBWKYpphDdErJ7wT0u1USKdNu-plCjcIg0hlQD_KRYX854ZVi1H6G1liFGA.1U2Bb7WnqSvVthhlaXPwufKklRKTa1RNuZwTomUqGE0
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=68mF0EhhJH9bUiQFToyQK-REJfTK2p0md12a3eG0ASOtLSJNqG9eino6FeKCuZvV9e75UbLh-0ZZ6Y9EtCBQwn-rqnjW2zhY64nk5t9fyzJsB4b8UMoo2KDLW2gU5F8v3hDzozy7g1Py5sj3Ij0Kiiou0f217Nd0f1Wf_CbOagIbel8oojL6-VHd8tMB1PrA1K-UUO4yB-RzLuxGvxTkQJDYg5b9H_rVnVEhCq0ob-wqGCyb-pGgZj8xqNpM9_kUB3RWzFZhi9vOccpFLFh_s99G2F0eRp55wvrpElDJAzCV0oIViupZ25277VvIGjxuR9sGXL9h8KxGLqE9Vs9aEsOKLE8BCFlG9iZ03t1_Z90bgfrlpoY-0Rd3Ao1b6jXpu45LDc5BbFBgsrx_sI_apA.YTdsAz7lZibghO8iTVS9vum7nQEj-TaCZmP-WP258Vo
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
