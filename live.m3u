@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-28 17:25:27 UTC
+# Auto-Updated via Actions at: 2026-12-28 17:30:54 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -35,7 +35,7 @@ https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://www.globesoccer.com/wp-content/uploads/2026/07/Trofeo-2027.png",🔥 Globe Soccer Awards - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=9HPEnX9QXrhVRFGqZBH6sscx5dOWix4lQHB_aZnFgQM9boFTQyDQPa3sUkEO0bv08qU1FwD_ZNLsP8DtnqvozXuCqoZg-oJPlvSib9nTMOt3Xh6EsfGCAqb4tlHMYcVLHdINV2ttk78M6u11SjbrfN_WmRNnFKS-Ca9v4ZKimPe28ECRjR21SsGCCfhvRTHXygIghQVyB2m902hqEZYD0Y5jSc2w-nIiFUPI83xneJd1FO8wKmdEMTHShXIM5V4_DBpc9CK7XQyjW5QSY5FyOM-dFZESPo6jKVlK1qOtLBXqzXkN5s-dezT9zw4Wfj1IxGmetJmkKoZUi7U3slcaU6-Tm-exxgf5e3MnbPofrv5vZWR-hXsuf3l84HbcnPEHlZrEaKGS8RSZKjo9pb5PXA.8JYy11y0891n42E93aNb8FO2Cwh2xaw5M-KgEVD6Lls
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=59b22SvgCll5ks1UME71GyZD3ZEdr8oHAUzBRPey2r5eoHsh2yl_-rliuKzHYWaX8j8GJxuKOrgLrTyarsA4uKb7oKZNgT-V58JjsluouoP8gIvy6p9ntofsAnJc9h3a7wTAujdHmL0DF0S9qjJGyfqwECyWl91P1s7QDqPviTybA_yhS9B4itzA9K4o6TzKFyENMdhLxFWit72pXrbVq3Nq3J_o6rKRed_9R5k5XsOomrOlrOoZ9ZFigjyj6JyMK_tVyvJqY8LUeAzevNzmBvFzmTTDOF6iT3C9ZKRV0VdUzcg0_1Sy5-rY9kvBgzs8_xgqm6ETTZ2ILL1-Ehzgy7mzdnmP6ltFGhTA_X_4IHKmR7meu88mWE-iRRicBPy6rMF-5Q8j6b0B5DyxoO3BxA.V1Il34w3rK2plqHmtigFLGJm8jwuJAvVw9j-_-sfDpY
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/424/image/dark",🔥 Harlequin FC vs Northampton Saints - TNT SPORTS AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -47,18 +47,13 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1
 #KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
 https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/424/image/dark",🔥 Harlequin FC vs Northampton Saints - FLO SPORTS AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=7b87c59bba50e62ca4fef8ba2f79b99a:417b7577df2477d1842a4bb9eee852bc
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5sxp9uvyez/out/v1/4484a71af5204219a7881175306e68a9/cenc.mpd
-
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/424/image/dark",🔥 Harlequin FC vs Northampton Saints - STAN SPORTS AQ (AUS)
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=61bfe4de64ac3486a9bbec2d5cc07c37:f49c50669f419c2b3d5f0f26c338add7
-https://fastlylive.stan.video/out/v1/live/live-7472580B/CENCxALL/timeline.mpd
+#KODIPROP:inputstream.adaptive.license_key=b9a221bcb9c83134b62f2555ed14d9a2:964fbf02252441107af696cb69fb8039
+https://awslive.stan.video/out/v1/live/live-7472587B/CENCxALL/timeline.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/424/image/dark",🔥 Harlequin FC vs Northampton Saints - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=NjRsPGHA2FSt6QSd504VuAiQ_J04hM3kw4vvvFR4dYB1P2Gu5GY0947aZbYbJdGgSRmsOdW7Fh6IIRgsaDX65oQE6YnZAum5OIX8i2jRgboXmUq2AXGa6TCO2MgdK0o1eyL-frZySVvA32hYlOSIkidJfk1EtfOUlcjmVes_ZomCDPTjCj-sDQ6WftWql04COEqtB5Ybe72dVCnsQYVY-_bn5z91QtfVOOoy2pxD2ebbT2-_Ww_grj9AX3GXiUpuCyPiyRKkK3EyA-hoUFZ1_7XTnEjQ1xeqT1dO8cgvmiCBc5bD2hWroWPcLwL1aeYvjCcGKWFgtbisJrgI2RvNBXWrQVhSNRSgQwhQv68sPuiF3cIGTn7znB1VZqsgsH4QrTI-9rb_ocfpsvRR_XHjag.eUXyF_aHVpLZ1pr6Mw56Mc-UBMQduoroMMYfKHbC_Z0
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=P_Ux_j136-V4nqeSJlSTBSTYlDMZbPho419_jLaCW8iCsK-e47Ad0dduNDWjW1eZ_0CvVXmkyJNgNGefR9BkJiOeTapYCcTo8B9146enlXPT426dkpI9M4XtEA73BlxhRYu3lliUtrRwv1IRBR20Ef_HdTrGx2e_RnY_geVeFTGfv4_9qLYB8H0XK_3x-lQaTudRgPQ5YWe6LdRhTtlLoY9z0hAVb6u9YWcrgytXd-5krMkDGmUW167cGmgQM9-6hkNS74llF48oKHeyRqiD0vHe1t2AUZiZcGMTdSNBNFExhTBXy-16JUTcKTANN0Af7AXOtviJy4ryC7gAYReQCHxzI8DZ6FmwC6q82hN6cb907_5KRvrtOScHsppcO7aasE1pMGy6JRwo-t6n6aLzNA.qqxfhOtJOMJmtjNghVWwSxzP_AXW4e0vlwXsuFxU2qY
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
