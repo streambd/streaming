@@ -1,79 +1,9 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-28 04:45:38 UTC
+# Auto-Updated via Actions at: 2026-12-28 04:50:28 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Dallas Cowboys vs Jacksonville Jaguars - PEACOCK TV AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0c5a4a2dc6c62073de28cae02e71cca4:c0ce0104d9e04349dc91d597f4cb0189
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/t0pi4livq1/out/v1/23d4e0490a144084935cf83e96717168/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Dallas Cowboys vs Jacksonville Jaguars - NFL GAMEPASS AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=f0a6b00946a464d0108327e18d25a6dd:e4806977caf21b27af26eec03889016b
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ciij1jwcgi/out/v1/13805792e9ba4b9d8dc7727615de1040/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Dallas Cowboys vs Jacksonville Jaguars - NBC SPORTS AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=36a385124dcdfb2f0969935065e03afa:ccecd65514dff22eae493b975ccf9a9e
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dx5hfbpk7u/out/v1/c14185a397544650b9761d43ad2e8e91/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Dallas Cowboys vs Jacksonville Jaguars - TSN SPORTS AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Dallas Cowboys vs Jacksonville Jaguars - NFL GAMEPASS ALT AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=bfffc6a50fb5bbd28abeefa40f3b1d8c:873701af4367f17a528a52cc2113f9e5
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ex8v1wjiho/out/v1/9b6565c97829402f99629d05c2410b3b/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Dallas Cowboys vs Jacksonville Jaguars - SKY TOP EVENT DE AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Dallas Cowboys vs Jacksonville Jaguars - SporTV BR AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=9009b7189e3e68cc09d17811f2beb55a:dd3f96a94c909da48ff40c92aabf8cf3
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/4yiko4it8k/out/v1/b77dd424c745443aba2f3f88d418f797/cenc-sd.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Dallas Cowboys vs Jacksonville Jaguars - Live TV NFL HD
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
-https://chatgpt.hereisman.net/playlist/63527/load-playlist-multi?&.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Dallas Cowboys vs Jacksonville Jaguars - SERVER 1 HD
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
-https://chatgpt.hereisman.net/playlist/63522/load-playlist-multi?&.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Dallas Cowboys vs Jacksonville Jaguars - SERVER 2 HD
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
-https://chatgpt.hereisman.net/playlist/63520/load-playlist-multi?&.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Dallas Cowboys vs Jacksonville Jaguars - SERVER 3 HD
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
-https://chatgpt.hereisman.net/playlist/63521/load-playlist-multi?&.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Dallas Cowboys vs Jacksonville Jaguars - HD QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=2xrefYiVQE3qd9QNkApPkT_caLJspNit7_lnMX7SvFgrkrtWgN51y3F_SUT7OKd-qpCP7YCf0C_SUWioF7mdRqNX1YZ1cM8AUFVdIeMXnq5Kjw0-hPThTUPTPx_SrQL5lL3caL1gZIYhrQP1cyLIfciE-tXNKizUoVgc6v_yPNIiDwFcd6ZJ4kzHC-fipQ8rTbvKRLTLjExuY-Iab0PATk3hpw0qJ0LaRaV4h6Nz3_UfM1rVdfidmIDhl5hBihwKEC8g1Xou67e7edJRts2-SF0PCw4ibNukJsx1G3Sj9DrtE9RZydVetcLBQJKVHfJC_kVhn3xF1-_S9q0n9TvpNwYxQYirS3Jc-RscZQSrzXm6XlIUHyniwRBaP52FqEU-BGQGpVCoXJjyPJV4zzQ1wA.Fb2O58dd2KrcxNEZ9H38RqOmxkPgf0duw_27-QlCEMw
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Dallas Cowboys vs Jacksonville Jaguars - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=JXABlhVr8xa2bKgmNrJ5drYo3U6pVjp49_qfM-ky7KkV_szA0zhj0BKtt858A7xOdkqBkBwL_dkdZqvMDF9xRPNWbqK65LeeTevMWMf0Clz7h58z6-7FJknboHszO9VngB2-8tF-Olesm3m7oT_yGoVt0mrT_m-W42RUn972JevONpGoPvZCTpRqWylbCdEuqLsy_WBN0z9a7LZbSKit0Ne7TxuvdZxZql7JEB6XIrDgtmoTkBLKlxkG5vFj1W5aJGQYr87_YlAZ5f22ZMi-m7m6lUAwsMP5p4fIaPshsIUXLb0A_xUMVJICzMdpeh3Lz2QYpkpGt5XrOvJvrsGOzPTbhvCq2sXy3xfRleQqJrPnLnQoKUllUfaQUh4lRlJNrcADf1Y8I9DhCJyM2V4DUQ.43SMGiUw9502Xce35IH6oqIBruUai12A03IXh2Jkic0
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Dallas Cowboys vs Jacksonville Jaguars - TSN SPORTS
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",🔥 Australia vs New Zealand - WILLOW AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -103,7 +33,7 @@ https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",🔥 Australia vs New Zealand - FOX CRICKET FHD
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=5UeIyEvnpMN7428qp9sOw7hkFplWoB1HhN_qC-1pA48t-gcdUc63h3CxS0BXk2A0hL7RtXObM5TZeUbiwug3XflBWyUmxulqpf4S8sMedZF0BsfzuIOhEiVOaMFUTLXUq1PqTPXaC7XZ-kubuQS-KUPq2AHqqJd-cdhpdhP5wdzYJb2ucQAwBX1flFIAxSk1IEpCiOwZxoMeHGpxvd5-v8fAGa8uzAjNnSXD78DIin5POmWwTHhCFtM3M5WLqGuIC3Qhc3SisxudPQeAduODqkRhNEP6ZIAGotC6WBmIl-UYro33HHo4MXVqV7tCjXnWLLnXAN2kCp8-HsHMfmLPLRchsnJ0vyBNirEVQJtVak7XQHcarlytSmLaYncp6KPeiZXDGIjX8TKL2mFZ6h5mX7kHgFEadxUiu1B9h7WBXx6FGcJBRo7FZfnF15vhhIfvR0BXxftd9keO0gLe5d1HCWqEAsu6NxpOouS2BmoqAgrMP6Ten_MOy24MhiJFY8WeGNQUMUjUcUacFlSkZOOC1Y1IfOBt6FzaeHc-_6CrPdsKC5qBttARvBDjulqW622bQ_97ErNEtXX_Bjus-IsLfA.tBIvrIOrPFQTaKHsd0gRexSfV_DLtn95oshMLGFOjxI
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=3ImuUUgulcR2mf2oOxVLaqZmR2LX8sz33nKlrHRiDLhVWqTk5Ri0-JnE364bw9GOyXxDH_V7V0fC-8LlVXH0s3sq1NDgU_d_FKhnCXk_VNopnVI36KxrL_l0_N672a4nXlmYVtQU8ce9pGPX0IX502Kb9QsNgPWL-q26hnfBoutPfVPrWpeneOi5C1l2Qq1eOqXuwqKLRwJFowWGR0MoIPq0SWEQUBtOVwTxg_u5cNKvpFNfhWEfrsmkRri4N1qsk1OrAjugcQitPFry-l4Ds9XoTtBAYiqkP-J_di9iNPVnIZ2R80n6E70P24m7P8-8Ab9GqJbB1aLNcX3WM1wjVvP8ucRJVwl4VYJ5p5t_tHvJYY3wIw6YlmSUtgSe-8Of9a1ullDAsG-sTPfxdHR1GcUedbss0f__3Gf-7EDYxw9PUV4uj76zbH9KY_Wjgf24rXQKP0xX0kzJZ4m1nSP6MAgN5G1p1Sgkr0eDzRy3vFjkqJ9hLiWvpjZzNcB7NWyfd8UQgn-H5w5DuelzIdcOto3RIPfujWy2oVJZaC7XHiJ6czCL8OMGODHdQlwHmJjxzpJ_j_whNphwiUHjQ9rvmg.QRV1W6s43oUI4Psa_xpIP4V-JBUgC57ILlQ74pgof5w
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",🔥 Australia vs New Zealand - TEN SPORTS HD
 https://live.msnetworks.net/ten-sports/master.m3u8
@@ -136,10 +66,10 @@ https://chatgpt.hereisman.net/playlist/63529/load-playlist
 https://live1080.nyxelledgepipeline.com/live/channel27.flv
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Los Angeles Lakers vs Memphis Grizzlies - Live TV Live
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=QJm1BNLrhAtmp5u_tjKmH6teX99fC5bLbRHr_u5ELVAMcQOQYly-sZdVcaps5xHBVYJmj07onsoLum_5VOPqZmKuAdD1zD-_Ke56tLwlzNFZlYp4YCHgS4XhOIZwz__iCn3xSIcf7LG7uGxJdB1ZnbCMV_jCY_rLN9hvyS7Ymj0Em5pQjhftV9uCBDoudKmGGk4ywDKrCWFp7TcNU4MMjSKJveLxkPgKrm1pzn6tv26XXvi3diO9z5_Bg2rjbmIdsOgUJXvvNgHIFXo4agTvs8Toh930we-tUEEoY_rp1ia3j59916Ko4305csOPLcxRZlGctQWH2xrVO4pt8HoKDhqxMhaGZIGbbYwM4etBJe_XD5cvt3DGZqeT-V-caSi9Wxlbf3Q_OnsBrCYuyesu3Q.LFrXj5lP3fCFqAlFE8I_ZiEd5a1QKBN7AVzAsKH5jK4
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=xH_JK12Ip9JVD9ah1YwX1Hpfpm4gDS79ZVlC8MOabLjO8BeGRfOECdOIAU-ZSEIkAUy2FDF0tW7oq5bHozgbbtBulfGOPVOacbvrMYZLFIW4c2ScKR1D0DeH9kkiM2TYINNw4FEsOMbgIOVuU8g60uAiVg10Zj5ltx7sULRQ8OYZ-xAnCyb3VTk9mjB-EIRYhxK7eAd5WW6xqcgGq-55bAJn-EpBZBnXW4ZwiutB5leBJTYIjh78wioUTTyBRhNsnuJ9QrSaY6akdyc59bygfAU6Jk4TCskVUBrDCdNU-OnA7IVSw9tmaGu4i3Skvy_2-NRc-eWkow5P3Du-l-3_H3MjxmnekY05wZVer4koxoF7oBrHtMbA31g1yWMq87B5XsPAXukJq8dcM6IM-GoyFw.wvSsw9jNisU_A5YPcQ3N1MJVK4LAm7N8XeoJ0FYuZdI
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Los Angeles Lakers vs Memphis Grizzlies - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=7jEaKqIyjBS2SqWT3_T8UJhX0OJm3P9XJ8lVBMlrZiPOiqJeNL8p2v10CYD8Cbu3DjemIu8q647TphKXzOMeX2z2iDUZiAfmrPRu7pjTRHtGp_vQbsBjR3ObHfLo7oSY2bHF_O3x3AWpSzDuMgD8CpNYjEewu7LzoCzqIkSKXG7B7uUaIb9SYwmOUU7M1wtrlK4rVGNEMf62vYIKW6EPD8vzCshFaIfOD0yGbaKAw7ZM1wyWv0gg9Ub7lWEUHnTtrAuXjwezbITNBRpXAl0lV5s-sSrXNBhnap9ZM8fluV8aykdQ1KSUIYENJtW-X0PZ1YMLTeWCjBSEyAGQxevMIX-sNacR6ci6z5khcdA8hrO2OlFGey0H9CdjVlVZ8L5njjZWBi5YBpNMeTi419YSiw.qzBYUlLmhE0HwteipY4BrwSa4BzYiSaOsdsqlGyoPbU
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=gQGJ8nti7XKf9bTMmEMZUr54bFRLumdEs4MowppO2g1sTWscRJbePCAETJYf7Hv248lBUVBxZEsKE4cDDPRFl69KxZKfoPatUD39zYHiJ2hhjy9FZq5AV7xPh9v9Hs9vy2gxwedpIL5SMIhv6hTBvKvYgWEi0hsTTZ8lqnO7pqra1cQICaR-pIecfmbQg-wxUxWYR7yqWCoauXw1sN_zef0PBfU95w99AkgS0p1SYvkpL5b8BQ42I-5KYLlYBRMCWpZojjMy5artGChWH2VNrY_8-i2N8LhD_dkh2EgEsx-Q3X6ED_5jzgNN6n7_ZvJuRFGxSU4RxiOXjEg8HwTaim3Ce_iwywj7tg2ooQmO7hHZumgHjJ4VfpyfBZqTN-deo9fG0CFAL7uqhQc6EB57qw.-BPTTcRSkMIB9UVqGBggkC0S7r9EQc0mXbeG8sK2sJ4
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Los Angeles Lakers vs Memphis Grizzlies - SD STREAM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
@@ -167,10 +97,10 @@ https://chatgpt.hereisman.net/playlist/63530/load-playlist
 https://live1080.nyxelledgepipeline.com/live/channel25.flv
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Los Angeles Clippers vs Philadelphia 76ers - Live TV Live
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=DKq4qVag0lXiPVJnxCDFkQU4mpEQbYL0DGS8Gg6D9EaTkubBDiBtul5EWGlePbKA5TSwSxSXhDXqA3qDFi8-1PN89mV9gqQQ_6SskdMkWQGjvpf04_UEbTgj_eZ7QkS6ajxOQOASoznkiGp85vteGFQSU-VwSALssEJBEWQc3NgLndlji6WFG3Ocam2BgDnZ_yIOlcfe2jHoo8VHVF5WWDj-8XRaMumvX9gSI80xUrMkcjevRuVGd8LT4WwkaofIEOYPdHAytknsDzcMbZqFJ1YvXi0I-qgDr2-rIbqMDlAhoBWUAmqgSMTYvq51wSKFBM-z7ZvmibcB90XTj_kL31dp-FNl0qV2sp--PjODI0KN6o7ag3eYxBdLPZSrr_SSMG5wYJwcRzgZbEz1OV5S_Q.G09MSStS5MvvEjcboJnXIlAzvDw2UvNRaZzSNz6o3nc
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=-pGgSpjms69BNbGQ4SJDBVWJBMPu9ZJY-pIT21U-guUFn4yjSbdVabDd5MrbeTOubwLTKRJg0C2q_oJaxvG7dQL4Gsz2AHUJvfxT1dQH_Uo1INgETj5wUWYvE9zH3ir57OBJlml6FR_3McHZUMmwxsD7vNy7rxncdeMFT4CQvwwBJcN5MI73Xsu67LkD6Ps_0THPem8Vv_hRTfe5y19W1VzF0vCDyMKPkk7CcFcY73s2HzzsmxdZkWW0boJTacrs_lvVDYGiecL6AWY_KO2z8l5aBXHFQVzFl-PRjKSUHa3mkmYp8aOzQdy2_13iaK1tf2v8_1iURwx15yDNDoET4-YKNiddqEP8H5L4uIZgWyG8umgFisT6qM_xJs4s2pWnEt3-W7Z9YIgU3XcAFUPPpA.QP7oskAGE7sj-rvtq60oTOHRYrYyTstHvi_4JizJkMc
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Los Angeles Clippers vs Philadelphia 76ers - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=vHrn1VW_8iwNxqpDDX4glW63h-1kElvgVs8u3B_lwP0RLeV9mgtg_FgDL8JPzmdiCBfPagm71XfCrD_MGDYcfKcix9b9IPwu8rZ2E44dCcjO97EwnhbrwOeTWC0-pOKC6nWTN9b4-8ZpQDXcaJrkkzIY47xvYGX900ZqkjIQefFoklUXM6mja6U2Zr7ObJ5L14YW1YRYTMxhIST6l6BBBXtBxIiBDgPLWw3T_u6T5ovkZQ_xzzLsux9fUyZI0Zv9oCS7tITfpi3WUkKlhNjdRPKEJ6viRAfD8EnlQkgP_an93obSMQJ4pR7UASIbjU1trP_Jql-6RumsSo3k5pmkIFouccohe-ZQm6SoAyekBYsb6sQLQORKxJaEF_ze1eosdXaLVgMHYDVPWDBf7WML6w.bPgY8VDJ_Gprg4WfBCapaqSagqdQjEH0_HYzM9ZuxV0
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=_f26YgPQdGZZQ9mNi9Btu6iT08oO6Of7zBg4DarwHsa7ISRp6ouGmhtHUrQWyNkku3RDyCYY-RJDVI9TDYHbwPlzkd4GYdHeuEoN7QSPGlVXC0QcDSayh4bE0QulDTuXVvnsl_dKeRWnJw2nzwfmAG17H31xB0l72OFBkVoGE4jyCYpKEOr574WVJMwsmPdhBb344KdCE9mURLTZ_s_zc3PyYj-68wSqiZ_aQ1BW-C_uaYJf3zKWyEqxC1orLNnHNEVuSKaXrKTLQ2looYxZVzspgfqe3su5e11yucO_Lrl-aLy4bF5VF4C8nWoiaDR6EgCyG7MjWfkuGDL_UlUeReM56SseImViCbQHC4QLntetVUHxTcJQFyihRBIuWK21cELTHyHp3JBBqIRsIew-xA.FOBl-j7YuNgqRsRAthp1SCyDjLfAXzTyt7LKRGWE75I
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Los Angeles Clippers vs Philadelphia 76ers - SD STREAM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
