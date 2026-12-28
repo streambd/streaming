@@ -1,9 +1,35 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-28 21:05:27 UTC
+# Auto-Updated via Actions at: 2026-12-28 21:10:47 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",🔥 FC Porto vs CD Nacional - BEIN SPORTS EN AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",🔥 FC Porto vs CD Nacional - BEIN SPORTS ES AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",🔥 FC Porto vs CD Nacional - SPORTDIGITAL DE AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",🔥 FC Porto vs CD Nacional - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel4/off-tvc?is_off_add=false
+https://live1080.nyxelledgepipeline.com/live/channel4.flv
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",🔥 FC Porto vs CD Nacional - SD STREAM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=0MffzSq2ly2oUcUy3os-E3DUCy-M5wikRhGuLKJamq5O_JjeSbIylie7I2ywhQ8B9LWpn93dDYC-A95vJeKQwmkv9sBLe1klhEgfZ0aNPCp42GQO1NIDB37MSOHL17aQSuDOY5txVKC8p2gfukdmbTw0moa4PNN0Y8aCsR16MelerRlUw6h3B4WOpA7BdLvigjuzUOxV5DUCFmistXrbLH4Y1r0NKDvbDWMbiTEvijX2yTMzzAb8AlFr8cFRaXnVgUZBWu34hcmjsn-vI0sLVjXQNgQg-9CH_4OHvaV0SR1mKNndgqvDOmDCXSiMuGvJifB5vK4nIhDmFKW9QtLNkSWmvn5zN9edtqYKzY_xNhMv4jjx3yh5WDJq_aFTVsNYk3qx_ZDDVXwWh-xZNK-6HA.YwdMqwFTMXqvUVm5FK3324NEO1aXN5RCON-3w3J7kZY
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Minnesota Wild vs Vegas Golden Knights - PREMIER SPORTS AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -56,25 +82,7 @@ https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd
 https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=icY7Y_VYi4os7yUWnJGae-gZZpDilOl3NQBE2iXCqVFN8vmZPRN8vSlLXlAvsbUxAaP1EIE3rdPDfXtHRpI5M9s-aSrdhUsA40I6jLbYRzAtdu6o07zNIUp9HTicv1ax9Ss5EN3fO57-cLt1kMWLNkw_WGSs9-CgMaxQpVeVoMmZ8HnEchkXgcuOVKc4ygzzmn3zC4gwq_IWaUkJ4NkwCTmtUdOYAHhTbEFzEoKGyjmdmhSvUjawa-OQFbN5oN-DscHSmwNt46XhedxgjuI1OTje5NHzWHBzd92d-XKMpHa0HEJPzCx7qafhCIWrKdjdDtmsihSlwCh8tUA3AgsDQ80fc9DLJi63Lwxwkw31vZNcyiDQksoXKrjT3iHqD9ZSZ0bYjZSQwbAGQeEZk1Lung.F6h5sf5ByEczgtQprOUDwMhcLctBK6m-dyRmJ2zko3s
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",🔥 FC Porto vs CD Nacional - BEIN SPORTS EN AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",🔥 FC Porto vs CD Nacional - BEIN SPORTS ES AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",🔥 FC Porto vs CD Nacional - SPORTDIGITAL DE AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=TO1EhsB7G27QpZIemr8ykrU2rw0ZpvOWtfuBe_kJsl2mIbHjUxNi-rYDYqUgk7RWdtC9H8ScFexMemm3MEYdr7ukDGb6PGA_qh6nPLv-xQBzE9rWL6KSyV-UEZLyE6QpE4qWzhb9GdyBIaUFOw2gWcEscJL76DMER-CqgVSYZoabJZ3I7NuUi7090Ne1Vtxg71FezrD6o9Y6luNn9yK2wqz76b_LAbwoxwH0SjQwebvTbro-ynCJAw2qwA72_Q8nAFKjfr0hZDpW39U6nggFGSTPzHIJasAr_rXybFgBDmmpuTgtw8AcuM5eREbfda0faLkI3Id-EUzH9fQCOsUa_F-zbq-HSIDFMIO6dr72x9nL0BnFhr2dgSBmucMWpA5yQ7rKzIZuiPQBKlmSMB3eYA.U_OxpWySG1a90opRuAdJESVLan95hz147FroXUAPwVM
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",🔥 Slovakia U20 vs USA U20 - TSN SPORTS - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -93,7 +101,7 @@ https://dash2.antik.sk/stream/nvidia_ct_sport/playlist_cenc.mpd
 https://chatgpt.hereisman.net/playlist/63542/load-playlist
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",🔥 Slovakia U20 vs USA U20 - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=zJ5oxgu5iLbTZRxsbmDXzpdUfd_EXCqNEP08Fjn9RsqSpqlmntkEGt80Jj3mQrNpceGRy0xwgfWwk08ZLG9fXiJqphCepSqNWy0d2ILG5Rbg6fthAkg_B5VCHKoIjXq8jWZh9_3U_fiIwCL5ireKM73IupByqAQ1iWlr9H8G-x7bDuSzO_BN6f9H_KZXRo9DsEjoJ-rA4mv3cSCUgx376f-qeRfanaL03foHv3YcT15RtEdMP2JQ7xtjc2Ytn0gE_IMIllx2gNRYI2CuMAMO5rZu6jRXj9pCVFMoGE6M_z5tnGY7TejtIaHv9UOiHjPv8TAGo-Z0_5cx_2Muxbbl1S6M3b_1i5MnJcmHH6rFYMLYYLhQGqW5uTFdmpoF7A5LeN6rGOofQcxu5fbUb81EvA.pTXOqw3IxaSziikH1-64u7ZaBMWiTT9xT2_63rb4xrw
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=Q70AcLeaGbSmhyhSpy9kBRUDe04GkrSyQLL6Bu8PpjjsOdUJCYF9ppZCRv1XyihWOAoY3yI9PBXbMyx7lZOxk6E1q4q6_eRmeU6YQ5VjrbE8KzGP1XP7j14iOt8cnYc0LYKEkcM4aYsW0HfhLivWMv0u-7LWlWW4aNgmcvJjSD1LofJ1ORaHDt-K1QgEztukv174PZvL-3nZ-wKP9QUwfPn1dRcryX0tQvorJFMLZB7fXxvjrwayZqMyHzuKsdFddJ-tOzhO6IKpSpUj-wYH5Zh6oo5ihWd0nSlUUUji5uUETQ14z6r_Mvwm_QE380SpxWEP-qqWVZqgMVAOYa6wKfX4mAHXQQ-soe15LgYgz_BfU2hYQVm7tr_SBJVJdCxg0ZKwVBnnWUTUMee2UJkarQ.ieniSfvBlSjQPy1aiCDSyPTg-UVZq7tSxQINJ7gScTM
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 Virginia Tech Hokies vs Army Knights - TSN SPORTS AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
