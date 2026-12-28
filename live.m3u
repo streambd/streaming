@@ -1,9 +1,40 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-28 00:25:24 UTC
+# Auto-Updated via Actions at: 2026-12-28 00:30:32 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",🔥 Australia vs New Zealand - TNT SPORTS - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",🔥 Australia vs New Zealand - FANCODE AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",🔥 Australia vs New Zealand - TAPMAD - AQ [50 FPS]
+#EXTVLCOPT:http-referrer=https://tapmad.com/
+https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",🔥 Australia vs New Zealand - WILLOW SPORTS AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",🔥 Australia vs New Zealand - FOX CRICKET FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0%20(Linux;%20Android%2014;%20Mobile)%20AppleWebKit/537.36%20(KHTML,%20like%20Gecko)%20Chrome/131.0.0.0%20Mobile%20Safari/537.36
+#EXTVLCOPT:http-referrer=https://tim-streams.com/
+#EXTHTTP:{"Origin": "https://tim-streams.com"}
+https://gere5tgtrhhrtygtdf.pages.dev/main/secure/6ffc61f93295b52b3ff43b9dd9d10a246dd4d0f291ce61680956029c3380a3d1/1798354585/fox-sports-501.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",🔥 Australia vs New Zealand - TEN SPORTS HD
+https://live.msnetworks.net/ten-sports/master.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",🔥 Australia vs New Zealand - PTV SPORTS HD
+https://live.msnetworks.net/ptv-sports/master.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Chicago Blackhawks vs Philadelphia Flyers - SPORTNET - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -50,7 +81,7 @@ https://chatgpt.hereisman.net/playlist/63504/load-playlist-multi?&.m3u8
 https://chatgpt.hereisman.net/playlist/63499/load-playlist-multi?&.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Kansas City Chiefs vs San Francisco 49ers - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=0HzPVK-h802tvTXB-TIIxc9kX1ixlUzUCJXTxWlxwjhNWa8FZNAO1JEh1kr1FGKi6eQCKh37xJE2mFgbgMyfVn2kwpMinWS6OqZQ1knGM571O3LzIFGe72EWUQ0heQm0Aq5Pf1Yo9myo2BIUkA5TliwKw3WUNzSI53_6y5O7n363sYI_Tt9AF6qXtWlKwN2vDj0btFBt1GReFMr-4Tp_QG1B9b3BRck2EZ9e2MuMJM6R_yWU8_Y0ZYTPSNs36BHvgNMVqfG8TL6ZvLecMW8W1hz6PkBc0lXB-KVErEl347vCpIOoTiTcg5zQSGgbjtihK1wACyU3sGn1bkNkSvYpoiNk-pShqP_BAhFW5QbxyD-cHrIAJWIFKecoDiEgyw_uSG0pNstNGRCwMMQJH7-3Vg.ZN44DLCZrEaQ9YerjCo9aBBWyiOIuQZndsqs7ovkZFY
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=H8BVSUmOGxgpe2Mv5d54te--rjXf7v-F-Y_a6v7lf1oDwccduX-DHthw3N1hQiTf1CKhNc-HU6W7lcgzaEJkcUAQNxOIPaqyGlxmTgmHlpzksgFCK4j7Q24230pSY0V15q0Lzmv3MRRP5J2LCzMm1VQ8QvE6Hk66ACzKFp3VYSSODHg-ogjiqCRYJGgeJULsY4E8SV54xs8rzEPu36zxapiuzLg55KVu00ILtk4h_AGZM4jsNaFDe7ayuUpKh8ga7kd-BgVQmeJE0zxUDgpZ_JUuT6MRXbgY6QYZMsnbtI1GqLb9OlkhJ84c22dCr1tO_Z6vUh7Z945JKo8-xYIT_GuW0cWhR-8o6SeFIPr5yFR4eyH6V7ejYRE3eZOeAgo-hHNnB1icQ3WX9TdiNixyuQ.t9YWbyaM-Qxq2b_9mqSvuIa4I7QXKwKvZaJFFJmR0DU
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Las Vegas Raiders vs Tennessee Titans - TSN SPORTS FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -88,18 +119,6 @@ https://live1.zelvarmediatransit.com/live/channel46.flv?wsSecret=3c63b26b4ddec48
 #EXTVLCOPT:http-referrer=https://player.on7z.com/
 https://live.vivo155.com/live/hd-en-2-3931892.m3u8?txSecret=1b5778dac83af6347f0efa7f092b7977&txTime=6B31BA50
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Sacramento Kings vs Utah Jazz - Live TV Live
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=3CoGqVVGydQKx_vx6xYLoOexWUNtNZR5PEuoC7i8GKK8yr9GKIg8qiUlgJ_mBgehICDxHVA1akAopqUb0bn5nGb-JxVaJOJiBMpJ7FF_t4TN7qaCBY6oPo9b5LWl3LCiYbh32kJaikD4iHvxygXAzIbvYYEsVDIWm_RkB9A-2dzRYPp3BVb_F1GC9Id25bUVMzA8wtGvU6aj-mQvRWckPus7G3KiH8BznBFBvJ3HooWi-CrRoAQ65xsTcZpV2yDStNPBExS8kFdPGA6KEZCdb0TEVfxU7Ll1TvpsoKiFQr3sqGSflhGbi2l7v7tBrQDLsA62SonLXUe8vFivoyUBWITF4tuTgxAhc81X5RhmILKKd4I1cd35ovr1v_yf8EvFS_iUSSabF-0KNUJ0eFyGLA.U-DNL2URz0uDpxkmAWIDHZ2kjqOQh9VKaSdc_fCJBmM
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Sacramento Kings vs Utah Jazz - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel46/off-tvc?is_off_add=false
-https://live1.zelvarmediatransit.com/live/channel46.flv?wsSecret=eb27c685fc563bbb2e7176af7564836c&wsABSTime=1798439816
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Sacramento Kings vs Utah Jazz - SERVER 1
-#EXTVLCOPT:http-referrer=https://player.on7z.com/
-https://live.vivo155.com/live/hd-en-2-3931893.m3u8?txSecret=31be023b0cde31e01b824dae5591fd7d&txTime=6B31BA50
-
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 San Antonio Spurs vs Atlanta Hawks - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel48/off-tvc?is_off_add=false
@@ -120,15 +139,14 @@ https://live1.zelvarmediatransit.com/live/channel47.flv?wsSecret=381499260687b47
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/3f63729c-d114-46b3-b09a-98e05a9ac40f/master.m3u8
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 New Jersey Devils vs Boston Bruins - PREMIER SPORTS - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
-https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Sacramento Kings vs Utah Jazz - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel46/off-tvc?is_off_add=false
+https://live1.zelvarmediatransit.com/live/channel46.flv?wsSecret=eb27c685fc563bbb2e7176af7564836c&wsABSTime=1798439816
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 New Jersey Devils vs Boston Bruins - LOW QUALITY
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/e96c7ea1-1b25-4f9f-92b8-6b36187a356f/master.m3u8
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Sacramento Kings vs Utah Jazz - SERVER 1
+#EXTVLCOPT:http-referrer=https://player.on7z.com/
+https://live.vivo155.com/live/hd-en-2-3931893.m3u8?txSecret=31be023b0cde31e01b824dae5591fd7d&txTime=6B31BA50
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 New York Knicks vs Brooklyn Nets - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -168,6 +186,11 @@ https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/6477d0
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/90261c3f-1f40-4d66-8980-75a167525b63/master.m3u8
 
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 New Jersey Devils vs Boston Bruins - LOW QUALITY
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/e96c7ea1-1b25-4f9f-92b8-6b36187a356f/master.m3u8
+
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Cleveland Cavaliers vs Washington Wizards - SERVER 1
 #EXTVLCOPT:http-referrer=https://player.on7z.com/
 https://live.vivo155.com/live/hd-en-2-3931889.m3u8?txSecret=193f0904e63e89cc894780bd26a590e8&txTime=6B31BA50
@@ -177,9 +200,6 @@ https://live.vivo155.com/live/hd-en-2-3931889.m3u8?txSecret=193f0904e63e89cc8947
 # ==========================================
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="",--- UPCOMING MATCHES ---
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",⏳ Australia vs New Zealand [Trans-Tasman Trophy] (28 Dec 2026 - 06:30 AM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",⏳ Denver Nuggets vs Indiana Pacers [NBA] (28 Dec 2026 - 07:00 AM BD)
