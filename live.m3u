@@ -1,46 +1,9 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-28 16:10:36 UTC
+# Auto-Updated via Actions at: 2026-12-28 16:15:28 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",🔥 South Africa vs England - WILLOW - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=2867fe3432bd578e4d6aa37110c9f0dd:d6bc92f790832b9f0c836d35a12e362c
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lynhecwgkm/out/v1/016fb61f46fa4f479092a4726b8e561d/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",🔥 South Africa vs England - FANCODE - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",🔥 South Africa vs England - SKY CRICKET - AQ
-#EXTVLCOPT:http-user-agent=Mozilla
-https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",🔥 South Africa vs England - WILLOW S2 - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=2867fe3432bd578e4d6aa37110c9f0dd:d6bc92f790832b9f0c836d35a12e362c
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/lynhecwgkm/out/v1/016fb61f46fa4f479092a4726b8e561d/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",🔥 South Africa vs England - EUROSPORT EN AQ
-https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",🔥 South Africa vs England - TAPMAD - AQ
-https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",🔥 South Africa vs England - A SPORTS HD
-https://live.msnetworks.net/a-sports/master.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",🔥 South Africa vs England - FANCODE [IND]
-#EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
-#EXTVLCOPT:http-referrer=https://fancode.com/
-https://in-mc-vod.fancode.com/mumbai/4251129_english_hls_cef01bc31766200_1ta-di_h264/index.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",🔥 South Africa vs England - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=v8zk_KfGFv2quaMN2V8s0PBqgeKgp62qpdn-MHB3eS0MonXmvwEJsmt9WEvmUstOnd_2MqJN-IQBUcjx3Ada2V_0c8dJQW3U3K9NmFr_hygAaMEayad-rL-9_vN4aHbylbkzvEgym4KvX5dHok7quCgrkJ09LUx_MkRU7k-0VsoND7nub_FbW1N4IQWFN0fLLPxSSz2UVDBmTkPzJZ_Nq9HU6L9z1cfj73dEUdCe-6oZpdii-98YMIt95JKiteHw-SKHsajGRNz3pmYO0GSbdU_nG3Gba1kGXWV15B727aJAXoAHD_cTSl0Qe83BGemmdL6gB88AGYaGluMhqdCG4E9t7zfP_FFfxaXYypjB5eM8euecMXtp-zmI_G4vAX6Rmy-1s-qneSg-SmPdQAvCVw.LCosr2DygwBi1XxcUsPBoDJF_HWD7JY9SRaeLOBy3rU
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://www.globesoccer.com/wp-content/uploads/2026/07/Trofeo-2027.png",🔥 Globe Soccer Awards - DAZN EN/IT/FR/POR AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -72,7 +35,7 @@ https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://www.globesoccer.com/wp-content/uploads/2026/07/Trofeo-2027.png",🔥 Globe Soccer Awards - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=IwrifaWRzoDsgQBfKv21YUQD0uWIX5oaqnhvYj7dWmgPnwYWD5UdXobUN153P8AuVAoR1gwlBlyjQM-Gc-VK0dmt7qJw4n1dnIw_cEWzWgfEEYIy9nxn_zlc3aId1RBSPMKJbLbDc-DcIyU3E9YNQKPmMKij1cha_5dB28x85uOe4uxmiahPzVyzsl9Y_xdq0hM1VYeJtOqfIBnjE59rP9vYKYdCUWMEOwAnarcEAcTNS_5p4rYSD5-BPJBaavuld5k5TXyYfhIG5vU9AmJpFcGutkC32AMK6cSkB4vII9Dlt0XbqcAa3IsEZ26X2ygpWAAS9KSGTCbloA2XkFfdW5QnkgzAe14ESlyIBn01SlQhGjU5rNH00z5ge6kBsrnfT-X9im2ErA62R4n2V_Na8g.l6V84cHaXmh0OPF8puMp4Al2LlMnmLHHocVA9qbz-FU
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=yrM2kaBKp7x-YzxSJXyijVMqGcY_X0-agWPxcHz_YT7yr5Rt06PVd_HzA7g6qd6sKw2P_Uhf3NruRMAfw21NTZ3Ck2WuAbhvs_8tBYKxR4Tqdz1WMcKFSM28SUU8vXOdcANcPE-qhpbxezXeTc9ahKGeDwvStjtX1FRc0WVEwztywEFsOOyg7j0aWM_YDCxCj605pqm-zm-1qnzLw-11Zuy-wFK3-HuX0n-cJFj9h7o1XjB4vJSIkj9ShTsvPZm6E9uZxLZbz0947Ovxzsf_cgmvEFzmFN9f7MbgBTMFprsxXEZ7jODESnLa1E6sgY-bS3yLUHFOmbOs7tOGc9j2baoEaw6qx43LGZRi5K_BYF06XR2wZ6AjujyGmsJY06PA_D3LLghBYSoS6BOiUFBFVA.4sSJpR9H7B1SSXJyoGCINGSLebgfv2FHYNvOajUkokI
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - DAZN EN AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -95,7 +58,7 @@ https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd
 https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=uGWkwr5d6x-UxGiyDLbpV828uAeZIUc4xLl_uG1DR5rJYeQC-ZqjQFA7zgF7-h8vgHThNhN-mfxFR60QJgI_7D6nrwHYd4brvlOVuGDIZ3W_qznIfJbpRYyE4GHa5b48DPRhHuMDsS_YkkF1yPtI263ZRuNnrRTIA5zoIh8cK2_IzD8hQMjYSycbXEjAmc3VwUaaUUxZoaRE8TMtnTxj83hzWrzk7b2d4TaT4obqDYCqV3-dnXHXNCE-XJPnPJM4VW2gW8H3W1SDwxH3MVDMjcdDhdAZOBeyigED2hZFCRwUZ-D2_z3bndCk-FAYXxfPshm1xDhy7oysFDVub0IrCGzKITYCLUFWpRnGso8oMcPwYv-7dzzufeCTPGuxJoYgdnA8J5NxUC7cVjen2OpuHQ.Sw6YeKpgGwEY4pA-bJhVl0bpLin4J61496p1oM5v_kA
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=y5VXlMqhBbqA1M5EHRezO-i6IljOZCxU1v7TOwQqkCLvzd0y9EV-4PxIwBMraihvWN4Y53gvlD2fo8O-QcYvWne8X4iOOcbDvLQypz2LDuHjmHWfdXav-c1aJqgL1diVyAN-jv9u_vHHHVfks6QSdyEaeTP7NRnWv7-XKMEVjVMROOL502BLSus0apjZAWglb0eZt4OcFSo-KaBbemivxWudeCJaLNTyDzKe92tWMyniRtQMghfDiHfvIGSjDdbr2T48UrSSqDleBTacDd04UaxvyyhKPM2LqRdRlcHzZKXbx7gyS6SFZxvzp6r7ApvbAgtvgFGafh9uE_IqoXLJuC67rBCyS9-eR6iVexwHpF2LDbVM-5yRGKqonReEQHANnN7bvPO_H0JtmbM_5WwIww.mR386CDjWCiGMMnknkKz1kt785mrEg74A25gOxVXoO4
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/808/image/dark",🔥 El Gouna FC vs Ghazl El Mahalla FC - HD STREAM [BK[
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
@@ -107,11 +70,11 @@ https://live2.zktsva.app/live/307240.m3u8
 https://gckc0525.edgemaxcdn.org/live/chuoila/playlist.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/808/image/dark",🔥 El Gouna FC vs Ghazl El Mahalla FC - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=VT0MpO78ucHVg8dpUngQJjA6m3JvSNK1z7emzzaY5S3l89JzwvCuAa54lLGJdQpz30SdPc-LmR15gRSHc9E0GCNRE50QVvdhEOkkswltYn01G3KC_VAw5P7Il4HqPM78ADajjniMZqsFQ--cR3SlbYql9wYo76AXePlQ24_F0xKtXp5lWaaRbGLs1p_bzt_xy_e5FjRiinYqvG3AK-LO14NhPq3BE9Rs31gNPD9HejjuqVAmYhuH75hIlBH5ml1OhKND_fMZkQyVQU9D7TBqDbNvjS8Zxfrtinvw5xpee-aYv2q3rszNnWyYXN87AAnYOjkZCOOefVt2R4dBVBAWmPQ2qj3gW0Ph3nwsRj3CB32yef-D7iPrknsccB5ERKBN47_T8DxOquB9vG5UIStlleZiZKDacAeeBRGjCjgGeNA.RDI0IpfchXJAt7x411b5ppXiEOrGybSB4cNvF3aq_-U
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=4hQRBlZAJ5RGt3IaynYHFhS8Co-AVDuQh79vXdK46qz4C2Rajz81jtD0K3DCjX_PkLimyK53SzTlE8oh9VGsjSKC8L637LFE76zBYOjJcW-TaIvVXIBhbyzpE0vs__trtXotJ6ZJROjKlAGykDicUB09DQEWLnBwbkzHc7AMDtEea6Ux-TdgUzfZ6C-3UFC6PlqjXjGR3IPGrMRt1Ms5_CiyAkjjT2YL3Un3yDsbEaFZRmx6VJ-Y9hIyeJ71RTuWbvH5pXTVlalLwoYwfXL6zCN4E40EM_itEQqj5kG8SrYyu6yVyWfWgCPWpdpxnTawRHBjo0QyUjXoo6Tk9n-LTtE3PK9gumza9l-ia29w-FKJsDQuAP81qK7vI9tBMFlZNU9hrS4nKlQNNWwuW5_W93A-VoHPNLOM4v8GCefi780.c4QweIw3M2tPEbJSmsaE2-AgzUP1w-na5vudEO2C23k
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/808/image/dark",🔥 El Gouna FC vs Ghazl El Mahalla FC - SERVER 1
 #EXTVLCOPT:http-referrer=https://player.on7z.com/
-https://live.vivo155.com/live/hd-en-1-4614776.m3u8?txSecret=982964f32ce5533afe05c8858b750667&txTime=6B3290C1
+https://live.vivo155.com/live/hd-en-1-4614776.m3u8?txSecret=ab7200d0f7f4bb53abd191ccbe0a53a8&txTime=6B329ED0
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/808/image/dark",🔥 Arab Contractors FC vs Abu Qir Fertilizers SC - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -124,7 +87,7 @@ https://live1.zelvarmediatransit.com/live/channel1.flv?wsSecret=c18ebba604663f3d
 https://live2.vortexstreamnodecdn.com/livecdn/channel-19.flv?auth_key=3000001798461183-0-0-e40bcaf112b282e4ba682a28951bf21e
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/808/image/dark",🔥 Arab Contractors FC vs Abu Qir Fertilizers SC - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=0K0-Y8WZuD_CsWCwXPxTBF-TpyAs4J2L3LmjokqEL4r1a9YypNRn8vmHORt1EQeG3bLx_GdUr0MNAs6A6q56roJq1ihLKIPJ2P6yZW3hhN3tUge2Wwjdf2o3oJ3yjeeK6ld-N8ZCFAZifOwQYwndmVf7ZqDSolXlDsxY-tpCWCyO5inbVfJANd-lITT-CKZxfiIM7dJRzAQOwb1KUskdp07PjsWcp92iAvX4De6jLUO3GyMJR-38pCn220qF7MLsl5Xhqh-tiktWp1gVDfvrwt-VQNUMONgXNtLCVzyp7t7vEhTyEmXvvHZouZA456eZ7fYqNIWHNXZQowiX6Nnb0mxuj7xfGi1xC8ay7Ib6x5XuJlZM8l-iDe9udsbufH0UeNZVqd7r51lzFKiqYDPKwDds3RF-C_aBjXS4tONdh8E.KDXVX8uVxnUEb0r2qgmUGREb0muQ36LZJln4cjAwTdU
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=FIdP-cntmH4TT9ZStE6htwP_jvE0l9OBj-hQxCHOlYF-HLDO7oLwDZzjmdyTF6QROISSLl2kGEL35ykxuRycjHOUrajJlzDXmLlC_dnXublCx8UcWw9JxZZU044MQf3yjwxeJ5U7MXh7VPTvYLWPLtqm_MUOgsBv24sqeiRLN_ZiQrO9_k6cJqZCtr4QtLHgBQ9kETuc620Q8KsRZjZznWnFzYYdJLFCkh852gBX0Jp5BcXP5YJM5XLfseqJ7jCYEp9keRs3yKBQ4pBstHkgl6RkCauJv61G7GNwajpG1mnBiTGDVIsv_aiiP1NcX9LqU3Z1PnZzd6XVZ_9uzcW17CoqnA4xdBm4YEEBreKDK-TqWUORUBafva3JCa-O5wAW2XrNcRjGUgz-65wJI_-C8O1iPP1TEJjHCKLhtEYl290.uJcTcKHJ4XZ-1CtQqOzgQvGE4d6t_Uo0N9AE5M6WLWE
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
@@ -203,6 +166,9 @@ https://viralclub.top/upcoming.m3u8
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",⏳ Denver Nuggets vs Minnesota Timberwolves [NBA] (29 Dec 2026 - 09:30 AM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",⏳ South Africa vs England [Basil D'Oliveira Trophy] (29 Dec 2026 - 02:00 PM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",⏳ Hobart Hurricanes vs Melbourne Stars [Big Bash League] (29 Dec 2026 - 02:15 PM BD)
