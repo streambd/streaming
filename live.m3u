@@ -1,41 +1,21 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-28 18:05:27 UTC
+# Auto-Updated via Actions at: 2026-12-28 18:10:30 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://www.globesoccer.com/wp-content/uploads/2026/07/Trofeo-2027.png",🔥 Globe Soccer Awards - DAZN EN/IT/FR/POR AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=cb3277e076c0eea770b5a2e7d01ccbda:61e509dc1b1f99dcb9256190446bf488
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/na4flcvkn8/out/v1/175c1b42a95a45768fe03b3fef75d992/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://www.globesoccer.com/wp-content/uploads/2026/07/Trofeo-2027.png",🔥 Globe Soccer Awards - BEIN SPORTS EN AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://www.globesoccer.com/wp-content/uploads/2026/07/Trofeo-2027.png",🔥 Globe Soccer Awards - beIN SPORTS FHD
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",🔥 CS Marítimo vs Sporting Braga - BEIN SPORTS EN AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://www.globesoccer.com/wp-content/uploads/2026/07/Trofeo-2027.png",🔥 Globe Soccer Awards - BEIN SPORTS ES AQ
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",🔥 CS Marítimo vs Sporting Braga - BEIN SPORTS ES AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://www.globesoccer.com/wp-content/uploads/2026/07/Trofeo-2027.png",🔥 Globe Soccer Awards - SKY TOP EVENT DE AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://www.globesoccer.com/wp-content/uploads/2026/07/Trofeo-2027.png",🔥 Globe Soccer Awards - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=OFF-IFlbkwCyP-EPt9qNcgdc7tvVC50kK7QVgIt0Ao8T3Qu04Wp8PsLmIV21JGX5qNzQxsmFK2FgCcuqr3qCeu9HosBbe9a8WgmCfuglwr8O2gG0VCcRPIZKB9pjkRWut5qyF_yYDhdPJq598Yxmu0EEFqncA1g8y3OK5_diX7LdOM1K2gnXlr-L8qCNtE-S3vCzpi5BteOPF6ijUEEq2bqZQJMViXRj14RindPgTvGcqyS_BVIs33HD7GIKjQd2T_VrD5E83S8BM8SujSjVnP4K6AYYsiSH85ixJwnJZYIosj4Sy3PvE-P59tRcyCuTYVsC3k6AVwEzcueE3WoxaoS4PjFaGteCR20IfFpVUd1XQioVNtMWHIkvLy9bPQXGrZqOMWbh-fDsmViqWgqG8Q.6hOS-n2itT5gdE5rNpg3unv5LP-ziF3RwUNTfnbRw6I
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",🔥 CS Marítimo vs Sporting Braga - SPORTDIGITAL FUSSBALL DE AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -59,7 +39,7 @@ https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd
 https://awslive.stan.video/out/v1/live/live-7472587B/CENCxALL/timeline.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/424/image/dark",🔥 Harlequin FC vs Northampton Saints - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=90mOWUB_e2YDQteBPCSkO2-LimE5C9IXA-Tk7EfIOUO5k2FhuMZ-asvrSkkkM-piYvuOmPtMWerBqdOj07PUo2xWJdljG_f6G2vXklE2D-kpiuFMPhOTq8EgeO4FkRh9l6et4UfKEkc_RvQSuKZz1i01PWbycRfAKtIQm51ql8pVGjZuBBLC3fP2Kw3Fah-eslGg2aj5gPdvSmG1j3aPjTUydGMY7v_shSTQ6kliwREUpMuX47kRDni7apj7yGJfJ5wWU6oiHp8yVsxwcOlb2GeIK3Ph8yIGRgMJ64XdaYL0U6NiqBEwMhKFID5ht_kNTjaBRX8gC7jhOwbqSKrcj9tOdgaxQobyzhB5jr375D8V3hIDxI78baKisrNLx44-VKm16cDuaukvhLQi8OeSHQ.9WG8ff4Q1Qbnop3SMLy-vgc_bzmaMqVFbEAdQkIZfUw
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=6UI_xCbGOgcwrpIbhmu1mOSJWMtbwNZwpLBRVMc_kTnUYBPKfr-S0RVtc_6dYqax8as2IjZBui5Psl3E7APU0Z0NmW6EzQOV_9oW6UshsBMgdD6tbWHYpBYvDobMKNjKfdVZni-gYHz2qXj_Vos7c6bv6rcyUvU7zZlJ4-5UABXJ3L6H9e6r35Njs6Btbu4AUoWQX_zEzr3MXfQ8OLx4sIWj2NQvN-PfWkctWMvxf8PYQmgvjlvThSeIpqGv1TrhXKF9hQCNbRCwAjkA93cOBSqTkaLkp3iYrE1g0ekeGTdGhv878cO0pYXXx_BEcfM3aytKter7n80e__IRKxRYpmmVvkBmTAa_98knQhD39bCG1YFAqvNT5sYJiPONvG0ug-p2a_ub-0twt21ZhqR1_g.cgxz_v2rUvSSOTwNLnZzFIEE8uZqM8bHJjtiJV320Qo
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/808/image/dark",🔥 Al Ahly FC vs Al-Ittihad Alexandria - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -67,11 +47,24 @@ https://masfi-tanha.la9730137.workers.dev/v1/play?t=90mOWUB_e2YDQteBPCSkO2-LimE5
 https://live1080.nyxelledgepipeline.com/live/channel24.flv
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/808/image/dark",🔥 Al Ahly FC vs Al-Ittihad Alexandria - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=v_pUBstBsMpop6hxMskt_n9TGbgAqBeqvMP67tF1L12EknyEj51NVpwF19qP9aUK4LoqyO7sMBDnAX_ZjERHepxLR62gQbWAr8eiqvfGdUEUVsJgPGURT5dOG6GN7TLc4yPFVw_psD4wJiOuMc26gbSmdSdhQ_T80IZRXsgE_ybi-zIjGbhfpS2ET0chZn65TcP92PVQVL-HgRTasr1YX34B-UzylcHBR8b2dABJGITp7j5sP4QvMYm3EAKUQznPp2IkB9Pc0_6D5y8-F7mjcx9gEhw4yvTrNrqT75SckZHcGvvzTVihJedd69iCajC4nBnE6U_y_BRq6H_YQojYREhMSLvute-jQmd-KdcAiUA05O-p9QjZKL2GcKKcQvtkRofXRTeIMjn7Ys2swhxb6w.IHAzc3lPsIym6mh-B05s8e8hg9XBF3pXVm5VA9k7Lr4
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=7eQQOAXCOTCORuQ_fD3FnOTXe5Ww_9OMd2QnvUYa0R4oJcVb7tXm1Prc4RIfWv9rMIjOx4C1AwvXp5cS-4BoZ0qmXs3kbw2qiXXYN_f5gAeIhaMjNmccgSkQOU94NULJ2x3liW5NSUK6pwZOXs_ChbQ1hqZaveaOuDGIaP-fsnz0jq8Cw8o-jDVdSiXVWWXA-NigzIePFbiFqU095k3dqylQtoOEN6Jki7hMuKJ5QvgOqKElLBsvUqC-9RBj16c9kq65Jue8ZYA8dMcXavgDLU9CJ0Maq3-b77n1606ci34_fINuMvzCA6KyQko7OG58nT0TtSkQoyVc8x3tEibw_D7Wql30ZObRJ8JM9MLYuDkHcaHMd9yuwzG-8S3izCs9TiTcbdnd_OKriFEGtNJkUQ.LZn3x9pBt4wsRI1-3hu4A4NlXYO8zfGIIkeNvLqiB6E
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/808/image/dark",🔥 Al Ahly FC vs Al-Ittihad Alexandria - SERVER 1
 #EXTVLCOPT:http-referrer=https://player.on7z.com/
 https://live.vivo155.com/live/sd-1-4614784.m3u8?txSecret=ac4299bdebcbf722aa3062650fc96e5e&txTime=6B32B8E8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/808/image/dark",🔥 Canal SC vs Suez Petrojet FC - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel12/off-tvc?is_off_add=false
+https://live1080.nyxelledgepipeline.com/live/channel12.flv
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/808/image/dark",🔥 Canal SC vs Suez Petrojet FC - HD STREAM [BK[
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:http-referrer=https://gavang33.live
+https://live2.zktsva.app/live/301263.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/808/image/dark",🔥 Canal SC vs Suez Petrojet FC - SD STREAM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=5TC7O0ChbCBkj6_ePN5f1kXPV5UsTk67eKb8vQpm67vTNYo_kP-pPJl_tw6i1CgCsDaJ4lnjlXPp4meZCm8Shz8WCf2dLlYK9rI_22OBemEcWH5EuCiSbb3DPsM-dXotNpfS4nKl0CGQH-60bpiSTQnJLMmZeKTLQ_QVehkf3KuYhEsTMGQLrz1FuUstAETUQwB3F2Vy-iuAuZPM36da00pwDP7nV2VxA4tbN3doKDcl3TP66unVGifvniWqvJX1Oid2aN2kmhJAbtke2dPKUcvHXYPA9nzX5aLov-JJc8jedvhNTYUhmlEl0D_xPuqUejJUkbOSaEBZ8e6suCY8lYMVztVOU1Cyjb6tCMJmWSwtLSjhLnvBmX4X8kYuiNlJh-M4BCBQ-iR9wqcwISfu-Q.A3321tmgfqgj9C46OQ7eYQBJ6_2taLKT5kYQHigGEII
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
@@ -339,108 +332,6 @@ https://drk6xq0vhn.gpcdn.net/hls/sony_ten_5_n3tm7xp2lv9fd8z_720/index.m3u8
 # 📺 BD TV
 # ==========================================
 
-#EXTINF:-1 group-title="BD TV"https://pub-dbd59bcc344f405ab5a1f9697b81831f.r2.dev/maasranga-tv.webp",Masrannga
-https://mtv.sunplex.live/MAASRANGA/index.m3u8
-
-#EXTINF:-1 group-title="BD TV"https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/images_7e6104384dddd36f39e1a27fe0a61059_playmist_nexus_tv_400x400.jpg",Nexus TV
-https://drk6xq0vhn.gpcdn.net/hls/nexus_tv.m3u8
-
-#EXTINF:-1 group-title="BD TV" tvg-logo="https://iili.io/CjUVOHG.th.jpg",Bangla Vision
-https://tvsen5.aynaott.com/tgUzrtunAFgd/index.m3u8
-
-#EXTINF:-1  group-title="BD TV" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/09/images_2d79e97cb63739feda3a7b5390cecc36_goplay_channel_s_bangladesh_logo.png",Channel S HD
-https://drk6xq0vhn.gpcdn.net/hls/channel_s_hd.m3u8
-
-#EXTINF:-1 group-title="BD TV" tvg-logo="https://i.postimg.cc/Zqgx8hm1/20260430-184013.png?ref=skym3u.dev",Channel 1
-https://drk6xq0vhn.gpcdn.net/hls/channel_1_hd_720/index.m3u8
-
-#EXTINF:-1 group-title="BD TV" tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1735556516924.png",Channel 24
-http://premiumtvs.space/live/YqXTywueEV/damp2purchase/391.ts
-
-#EXTINF:-1 tvg-id="NagorikTV.bd" tvg-logo="https://i.postimg.cc/Z54fVGww/20240822_230947.png" tvg-chno="90" group-title="BD TV",Nagorik TV
-https://nago.mirpur.cloud/nagorik_r/index.m3u8
-
-#EXTINF:-1 tvg-id="local.264717e2eb106e90" tvg-name="SRK" tvg-logo="https://asset.bioscopelive.com/uploads/images/2025/08/11/thumbnails_58ebcef1efcc65837557de15952d2643_goplay_srk_tv_landscape.jpg" tvg-chno="108" group-title="BD TV",SRK
-https://srktv.net/srktvhls/cdnlive_srktv_360/index.m3u8
-
-#EXTINF:-1 group-title="BD TV" tvg-logo="https://iili.io/CeMZ8fs.th.png",ATN News
-https://tvsen6.aynaott.com/da6WMXAksrtyh/index.m3u8
-
-#EXTINF:-1 group-title="BD TV" tvg-logo="https://i.ibb.co.com/fV9sQ582/images-16.jpg",Rana Cable TV
-https://ranacable.duckdns.org/RanaMovie/tracks-v1a1/mono.m3u8
-
-#EXTINF:-1 group-title="BD TV" tvg-logo="https://iili.io/CjUEHuV.th.jpg",Somoy TV
-https://tvsen6.aynaott.com/4XcqdofghuAsdsdfS/index.m3u8
-
-#EXTINF:-1 group-title="BD TV" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/09/images_d0735772a6e1b08fdea02d331e5449f1_goplay_global_tv_hd.png",Global TV HD
-https://drk6xq0vhn.gpcdn.net/hls/global_tv_hd.m3u8
-
-#EXTINF:-1 group-title="BD TV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpLHadezgXahsoVDya0qDQXw81vBZjEgKwQSnyc_m_YQ&s=10",Jalsha BD
-https://dish.porosh.com.bd/hls/jalshabangla.m3u8
-
-#EXTINF:-1 group-title="BD TV" tvg-logo="https://iili.io/C5XhmFV.png",NTV
-https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/ntvuk00332211.stream/playlist.m3u8
-
-#EXTINF:-1 group-title="BD TV" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/09/images_42c7bce47c64da73636596cb922d4ff3_goplay_channel_9.png",Channel 9
-https://drk6xq0vhn.gpcdn.net/hls/channel_9.m3u8
-
-#EXTINF:-1 group-title="BD TV" tvg-name="Deepto" tvg-logo="https://i.postimg.cc/bYSFJHG9/20240822-230812.png?ref=skym3u.dev",Deepto
-https://byphdgllyk.gpcdn.net/hls/deeptotv/index.m3u8
-
-#EXTINF:-1 group-title="BD TV" tvg-logo="https://i.ibb.co.com/TxDnNNC9/1000109104.png",Ayna TV
-https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ayna.stream/tracks-v1a1/mono.m3u8
-
-#EXTINF:-1 tvg-logo="https://iili.io/CeM6ooG.th.jpg" group-title="BD TV",RTV
-https://j6nfugukcl.gpcdn.net/tile_6/1080p.m3u8
-
-#EXTINF:-1 group-title="BD TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-01/images_99c9ba1977777337bdc037f79ed921ea_playmist_channel_i_500x296.jpg",Channel I
-https://nkafmbewiff.gpcdn.net/tile_5/master.m3u8
-
-#EXTINF:-1 group-title="BD TV" tvg-logo="https://iili.io/CjpNgix.th.jpg",Ekhon TV
-https://tvsen6.aynaott.com/fbgZdfyjudjdj/index.m3u8
-
-#EXTINF:-1 group-title="BD TV" tvg-logo="https://iili.io/CwNc0IS.th.jpg",Desh TV
-http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=desh_tv_hd&sm=.m3u8
-
-#EXTINF:-1 group-title="BD TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/d/d7/Duronto_TV_Logo.png",DURONTO TV
-http://103.114.11.37:8081/Duronto/tracks-v1a1/mono.m3u8?token=sbox
-
-#EXTINF:-1 group-title="BD TV" tvg-logo="https://i.ibb.co/jhPSkLR/Picsart-23-06-07-10-30-19-289.png",SA TV
-https://nkafmbewiff.gpcdn.net/tile_3/1080p.m3u8
-
-#EXTINF:-1 group-title="BD TV" tvg-logo="https://i.ibb.co/LnTmZLD/Picsart-23-06-07-10-15-30-064.png",Bangla Tv
-https://drk6xq0vhn.gpcdn.net/hls/bangla_tv_hd_720/index.m3u8
-
-#EXTINF:-1 group-title="BD TV" tvg-logo="https://i.ibb.co.com/cKwm7GSD/download-3.png",Deshe Tv
-https://tvsen6.aynaott.com/ryFkXfhmSFDfggA/index.m3u8
-
-#EXTINF:-1 group-title="BD TV" tvg-logo="https://i.ibb.co.com/rRjBxb5R/download-5.jpg",Independent TV
-https://drk6xq0vhn.gpcdn.net/hls/independent_tv_720/index.m3u8
-
-#EXTINF:-1 group-title="BD TV" tvg-id="019de785-397a-7df0-b523-b00c861be256" tvg-name="Mohona TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-02/images_1c2c83a36e990c46964ce6ef25528d84_playmist_mohona_tv400x400.jpg",Mohona TV
-https://tvsen6.aynaott.com/tnuxfnunffynyunudn/index.m3u8
-
-#EXTINF:-1 group-title="BD TV" tvg-logo="https://s4.gifyu.com/images/image534fa27d7683f33d.png",Ekushey TV
-http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=etv&sm=.m3u8
-
-#EXTINF:-1 group-title="BD TV" tvg-logo="https://iili.io/C5X9K1j.md.png",Ekattor TV
-https://nkafmbewiff.gpcdn.net/tile_1/1080p.m3u8
-
-#EXTINF:-1 group-title="BD TV" tvg-logo="https://iili.io/C74OoNa.th.png",Jamuna TV
-https://tvsen6.aynaott.com/KGdZEdA7qzsdtjAd/index.m3u8
-
-#EXTINF:-1 group-title="BD TV" tvg-logo="https://i.ibb.co.com/zh8zDdmp/5.jpg",Thikana Tv
-https://5dd3981940faa.streamlock.net/thikanatv/thikanatv/playlist.m3u8
-
-#EXTINF:-1 group-title="BD TV" tvg-logo="https://i.ibb.co.com/21Jj6JyF/sanonda.jpg",Sanonda TV
-http://27.124.71.27/Sun_Bangla/index.m3u8
-
-#EXTINF:-1 group-title="BD TV" tvg-logo="https://iili.io/ClcgnwX.th.jpg",Bangla Natok
-https://vods2.aynaott.com/gseriesDrama/tracks-v1a1/mono.ts.m3u8
-
-#EXTINF:-1 group-title="BD TV" tvg-logo="https://imglink.cc/cdn/B1Dn0E5UKs.png",Movie Bangla
-https://m.mxonlive.xyz/proxy-5441/auto_proxy.php?url=http://alvetv.com/moviebanglatv/8080/index.m3u8
-
 # ==========================================
 # 📺 INDIAN BANGLA TV
 # ==========================================
@@ -631,165 +522,9 @@ http://m.live.net.sa:1935/live/sunnah/chunklist.m3u8
 # 🏆 Infotainment
 # ==========================================
 
-#EXTINF:-1 group-title="Documentary & Wildlife" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png" ,Animal Planet
-https://drk6xq0vhn.gpcdn.net/hls/animal_plnet_sd_720/index.m3u8
-
-#EXTINF:-1group-title="Documentary & Wildlife" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_eeb6d70d6636b0f7b2250ad2bf1f6358_goplay_discovery_hd.png",Discovery HD
-https://drk6xq0vhn.gpcdn.net/hls/discovery_hd.m3u8
-
-#EXTINF:-1 group-title="Documentary & Wildlife" tvg-logo="https://assets-prod.services.toffeelive.com/KS6x-JQBv9knK3AHwDZy/posters/6594d216-aaca-4eee-b6f5-bbc6b80feb15.webp",Discovery Pakistan
-https://livecdn.live247stream.com/discoverpakistan/web/playlist.m3u8
-
-#EXTINF:-1 group-title="Documentary & Wildlife" tvg-logo="https://i.ibb.co.com/yF8cbnXj/images-4.jpg",Wild Fox Hindi
-https://bamusa-naturetime-emea-eng-rakuten.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 group-title="Documentary & Wildlife"-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4ZQWcPxt5kC7VHUHvcGN5is8XySLDC5RFpVKcctUgHw&s=10",Real Wild
-https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00426-littledotstudio-realwild-tcl/playlist.m3u8
-
-#EXTINF:-1 group-title="Documentary & Wildlife" tvg-logo="https://assets-prod.services.toffeelive.com/AS6s-JQBv9knK3AHDTZb/posters/eab8fd0f-9351-464c-b45e-332f38b49f4b.webp",Discovery Science
-https://drk6xq0vhn.gpcdn.net/hls/discovery_science_720/index.m3u8
-
-#EXTINF:-1 group-title="Documentary & Wildlife" tvg-logo="https://i.postimg.cc/qvhngJ1Z/National-Geography.jpg",NAT GEO WILD HD
-http://dvltv.cc:80/play/JvsXz_cArojddiYVPA_CZU5hEmrO2wJbeGXGNSnXx78/ts
-
-#EXTINF:-1 group-title="Documentary & Wildlife" tvg-logo="https://bbcearth.ca/wp-content/uploads/2024/02/BBCEarth_Logo-1.png",BBC Earth [Backup 1]
-https://amg00793-amg00793c6-xumo-us-2669.playouts.now.amagi.tv/BBCStudios-BBCEarthA-hls/playlist.m3u8
-
-#EXTINF:-1 group-title="Documentary & Wildlife" tvg-name="Investigation Discovery" tvg-logo="https://dtil.tmsimg.com/assets/s157811_ld_h15_aa.png?lock=720x540",Investigation Discovery
-https://drk6xq0vhn.gpcdn.net/hls/id_hd_720/index.m3u8
-
 # ==========================================
 # 🎬 Hindi Movies
 # ==========================================
-
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg" group-title="Hindi Movies", King
-https://flixhub.net/stream/movie/king
-
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/x0RUPvba4JlCCkyyEZGlQFIFVuF.jpg" group-title="Hindi Movies", Pati Patni Aur Woh Do
-https://flixhub.net/stream/movie/pati-patni-aur-woh-do
-
-#EXTINF:-1 tvg-logo="https://ctgmovies.com/imgcache/88/889e0d127f195f5581b5286c98c666e298d38222.webp" group-title="Hindi Movies",Maatrubhumi: May War Rest in Peace (2026)
-https://ftp.ctgfun.com/Indian/Hindi%20Movies/Maatrubhumi%20%282026%29%20Hindi%20720p%20HDTS%20x264%20ESub%20%5BDDN%5D/Maatrubhumi%20%282026%29%20Hindi%20720p%20HDTS%20x264%20ESub%20%5BDDN%5D.mp4
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co.com/9m9v7NKW/images-14.jpg" group-title="Hindi Movies", Scene 2026
-https://flixhub.net/stream/movie/scene
-
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/18Lhkc3nf92bY1cacQomXIqihhN.jpg" group-title="Hindi Movies", Sigma
-https://flixhub.net/stream/movie/sigma
-
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/AmrCgmDPEJ6QxllS1rhjYwgO9Wb.jpg" group-title="Hindi Movies", Border 2
-https://ftp.ctgfun.com/Indian/Hindi%20Movies/Border%202%20(2026)%20Hindi%20720p%20WEBRip%20x264%20ESub%20%5BDDN%5D/Border%202%20%282026%29%20Hindi%20720p%20WEBRip%20x264%20ESub%20%5BDDN%5D.mp4.mp4
-
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/qrDFJdUBAqdiwcd0e0ajGpWtUPo.jpg" group-title="Hindi Movies", Sumo Didi
-https://flixhub.net/stream/movie/sumo-didi
-
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/upwdEyhhYZ7pT2hD535fr2MGfpx.jpg" group-title="Hindi Movies",Jailer 2
-https://flixhub.net/stream/movie/jailer-2
-
-#EXTINF:-1 tvg-logo="https://ctgmovies.com/imgcache/9e/9e9de1112c6a9068067be2c51ec9476f8cd41003.webp" group-title="Hindi Movies", Little Thomas
-https://ftp.ctgfun.com/Indian/Hindi%20Movies/Little%20Thomas%20%282026%29%20Hindi%201080p%20HDTS%20x264%20ESub%20%5BDDN%5D/Little%20Thomas%20%282026%29%20Hindi%201080p%20HDTS%20x264%20ESub%20%5BDDN%5D.mp4
-
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/lD3J6zTbWkVtPYuSUuuBwpuKMCO.jpg" group-title="Hindi Movies",Awarapan 2 (2026)
-https://flixhub.net/stream/movie/awarapan-2
-
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/u12uWdDqpN64oLyM7ylcBhzpo1c.jpg" group-title="Hindi Movies",Vishwanath & Sons
-https://ftp.ctgfun.com/Indian/South%20Indian%20Movies/Vishwanath%20and%20Sons%20(2026)%20Hindi%20Telugu%20720p%20WEBRip%20x264%20ESub%20%5BDDN%5D/Vishwanath%20and%20Sons%20%282026%29%20Hindi%20Telugu%20720p%20WEBRip%20x264%20ESub%20%5BDDN%5D.mp4
-
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/yyWYi1VDg15mk9JlWldmmR7yf9C.jpg" group-title="Hindi Movies",Drishyam: The Conclusion (2026)
-https://ftp.ctgfun.com/Indian/Hindi%20Movies/Drishyam%20The%20Conclusion%20(2026)%20Hindi%201080p%20HDTS%20x264%20ESub%20%5BDDN%5D/Drishyam%20The%20Conclusion%20%282026%29%20Hindi%201080p%20HDTS%20x264%20ESub%20%5BDDN%5D.mp4
-
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/zqFuriKJ6pYDvf72kXNLONnuE8k.jpg" group-title="Hindi Movies",Fighter
-https://flixhub.net/stream/movie/fighter
-
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/4IJObbE9c3rO0bZxMwMtt5n9g2n.jpg" group-title="Hindi Movies",Devdas
-https://flixhub.net/stream/movie/devdas
-
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/gIClWRv5OSe8rl5Koi0AeUcCZ9Z.jpg" group-title="Hindi Movies",Drishyam
-https://flixhub.net/stream/movie/drishyam
-
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/q1wkN4VQuBTj1AeyTLLz2w6awMA.jpg" group-title="Hindi Movies",Sanju
-https://flixhub.net/stream/movie/sanju
-
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/mmFMgEsTRCAGAtwffGpuo3mJsxN.jpg" group-title="Hindi Movies",Chak De! India
-https://flixhub.net/stream/movie/chak-de-india
-
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/3zJLnrP9g9LSMpX5C1wau49gGUv.jpg" group-title="Hindi Movies",Dhoom 2
-https://flixhub.net/stream/movie/dhoom-2
-
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/oIQmtByV1LtEQSwM4EpdLTyoSlM.jpg" group-title="Hindi Movies",Cocktail 2 (2026)
-https://data.ctgfun.com/disk10/disk10/MOVIES%201080p/HINDI/Cocktail-2%20(2026)%20Hindi%201080p%20WEBRip%20x264%20ESub%20%5BDDN%5D/Cocktail-2%20%282026%29%20Hindi%201080p%20WEBRip%20x264%20ESub%20%5BDDN%5D.mp4
-
-#EXTINF:-1 tvg-logo="https://ctgmovies.com/imgcache/4b/4b6d2abd2f25cc6f8bf98efdd30c0253a8559288.webp" group-title="Hindi Movies", Toxic : A Fairy Tale for Grown-ups (2026)
-https://data.ctgfun.com/disk10/disk10/MOVIES%201080p/HINDI/Toxic%20%282026%29%20Hindi%20Kannada%201080p%20HDRip%20x264%20ESub%20%5BDDN%5D/Toxic%20%282026%29%20Hindi%20Kannada%201080p%20HDRip%20x264%20ESub%20%5BDDN%5D.mp4
-
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/nh2UoBEmP00qQKb1b9pIrLcGIsT.jpg" group-title="Hindi Movies", Pooja Meri Jaan (2026)
-https://ftp.ctgfun.com/Indian/Hindi%20Movies/Pooja%20Meri%20Jaan%20(2026)%20Hindi%20720p%20WEBRip%20x264%20ESub%20%5BDDN%5D/Pooja%20Meri%20Jaan%20%282026%29%20Hindi%20720p%20WEBRip%20x264%20ESub%20%5BDDN%5D.mp4
-
-#EXTINF:-1 tvg-logo="https://iili.io/noSf8Kv.th.jpg" group-title="Hindi Movies", Last Man in Tower (2026)
-https://ftp.ctgfun.com/Indian/Hindi%20Movies/Last%20Man%20In%20Tower%20(2026)%20Hindi%20720p%20HDTS%20x264%20ESub%20%5BDDN%5D/Last%20Man%20In%20Tower%20%282026%29%20Hindi%20720p%20HDTS%20x264%20ESub%20%5BDDN%5D.mp4
-
-#EXTINF:-1 tvg-logo="https://ctgmovies.com/imgcache/78/78d8c25996765722a1d53b836d81370191eed42e.webp" group-title="Hindi Movies", Sardar 2 (2026)
-https://ftp.ctgfun.com/Indian/South%20Indian%20Movies/Sardar-2%20(2026)%20Tamil%20Telugu%20720p%20HDTS%20x264%20ESub%20%5BDDN%5D/Sardar-2%20%282026%29%20Tamil%20Telugu%20720p%20HDTS%20x264%20ESub%20%5BDDN
-
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/2mLyHeWwU0Ocv9Jvk72IDqZqT7G.jpg" group-title="Hindi Movies", The Family Star
-https://flixhub.net/stream/movie/the-family-star
-
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/ptTwQES14pr5c3aZvJg56YlYgb1.jpg" group-title="Hindi Movies", Dhurandhar: The Revenge (2026)
-https://data.ctgfun.com/disk10/disk10/MOVIES%201080p/HINDI/Dhurandhar%20the%20Revenge%20%282026%29%20Hindi%201080p%20WEBRip%20x264%20ESub%20%5BDDN%5D/Dhurandhar%20the%20Revenge%20%282026%29%20Hindi%201080p%20WEBRip%20x264%20ESub%20%5BDDN%5D.mkv
-
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/llWz6LbVpGPChnNnhAiGJyPMDwP.jpg" group-title="Hindi Movies",Gunjan Saxena: The Kargil Girl
-https://flixhub.net/stream/movie/gunjan-saxena-the-kargil-girl
-
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/yHKCsn5FteTI4UyHPvFE64ua6BT.jpg" group-title="Hindi Movies",Main Ladega
-https://flixhub.net/stream/movie/main-ladega
-
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/riEnSoGJ1WubamfrNpj4N0wVdoW.jpg" group-title="Hindi Movies", Ittefaq
-https://flixhub.net/stream/movie/ittefaq
-
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/vhlliI7HZZlWfo5d6CiyfBAGLrW.jpg" group-title="Hindi Movies",Bajrangi Bhaijaan
-https://flixhub.net/stream/movie/bajrangi-bhaijaan
-
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/ngDEH7YqVaMCAD4LpNxRl6ScJnw.jpg" group-title="Hindi Movies", Meiyazhagan
-https://flixhub.net/stream/movie/meiyazhagan
-
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/9XXABbZY62OWkkjUDPVysMTs7fc.jpg" group-title="Hindi Movies", Viswasam
-https://www.flixhub.net/stream/movie/viswasam
-
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1_T0UL_6Se2RavH3ulleUD8E3Ubwr6yzzw7-x3wbQuw&s=10" group-title="Hindi Movies", Kabhi Khushi Kabhie Gham
-https://server3.ftpbd.net/FTP-3/Hindi%20Movies/2001/Kabhi-Khushi-Kabhie-Gham--%282001%29-1080p-BluRay/Kabhi.Khushi.Kabhie.Gham....2001.1080p.BluRay.x264.AAC5.1-%5BYTS.MX%5D_reencoded.mp4
-
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8S-5i4wL7PVHZrmFcab27Q0jaM2zVPfXCcOOOWu8HmQ&s=10" group-title="Hindi Movies", Hum Dil De Chuke Sanam
-https://cutt.ly/3yJSQmKg
-
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSwknTty0Jpl5V4wQmKnVNuuwZgdrcH5nfoxlrn2zp5g&s=10" group-title="Hindi Movies", 3 idiots
-https://flixhub.net/stream/movie/3-idiots
-
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAxp7zi6TKNvrY48-HC8I4ggfEk5BDRvb7EA0XLbXpuw&s=10" group-title="Hindi Movies", Dangal
-https://media.ctgfun.com/disk3/Hindi%20Movies/2016/Dangal.2017.Hindi.1080p.BRRiP.6CH.ShAaNiG/Dangal.2017.Hindi.1080p.BRRiP.6CH.ShAaNiG.mkv
-
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/oarT8LL2XE0aPU9kXqrD249Z4rM.jpg" group-title="Hindi Movies",Sultan
-https://flixhub.net/stream/movie/sultan
-
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkFyLHJT8lyQBiNupyMyOGNj83cFowiqJiGjDgv-syc7nPXGRidjdYEp2H7d4UPVMRG6u76hMBmiE5S3FEUpPgh-QNmAFP17ea0TnXGNFgKA&s=10" group-title="Hindi Movies",PK
-https://flixhub.net/stream/movie/pk
-
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8bPtZ7Zr6o6ERGAkbLdFo8Yu5cx1XAkRPNCiD5srHuQ&s=10" group-title="Hindi Movies",Swades
-https://data.ctgfun.com/disk10/disk10/MOVIES%201080p/HINDI/Swades%20%282004%29%20Hindi%201080p%20BluRay%20x264%20ESub%20%5BDDN%5D/Swades%20%282004%29%20Hindi%201080p%20BluRay%20x264%20ESub%20%5BDDN%5D.mp4
-
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/lEAEzpAfSyBZc5sw1NBnWr5TeZU.jpg" group-title="Hindi Movies",Hum Saath Saath Hain
-https://www.flixhub.net/stream/movie/hum-saath-saath-hain
-
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/j267YqLvKAHeyykTflxzpgVgviQ.jpg" group-title="Hindi Movies",Veer-Zaara
-https://www.flixhub.net/stream/movie/veer-zaara
-
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7E4Xbp-lAPpKPAo6Skg78Vsrj2zIVe2CgurT7ZbmtXw&s=10" group-title="Hindi Movies", Main Hoon Na
-https://flixhub.net/stream/movie/main-hoon-na
-
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/5FmtHHDGPofW5Zjns1EM1D8503c.jpg" group-title="Hindi Movies", kuch kuch hota hai
-https://flixhub.net/stream/movie/kuch-kuch-hota-hai
-
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQANAZkIaaAmnr589rWcsUHKcbKQb-qRNpgNmAtY1t6LA&s=10" group-title="Hindi Movies", Animal 2023
-https://flixhub.net/stream/movie/animal
 
 # ==========================================
 # 🎬 Bengali Movies
