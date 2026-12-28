@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-28 01:05:45 UTC
+# Auto-Updated via Actions at: 2026-12-28 01:10:25 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -80,18 +80,6 @@ https://live1.zelvarmediatransit.com/live/channel46.flv?wsSecret=3c63b26b4ddec48
 #EXTVLCOPT:http-referrer=https://player.on7z.com/
 https://live.vivo155.com/live/hd-en-2-3931892.m3u8?txSecret=682189d850883f2b3605c419631d84b4&txTime=6B31C4AB
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Sacramento Kings vs Utah Jazz - Live TV Live
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=L8e8ITATMkGdVWNvT2Jb68D01p-YWQoPZE2ChQnOy4taJcgqBy85f0HjK4LhJ4Pt7rJ23kzwlhvoOyNxLIp5CbM4hQBZ7eR4m5b2-ONVOdBouSZ9Z1DPIO9z4unu_RGwU3Os7s76wYk9ldEz7dR0pEfCG9ZNYKMSzYLQRqb2achZEOU8IJw8npRmIr6ltB5pyTZFiVeCcoOAVLYPstrIMLOTRIKMd4UvHkp_G6jqD9sWi-74iWuzqvg7Qosz-heczZ3Dz2PD9nn1viwrPrXFF8xQBp-aCtfy96s0NEJu-qX6TvX2UQ5n7rdxuOVLZ4AV6LOv9j1nLJEpbVsPVnudmzrMXTAupQXTv_H1eVyz_WfXHwR7mowlodyBJgFsx1pfJZgivdd44y74UhgzO01u_A.8D52Hr7L0Cj6Iav_rc5auQbPK-QOf1IfdEhQqG-AxLk
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Sacramento Kings vs Utah Jazz - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel46/off-tvc?is_off_add=false
-https://live1.zelvarmediatransit.com/live/channel46.flv?wsSecret=eb27c685fc563bbb2e7176af7564836c&wsABSTime=1798439816
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Sacramento Kings vs Utah Jazz - SERVER 1
-#EXTVLCOPT:http-referrer=https://player.on7z.com/
-https://live.vivo155.com/live/hd-en-2-3931893.m3u8?txSecret=9482d0827ab8984405b9aec943d0031d&txTime=6B31C4AB
-
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Denver Nuggets vs Indiana Pacers - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel31/off-tvc?is_off_add=false
@@ -121,6 +109,22 @@ https://live1.zelvarmediatransit.com/live/channel47.flv?wsSecret=381499260687b47
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/3f63729c-d114-46b3-b09a-98e05a9ac40f/master.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Sacramento Kings vs Utah Jazz - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel46/off-tvc?is_off_add=false
+https://live1.zelvarmediatransit.com/live/channel46.flv?wsSecret=eb27c685fc563bbb2e7176af7564836c&wsABSTime=1798439816
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Sacramento Kings vs Utah Jazz - SERVER 1
+#EXTVLCOPT:http-referrer=https://player.on7z.com/
+https://live.vivo155.com/live/hd-en-2-3931893.m3u8?txSecret=9482d0827ab8984405b9aec943d0031d&txTime=6B31C4AB
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Cleveland Cavaliers vs Washington Wizards - Live TV Live
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=6Bn87qIf3U4Bl7vadE9Ary4mnH2Hz3CwP8QG6E8BY9Ri5e-daO0_JUyd3qY0_N0dkIUiypnX3EVNcAAIYepmnHPSKaglSUF8uTICXfaKa6fUr_LdI6X-4qbdhm0gx0CW3XNHaY8012w6n5ewu_CjWu7KXUyr9v7T4z_PkzxAbRFLtGNOQYCGIjxusZsz2PDcqUMMMUbaojF-G8xRluWN-4Uw53unjvVC5DQivpES_wYlETDwE80gszsjmB8IS2348RvQeOwQ1xvOSLcMzMStlbJke9xluuVJ1L5fEeIPVaAE-zHAqUTViH7NlMptqxRYd195xd4EIuTLFLlJCvg-AeJZgvDSVGyRnBy-V9ucIu2NU3yrc-9mBNFfTVHt6X8kg_2uZdT4ouoP09wZ9cruRA.Baj5DgIRuNx2La28mFkpb3XrPd9ozn9pFRKdJYOI-oc
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Cleveland Cavaliers vs Washington Wizards - SERVER 1
+#EXTVLCOPT:http-referrer=https://player.on7z.com/
+https://live.vivo155.com/live/hd-en-2-3931889.m3u8?txSecret=fdc02177813d9b079411650ca2e4bd59&txTime=6B31C4AB
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 New York Knicks vs Brooklyn Nets - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -169,10 +173,6 @@ https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/90261c
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/e96c7ea1-1b25-4f9f-92b8-6b36187a356f/master.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Cleveland Cavaliers vs Washington Wizards - SERVER 1
-#EXTVLCOPT:http-referrer=https://player.on7z.com/
-https://live.vivo155.com/live/hd-en-2-3931889.m3u8?txSecret=fdc02177813d9b079411650ca2e4bd59&txTime=6B31C4AB
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
