@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-28 07:55:24 UTC
+# Auto-Updated via Actions at: 2026-12-28 08:00:35 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -33,7 +33,7 @@ https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",🔥 Australia vs New Zealand - FOX CRICKET FHD
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=GIv3-3brMO0kagn4yptVNINOyhi1Q5kKNCZDPGyGf5bKnZ6xaz2SZwYm4iKawF5FE4DyxdnwfTAaio1wWKKU7RM4A3Q7vW4lV8Uany_NEmPMwZQf9WT6dsZcXEKu8CBUp5sSTD5sNdmsxs9Bpnvsd7F5957QEqzUrZ8BjfuSLH5H03IvGmMb0FII6Ahw0t8Be1y8I1hXL14vLn0HWDkwRQjgOAsld01NjSPrDTnkAhN_pQJ0X65WaQOgU9PWVQp0gGO_AkLnIyKLJYwKSyQDZITdzVSrs-xgChRpwZdk8F8sg5L2vNxDvz42LLp4JJDkkwq4JmaPofsmOG5VbXxIITi3Wihs6oHIvXu9CnULCVeuP9CXjR0F4FQL92ZfUKF4Y6kGh1sRQXjQg8LfFCTelrBb9CpV7IRzNvGVvXsFvW8SHjd0JvoBfP4Y-7CQY3ccJlBkdUlshk2aPZED_apKXDVpkim2d78hHuBQRSCXczx8OsvZw_Lqws6KSswZt5T_Vks5rBO0CmSgMM52iymd2UhwyxWb9_lAcFLLQQ5ss0KDiAqJnfk7r6BYiXEj0ffn-i0awNC9bJ5jH_-JHo6sHw.M3jUZ_tFgdN6p5gaKseUitubK1Ag7DDKNTStOd_3ErY
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=DttW_ntCrC8fhjRXC-Cjyl7CsfArNFU20SH6I73wl8NU0N-PLDo6fFV5VQOFGEB873hb8RZuVdE7zAwd9FQN-yKHGBneYtEATKgEVlqITghSEHlp7gDdniqjGKVjLPKqICZdyaWam1QXs3mKdevlnLJk3TPDguvgXX_1PU8lduN4ivi0UAJp5AOgeKvDqUKPerB2qKNnZDjjmZ1E66ByywnZHQdzMe5-vzPdd7H2JtPSuJQ_IHCQXExEl8AfAcItHCTQVChmpFx3uWLc5DRrGCjThbZpFWlLpbWIUD1DDS3pbvoAab4XbzIQHbHY1g4FWUDZUuaLvO4uXdOrfwQBi_dUHzuU-UrYiWCECsKaDHRRcflxfHGMTpG8T6LDq9GZpgYFoFx5A8lcFHOPuUcev_7sRALdgNg3WJDiX9t5b6AQyO1b78xTtdksP9zAhWU9OUzuxB4DgdtTKW32q1LaAdr6YbmX8f_m8LLN_m_3UMnLpgxP-ZMcdHgelAJgBpHPsBWUJ2PBvVu_OKWgoTqY-CGs-mqWp1M_zoFo483mJaHhOw1vfXBthf_ePOtPGwvmWUebue3eOSMzQXKIbwnrSw.aLtEVlCg8T6TIZrc3-3Lu0yi6eAOs8ZsulaLD9td69o
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",🔥 Australia vs New Zealand - TEN SPORTS HD
 https://live.msnetworks.net/ten-sports/master.m3u8
@@ -46,17 +46,34 @@ https://live.msnetworks.net/ptv-sports/master.m3u8
 #EXTVLCOPT:http-referrer=https://fancode.com/
 https://in-mc-vod.fancode.com/mumbai/4250961_english_hls_97d299f1d025446_2ta-di_h264/index.m3u8
 
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",🔥 South Africa vs England - FANCODE - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",🔥 South Africa vs England - SKY CRICKET - AQ
+#EXTVLCOPT:http-user-agent=Mozilla
+https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",🔥 South Africa vs England - WILLOW S2 - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=8e8e70f5411022dc34734e5dfe401af8:449987f913af5afbaebbb1d0eb1eccc7
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/rwbqcjilid/out/v1/48e94e6340434b688d03d3abfa294d40/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",🔥 South Africa vs England - EUROSPORT EN AQ
+https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",🔥 South Africa vs England - WILLOW
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=2867fe3432bd578e4d6aa37110c9f0dd:d6bc92f790832b9f0c836d35a12e362c
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lynhecwgkm/out/v1/016fb61f46fa4f479092a4726b8e561d/cenc.mpd
+
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
 # ==========================================
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="",--- UPCOMING MATCHES ---
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",⏳ South Africa vs England [Basil D'Oliveira Trophy] (28 Dec 2026 - 02:00 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",⏳ Sydney FC vs Macarthur FC [A-League Men] (28 Dec 2026 - 02:00 PM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",⏳ Brisbane Heat vs Adelaide Strikers [Big Bash League] (28 Dec 2026 - 02:15 PM BD)
