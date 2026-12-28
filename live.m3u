@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-28 20:40:27 UTC
+# Auto-Updated via Actions at: 2026-12-28 20:45:46 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -56,7 +56,25 @@ https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd
 https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=WvP35AItlLKTQnrZhj9o524iB485DICLFvl3zqkAkGoe9ed98yij4hBTVSAamATS0Jr93QOel05EMI7U3zkKKuYIyaAoWC1SsSZxfupR43bgd41s0XzbVJRxvRVa1JTARpR0bTFk1uwkTpcfCsjk1u6WKlVOJKmFGIcZGTZ2AkKAWrSJ-3QE0No2LKGK5rq3QvI_3sujPppVEmYXN3qJHZBNPosT4cNCvZ25LuHHTwvTeMwnBnesh-VoTDMzF_1cEVrGAy4TE238NAdW5i2cE9P94lBfG4Dqfpj1ZPUAjMkaKuQrur9jA930q6xPhIxuXC8r-s822EaEeD5Yza6hO_Vi1MUL878Mc2i5LTBW2eEA4OIcoE7WFKjBqG1CB-enLfDx_VBETzfJg6k4WdM1KQ.KlklC7k_tKHmrtTFgXrfDK5V-Kku3MhSVjOod5O6nu4
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=Ygm1vTBM6pVT2NDpnqIKdlI3rX182wdVoKEE1DeQ0BVSu6rraDnRGVMfrmyg3Qza5m42FMfLcOijcGPN27OBZJBvmWywykxM04egm37-zvaQIOUYjA1LMURn08E0AjEYcH4Luh5a93JN7bAPOgxLWg7jgBuOJDQ-XolFjmHapQnBz6iK8tdk29RSqld0riTS78D1QFlEuXYct1zelh5IxKPMmbJ-alUzq2DRH2ABIpNPF83Lg45iUplghK9UyqGr_ZYfeVhNgiQnA5Ew-I5Sf4Kv89CqnBah0e7mSkuPb1VmH7T3V9ciV94EHLvXFXhPoz9ATWmYgvsb1v1x7x8DjlxG9p5R3A-U_qukW9SbFI5chk4Os5EHnWWiWxnjAH9N818I_YrohDKZEMs77wbRDg.EsTm1CO2lM0eJroODFXLhRGqpwNUtauNdjfhBDMsDaE
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",🔥 FC Porto vs CD Nacional - BEIN SPORTS EN AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",🔥 FC Porto vs CD Nacional - BEIN SPORTS ES AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",🔥 FC Porto vs CD Nacional - SPORTDIGITAL DE AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",🔥 Slovakia U20 vs USA U20 - TSN SPORTS - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -75,7 +93,7 @@ https://dash2.antik.sk/stream/nvidia_ct_sport/playlist_cenc.mpd
 https://chatgpt.hereisman.net/playlist/63542/load-playlist
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",🔥 Slovakia U20 vs USA U20 - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=vrK3fyA5BDUCYOX_9205Z7AtrUch6O6Zd1XBSCtKCFTxwMz1UlQKDA95Qw_3E2WWTFsNPrLIBDZxpBMFLh5Y49lwYH9BetXHVmEs4rlluavodVjmw1tX-WrtBUh8pVUZ8mOiA-DeLiJJm_HZGHFDkUr6mPVK1IQFAcccjJBjV17ls53jSI5aljOYpfgoUEtHBp_9oimOQsD_acGaPuAiO01Zx6Y2w_-_JtOH6otivPei4MLbvTkjGlRDRAuDHreQtCy060-8FNsVo7Y1ezE2bZZHAUeKISkY3Rtu-5NmJCOTcNp5p_xVp6NxgU83xjz_UTXd3YFSeVxcNiZGCqy8D2uwoaQpZiwb542VylfHWXy52i7rBuK8iKeQSzdZiEzBTSc2426016dmv2XNq1YTwQ.jS4Hqa40sRxdmvOCbPqLXTd9nr6MmV3foa9RJnBmyEw
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=HA1C-sYr-E1L9qVUsgq657i786EGV1uaBfVkXp6mXqD6aUBeNaTmm1MG71Dge7V0lg1knVLyf-cnP6eRneEN_5wz3OgycIu8yPoTVsROrEhjVFTt9L4qEF9E6N42Uu4aMY6AlXA396H9M2abcrr2PbOV3Ct7b55ADz8lwrmquhjHwzsTITChvZqe0PWdYZgMWJ7wixgbkFt9oUX6fvvnkiNm1C8yWDcnZl6DiO37WB1N0AIKQanCJUHrfMkcdoFz2BzBWE2xFNNA74pTtFACwzjMDJ1wxMuN9nkv7TnR8zzs4jm2YwwUBQGgbgR37IdBd_Rlh18D4EZoFi56EK7LqMh7snoIwH5PvAdOxFdtKj-yv6D-Or6L3EeNBVG8kWeteh-TicW2DmbuWF8Rl91ofQ.bxzhYLMjpBmBAHnFVPK0p4xcrfzIiPpy2Nbe15SqTmQ
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",🔥 Gil Vicente vs FC Arouca - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -88,7 +106,7 @@ https://live1080.nyxelledgepipeline.com/live/channel11.flv
 https://live2.vortexstreamnodecdn.com/livecdn/channel-11.flv?auth_key=3000001798482912-0-0-fffd9f7644d3f6bb1fd66b87894c1904
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",🔥 Gil Vicente vs FC Arouca - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=nYSKtkEs0UZ3rzV68bssFjScO3KBHvwD8_M2-AtCVLtx2cmEnaiGmCgY5kNdEoV4nuqjrbK52Z2rW7HIfj6n8kRR-A210YZ0Le2VaBQmQz-9VxwF0ZEuZmHlKtF_WfRQhXwQR_MwHpzg9IeSm6Zqq1qWgpM9OuHdJ1PlQ4TJR-4_Ucl-K3fKkZgik-D4P0EwU3_akHmXRgzHSBKTtnI_P965L7DvxYNVAOZdCqVRIOQW7jAx-xjSwqSgtgqDL04Eky_qJWRlElVBZJgyafZd82u74qb87NHhjaMu-e-CWETa92vQSC1Icv5L_peTBg4yaGu6dZjUZ0h6I3Mzt3fqwGu9AC6BPHWCRHuripBKEWa-PoU22SJlNYn43G_7DgjfTfTdDGgxcrtrlXvF9QwCkQ.mRzw9U4Jn_WfjkSiFjUHQQADoxBGHxCzD3VPEyHNwVI
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=SqB7ex_nh1rCQCgeqJr4Sq2_3Ukbdmak5JofhJtYZAOsu9v6_9-F0egK3Ots7RNbVzQMVeejqalRuweWY0oJgktX-q-Rqs2UscuLy_e8MFHrgAnio7JAaTUDvDXEojkZx9AJgZPPQ8i5WLXFI_UEfwDiVUyofLQe_FhQLXg0oAkGx05hUbX0atAvn9VEMopEpG5HAAum0P937t1bCA4C8pHjOwLgDq5RGFkmOzjR7l456y3Stt1IfO31-GiDwPtf_4VuvzAJMu_ohJFUvkcBov7vJ5J-9INiU3vkaRLnchUvm5B5KXeTikaff4jBQ8z_FvMo0B0f0fP4riRB2B8WZ0R_m5KQ_961cXljThPnpHqfmuRXjPTbkTfbQyV4sloF_uFkqMsbPDJB2SO-_mGxDw.22crEr8_U0rLJEc8QsXindUkQ-f0RWfmBDl8an6t9Yk
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",🔥 Gil Vicente vs FC Arouca - SERVER 1
 #EXTVLCOPT:http-referrer=https://player.on7z.com/
@@ -111,9 +129,6 @@ https://chatgpt.hereisman.net/playlist/63536/load-playlist
 # ==========================================
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="",--- UPCOMING MATCHES ---
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",⏳ FC Porto vs CD Nacional [Liga Portugal Betclic] (29 Dec 2026 - 02:45 AM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",⏳ Arizona Wildcats vs Duke Blue Devils [NCAA Division FBS] (29 Dec 2026 - 04:00 AM BD)
