@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-28 20:25:31 UTC
+# Auto-Updated via Actions at: 2026-12-28 20:30:42 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -56,7 +56,26 @@ https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd
 https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=o1JohXMUJnD4-2SNV1j4XPmaFnERauJFP9FnmBOVy4ImlqBgQgGFOuWDmZytYdY1gz7K0xByb7691lyKqY2TEjVxC5jc-ecFb0lyn5ljnlz_capMGP4gA-uc-k4yefUi-lATWjuMXXvNron7PJVT_5EQllgXUZwGYnonIjDGEUPBADGllxqLEyK7K4xiKG_hjxgDh06x7u5pzjRA5DLUpVHtj3iT0DPCrXB5tyUO-rcryYuLJs_EEhBZKo2gVOeJPY5lavxEpf7Q8bcFzJcl80l-6Z1OWu0QkED6jEdEoC89y1qDY82IksSNsCksSmzkN4RXtlVdrXsRqXhUghqVc2DKjeYaIGWm3mf44jmnn3Slwebb42_MuSPmNFsToOrlD4iz2e0uDvBGQw1qFxMAUA.D5GABRaXXLWm5vgBMkQeeZPD0hWzMH8-xMlpyi0kOhU
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=QKJtPUQbWHxW8IuM3aeSIY5The0SlUV49UBrP_VyZgCw4wqZhlgBWl09bBDX13qOAMasD1PeVujIYfMqKL0kWNeZWH1ob1kQsaFyh464kZMpZpnP-aZA1KSFF5LjKiHs-JF27W2WPyvwdjXsOr-mjP4RcChGh_hWxBBrK_vdjnXOMsF-r4ygg14g8Ig0g5gm4VGvkAFe7Ff7C7sTd80XN3D7aMRXJ-5CHXEQlsUEGfU8KpJZJZOOmgvu7O-IZN8cj63Zjn1wjzPm_1EkA8r096bLNBbYcJJDQLjMh7ad8QqvDV2SihwH1iIQK0zF9zdWvalLHuuAjap_lGPoQsPr0MDtVieTTC2DCYpwH0uLcZR9ST4JQ8DuI21zp0K-H0HUAhi-DahaULop6_FeMQ_EXA.-kGuGBXhT3P-25LM1V92HmsjKDC5zm1buXxdiUe22VU
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",🔥 Slovakia U20 vs USA U20 - TSN SPORTS - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",🔥 Slovakia U20 vs USA U20 - CT SPORTS CZ AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
+https://dash2.antik.sk/stream/nvidia_ct_sport/playlist_cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",🔥 Slovakia U20 vs USA U20 - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
+#EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
+https://chatgpt.hereisman.net/playlist/63542/load-playlist
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",🔥 Slovakia U20 vs USA U20 - SD STREAM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=obPsv6r33FUlRQN9vIhePXmRasJkXSTSWnLMm3NXWuISNJJ6ewXsZwBG95YgqGrQZhrdKl6W9vmg7zAOInOxDTvV2SVzBqciNUj3ytNkeqpe046G2VrgQQHOiBF3rcF7nwjEuu5cHtD3NSqLAyzCTHy420huF12xxIMvwAzfE4SwdOFs-K-aCwwFoUgcICqSk2Frrp75lFDOQ2OHXbMJLItIcdSvg1cEAUXkJWw1stCdEE2ssJI8MOnHyMC-MflSuyzPlzhurRDPsuRUCLZNJUKHHbI58_Eb0xPCq2ZdSJ1aEqTqDke2EUhLaP0eq3YolmSzwWEDZOjXDDfFZFSGQoxzbX-MWw9qkVRUbEHDdkV9DN3sQZUYdZp6VBKz3vVsRlKrs1qdjqfyFtaYbnN5ew.0P1t6Op8sdgzw-sP-l_irhpM4jfkseojEr3EajCk2So
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",🔥 Gil Vicente vs FC Arouca - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -69,7 +88,7 @@ https://live1080.nyxelledgepipeline.com/live/channel11.flv
 https://live2.vortexstreamnodecdn.com/livecdn/channel-11.flv?auth_key=3000001798482912-0-0-fffd9f7644d3f6bb1fd66b87894c1904
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",🔥 Gil Vicente vs FC Arouca - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=JABhc9tBQv0_u8PTPF6ZkSM9lxzJ92eF-cBAwLPA7evmXnpuZK1eOPD5yGJhJKIofOumwS0-AHqU22g-gyoAxrcCZidekFbdB9SXYGTb91zv6shDTMJs20zlJ22lTdOFOPY07dUhF5TYlrv0nNHusNcAgSLYmiQd0L3YVwFuC7F38iaAYswtVGu6Nv0RLzcQqQi4SnMHPsOwsnSxhO5B51PKOQA1J66taGW_RL6te8sHQzvNNbhwC_4mHw7q5DBR6ADA-zn3DbbWwcHPI7bv_4X_79LUzpzJ3t_fRdI-IXviWLQhukDLby1Z3m_6orPPuan7hHd2Vy5jKFByg1PrMl28uhetTTzZcfqyiuTS2EGYRdtwyYKn27tkP6O_MbVwwAM9j7-cyBvHrxBLptcJdQ.U_EZQ5DrZGhwOOZy_Vs17AydDfAF9U6dDePltoARJP0
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=J5Xpyi69H-Z_VDnMqRKSWZU2vzk4lVdr6pigz9SOidOzvbqwjtVe2tBc9nu0zBCKzs-au4fkOejAtlMnMszo9RZwjpujGlHcbWlebmSmNMNP58OcrvztJ3JmJ3DiXsBY4OY28TDDwZ2U_n__w2mGu9O_LgsJtw-mQwVNDEgfrBAvc4t3KxhJc15ANJkcvBSg8yMoHRWmWss0fkiX4jdgWlg_SbkcTP5q7mpWL1t27Nkr6-b3VV7OBIHvzyt67WTqfOiINY0ZkeclO4Lo6x-GHlPjwxQnTqCvBVO-c5_veFUeQLknD9TlBNRi4Fe2hZeLTTGnnrGuzCbzq1YEcGZAfqeYxAvBOQNGwOUCGE-Sd_KIonRIHTtiBku6rKD6Um_BBhi160FbIJSGypW7Dx9c_Q.Z6S8HEKQosPl010i6mi3S0oQBXzBVUxgg8JT2-1f7Fg
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",🔥 Gil Vicente vs FC Arouca - SERVER 1
 #EXTVLCOPT:http-referrer=https://player.on7z.com/
@@ -92,9 +111,6 @@ https://chatgpt.hereisman.net/playlist/63536/load-playlist
 # ==========================================
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="",--- UPCOMING MATCHES ---
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",⏳ Slovakia U20 vs USA U20 [World Junior Ice Hockey Championships] (29 Dec 2026 - 02:30 AM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",⏳ FC Porto vs CD Nacional [Liga Portugal Betclic] (29 Dec 2026 - 02:45 AM BD)
