@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-28 15:05:32 UTC
+# Auto-Updated via Actions at: 2026-12-28 15:10:31 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -40,7 +40,39 @@ https://live.msnetworks.net/a-sports/master.m3u8
 https://in-mc-vod.fancode.com/mumbai/4251129_english_hls_cef01bc31766200_1ta-di_h264/index.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",🔥 South Africa vs England - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=Xbpakwgs4VZe5cW46nezxsFKPX066ekohIFHXfqpPxGjK1fYYyosHWpQD3FROUyZmXQJ1mTQg_Gzf2O2yLGm21JNJw4dmAl7_z8u7JK75R1OCGqhZyZWfwXzi0AsL_rmv2MTcv9Iw2VoIGT8uXh00tnKp7Fdc3AhU3aDO7QT26L4IWDSVbVYzvXc9PSIwY2tTpvo1bJfOk2zgu9IUHIZ51QUosmNexTDY3OmfYqDNqIW53qUUdgzkxDTV72e4HM6caRq1cD0LsYQZTmrSvwwLy-ZfUSlJAj9_H_d_m-tEbEF52wozdbfSbhf7CKUSPY5tO_T_rZQwd0mcJLQkp4AGF0ilyViU7X2d57TJrNSNGX7Ab1dUkIylmuIQkXst62Afizzsn-6v5Y33cDjnyfLyQ.U7S68W5J-h6hY8TAm2T9EQp9g_zxyBI0T6ciQqdslVY
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=ZnwYYfs9wC6AKYJLcczuPzHoRfxLVBo0wnYRk9G2urzkvXJveyxopl19eJAZQEuj3XHC1J1E2SY61-4RDKTrpmGnIEuf69MNgcVAbbvZ-sDrn0c28sfegr5B1gxYMuhWjrG98FVKppPaGb1nfjIJgzmwHwJnGQQjtEyShjABb4wy3ThavGnlRpSlWQdfxKJbxV0qets3M668JPtEWxHfzyFxv-PXXko1mFsUWzel3KiIl3Zxzhh07lKXdsFz7iNI-y3uh9411Nst-A-lT5iDcSDoUDLZ2x6IxGnNeFtqmDqPQVnVEQlshXY6znA2wqQR72j9hEveC-5cG8fGRznf7T0ns_0_DyI7kYbHt-sWK65caUMkqk2Q9ta_yM94b7eX8Z789J2uz2nk-X1mTIbOAQ.NcZWMTroKucX4_fUhrXU1n0_bQDEafoIxjbCnu8LSDk
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://www.globesoccer.com/wp-content/uploads/2026/07/Trofeo-2027.png",🔥 Globe Soccer Awards - DAZN EN/IT/FR/POR AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=cb3277e076c0eea770b5a2e7d01ccbda:61e509dc1b1f99dcb9256190446bf488
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/na4flcvkn8/out/v1/175c1b42a95a45768fe03b3fef75d992/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://www.globesoccer.com/wp-content/uploads/2026/07/Trofeo-2027.png",🔥 Globe Soccer Awards - BEIN SPORTS EN AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://www.globesoccer.com/wp-content/uploads/2026/07/Trofeo-2027.png",🔥 Globe Soccer Awards - beIN SPORTS FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://www.globesoccer.com/wp-content/uploads/2026/07/Trofeo-2027.png",🔥 Globe Soccer Awards - BEIN SPORTS ES AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://www.globesoccer.com/wp-content/uploads/2026/07/Trofeo-2027.png",🔥 Globe Soccer Awards - SKY TOP EVENT DE AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://www.globesoccer.com/wp-content/uploads/2026/07/Trofeo-2027.png",🔥 Globe Soccer Awards - SD STREAM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=SMtk0Vp1W47vsU45q3QBvKfBdsoX-ENXyAbPa8xJ5jx3kvWrZ7SXc-7PsY-tQJIrTSpQN7LZzmIEXuCNj8Gpqiu5hjD9UVmcbuOXVkjalutW6Q0ho7eDo-20mmtisavHqfZJFm_o1vw4LpFS0YzUhlf19QAepQX56yEHHMbO06tVR7OwUMRscpSgIPfjgDpmwSn9HjdatOHNhBeS3wJhAq8qPc-P4SwOYYIx1RoJuGFhqNlwh-YO8wSeLT92NsdGkciL261aiI8BLSStLKHAopbQTktINAyHRQYAECZYWP9VwAMW2Nfu_cZtimCDuJK4IpwmxnpojyKdZz0RkLGJa_gbXzTSJS_U1ns5wMhnkStKoDOGl1vvC83lNkfs5LZvapZioMuKXDxhV9zV8nRPtA.xjYKzzvc2SwZgqZGGhS1NWJ8m41tL5snfxEJV1Y3HRY
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - DAZN EN AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -63,25 +95,7 @@ https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd
 https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=opaiFhuPcn8FF37OOobdLIj19uxyZZWXdooKOwhXFmhj-nIOmBGcBAC6_DDZBF7nFKPom-LYWRP8JzN3WWOplDGH98PbRr-G5ca3GuO2aHurQgfKjC1U_EdhQlcyk7Hcz6mDOHX3LhR3GJkOHy47JXRpfD_vc4asBE8q4R5SSRBq9CTVGKXOBWGUqojmOpIKoJbbfBe9vHFdsTvEBlgoyp-2rh_XhRk-Xa-U3n_QyUG3A5ocWaLbPINGBxU7NSJysG92ZR0cHA4QUp1xzMm4yNlnjhm68XHkPP_BlkRN_kq-IWKAHd4hx513FT-DjZP0yTcSB1GwjftVGqFWImu2pn9ty5oisOgNqFJX4j9RGM6OIPKrUwk5HajYXlhp92nAcwH2a1BFSOzrgr4qS5HzSg.HC74SnsqvIKMOl3TmlBIViLsnwJeFjz_O9qbeoOXqYY
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://www.globesoccer.com/wp-content/uploads/2026/07/Trofeo-2027.png",🔥 Globe Soccer Awards - BEIN SPORTS EN AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://www.globesoccer.com/wp-content/uploads/2026/07/Trofeo-2027.png",🔥 Globe Soccer Awards - beIN SPORTS FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://www.globesoccer.com/wp-content/uploads/2026/07/Trofeo-2027.png",🔥 Globe Soccer Awards - BEIN SPORTS ES AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=MmgDguV9xelR1tKq4E1lyZzdvXnZjDy754HwM95O2RqS5gtyAaIfrXH1nH2oMkMy4RcwAvQitqhFp9V2fs0DJ1WxPrd1w6NFFkNddHlO9Zx77qCpbqktlncyf4PBRa7fjtoD5FDyutOyD8wD4rsXq5v9kTP7kZ7mOSeVKbBRdT69GdAzUjbTwj5we7pS2AcW2eDONJMoKqgdBZsmGcuRzd274Zq423t1qK5wozItel9yd1BrKLxuIC0XASEa-FcAaM80q7dmemaRoSsjdNSxH96yJ2A0JNYO_FwbgUomwozSYHkVNExg_qxavfnv9qshcTKX2dWtZqq9KUhs7Vk027iy3XKQGUHtWu82bih-JaxH9lIvZWquEUI9f1f94_EriJEJ0NdfC5dRjaugH_KzOg.9GFbAxOfTp8hzzKyWgc3L3PbhCvCLxisLAMTvPGB8YQ
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/808/image/dark",🔥 El Gouna FC vs Ghazl El Mahalla FC - SERVER 1
 #EXTVLCOPT:http-referrer=https://player.on7z.com/
