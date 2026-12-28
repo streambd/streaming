@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-28 19:20:29 UTC
+# Auto-Updated via Actions at: 2026-12-28 19:25:47 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -34,6 +34,29 @@ https://live-ng.kinescopecdn.net/a4a26e48-dd35-4021-a572-1e8dd5c68669/master.m3u
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
 #EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
 https://chatgpt.hereisman.net/playlist/63537/load-playlist
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - DAZN EN AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=75dd14f9eaeaa52e9005d643a759725a:c311a1bf00768e7b161c2af97a31e130
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/7kfslxkg8o/out/v1/c0937ea3fa0347eeba0b2c074b41dc51/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - DAZN DE AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=27b7b5d0f95516299d2b9ef7a8913b54:0d58b46fb0a50a37771e0b3da4d457188
+https://fuckyoSportzxxx@otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/zqzt426zfv/out/v1/4028d5b8416b494da6c173e143b24934/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - SPORT 1 DE AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=98f2ab49605f0469a4b97de40277fca0:7ed06b6908edc372f2cb8ef2df2615d0
+https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - NOVA SPORT CZ AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
+https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - SD STREAM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=QWuX5MSUr9Hp8ZKbrnguwcDoUcui0fcbkO2EWDBjn235h0iCybvdNRBoEDWJ_Olr3OZBbgXw286s1N30RyfbN-g-yuVXmpo0dySeHSWXXq8Cvl3p0o0E3aGjiB4Nqyl_o8rI8d0gEt__i4d5XL_vSM88RJAkYJPKAvJr7W-HQ6s7t6EQ3-Fz2ZOqPqMWFRMjB8V-ebVkIBYa-vlYXr3iq3Haima3uFD43viCP4GxcHYJvmnVfWk5q57O4zZcpygW97Mpgm5-x34_dXGRe0fdS4igsyG2tTH6v-PKWn_FVGwfuutwVHe29oqZKwmys9NKVhddXVTocMSKLy6vOgAmxbyTFNkIBiKBHxLC7ADBuZCm244QXkytJtXcIrVLcQGQT9a6CeoqjFxPiJnORQtO5Q.K50Y669bkmctQOYc2gFrG0YQbHq0og3PWOGZW235olk
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",🔥 CS Marítimo vs Sporting Braga - BEIN SPORTS EN AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -70,24 +93,23 @@ https://live1080.nyxelledgepipeline.com/live/channel11.flv
 https://live2.vortexstreamnodecdn.com/livecdn/channel-11.flv?auth_key=3000001798482912-0-0-fffd9f7644d3f6bb1fd66b87894c1904
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",🔥 Gil Vicente vs FC Arouca - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=699Kub5EJuNP5fmyv_EOEF06TBa76svZSZpOyHz-6pyKtlRX5vZtVjwb1fsPE4iOh8OBC6y_e1DMWqoEDVNdlOGtNLhLAXZwVn7SIzj1yGug0pFSLkutL3Y-5GrTGfh1-p-c_P7z-0nYHQkaRIby95sHZQuxeifd6O4qWbpb6pBy_fae_yX-tauUm4SGHdbhbW8dPR4jRu1haBD2XH2-Ao7mfswautOXThhoBO9iyQnX0q_gmFcNYm31ZluWVncxdj-CydjHgafUgLI_aH-ulhRUOFcGjRl7wGBREDJJ2QIrik_PCIcAncQ-x6Zt3E4OEOvgQQtIEfc4msZ4cNRKv-5U77lDD7uDElvhKsfSZofTjnCayJtnuNnpYDe-GvNHMu59SyrYAAwEV2igHCzMNQ.iQWCAsKRuvSCHr7bJWXxlqSRdhsl9OW-EcxoFCtTqo8
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=JT2lPQkvOMD0VfF3m_vI9KP1wlskS300W2gjgG37hZPGqoL878YxkkNZiwl4S4MxW3nzu11N86Yray6veJyrYwh69uy2xz8RBFvDePtVOxE7M3AjGf7QQheBNYgMiKbTXMrwj1-8nZMXIRhYIigw8O7KMbDUA69TUqmVLSuUE3Is_w7mDFpXrGPVBw8RCzwXL4zTL-s81vaWUxVxJol27RXfoV-iM78mZWymsWd9K7JLIukVwNTvtqOjyrj_AD7u8JQfkIsdO2jOfAOSZvmGDAiXHTNBHc0YH5DQXW-DYnWZoI9cTtlKAcukr6b6bNfjlRQk8NsD-upC-bU4HliGIqVyj1tpx9I8q84WFG1Y2wG0-KNY-Dmx9zdEUk_TI2VrAOUcOT0jxf0czBlRYjB8XQ.EG8AXFrqxVVbLDVpfT4evZQlDFu5ym1T-wvcMjphSiA
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",🔥 Gil Vicente vs FC Arouca - SERVER 1
 #EXTVLCOPT:http-referrer=https://player.on7z.com/
 https://live.vivo155.com/live/sd-1-4578289.m3u8?txSecret=5237a9ab416fb015572857c60a5128e8&txTime=6B32C3AB
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - SPORT 1 DE AQ
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 Virginia Tech Hokies vs Army Knights - TSN SPORTS AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=98f2ab49605f0469a4b97de40277fca0:7ed06b6908edc372f2cb8ef2df2615d0
-https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd
+#KODIPROP:inputstream.adaptive.license_key=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - NOVA SPORT CZ AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
-https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=XACa7ThzOprAd_suYayznq7ho2xdQUb5PMop1Q3Ww0swBdJ11GqLUAjkJ7l7TfdiXOnL_WlxGkuzL7t7W1ombbm7jPy35E1YI-jDf2kmClsCioaM9R3039JfJ7nVoZ3xZsvk1pnhiyOLo7VVdVRlQOTvIO06pRJVK8yWddjKV8S_LQWVo3ZNxn4eUvDGbBCL2gYEcH_zSQdeeTTKt27fFH5P-VpDEBul1Osw7WjM6MytwJxKvyrkbomxW2cMcjkyZgk8eOKjAypP_g3_r_rhxOxf8SGL4FAldKyzSHtaoS9-Uk5ZAIpBaC4ZRc2NWoiL8mZXhsqbhlJ_y2hkc9r-ooegFAD__Fpykct5eCrLYluRDdu_NtEkwJiRD0fXqkm8T9pFCWfrhrp443o00U5d3w.PL24VIR4hn33io7HTzxGEjHdeOr4Dc15kv8Klte0Ax8
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 Virginia Tech Hokies vs Army Knights - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
+#EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
+https://chatgpt.hereisman.net/playlist/63536/load-playlist
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/808/image/dark",🔥 Al Ahly FC vs Al-Ittihad Alexandria - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -95,7 +117,7 @@ https://masfi-tanha.la9730137.workers.dev/v1/play?t=XACa7ThzOprAd_suYayznq7ho2xd
 https://live1080.nyxelledgepipeline.com/live/channel24.flv
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/808/image/dark",🔥 Al Ahly FC vs Al-Ittihad Alexandria - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=fuN2YnZU08p0eoT1g_ub1NM5vGYMBNFjB-ESmFwGjHFPEKRVVeJilnSreA0Dw5mtMI9WBHFSxerLNhSpLi3Bcorzx31nDkKZfIDz2G_kP7JmARs36jEnXocyxf_Y6uhsTcRrac-S1AvWMl7l8AGGf5KEJJriO3_Udgin03IicdReCnu2q-PvPLDvE8tfn83NzmtnRuyFqpfilZFOAyAkTc0L9Jp1cscTlBesF81dHc356Xm1VqshG7-2i3bpNYrFcl9P1QJUG43bm8Gr1YTEq-K_0k-kTLZeE4sTWManrolCrOEJu41Q-7xpizb355mQL5wbwiXU5wCcp5njVIz1sOEl7mEcqS3JpyJMd6ZQ1N12e3HY0DQmG-Ic6frrLiLs_Zl2444eOgg5yuW9RWk-tA.fGhdoAtCmRR0-Vd57WZNBkDQnU6q0fFBCcUd9ZUvoh8
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=zDucqlg-nL-Koy88yW9pzCCpL-ikAp4Yf_N3MggZsldx-d9V3QQADckVI_MryJDQmgHLp8oxynUrZmqsTJ997HyGYP3odEWIwm2a_Lumt6v3OQcSbS186Y_Lg0nUN_0a1ws1mLaOkmwDZ45jYhMjBRNouCmsbtX0wiFGQg6IAB7kgpxjrKQGuBajzyTOgIvfv2vJorllHYRMTboQXvtcSBoFJ5DOTSePO3bEmLQZ-UtJtFUe2lqpBFWpc3wcpvfGB-N0fo1jA6lSHSo08dHpHTOgaum4lnch3kOkyVNZ6KNpX_yO9sueNjTMbgid03SBMpQlwv1WIcyhamYrWGrm7cYP6_1dcfaCFFXNRbcO44mQzFPpMK6JORNtXBwy0scqDoRdvOr1Y6o4QxDsesqA8w.r2hNGk7xPRT8w0g3FDy4w4aUK22lfelXsvTY7SaFTAo
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/808/image/dark",🔥 Al Ahly FC vs Al-Ittihad Alexandria - SERVER 1
 #EXTVLCOPT:http-referrer=https://player.on7z.com/
@@ -112,13 +134,7 @@ https://live1080.nyxelledgepipeline.com/live/channel12.flv
 https://live2.zktsva.app/live/301263.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/808/image/dark",🔥 Canal SC vs Suez Petrojet FC - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=jXDNiRNMWvdR3cpJkUacKbr0TSlSsU6pnzesrRz1iaGIEyp7xg9RXBs3IrUHXXSvcHKW2fjuKEpH8t17bGH0AvCqNrFjIpNeV2dEvEQdbvxBntAtkIOgys1Jc9305XF5HbFFzXWeLFYu0WPrK_KmE7baCCz9azlFinGzEjcMgk4D2ZgmDFZGhTlMpwwFLOb4GkHHv0N1StWWpXAj_xJriUHWoPFGb6zqmT5Yue03L-UDyQUOJ4YJLfh77mO_Of7hUoSjh1sbl-E2ZjwVzZcQmjsaac_vsMaUXZsshcRJMFr1ReyxkR7QRB3o35U5djVvxcNjDJJ1LrjbnjUAcmP09wYVQFN_tIWM_uMaOGF59U_ut0OmgCUOCkUX-klGHkf335yWOC-C52mjc_0EZ1tKqg.cUAvpR9KxLprLXdeHrW0R9qnrZLMNDanPFAAp9L29l8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 Virginia Tech Hokies vs Army Knights - TSN SPORTS AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=LivaKOurImDd7sZQEb9nl27uTfYp0m0nMwxofLMC8J1hrSloOve-xLAI4iuLGDJRw_jIut6kK7NGT74_G-7-dn1ZzTp_xy3i_eeRaOOXeUaI15Bo7N0dsBFf-gZx4cQp7UfPedJgc-y9Z8BrfwSPx15K7X4xpFh3T7DFOKpG-0SAZZPz-oZI98ji9xyzzTzUZ9Wbv5-KIWCBg0yuCMx-PZ4aIZ70CQvz0KvAHYjhq8UrdXbh8Z7_IrrQgIuift33GSMxV1gDMV0tdgNZOkvI6dsfJXoOTAoTT-Uor9zhVhn27y5xczxWEwk2YIsFlr73l_e2RByX9X7T3E7KQUjn-ckhAfYqGxF8SifVsmq9CSJl0N-v5k5vV_5kCbi1SRu8QL1hq2bgjdfeIqnm0XqaXQ.iWRTFHQ6xhl_KDu63ZLh7QK5msx8KN2ME952HHN_L74
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
