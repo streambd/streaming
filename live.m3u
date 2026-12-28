@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-28 19:00:39 UTC
+# Auto-Updated via Actions at: 2026-12-28 19:05:46 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -23,22 +23,17 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",🔥 Gil Vicente vs FC Arouca - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel11/off-tvc?is_off_add=false
-https://live1080.nyxelledgepipeline.com/live/channel11.flv
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Minnesota Wild vs Vegas Golden Knights - SPORTCAT - AQ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
+https://live-ng.kinescopecdn.net/a4a26e48-dd35-4021-a572-1e8dd5c68669/master.m3u8
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",🔥 Gil Vicente vs FC Arouca - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-11/off-tvc?is_off_add=false
-https://live2.vortexstreamnodecdn.com/livecdn/channel-11.flv?auth_key=3000001798482912-0-0-fffd9f7644d3f6bb1fd66b87894c1904
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",🔥 Gil Vicente vs FC Arouca - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=LCzVQJC9z_XTEEQ_2yJp9DOURZZfR-IyQx9VzVgJ0dwOlui-C_KuShzKtWX9kNpm3KERT8DN7dl0gUhW5hPqqDQ5ZFxCN26M1vtc8HgcIGctiF1fUfUwH1EUPxi0j7phhF7r0o91L-7AGEECvMQufBMUscQEqk2wTaV90L5V1CbFMdIlXyy_WlJIQm1HHANnIP92LnhOuYgriQ3Zbu814ibGV_cvg0DZ0xU5Gq6F68_dJ8mKxf-o1USR03mBOBh8YpVmfcuLmDuG6nlOeGilVNEbmrV4LpZpepqg9n8OP1CXPuK6rOpelwJjIlaoXgsyyUIUkw6SmLSwPCHP8r1aAqPoYeVjtqyiZdmOYPT9PzUMUIsKL0YTxh5KjQXG8dd1HkHCb1r-ixuQIAhwRA9-Lg.1y_rs2G_LpnRpEXK7yuzHxJe8jPr-j8-UIbEiB8YMkA
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",🔥 Gil Vicente vs FC Arouca - SERVER 1
-#EXTVLCOPT:http-referrer=https://player.on7z.com/
-https://live.vivo155.com/live/sd-1-4578289.m3u8?txSecret=5237a9ab416fb015572857c60a5128e8&txTime=6B32C3AB
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Minnesota Wild vs Vegas Golden Knights - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
+#EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
+https://chatgpt.hereisman.net/playlist/63537/load-playlist
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",🔥 CS Marítimo vs Sporting Braga - BEIN SPORTS EN AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -58,6 +53,29 @@ https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
 
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",🔥 CS Marítimo vs Sporting Braga - D SPORTS FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",🔥 Gil Vicente vs FC Arouca - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel11/off-tvc?is_off_add=false
+https://live1080.nyxelledgepipeline.com/live/channel11.flv
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",🔥 Gil Vicente vs FC Arouca - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-11/off-tvc?is_off_add=false
+https://live2.vortexstreamnodecdn.com/livecdn/channel-11.flv?auth_key=3000001798482912-0-0-fffd9f7644d3f6bb1fd66b87894c1904
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",🔥 Gil Vicente vs FC Arouca - SD STREAM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=t7PwACZG4F8Pno1vMvQsNyxC8wyGE4L4A5Lb1kJurkgukpok4B5cWizjw47L6pO_ZM6t8GzSWseqi1hha3EIq3MVVqKLHxeHHZJViQAP3uLEOYx0BqnJ_wQNgI6EfkD1qcAki1IIyzVT2_8K6Nq66ZBcAe4wkg56CrPK-yscZP3Pwl401qeEUGUQZIywNoP1JrB7S4oBWw79Z0ixCbEJswolFfK_ewxkLW_jzJcn3U-USuzd-o6HQpuva6CZaQ2gzj07ctctuTruZzSx17YIUQX_0scH2iL7JNEOPRO1MaqPGZ3VhyBhMIvCmB0de7-cHOe1cfigQbwam51_mlpsSEd92N2BNbvHOGZPxHU4NLYXPg0aqpJOAJLJQnIfvP0z3hBMMUtbraY7fnH7nfcPpg.-SCOvN3eoRNM_4PBSpq-3Vhz0_3gSmmkat5xIXWXtEE
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",🔥 Gil Vicente vs FC Arouca - SERVER 1
+#EXTVLCOPT:http-referrer=https://player.on7z.com/
+https://live.vivo155.com/live/sd-1-4578289.m3u8?txSecret=5237a9ab416fb015572857c60a5128e8&txTime=6B32C3AB
+
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/424/image/dark",🔥 Harlequin FC vs Northampton Saints - TNT SPORTS AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
@@ -74,7 +92,7 @@ https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd
 https://awslive.stan.video/out/v1/live/live-7472587B/CENCxALL/timeline.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/424/image/dark",🔥 Harlequin FC vs Northampton Saints - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=7FFjziysuLK3Aq5M5qVciDqy7Oc-nb17DUwsURhDw4Lgo0drwYk_G5mrz5T_0wONKB0OuwQzoLdAb9GyECrpUwTWKc78S5hdX-UnvJdZOcWlR3juQuB10DSGGr5HVYZwNs4tqMEreTnii-kogKip4umseCxQNAkQ3mTzJDbjzP0ozjbNoGTsf0Ow4SJ5PSNVwP3YvOQM_VLLEpy9hR3sJqw8_fU7smyaOYr2Oe8RQsXjCMYyCaw05m_Ngl2ut2-XBAT1Oadq2uoYII5yBx3vUrYjenU_BhYFzW7yoOdRJCY4pI-kVXiu8uE1b6s9HypwA5Mzx2pPfJkmykZIObj7_FmqaOvc43CBIqEG4AFYyj6ZxASVrlw_tabZv7UQivPD7xx_0BpgbXZOZj88MENaeg.nX-mrsyC7YCvz84F86N6C0dqlcpAEUE1wIZOXq4_VXU
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=muQWLUDb66Cgy3Ztwy9Vl9jX9DnrTNryvJ_MjGhVcT9Nz5DcMzj72pXbl9SB53qNjHTARG_7Ud-yh9BEUN4eWgz_C1cB9uf4YuLWchOVUOhyNTp5XWJAZ-y6MWRLtcEuMvMjfGPwk_xs4_pedkzxkIp9xDCn0z_namAokhANWC_HWMIYzj8iJ9pCm1h-SMB3exz1ABX24RbfInISdD-9A1URhqTgkB0aiavd2Fm4QIsyOfID71y4jRFlLZ7UtMad21bXlbH1p-Z8MA_LwE8MITha_u2-mdwontF0VcPJs7xzu_r5e9AZSkQXowGW13n0oaxhi4aZ5aFFT57qYm_DUOQpyslrMe22QZe8mGX3S08j4HNYDgh7dvBztLsasB1RQTyG2lGdlikArNtYKz9X3g.xCQ4BUFTVeMRiq0CW5IwiQ8eAOPKcfeUE1ahn2D4Xbc
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - SPORT 1 DE AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -87,7 +105,7 @@ https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd
 https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=E8Rgg3X3Ocm3TjncEo1otSOZbUSCeLJc5mysZYa6NdGJzTuoACKPJHa40N8ARi4ZMpQxKCOv58EIMKhjCZ56bRUNgwvzXOdWGZyF6BDvoEsxak5nUlefUFTFdMwt3BD4TkU3aN9lQob0P1DK7ykpKta9cYTvGrPmDTYXZuw05KPErBod52a2XUf4ZqLn4T4viQF9ONbT_9AXxARdzfm4MuwwoE5lwC-rbhykN8hafU2OzBpPT1aetf9Hth-SUSM56FinLgrlM2hSYSBikFPXSaR2H2BYspBfQw6w4j_OtNdVHEi1aoPO-HmBsucejxHqp0X2fIJvtRTdL6cFzO-QAmQR1xWyJUDC-E4YWNBtUoNS5KWSBqok0uUF7kYB_1esn5Nrtw1k1BCfvkqQGPQI8Q.6nQCXv0HOV57IY9pj-QYhy403lsGk_kJxEFCc74W0IU
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=fsnrLhEZqkKrBU27rgTdXz_4YbBNEj2NV-H8RQtM7NCAEh1OVQUWay3qjW9r_5TLevMsCknEHWA4pCCFxoM8mk1xjvWIJCpwm82kwcgHLlBLP57mwxhmwbr3F8RKlA_dFq9wqkij8DQEJvujU1M45PTup_2hHz915duaVl-3RTaHaNlklDHICtPz3ppwA2MJPPVjA7c-keG6usEe2z6VrhC9p_q86alIXITR2CJRLRKfRMxzWpkrhnYNqAdH46T0OMb1Lmdy5yRQaQv2YvZlupCQsOYTF4sTe_FgxOmI4jZGGmfGFHQsj2tpWq-dB2RnRSR1my7IDbCboKMd6F1XgE6xD4P6EkH3tGqFZxWyfGsI9mnpTLGhbNQCG7BLA4nTGiLj2lpKNFcFbg6f_g7xZw.ZVWIiV21_y84nNYVFwUci8HD3SkAwmm_H00Pr1K6_J8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/808/image/dark",🔥 Al Ahly FC vs Al-Ittihad Alexandria - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -95,11 +113,11 @@ https://masfi-tanha.la9730137.workers.dev/v1/play?t=E8Rgg3X3Ocm3TjncEo1otSOZbUSC
 https://live1080.nyxelledgepipeline.com/live/channel24.flv
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/808/image/dark",🔥 Al Ahly FC vs Al-Ittihad Alexandria - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=pf03EGLIiv1BHguWXayN4QTwExesSrS62yU7h5NJl6RBAsvmOoPedQpuw9-_irwSQ0-uhm39tG2W_y1rFPjJGAPOMu0FNWN7INX6I8XUgGZRfnBooFF5VUTG2t2lhYpE1j9QhWgI5IRUnLOTnQhoqsuMMD-TbVI5IQTg2GPomTH033soxBqgosbRFXjDkcduYv9Kle1fwc6N6MxZWxesB0z8DvBpFNa22riPpPR9ZQ3wKfwtHPI1nshu8IytMAoEVxCmsdDioVsYKek5-tvOQlJTxS_VAFOYKCCVemm-i5ldziWdwCzcY5-3ryzFittirMHFrUo-oiZR0HrRUKiKb9W-9rCawrR3bn6Mf_kCbJj0y_K7GCdNz5Ld0DUAcmKxX9EjcrGuLBmwVA2Rqa6Wqg.e5wIWPBEiZSZ11p0NY493T7OdxepFZgrYJbcPp7baYw
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=cv3HXjKJM3DZ6ao__DHn03WhHX_ImmMEyLMChkEznAzsjV3iCT93WlSlcX3MkiCRR0JSL6ZENBg3pd6CTqbOkwDosdDU_AcKtRduKIh_sW844XV9HNJB7488tk7D692-F17S8g8fHE09-gLK7fC84myeoHb8ZXY8--jBxe7I7qOMRQiMa9cOnqu7FcAzauQ2K8X3oXtcK2S9FbGfa3_8f5iLeKBmpT0cjG8zTCwfA1TX0NVJkC29hTriRtaAgUpIhFi5yDetgFQHwrYcy-lQM0T1nHsPRlmmMoMc0951zAqyjSWK3j6QZhpvxeho061ikLB8LJ5qlyxm2X8L0o3XRBD1Qsr04Y1P4PmdnH02wuQWbbQ7nZ--pXxjIo9nSdin6uep4pH5GGT_urYx9sz_hQ.iR_Rf3bmTxw9cmY2Ff0NmQPpiMeP0tM31I0iJXp-jdc
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/808/image/dark",🔥 Al Ahly FC vs Al-Ittihad Alexandria - SERVER 1
 #EXTVLCOPT:http-referrer=https://player.on7z.com/
-https://live.vivo155.com/live/sd-1-4614784.m3u8?txSecret=ac4299bdebcbf722aa3062650fc96e5e&txTime=6B32B8E8
+https://live.vivo155.com/live/sd-1-4614784.m3u8?txSecret=c4e5db7330260099f14e97fb6de2f96f&txTime=6B32C6F0
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/808/image/dark",🔥 Canal SC vs Suez Petrojet FC - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -112,7 +130,7 @@ https://live1080.nyxelledgepipeline.com/live/channel12.flv
 https://live2.zktsva.app/live/301263.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/808/image/dark",🔥 Canal SC vs Suez Petrojet FC - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=O88i44rojO9Sc4q2a5R0YFvb2jyIK1PoxpLp9X3pdTbmftcwhiw6WJ5yzTTfBRSxOliBj62jFB0xatd2hw9DHnrLiGwePC1Ev_W4hMoLQ0BYYnOUEV42OlYgnsiCcIH4CaAewzqRDTf65Kp12K06zwnsUWsp4yw1mS7u7nmV0e7nyZmaQCjl_ZSYI8KvY3Q9DEcUaWKC_-0PQYKE48SfjDkMv35xu_ERfj6lAMf2pT2UVcVoSqkzrht2g2nMRFqen3e2A4uBFN3y4GqE1hzGL6CZPVlIjJ6rGwBNnUF-yQPEBMJaLNVBUJe8p5vxlvpYLkVPdzYZhyUA_qQZp5nV6XFtLS8aSVU8p0S_RlPN7t9Gdro6TJdDP2idIvM6sJJlqy7bIIZyjeBau0YoLWsnJQ.Fe12rlwzZLUN_5XKtmE9yzfxXtD9ucuUo-S1apGrPNk
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=YdnCSDOFDD7rPH7J5UzT3ekghwA0ZmYfa6UgabQL5qnjq6K697HncjM66BR0NE1QIPYMPI15xW-Mk4aWBbWfNMdzuh_NTLJQCgglWjCfMP0BD_7HSxOauBQSB1g6wmx2Mb7UtKGlXX-MFlTu0Gq5z_rJxchiT0GDJ325s3DBWiSKikSwTalRL_Q6VngylOOiKzxHZfYx7xfihXl_oYQTrJ0dqsRhD4eoWa4Fy27BmKxqZZqHkuHLr5zjw8a7scXItPZQXIgzehwUXrhwCWn8gXAhrDnUPUs59w1RwbhP7qnoSYmYWcltQpByRjxrvcGTXwUIEdZgwtNkK2P5VAniIKcd4tYU6unpRebQA-9_qTIquTfmxCljDbSKRw4RMmp3NhoHsgrEnyhGF0dDemWK-Q.mBeYpTc8DC65AlqWZ4RPLGi82eI5JCRsX-d19AfPgZ4
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 Virginia Tech Hokies vs Army Knights - TSN SPORTS AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
