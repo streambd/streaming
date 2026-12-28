@@ -1,35 +1,9 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-28 23:00:43 UTC
+# Auto-Updated via Actions at: 2026-12-28 23:05:26 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",🔥 FC Porto vs CD Nacional - BEIN SPORTS EN AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",🔥 FC Porto vs CD Nacional - BEIN SPORTS ES AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",🔥 FC Porto vs CD Nacional - SPORTDIGITAL DE AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",🔥 FC Porto vs CD Nacional - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel4/off-tvc?is_off_add=false
-https://live1080.nyxelledgepipeline.com/live/channel4.flv
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",🔥 FC Porto vs CD Nacional - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=y-JQghY8WNg6tPnvXjHyK-_CMtK6gLHMODBhmZE3J9kKrJuP921eGaMvJ9V8hYaSZduK26MJnu2KynoQ4ve58aHB2_QghGluoWoBCzSEpaHr-jtQTJKUA3A7AkHJ2p767PVSksywQ3Ehbl1dWseoDf-MvRL3tX6wJ4rqQpbxwOJal73pO-bGmtR2zhHRmGL73HS5URPWCKID7azaFsYHu8u5YHk7-zqmEBlRystO3Fq7pcykbrZ9eXeHTPi2vpshaz8t2P_I7UoNc1riqYolxLppDJuCPQ-JJq_F_6zrasGSX0iarfaCX5A3EXM1nu_IcRNaU-jcDoeREiuIctEKpildRxCFTXjOghVYPpheQI7tiKVyrjVUuntfIFcOm5LeFu8H0sLlcanOflX3A_LfCw.Js9RQpxCYfNe13iK98VSe4Ywb_c84hJC-jGHknIfIDA
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",🔥 Slovakia U20 vs USA U20 - TSN SPORTS - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -48,7 +22,7 @@ https://dash2.antik.sk/stream/nvidia_ct_sport/playlist_cenc.mpd
 https://chatgpt.hereisman.net/playlist/63542/load-playlist
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",🔥 Slovakia U20 vs USA U20 - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=eIwqZ4F-OFSLHUmNE0zO9m37Ji-fMyWnHf7R47F_wyZjCiX0BCZ8ev_EX-K2OkQwIniCkWgHE3qw2huha5TxVpBEUubcqLeNlhb4CBhlxx_a8mrM70_7JYAmJwP1wAqqf3Yo52DuUpsbeY-fEgE7kRZjFJpZs6aqRymc0ran24sq7ty56oWyp9QNZUjgJi39a3SiqF9OpkVP12Ak5p0inxdjyvsFoOlN63yFa6MeeO-GuKiukfhUixbdhCFuKk2KcQR482dSXpEx4hafbMUhbqnHFrJgMKKxS1PzH09Y112k8QAphj-1ttytnAGe3904mr7ZCf2qMIRvgw0zqRzbZEq3szTw9h1_41OlqtOW_iA9wFcy7HG5N9xPNM8PD1tPEE_71ivJE0LvlRNAjEjuYQ.ADeXRS965oJXR7u1rw4FFjH87fGhqE3fbdid6Jg-c6w
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=ROeso0la6_YnHdBlGKbRAl7SmPU1qr76VRtdesIETsT1ctO6I7KJ6s1qRiegK2bEPV1d4wGk15gDiKITsiD8sRRmUxWDpM6jLDXR2Jbze3EHEWriotqjEJ_q4h-1S9W3LWKIsd59-5qhLYusRRhORXfs3pcOFcMMs1t66OgDoZuuDh1gW1r4VW5yVj6djaOKOrg3FEvOCulI5znn1dURy3gfio7yK7WlMhb5mmSWyMwAW6VeEANCaUgS8kJvU1U0BiuVKTcGstZxCMNYuHjpg-25DwxqX6tW2zPK7729fU-sHhpx-y_TROBj_zWllfHf1EsBQ9S0i7aAmkXuMys2mPpUmMKWQbFiVCKP1w9UD0yR61cYU_YRZ-5PJDQNQpwNgW0tiLN3n1fWFT5aTTX1HA.RbHDe7ThMnFkSADx4vM3y7Dg3PdJYllbLXuAjAiL3oI
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",🔥 Canada U20 vs Latvia U20 - TSN SPORTS - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -67,7 +41,7 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1
 https://sportsbite.org/selfhost/cdn/s-00005335412de50ea77d.m3u8?cdn=1
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 Arizona Wildcats vs Duke Blue Devils - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=zF2uzy0BtfR7v4U8rJjhk4fwI_Lii3E6mdjysJUIqW-eIiE-B9P9uCK2nfjYiaozp34mKG6X7fSUhSdWRwMpAgdbUF49cFkx62dnYfGya2deS9aebC4UzUrXp2Sf71zETWx_87usW78T-Uakwm0XdbyI6Z1MRZGoaVMSO2GUlH0OJ9RNA5WkHHmT0qQKCyK9y4jWWORsW4d3CG6LHTI60sdHHfgxDIK232F2A9iWUO_8LSo-qqQmH-eej8a75PfUOAzan41YjyDjJCYwV3nI79fHMQafaBkXHK4ZlIy7RCQ0K-2RAFxdasItJKhHh0tHVZ33if5U2x-_YhhBdbEAvb26ok1WhsI0g0O0BILDrJw.OSE2_7yYN8Kiozgnc3vqJ8NGK2EgH3WhkVJlqmHC5CM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=8fNE8ocXZEhJLFcNPv35sL1XeofTMieEtE33F8EWibxkZi64Fb9KRFO-tBewJyg37qQXmBkRTDwSJ9XankSd2_WGewy8eVKxR2A_36R8YGNkfhK8u3d76lb4-vWRPSYy0AGUhIeQgMf0M9UoHnWqid-CpXg3oUPPbI9O4PL4O9myov1Mp6uKMC5OeeeY9DOg6_f-tx9ZJOQ1h1fwpcZiuRINoEFulujIHmX4b3TEyBO3jqbyp4JdOFLWZ6d4JYQNgBopqk7T9ABObH5s4eUYJZ5uSf4aCRnmM36tX1WRSwLt1nBJlzsA89XnrOFb5KLXoxew5lgnIyXIAMvQ3ZCESZbg_cPo5qSw5Mmc-mfD0L0.3ia2Cw6QnuiNxm_nmrFQHuzZyspGeXQSsXKsWXNsGVA
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
@@ -647,36 +621,21 @@ https://cdn4.mjunoon.tv:8087/streamtest/84M/chunks.m3u8
 # 🏆 Islamic
 # ==========================================
 
+#EXTINF:-1 group-title="Islamic" tvg-logo="https://i.ibb.co.com/5gMzQmLm/Islamic.jpg",Islamic TV
+https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/islamictvbd.stream/index.m3u8
+
+#EXTINF:-1 group-title="Islamic" tvg-logo="https://i.ibb.co.com/ynGHYLH9/download.jpg",Peace TV Bangla
+https://dzkyvlfyge.erbvr.com/PeaceTvBangla/tracks-v1a1/mono.m3u8?sid=dyNhNcg1VEi3XupQTz4JtA
+
+#EXTINF:-1 group-title="Islamic" tvg-logo="https://i.ibb.co.com/hJ332kvz/Madani-Tv.jpg",Madani TV
+https://tvsen3.aynaott.com/z24qLsqV/index.m3u8
+
+#EXTINF:-1 group-title="Islamic" tvg-logo="https://i.ibb.co.com/84cYwzVL/Sunnah-Tv.png",Sunnah TV
+http://m.live.net.sa:1935/live/sunnah/chunklist.m3u8
+
 # ==========================================
 # 🏆 Infotainment
 # ==========================================
-
-#EXTINF:-1 group-title="Documentary & Wildlife" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png" ,Animal Planet
-https://drk6xq0vhn.gpcdn.net/hls/animal_plnet_sd_720/index.m3u8
-
-#EXTINF:-1group-title="Documentary & Wildlife" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_eeb6d70d6636b0f7b2250ad2bf1f6358_goplay_discovery_hd.png",Discovery HD
-https://drk6xq0vhn.gpcdn.net/hls/discovery_hd.m3u8
-
-#EXTINF:-1 group-title="Documentary & Wildlife" tvg-logo="https://assets-prod.services.toffeelive.com/KS6x-JQBv9knK3AHwDZy/posters/6594d216-aaca-4eee-b6f5-bbc6b80feb15.webp",Discovery Pakistan
-https://livecdn.live247stream.com/discoverpakistan/web/playlist.m3u8
-
-#EXTINF:-1 group-title="Documentary & Wildlife" tvg-logo="https://i.ibb.co.com/yF8cbnXj/images-4.jpg",Wild Fox Hindi
-https://bamusa-naturetime-emea-eng-rakuten.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 group-title="Documentary & Wildlife"-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4ZQWcPxt5kC7VHUHvcGN5is8XySLDC5RFpVKcctUgHw&s=10",Real Wild
-https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00426-littledotstudio-realwild-tcl/playlist.m3u8
-
-#EXTINF:-1 group-title="Documentary & Wildlife" tvg-logo="https://assets-prod.services.toffeelive.com/AS6s-JQBv9knK3AHDTZb/posters/eab8fd0f-9351-464c-b45e-332f38b49f4b.webp",Discovery Science
-https://drk6xq0vhn.gpcdn.net/hls/discovery_science_720/index.m3u8
-
-#EXTINF:-1 group-title="Documentary & Wildlife" tvg-logo="https://i.postimg.cc/qvhngJ1Z/National-Geography.jpg",NAT GEO WILD HD
-http://dvltv.cc:80/play/JvsXz_cArojddiYVPA_CZU5hEmrO2wJbeGXGNSnXx78/ts
-
-#EXTINF:-1 group-title="Documentary & Wildlife" tvg-logo="https://bbcearth.ca/wp-content/uploads/2024/02/BBCEarth_Logo-1.png",BBC Earth [Backup 1]
-https://amg00793-amg00793c6-xumo-us-2669.playouts.now.amagi.tv/BBCStudios-BBCEarthA-hls/playlist.m3u8
-
-#EXTINF:-1 group-title="Documentary & Wildlife" tvg-name="Investigation Discovery" tvg-logo="https://dtil.tmsimg.com/assets/s157811_ld_h15_aa.png?lock=720x540",Investigation Discovery
-https://drk6xq0vhn.gpcdn.net/hls/id_hd_720/index.m3u8
 
 # ==========================================
 # 🎬 Hindi Movies
