@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-28 14:00:42 UTC
+# Auto-Updated via Actions at: 2026-12-28 14:05:34 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -40,7 +40,17 @@ https://live.msnetworks.net/a-sports/master.m3u8
 https://in-mc-vod.fancode.com/mumbai/4251129_english_hls_cef01bc31766200_1ta-di_h264/index.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",🔥 South Africa vs England - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=R9qcG_vOhZQ8eI85L0u--pRWbffPx6HebHE2kayjcxsilsWVQIORx3avtQKxRmUnlzIqT7uguM4sAKC0CnN7BExzLOpCp3yJMv0oJGNRVKb_hfaxrMlJI_JsQUaGedujovaBEEV6EyyHndMZbP4KTYCp6XTGAap3pvv20on1hxA6QnJ5uUd_hd5zl519pCTuQ_mgg8Q9pI2VArzGV_Qq2pkhWP65boheZzERmBNHSGVLBqE0tnowI4Orc0HhzS4aHWnxotH_TSl6IoB2jKWaEKSYAEu4Mx3eoUxqFnifCGSvtYKOag8GetUBaH8s8gPPJoENxIVa5lgp0AP0fDSjhficZez9Wuec-9d7OY3DAwAlDFQIe0deItniQkNGkSt25lMzD2zWJqo7Z-1flzsvow.X-3TLRny1Tv3_aDWM_NZnmpd4QvBoLmirN8O2ppJOLU
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=y9bfb9vUnscTFtMYdFlxXqVejAPHwYfSQssDIsVxJq1XtaHm4RsVbHPuQ1i3nNY0Y3iNczvZxIdjfeVxnQ8QFestM76hLyTsFFtDDfkWqiwphPvichUCjGVr6iplek5NLZ6-wcGfe2DZAMx-0tXkuueV4n8r6cVOWpFUX3uTEpS6-KTHQo7qmBCSJdvCa9hWecX0_CZQAuxmmjnWqvcJE74bs2mw90fEGnRGPtHgn9nn6UReEvx--fz7IPcwu2Xsg_F62cGeBsxnPfcNbQ__KewgoXAL1W8Q786z5pEaw96OCRjHgs-Wwu67HrOQpv6B8OnJt-BkCFCFZugcw1Xyf5x-McwtzS3_01lHfVeX_KNhGcjyfT_sED6sEqxa5s9Bjci8tU4ORfNa34ZygfDkEA.P8O1-gpQZEzq1OJhSGIaDDaF-iEL8Aqd8NWDcZa9m_U
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - DAZN EN AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=97ac4ae5ae2c95cf429cb1a9079d8182:01660c78436d3f312b5135d4d047797b
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/zdmcwzr1bf/out/v1/e46d0a72f99b48dea36740bf59daf69d/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - DAZN DE AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=8e7d6fd192ce0722e0633a960312f42d:3d157d6d265be87d0b1b2869c9f10bfb
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/lhksnspzul/out/v1/213c7cc9859f47d186a38ad6dc59c719/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - SPORT 1 DE AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -53,7 +63,7 @@ https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd
 https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=iuD5NLmdM5RwcNNL0T6Gi2mroAcIb8ZSvlCWbW0V5ONgslslp-CfKj7_f1H3GbJWb_9evT0OlwbpGscIQVBFm9LzibhfHCRML75LNaI2V5_PGcOzvji48gd8izObtAPAKl8Q2PNoUt1mqogBmRekDr4ZCGrUgVesx2cvGxUwHiRo6meqrvqgKUA7gWrx2vASWeSY77rKiDVzXrj7eXJBNpjANttE8tA_4bElPtHBFmPwSScdegcC1V7x-e-0pDPdFCMvgog13e9EMO5AaMg8Y2zPCYp971a3LJd9RYeWcC6XtrV3IOT9waPtktHn1smq1H4AJ8fqYu48MGHNQQ4j0Fj7eE2vj1c1Ppl8h0Z_gDJVw_pgzlc5xUjzVNkuobuVNy8RZjd8OqCM1t_NJy2VdA.sveOtta7Fh-9rr1puS9bXODojMjP0b5lW5AV_Wynhvs
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=U0DC_2guC5C7RP6-Drm2Xy6f4m9xIz1Ob17iaZoY5LL98mYP1Px52YcuOxOrP7p-QolFOfOSnr2ttSNIIvMnJ7R51K9YtFQX9B4krz0qlWNTNmH9iRtuIykHJmWpnbXbop9SGBHfUnQi7KXHoaAB9IhF1ReSZ93G06YMgdOCFYuDIeDSy783eVUqjo966cBJyf51WdSwLiKmRshYIZFJg88h5z0QvGZuIqWezHjDzwZZn5iHkCtX0ycXK0Bp2kXMw6T7vrn9qpznSFQBDoAxY4bKY6FqfK6yTIVeCKz2H9X_pF4jj3cSID38QugQfeA6788tlARy53IsBM7DK9AsVsS7-W450er71j1tkd3ertCrJVEo0bZUgVAVznI-Q7wgrgSFxUbLNRlILxW4yh9H2A.LpUjhAAe3mpKfPW5xZKH5AlXTMYxjoSqmVi0DfyEBtw
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
