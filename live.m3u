@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-29 15:35:28 UTC
+# Auto-Updated via Actions at: 2026-12-29 15:40:31 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -26,7 +26,20 @@ https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd
 https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=HQP0IoyxAiH4w7yjdtZ8ncYZ2BSKAw46r11ExCR-gNInooaDRaHmaBbh6pCk0qQyPaNM6bu-1SXjiefxifct2gRWQnYK8Ny00BPUD-XYpg4-xQzD6yTD7FuoswfgxL36SMdWVkWPoJUSQ5enmUdWjyIB0uJhhQFK5WH9Bo-gu1CzThqDZfm2jz1xdh1UOFdD0YY_oX1h6XgCqqAHMlzlajMbirVkX442qipvKIAVDtpmGwoIiTuQD4qmBBHTF1gQ29DUGWhhDgGVNHU1t6GWWdwfguSnPARLcRdtytfhR146AAWTlukMqaVBw67Gw8DTuvkPJPiFsW-h3-ipscWJA2VkuZwVzp07WbPmH5sQ_FWWUGCfSo--Lpb1b30lIEdYKtLstpE_BYW9BIT1oMa-6w.T4ilpu4vIhiiTbssX8nsm-Ac5KPc3TvU9ehm_tWsrK4
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=e13nP6ACCqZC1ogXJ3VFCy2dtoLuXff5DrysAw4zQSYkN5Jg3Jpv865yZIvQ52pynO135OBsHcBAWoxUsLRGGKwrcFqQnIttrxDG4mq68N3syBuXEDdk_wcE7dIchYzWqfkmX4LUkQ9l9D4MBt4FZ9EpDTUzKu-M3C6iKJRGsLzg0WqxSv8dCt95Gal5XTMdcHNFDDtpZhHsdPJ0mh5DwaC_KvhJIwr2auz3H4OXGbEiGQAZIjF1iC9tqMxE7Vgb80erRDt727xy3S5mD5BoGyV0zaTuEjiLdMO-4g5nf5Nv5VbhcUs1M-PtInVDGv0DQxWxs3UBxqmhVmjjKFyEEVRhMGPdyGwGVyXWbtXyeXcz5nnq71hQYYiuBkFFh8ENrzg-bsFlS3410otjPnqMfA.RuwOHG_El9LSJ8Y2CgujOIeQ_mcFyuVOUe3qtzNy3Sk
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",🔥 Khor Fakkan vs Al-Ittihad Kalba - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel23/off-tvc?is_off_add=false
+https://live1080.nyxelledgepipeline.com/live/channel23.flv
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",🔥 Khor Fakkan vs Al-Ittihad Kalba - HD STREAM [BK[
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:http-referrer=https://gavang33.live
+https://live2.zktsva.app/live/931452.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",🔥 Khor Fakkan vs Al-Ittihad Kalba - SD STREAM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=oeVEEGwQXxy4EGU4HiwU-leG6rYXycIohXLsmJPw7Fr6r7t0qUS7FtGUKJs3579BwUkqvAQwqkZcdgyNfAwSN8_ugM9gB70Sp-AhRvSNg7zhjIp-j-97EwGWJnAOE6Bc18fy_GNradGjEPCrN7wMJn54vYRhHXGb3E9GLk4jxdXbyXMKezRwew2_PZ785PYyK4MqgYBtAEkd6GlpEj7t1A786iJQ_Et8Oc9ktyw4R93vjWioNvLeqCr7-bbWr_3ha_JzO7TjjuVKFweIn6SqJ-I1EgeOuv0dl-nb0v_KST_ozC4uYhHFZolrQ0p4Rr88lng3tV2QWxaUiZu6lZ-18ZWdmU0S1uoa1CTF3xq-LWog2xyEQY3iRCWX3drHlLtUFlMk9FLHFUbafKdB8F-Z8g._zPka2k2krz6weJdyj7etZLsbpoHO-_49VTDZOlpbR0
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/808/image/dark",🔥 Tala'ea El-Gaish vs Cleopatra FC - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -39,10 +52,10 @@ https://live1080.nyxelledgepipeline.com/live/channel5.flv
 https://live2.zktsva.app/live/432017.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/808/image/dark",🔥 Tala'ea El-Gaish vs Cleopatra FC - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=K3eBRa7a0x3fgmx_AUQfynfve0yLD7RVtItzJkEXRehpeO_MvqrNw_QpI3uIFXEsvfIRzh055OVHYQQAEyUFv-86Hqvsf2olxUPH0RJKf6F0WYhTubA4ZfTBHqIMvEydgKy4yDCIMzoq17JlnwAPCiuqMuDxVb3i6q-R-shENXDVgQXxfYfeaKFuMmjxM4soBo4WTLXyk1edReX6k8jaU9-v68OiPgLOX1oi17rLnM2LvDMVo6PIKRJBMfm9m1xzmTRvrzOCPsf7yemTH-xRS1DzemsguGeUvxMtjXnpMelDsrrSA8XXQhrpGgQSexXC8QE6AO2MbPhGV0V5PNBZowNWzO4lhEXqtu70UixM6IsFD1a9CqdorCYqVwn9XHtmLnk61O8rWArHszOOfb_ZIQ.rhhhlF_phBQpBVZMpHpta7IafGzvwiEKCB-pwcnv5B0
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=tNRums7ROeucmm3iOh3bDV9p68qrKFRLAsfxtHdwzxqfaLxQHga9mW_cq9Bz4ZVteaQAou_e2AelfmBkBo1nGAGa_6OwWnfqojt4KLMpP6EWHo2fZmWOumpBacn9yQiGSrINeK8AYY_Hs7G8_xEBTuaVmAfhH0MLGQw-KxQdfHBt8lcYO2bm4MdLQDHGzqJt7o47ZHXvY_CO4GVOlScJ37UPf4AkbsEaq9hrS-FSdGwG4yT4tbbNJAsPKGPHeHRpwHPD8bOo8_2i_Ewon7r87LUY10e-vEPf0zDd5n7AZszpLsVMWhh7scSL-ST1ZMGzFHunK2L_KF2dzTz-JwRdqYCDTD-t_BL-NRII2ajd5pl8b7WigE-KYksr9ESXM8Dar7z9_3Qd64_uDUTtXK5MTA.SelEb63uApiCw7ouriae8bE1cIfCLEb4uAxPFNahMsg
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/808/image/dark",🔥 Wadi Degla vs Asyut Petroleum - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=-APF9T7oDbX7F_lQig-eFu3cGcbwdwrxWIaKvm7CmDNdCQ-uRCJK1SVxmdcn9RAtkMbxGR08F7Xw7Y6gfCsZrh-6mXejEAlzKhCGvAqSiGI0bO5-vbxHAFvq0NuCrz5uKEN3TXWOQwm6QYE8oCE-KgFHr3q1NE76ZTnnxq-jeCyqxTuXvRHSDMDoi5nZZmI7SH1-pUAtGhboerkjt_V6IG2kWv8jZT5LuMr2VUIXKdunYqivJq6EtuvO0Lcn9zKgBbHeLQ3HZoVrXVPjvr27cQSLo8lWXtpt3dUPUEiksDjxSUuvyXqfrOnSfetV1LLBwL4Cuzu4IaDhPGJxJ2mP-zgNlNQ5agUEMxQY_WtheEoEHYulmjIOpIZSx1DolXC4vnwMldN3roUPwHYpkXQJCQ.36VpnqNwzwQhKKy5uz8MiPLJA5BJWNCNiPM4UJoAI90
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=pPtzALzM2-d9-LrLwk_Iar_Py2vKXX-K1K9z3Q0c3zS1JSbD1m-maTy7l8YUH-vaVyIjjWysqbvn6v1X1iCSsKIpMDO6Ovq5n3pYJniCnoQ5oqzbraZW32DYE5vEJP2O3oDXCdGS4fZTNFLJ5DBJcoCxeic2EVR7lhi8Av9SauZub7i0EQ6oNeJfSZ16kHwnVUxd-65xKqOEY5_IgWkArTeDZ9lUng7rXKOsggjPbHuWUgyKEJjQalGZN6dv2zk_6dQ00txyOEM1cNp-Kxu82geY0AtviIPEWbBKFW29vI0PnDy4CDn8RZbJWN390ZiRaEVwOczUWidOFKLbxjXEoDis_Ih3my7GaOCanslvaaQJ9IbiSm4CrltM1JaiCj8qx4N5v8AFKX_-TSnXG3sDrQ.pCMW4r9sGI4wSneIjU14ulOfj0LPjXpcGUjrMu46hyA
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/808/image/dark",🔥 Wadi Degla vs Asyut Petroleum - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -53,17 +66,16 @@ https://live1080.nyxelledgepipeline.com/live/channel15.flv
 #EXTVLCOPT:http-referrer=https://player.on7z.com/
 https://live.vivo155.com/live/sd-1-4614783.m3u8?txSecret=9224c652f0214f45b550846a218ea0f3&txTime=6B33E5B0
 
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",🔥 Al-Wahda FC vs Al-Jazira - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel37/off-tvc?is_off_add=false
+https://live1.zelvarmediatransit.com/live/channel37.flv?wsSecret=d22179976ed7e30c008415d1cd230172&wsABSTime=1798590774
+
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
 # ==========================================
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="",--- UPCOMING MATCHES ---
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",⏳ Al-Wahda FC vs Al-Jazira [UAE Pro League] (29 Dec 2026 - 09:40 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",⏳ Khor Fakkan vs Al-Ittihad Kalba [UAE Pro League] (29 Dec 2026 - 09:40 PM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",⏳ Al-Ain vs Ajman [UAE Pro League] (29 Dec 2026 - 09:45 PM BD)
