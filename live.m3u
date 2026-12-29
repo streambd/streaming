@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-29 19:05:28 UTC
+# Auto-Updated via Actions at: 2026-12-29 19:10:34 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -68,7 +68,30 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zavlpgt2tt/out/v1
 https://rrty-sound.hunbiad.cn/rrty/sd-1-4563791_gqzm.m3u8?auth_key=1798569961-0-0-aef95ab2ba943447f5b490868dfa3f05&token=529a3ea751297bf4&device=4&platform=rrty
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",🔥 Wrexham vs Blackburn Rovers - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=K00OD8jWMeLNmzagIqoez7LZvgXRA0FXFqwhYEwKOmwC0N0WHl9_-qFKXNKsJ5fx5dBKUXwErWAC5z_wG1MM6hOj6Wo-gKRC0j6MLs7SMst98exqv-10whv3mcWAHDrKcf-Xti-hhGOpCLNApWwxmtRuhinx5F85D2Sr1gkP4b82Tqr3gT02Y79TUsuObr0hxSxB4xZ5S9FNRUvqodyxeltHZX15a0jBRduLkz29FonEXJeczGXOBKY8lVzAnp5NnjtihJRjGadkaTzWTnMEKFDDJDaORhgJf-CIKCIj5FLDUjzpiUBTS5qV0r6AWpMHZZdQzpiVBRcMbNxHPrhbWMRdWqXbdxZ_4oBPru_LbFZUqJiAaToSV4jThgUsecDrER8g36qe0-5CzCoTnGNbXw.f5KwdkLI2D9SGo2xruGnFbMIkpdgB28mAgYWbkZcduc
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=peua3g3FuOKykTwPX9g_3Hz1x8U16AsRibzLgyDl9b_UZ-6-pz_4y__ufD5jC013gzq9uX6wTpBOkKuUHJGgPaJFhg-_3WeXnxIJtVjJXXUGRKhrF2wSBBLk3i44gi6k0_m1Ov5tai35vtBU2hqYKfPkTnW0EDLTnyTUpIDnRlwgN62NDUzYGiUFuAwEkxk2tZIk2jyfyDtGgRrY2TwsOR843sOtIpbLB38k7Bn3DHX-0VggsUYFGqOmUziYvOHqU-sdOzjNUFK95t2ap5oViRbXIjZyX4qf2-sbPfw4GflyeT69Ww2pmENkyI9gm4iT9AdS-DsVOlZ1LN2XKwV4n2uLOsuwt2TWIKJsSVBncR0sF9SLToVrDZIY7Ikx7rk2W_eANCztl1pJBZnAsU_TTg.eDGhJbCrHzDhbvhLfw3IxVGmKKEY2IkDWOt4Gg_OdFk
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - DAZN EN AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=87834ab43ce8792e9b4dddd20d8c2c04:0929c683fc7479098ef2fc67b227d078
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/makkz6jtvf/out/v1/30c92491963d4647a4c7771bd4356968/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - DAZN DE AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=063b570960ab411f2b1bad1d26920cab:019bb7dedd75df049b3326b19992f074
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/wdsuxcviqy/out/v1/29884726812e4165a4f0835e76ec679b/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - SPORT 1 DE AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=98f2ab49605f0469a4b97de40277fca0:7ed06b6908edc372f2cb8ef2df2615d0
+https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - NOVA SPORT CZ AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
+https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - SD STREAM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=031yGEEmDoHY94nZLqx3AerlT3RcvPhmY9B7kb_42-YXmxwavMA6aQ2y3jTf1ef51twc3-gThDb7lrp2BEx-UwbBeCGMB3IKxfZXgi1EPd-IQp1bEovdmpD3PucAv2U1xDKXYhs8_mDL_lwUNascgz1jfqRmv8AEBRA6n_UnkQj9LSJgw5GQrygyeHbU1RKTd9x6eo-WGLPuommA26KhlmB53Bp0uBLwmqm9ec3XlNUbimAObFquz12uwGiy2QDwGMuVQ3IOyJAQ9HTyhNk_AgTs2VNH12rAIyncTVrb7ujW13vo85Ub62sJMFh9a19hZEwfYi8CapHzqt_a5V7IwQn0t86AXNww22V_GG9CyPm0OcZaJAyEtqCSisrVtZiZswujHKwEJomZQXKqhxUNiw.6OfiUuke4Sbi-SMqwtoLCR-bKCDgEPeMdT_KfYcK1JQ
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",🔥 Casa Pia vs Famalicão - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -85,7 +108,7 @@ https://live.vivo155.com/live/sd-1-4578286.m3u8?txSecret=dc9da776af04f26c4070ce1
 https://live2.zktsva.app/live/303098.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",🔥 Casa Pia vs Famalicão - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=iMNQj4j8K9WIxoRVicPQKaYR7ZRtxj3AleE-dVwl9LOACKvkWDgVjmcBN3y6S9mUHagWsgz5B-QIN77-WEYgZmZ8eysx4L_mvKG3fzMNOVQPfbNCpXzaMqDbxP8JG2UoQ0dwqMpaD63Z2_GmoskmPH3anGAy8mw4fyKjW8ShEz0Z6142zEiyaSPye2rqLh7VHU5_HLT4WGflnyM-wNOFAPtiQlmsjh_e4zI-kPNkXiB0UIvJlqmGHhYgAPZ7bM2_NZasYWeM28qlORstUeu2P0sj9et1haDZFyOPSZ_pO-MLgA-OAdC7hR4r-DJ-YvT5bKyzzEUZQ6Nm7nucex44R4CQYFOac6dqhxi9aISCEVnRE4B0T7x0eLkZYcjQDKzPblUrfo7cnHUQ8OiSX9KcFg.4tFDiSXphkwvRBKRetJw021Ay0FkIiivGpP2QEVT6n4
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=AfuZ9kgqF5hd0UgN5Qeg2Sauw3zccx0TAw5sRKCDixe6p5S1YtXKy88hdE7Us2SPRDd6tZEglpHNiLpwSX7pLwRYlEy44-R_klLY0YHeOQlOgJ7GV8hk-LJLCX8wbvZKi2nCTcDu9KI34Sg44G0-4w430-KJYnUW91Hf7IRHE3NnsWOOrKGwuJ_8ISL0vAKdAP4sHNEQK4WtiRPTx_UScPjVlyI1d4-vbEBytV3_qB5fs8WVE6PeJmWo-eJi-O4VEIIeAcCn3PRvV44kQHyAgI9zISCGRaak8TQ1AjxMREsuvi2-QX4DjpNTad7wnKLNZoUAP4GH7-GuXguhebO5WHB-nLCb5ciY2E6OtxrVHGPprqXmgqnChZn7TMQ0oQffh22ILNoZkjwQ0XvbBPaBdw.xE72vfuC6HDI21saw4e1IjuL_AxAUdGa5vuoMMzL-nQ
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",🔥 Casa Pia vs Famalicão - SERVER 1
 #EXTVLCOPT:http-referrer=https://player.on7z.com/
@@ -127,21 +150,21 @@ https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/nc3sxrc7dw/out/v1
 https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/wboogj1kud/out/v1/59e8a7cb020d46858acbc8053bcf239d/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://s3.eu-central-1.amazonaws.com/rausgegangen/StdikrrxRqCvjj0YFms5_oktoktagon-symbolfullcolorbila.png",🔥 JOTKO vs MURADOV - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=rciRyUZG9hl-w_JXsRnhxrkwLPjMTwX7CX7deFYOXeQulHWygkNTnhQhH9GypYCSkWsPqkqpjtCRV6cjV8wWOskvQ8vaVXuEg3RgabmPgjgfapD0Ia99_QTS31rjmApp8g8OlM5uqx37JaZeW_sZIYrhRRZLHnJYrDrTcWQ8VAtWnr8HvZtj_WTnllAhgnB_rBwnCHIYitV-IHsML6RCxSK0CHdDeDcHiOuFypHxEDe9g6VrLidqZiqfD1YX0h-ugSgmsHrh5uZ3KIZPLVwVnKXANCsYKxUXhOvlyv4O0JfHpJvcwzZRGcpqauofwmWUwMJIZYSKyBcGj_aTmLDR3N3lakr6ddVgIA1r-AlYOgRGiN7aT5-LTEDHjl4KT71zfDE_5bLwpkhzjl6DSChG4g.FqU2PmtCQF9o3PXRGMAqCgUVQxaK4RcP6YJdeUtLjLA
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=00i8qXSlD15sl8iGGgjyTdFPcV5zTISvRAehuOAk8skG966OavcRuhEsy_qZXrnJYzEdXaMmRfhYTcIyNPVzrYspCbBipHbTmOMNA-RVN62GzqQWRiR6A2n0Z4WQGqRboTsxdmKUzXmWoJgWc6WaOPbeHE5mNbKA6LVNR83L2_Uc_6z2RGcLJ3cbsQoRNDg3LlfeO-RWc-6ybW03f2dr0xNqFDe1FM6k9LMuBCeqyLY8yVq7dZLkS9qCzygU0aYpp6eP5zJKkpqCPu8LPLEgWgdYtrDUha2TDZXwANnjDZmO_ijsmqU4I_QiqTuqpdcRTvbeuN_yeIWdvbMPtIgF_L6w2THnxa5gZjpADFue5DTVVFDWnOPWrQ4BOYzx8H1GwGjGtN8RVJ6CddNz6VRqdw.UV_caBtpfGs9FF1H3lw03uY1KFIRwSdaBQCEsX_DJnk
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://s3.eu-central-1.amazonaws.com/rausgegangen/StdikrrxRqCvjj0YFms5_oktoktagon-symbolfullcolorbila.png",🔥 JOTKO vs MURADOV - SD SERVER
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=6Ih0XYtqnMPgxje21pJzKDeh9ozPt7kIt3aPjj-UWcL5LPkpu5Nbp8uiOVQoPBAjvFZRvPp7D2QzmQIfprAT8BWoRIBy0Cp9zaYbdZRxafQv2_Sx5HfcuTGZL1i46qfG2pSNII_4qsVMT0n9wZ25068EHL6wrdzSKRRLf0oi_2OKdzU_0X2N8tmJwODtK8fhDuBCBHjmCHxPqPQjAsUKedG1mCL1FwVvnkdE5E6PzD4.7dl_wlldOiLl3Yqr0pHhNM5kwDACi89lbRlDznt1lUA
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=umgw_35oKdfSVuz3pCLHlOAEskNSFS0vNptScNrppWGmOIlY_JCBde79Rlk14wDCEb8meqmVvV8NlmWsOExSQIghPXefqFmm1eY_DwNutE6-bJFtTAw-tG_6dDTEvkX-wwzUWn94P1aa9DkTBCXxjMuE2s3iqge9LpzWD7HEJqcqm7Ta8f_KqIZdXkXPE-svhtOyjFgGAJHb2LQOqIcWDyhjHjuPfbOnvuy2ynR8Tys.nNXMNZLZQK3ec5w3bMWhqQTpobiCFrFHvgEKBb6WZAk
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",🔥 Hapoel Tel-Aviv vs Maccabi Tel Aviv - Live TV Live
 #EXTVLCOPT:http-referrer=https://player.on7z.com/
 https://live.vivo155.com/live/sd-2-3926623.m3u8?txSecret=b2f0d4129f9ae61085409d122642b20f&txTime=6B3411CD
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",🔥 Hapoel Tel-Aviv vs Maccabi Tel Aviv - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=btkvffvpZ7g5WYVH-99OYSpFHjpTH3rvM_tMHBPjp_rM6QpczqOETx7cULtq_KfSH6OLMuIlLllo9Q0Es_Jhn7pLO6woLCqk5G-IezoeEbArjxcJZ0tqPm0t-A0F-TSbxnOjSmC0tH3LF0nQoGm7xiXklTtKQX0kDl2xdsr9sZtNx5aIg2f0t_Z1glfVnrRUqKENJ50dDmp_T1aRbyAtnzNewxvCo_fmylSS5QtEK5sLfvMwb5tf_6ypfflNVy_ZJ6uyzyKAxSrJsxeReUjmnz9MnCvLu5PGULE5TZoM4N2qrqAz_xNlJ0gcvcGODq-_SQnPjEs4j5i5ycvzC0dwR8rq6qU5OwyrscvmtNilyK1FDlSFZg74IGq0BfpsBPhwEdc2FWhtky6oQxlpm6Us-g.zrAAo4oN-BUeHEskEjudHzCYKjMloGbZIjl0G8Uz8Fc
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=VBtrKFhuSpMvuqpo4v4HlufU47tPXUDo6LsXcKe7WtQXr6r9LKEEns7fns3xbciMWanDZ7BuWKoSqTDijfdyxaz6eQaaeSq3RPL4-O_8mo54gmwj2sVvPKcHflxVoN-u4syF-_UQZ96BP1XCRV1bJqjWPICJ7BYdLpuUd2eFOF6oeYUmGCbYY3m4MRHQqyoLD1jeT84IIL7zdcdx8cYVmv0KEgd-amyxL2rQWvjihLujJhsnLnaizXPc9ksp6w8TRFSovOeayoWb0e8qRTVbyHsKpETlwXyAkLHO68lvCzbgG96dXd8pM6A7OmPCpkoFQa8v06XXtdr-IchgIBPDRyQyQdAuXIEm4Wh3U1R8RHTVvnUPiFALQiaX1XLkXaViD3I1bYai0lJhRNRf1rZuAg.klT5kotklup8dSFKrx9Dps-fnkOa6-F2L19HQ0-RU0Y
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",🔥 Hapoel Tel-Aviv vs Maccabi Tel Aviv - SERVER 1
 #EXTVLCOPT:http-referrer=https://player.on7z.com/
-https://live.vivo155.com/live/sd-2-3926623.m3u8?txSecret=73fc5370778cfe9d9a71c15a20df23d7&txTime=6B340B6D
+https://live.vivo155.com/live/sd-2-3926623.m3u8?txSecret=bee9f5b8370db77c657e1024ce6efa7e&txTime=6B341989
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",🔥 Fenerbahçe Tarfin vs Panathinaikos BC - D SPORTS+ AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
