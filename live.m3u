@@ -1,69 +1,9 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-29 04:40:30 UTC
+# Auto-Updated via Actions at: 2026-12-29 04:45:26 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Detroit Lions vs New York Giants - ESPN MNF (Multi-Audio)
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d563deb8534f042cf3e61e91ac13d199:e4f0979bd5c59bca453ae95d86cc8be8
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/4mq3futqw3/out/v1/4a998517421e43f583fb22991d68a5d1/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Detroit Lions vs New York Giants - TSN SPORTS - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Detroit Lions vs New York Giants - SKY TOP EVENT
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Detroit Lions vs New York Giants - TSN 4 SPORTS FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Detroit Lions vs New York Giants - ESPN DEPORTES FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7
-https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Detroit Lions vs New York Giants - ESPNMNF HD
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
-https://chatgpt.hereisman.net/playlist/63583/load-playlist-multi?&.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Detroit Lions vs New York Giants - PatMcAfee Live HD
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
-https://chatgpt.hereisman.net/playlist/63584/load-playlist-multi?&.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Detroit Lions vs New York Giants - SERVER 1 HD
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
-https://chatgpt.hereisman.net/playlist/63555/load-playlist-multi?&.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Detroit Lions vs New York Giants - SERVER 2 HD
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
-https://chatgpt.hereisman.net/playlist/63553/load-playlist-multi?&.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Detroit Lions vs New York Giants - SERVER 3 HD
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
-https://chatgpt.hereisman.net/playlist/63554/load-playlist-multi?&.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Detroit Lions vs New York Giants - FHD QUALITY
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
-https://live-ng.kinescopecdn.net/284117b9-a0e1-48a5-a4fa-6f592579c89a/master.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Detroit Lions vs New York Giants - HD QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=dVKvx6NobnejyuuUlj8BXD1yi0GLNDAwEh9ge6J2rdEEih1bjwRs-2X0t4K9B3gwp4H9umaXsosnYyQiV67wWsEQH4JQInYtIpBWb3q45X1WcOSLZRek3aK7hb-yCXxgD2duksDkJ_B_rLH-RGsqoDIthJkmKGDZ1EnO-V7eUMxztsFhbhKhG6O6gt4nz-BqrZbrkvoQ82szMLmKi7qyqCGv6r_XRjWknmb9kGQeXQUO2pn2TD4rR9olaM4yJR7xAvX00OGJca-PndaRZgtBmENcD21rMRXnclOshDIx9EnO_4y15k-NhuH41Tby4EsvYlj_To4VFX5lXEg2NOmQGYF9V0U4DBbr8H7wsitUQMrgHugwfxi_A9PXdijpvReI1ybgkuXL_KrJGYuECC0Hmw.5JUJP8mUReZAeirQzrPqNv4rbMSZwu5SmqC8V8KNUXM
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Detroit Lions vs New York Giants - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=yxMF6e3qulGnBrt8AP0LFMk1yNMaEDEPAYQYr4BManjAXXi4w9G_61_isd4rH-AT9s40wvDJKTcYF6-OfZ1bpWe2WHd5FzTNbCTVsJa_AUmxuBRvDoeoH3keGd0uV73SCpO6B3e4bHRsx4Ge6NjUKixzIyhhsJnZ2PGhmaoKrNREgHTybU0wrsPRcMhTngSDb-yDv8QOa9T4yYQze_HiSRylUpX6MXVBzSVTKWq-l0_Qs6QHA08rWCqEDrmIyZVldqV3-HEIuP3dQJzM3PaD7UTSMKkZ92rqIR5JJn2b4W2prd53c4xb6wA-wLNWaiL-voxOqC2Mpa2U0SqU7vU19MGILCfbyWho4R6kvmxvcx2LATTfihFbB-JQNrspK3OJUZh-uoddhXGM2_ZAoTIAUQ.P7E7TSR2HTZomVaB33-8DzPoTwORG5-ZYN0riZZMgF8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",🔥 Australia vs New Zealand - WILLOW
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -104,7 +44,7 @@ https://digitalstream.nba.com/s/q/iq__hvRw8y4ipBEHUCkEnRWX2fgoqyT/rep/playout/de
 https://digitalstream.nba.com/s/q/iq__MS2XawvqTDwcXLXLTuJrrR8WfHG/rep/playout/default/hls-clear/playlist.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Phoenix Suns vs Golden State Warriors - Live TV Live
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=tHt3A4igFK13YyNvx-ty35LbhpMoZYDOsO2cl6McLqOPSHRQbV0daftvraOXAIeqO4CUK-XSjJsTz1lmvheeVHGVgNWkLvvFrwC5WCnGuup5qVSrcZdXKlXVcXPZmPuLJepKn7m0TuZW95_dtFnVWabgkijouuxHhS49ymrXR2R5HPiIXJcKhugzcVNkKEy9zED97eT8__paGr2zpVRrZloaPA1dZqo3qfTMS63yl29gUqp1GkX5eRDJqxLjC533Kg8GEG-4PzGOFFMUoJNlDWTQU4NlKEPSWMWvexgX9R1xKguZkUd8DnByVIS5-96YuXkRDnwTBLBY6OVJR08Dzs93CU9-2GY2zCdjXKxEgVgFqCl_edkG9AT0KOP7hxRMzaKeX9SSwuERc_GPliP6cg.n2rmPjUFCP-J8zbCa7nNQkEdGXH4L5Znd36gAAJUUwU
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=LGIqiNJkbUK1iadq4WjHd8BbTVG2tijjFMY5tDryGjWqlICkAYEDO8rxcj5TLe9OnZvWdptK8p4CMpLfnbbLLadyOZLZYJQnZ63Pv6jjvb5pRUkjXE4WZ5u56YRp8u3leMir2l4GXGnjQOsYmzmUPyDleTpSD8XjsgBjL5L8JV5pXPfzf4P6fWCQZU2Cw_g-1qWPd3pld9FfR6sVGJL7jySGGPYtWZkK7SLHJnd_zW1qb0nolO27f83MKmT9DRhfOkaVvksBIR_wbWK18OGIxJyM6whFNCVQ-HTH6CUA_kJeYk0b_T1unFVMkMBNLmXeXzt5HtiNry21zo28c6tjC4C7E1RUHqLt75guMHKzVxk5mZTA307gvpUX4AxiO1j5IOqyRxuXaYServWPrHih7w.m26iDxDr7_W00YW6ZAR8JFpqBBqBBL7cgUIaINq8H34
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Phoenix Suns vs Golden State Warriors - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -122,7 +62,7 @@ https://chatgpt.hereisman.net/playlist/63588/load-playlist-multi?&.m3u8
 https://live-ng.kinescopecdn.net/5d1cf9e2-7f76-465d-a2a5-846ff2665768/master.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Phoenix Suns vs Golden State Warriors - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=vHL_A8Rc1qNS-QvDDtS9DuEprJpqad3IpK7OubyiF4A4qe02GbrvxGvgyJtt_67yRg3-ftHfBk0WuVoAvVsvSwfHIMTfDhItd5MaWendHe_vgN9jffVLXzpN1Hxje-YivpmFhB-O0GmueomrFcCWs1q5kJ4ktOiFdDB48P8gITduVTkerfv2uJpd3YN_LkDVGETlqq2V1swmtV3Q5Gy_rsFoZ4jZOtJXuaTo_1bvzaAZjzu6_A_yKnY2145JJJdB4WwWy2dc_xw_x3zUMlp9hXP2GQWWLX5V7qrQlRGtOW5Py_aI7972nRzf4kQytHkYhUc_S3XNfenM9EdM5WbQw0QlfRqbnWspeE6qmjGR0Ola42NqULIHsUVDjUhFqM9vGRZXS99iDN9CMRQmTDaGDA.tEmWvMu3MrxTyf6vz1BvVLb-8IsCWg7PTak4q9Mzyy8
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=nsa9o_7w6-ICJhOXn6uDQghbgvyglRourixZfS9bvVUtZTSO34ReTYZ-tjlPzBLLYBROdpRxc2rnT6hdFxhmw2RxjVQ2YLFtqNAeYuf7SJRWqKD_V7W3_TTE--e4viKrOI3Rc9QZZYx8Z0XK8zGo5_BqUj9nvweG5EimJFLSyR1-nXsAvBuM_8HL4dJ5yHd1HIvKJZu53OooDMG01Xkstn1t85O0IJQB-DIpjc5TFb93-L5R9YgQ-qN5Z1xxbBZZXl8tOwDpnxVlxcHAWtUvFMJUq6U75Ssz6pV1RjY7BOOV1c9uD_Qov3pSf5kX0CUlN92hmaIAp2e-0mPlTJTa9MkRP0DpV8U0tW35ilB7yhGXN3aeFUfj8-bugzUuANRqAZteTn1vLtdvzOckqui2Bg.AavdvHLOBLfnjsjEW9eegSJVeyJYYf0qqFM339HmFAE
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Denver Nuggets vs Minnesota Timberwolves - NBC SPORTS AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -135,6 +75,12 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dx5hfbpk7u/out/v1
 #KODIPROP:inputstream.adaptive.license_key=fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Denver Nuggets vs Minnesota Timberwolves - SKY TOP EVENT DE AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Denver Nuggets vs Minnesota Timberwolves - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
