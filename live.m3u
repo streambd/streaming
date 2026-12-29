@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-29 19:30:32 UTC
+# Auto-Updated via Actions at: 2026-12-29 19:35:27 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -44,6 +44,34 @@ https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Sports_HD1_Hindi_BTS/WDVLive/index.m
 #EXTHTTP:{"Cookie": "__hdnea__=st=1798557562~exp=1798579162~acl=/bpk-tv/Star_Sports_HD1_BTS/WDVLive/*~hmac=6fc9967a697a9c1b75a7b04d88eb8c359925a5acdb239f1b6a66ed416eea72b5"}
 https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Sports_HD1_BTS/WDVLive/index.mpd?__hdnea__=st=1798557562~exp=1798579162~acl=/bpk-tv/Star_Sports_HD1_BTS/WDVLive/*~hmac=6fc9967a697a9c1b75a7b04d88eb8c359925a5acdb239f1b6a66ed416eea72b5
 
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Hull City vs Leeds United - FUBO SPORTS - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=fe0866fb28eda8c1061d549ed39ae0c9:2e1d9ace10bb55055a74f8fd4c2fb6b7
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1btnyyt1sh/out/v1/4379e830995b4993a974c6cd682b8b54/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Hull City vs Leeds United - SKY TOP EVENT DE AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Hull City vs Leeds United - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel15/off-tvc?is_off_add=false
+https://live1.zelvarmediatransit.com/live/channel15.flv?wsSecret=d05414737e69f0d5de0720724b203aac&wsABSTime=1798613359
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Hull City vs Leeds United - SD STREAM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558742_gqzm.m3u8?auth_key=1798573223-0-0-fb21a2763e993bb30347bc1e8444e4d2&token=f24c8e9165204faa&device=4&platform=rrty
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Hull City vs Leeds United - BeIN Arabic
+https://21iptv.s3.us-east-1.amazonaws.com/bein2/720p/manifest.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Hull City vs Leeds United - BEIN ARABIC HD
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=pqHZJl3zuIwcLOXPzZ7OCZqjfjXCJhT2ehO72zu87rrh7GRZuarhMxuvXbobeNH9qNivVkjDvEQ1Ci5PBjMsudqyJgCEQRIwELX5c62N_wjyyhcrrMGQWBipjvGIix-SEYg1Z2IzuGElbpa_sLAk2LpfnxRY9whCSPQD293m2XY.Kvbicr-P-pn6PMFUtzgjPoxe-c5miUUBBE1t811HM_0
+
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",🔥 Wrexham vs Blackburn Rovers - BEIN SPORTS EN AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
@@ -72,7 +100,7 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zavlpgt2tt/out/v1
 https://rrty-sound.hunbiad.cn/rrty/sd-1-4563791_gqzm.m3u8?auth_key=1798569961-0-0-aef95ab2ba943447f5b490868dfa3f05&token=529a3ea751297bf4&device=4&platform=rrty
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",🔥 Wrexham vs Blackburn Rovers - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=dBrBA2-e-KVyo46OhRhtHRxg2w9OyU5S06funT4FVq46K-TVvpNjEaBlEWa3_Vyv3lvpabHmNy-gWU8eU95dqxX70ewjYykX_8kLtCrc9Ic4slirvl4zyeojyF8_oy1T65ZKGWcPmiwVDvMarSl0IrpsYwpHyvV8qkS-Dibjf1YD5eyTKV7blLhIXBJKdUo0X_oYpvfqe_bBwlvcgKEr6nGs0BC1Ne1ZQuxeh2lktY2U-QUR-I3HW_Qeh6Fa6VB3bsaxybM66NNc7yYoznqGzyKa0lJkCgJ6W1pvjMvekjODh0lSJ_duKGojbrQzHfvJZW521XAyrZBODyXAlEo3LyZ0zBCn0tuPOHd1F8fCQ0eVjx2jEKJQVmG4UD0aYm4cVF5SDSo7DkS6twERD_LGTA.ir6AXZQRknS_IeVmCqCQuQu_hyuCO-RCn9TMIG4T91M
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=Du0NWL7dGUtNIzoRUSnTvN5HUYEwIXdpVOlCVFN0MOh7qpGLtv7QBtpPc7ZEOx74tpWmIgkgO5kZvisCNESiY5ybeCYhqf6w7Whav9vyssytE88L56F8iFpXc_ULxqGrAZkziaMD8jUrYGiMsjzC3oHf06_jEaww2p4PVlwcCuro_5Ei9XyDCD_Iq8Xu82d2jmZdf1KHxQxbMUGy2rohN1WXrTT0JNGAfMi6VeV8Mdhizk4n1yaNkTNVvVOwwjTj22SQ3-HvAWUEvk-ueZfD0S2LZoXL-tpO59uUHTB-rS0PevQW-dKGwQUGx6exY64003ZVRoU9zy9_X5L46ebunf7q5GWC1DQHblZ13q1VTUteg_OSUeSvAqM5shcYz0D5y3fWhtDIbbl5C4U-BIcRJg.-Jot4O7OkmcwHvgieiIV-c8xLxlF1xc331zRV7yd30c
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Tottenham Hotspur vs Brighton & Hove Albion - FUBO SPORTS AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -92,35 +120,16 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1
 https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558751_gqzm.m3u8?auth_key=1798573223-0-0-264966a80d87b45eb50bba479bc0d2eb&token=f3eee8ada07476ff&device=4&platform=rrty
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Tottenham Hotspur vs Brighton & Hove Albion - LOW SERVER
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=Nu8XrOnNnvjBRT4qtID-eZnzPpxIAC1z2Q9qe8GDmX4E1LAmaDqN6V01I-OuWR9Gh15dxONC6D6jeaP5swLHWPO1j8fvSSsffMlfxcGKm00jvY45_gh4SxZsC2aZp5ZLDtikc_CONBaQvxRoiZ9XDx_BYIiSWlpTORwYlTMlwbEUHDbAgvCB33yo4dNkdRoDJWI9EPa4c2m9h0CoFlcBJg3FY8KbYko6uJAGDX8sJD-KxIODWrqlApex__vrw2eopwbuUjO2qdOTqrucz4tHEwUQGLKFTRMKJpUcD3AAeoqJcITkB5WOWuO2SldYyExKqFLdD02LmazXTNmkypL4de-X2D8yT6q6N41DKbJ_6rci_x19lwZWcn6qVv2BGxuJtMO7cCU3fmxUHBz6HokZpg.Ua078bChrQA5cnt7AENlWiOH-oASXZpq5RTTULHyHlE
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=0RCSpD5I2LQhvVLiP5ZbcRC-mOdOZM0C9AuuOBdaSJ_CgD64ofdZJcHSf0hAUtWD5cFnxkz6rlO84ypIKTIer5HCxF6mZ7Bdv4FQ_7Crvoai3H-MKpmrflMKX7AXu4Rx3ari8kIRc8Ne9L66jo4S8KUJLvKguxMmtvR18qU6C7YnLWZQEILHNiyxpm5iJFs2X4TbRxyjVGCNjgq9AlEXLaUsMV3vI7Bxyq1IoKGSWpiX7eSKr0cZn8UmEvQUCYXAWlOvtXkgUP6ykMf9D02lwg9X6s_S9vSN20n5ausxjh1qd3iFHG4HOsjOij3Xu0KYeMqeqimx41HMRkfEJ4fK4Gd_6hys7FrVfIpTrp5I3pMpTxfuRjbAu6oT7f2O37eLYn9iKE5fwlmrJQPIQCwddQ.qBhHlE_TMdyJjI9FVddedEF--cIvBd-lK16DQoHQ3Ps
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Tottenham Hotspur vs Brighton & Hove Albion - BeIN Arabic HD
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=KdOoGAApn37DdPEfbwMBMVE0ueHLEXOUXqO-Ow_5MnZQDsRafoIydWjm2CJQ1Nfn3WhU7uDI2P4JVsmaqxG7hepSAR5RgveDngspdi2ayvS2BzWkLn_qyKl7XH-oOIGaLCfk7pzqiAum-eCJH5rM8TFADCP0p32qV7IXSy9gFOk.YZjOzx8ULQY6QAdBpJayIYgtBavu9bhm6AXtuNHS614
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Tottenham Hotspur vs Brighton & Hove Albion - FUBO SPORTS
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/t8yiqifbxt/out/v1/c47b141c14d041398b261ebd143aea6d/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Hull City vs Leeds United - FUBO SPORTS - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=fe0866fb28eda8c1061d549ed39ae0c9:2e1d9ace10bb55055a74f8fd4c2fb6b7
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1btnyyt1sh/out/v1/4379e830995b4993a974c6cd682b8b54/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Hull City vs Leeds United - SKY TOP EVENT DE AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Hull City vs Leeds United - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel15/off-tvc?is_off_add=false
-https://live1.zelvarmediatransit.com/live/channel15.flv?wsSecret=d05414737e69f0d5de0720724b203aac&wsABSTime=1798613359
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Hull City vs Leeds United - SD STREAM
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
-https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558742_gqzm.m3u8?auth_key=1798573223-0-0-fb21a2763e993bb30347bc1e8444e4d2&token=f24c8e9165204faa&device=4&platform=rrty
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - DAZN EN AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -143,7 +152,7 @@ https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd
 https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=CFfh5S5HaAo2XD7EojqWn06aSrCpbX35BXeBDZUlV0uzIEzoK9ADDPo5tthMJS0CFLGf5QVKLzEEisWzFDkPOxnM8djyzYLXaLnC7r3nbqek75MEgcnvsfPwR33D0Uc5ZFn451m1IpQgQotE8hRlKoEtHT_frKGF9C0G4kBiXdqtVE2mFIYcZZ4JV4JZBLirCrpq3HqLnSZVrtlrIxIQ6R_prfLfi1aRLpSAIq2kCdeGfJ1eKl0QUZtXiZRa7eClUje7dWxoCu-4rj5y18oI_aDcKJXC-gcRvltJipNbqFOBlgRVJTkkz-JABo_Awv8xxOYwwIQ0liyxEU4x3_eJVRyJOfnf8vKo1nqBOyiGNSB4XWUWdH52kFyCHdH4hFc6MrIu4EKuMwTNrMNzz_cFaA.0uhqo-5c0xb-wnwPcXNF4q3DxOmNDcup1hih_GgYQmo
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=D2eMsYXGkH_ABWxE5F8dd_GHIQj7aCu1TuCkqLEpGm9zFhMq-Cu-EhK8sJdNNSl_6KO-o_ymbxZ3n3QNIIQQCEsA2wB6WNgwsVSzd6AovKjx5s8I-RzEGT0rvfLXa4KXlP3rUWVN8sRtwKO-CLSaAPiTxYjMIm7hVntgbnDu2YxTKX3vyHohPVsODvPtW5Dpbkp1-oN0AQVWyFin9UbLIuMhLIgk3IOXS9UQ2aLfuDwmtWZBoCs9h4qgXzQI2nzod35RAW1UDRxPBNLcx7SiWop86nIWGIQam5HiMiGAxHHk4c7nMvCo7mjAa0eBgbp0XiQDw0IhW7u0-0xDzpdzuP9IALSOtYISmUM7AJDp1ntYR7I4SuW8GwgDoOSt5SaWTfF9QzVUxTbB-TDpcNg9Sg.MOcrzdLDzeg9UYJej6r2CumH2ttZH_5Fw8Hv2hoFbpQ
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",🔥 Casa Pia vs Famalicão - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -160,7 +169,7 @@ https://live.vivo155.com/live/sd-1-4578286.m3u8?txSecret=dc9da776af04f26c4070ce1
 https://live2.zktsva.app/live/303098.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",🔥 Casa Pia vs Famalicão - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=TXc-bQ-nHx4T5n5PnPulMnj2mhnZaGMDBMP3sN7gZ0mOUIL4cunU8YqcWLCWvWC5s98x1QW4ZKU__PD7OnZG24JUYRY1kZ_oIy5hfeKTDtc9zeE0bVV-YgbaBIakBjPyWEgyA0dAgzsFPH-P7z2Xhx4kRAdpT5CQwQhupd_K4Uf-zWnsAP0ubAnYAzUZxyfuQhQmAexfKIXIDy0_q-wtDz1XPCR8eZ1XEcy-IHL3oTWoMxAUPHvrZ45JuDp3Rk2wSM1DuvxqFd6oav3i10uTpx9V18Md9PGkyJlAF3RxyTOVaD5LddaVCOQ_6ZjCPp63hy-1dKu_bxecEBiIGAjt7nj-tnSlaX6yF0sErdGCcoDaQ-Z1-A1PDSLUcILERcO6WpRLmvpCcKtEtuZYW97i-g.WusjWI-Gx9zjH1XnyBBCetoO-dWNNA8QOYjqbFWGpGw
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=Zs83QfG53YcfLAAgF5yl5c6DcGNX9L5kRVNN92Ihk5loODmQ87F2VIKf6mhMtFPea1iE0dC73FfGG9LF4A3ue59241OeZ7xFmD_0SCaggiK1pxA5EjiXWajN3I78m35a4gmovqm_whGMIlAeaTCRhCgd7s-bbV2UUZa_rUlEEqsydGNrh6xBtZlx8fs0OKgl5oHnHNNfUfzJ8LsoLXTjrRsbkewcH9udWIzImAsF3jVXesJsnY0rxjo9ytMgm3I_q3hLHWl32bBOJsgXMJA1zL1V5rtiS0qb_4f2PXWMsKv2b2tThGsac1Kr1sQ2wKoZgaHeeDokbNbsLyEfGeKDVqRBPHSIfgGLOApwWroNTWxNbIP9F71RGJxwypFmdhkqbo0XTPV6hvl5XSbzOBtNgg.zjq5VFaTo88LqcVOoinOWBe30IpB170dW5Eo3yH0VpA
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",🔥 Casa Pia vs Famalicão - SERVER 1
 #EXTVLCOPT:http-referrer=https://player.on7z.com/
@@ -194,7 +203,7 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1
 https://live.vivo155.com/live/sd-2-3926623.m3u8?txSecret=b2f0d4129f9ae61085409d122642b20f&txTime=6B3411CD
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",🔥 Hapoel Tel-Aviv vs Maccabi Tel Aviv - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=Ce8JyDKQWEzuOqETZjsy_HJN15ngxx9iKUP1heEllVg4SCwKOmyuJlD32gxiP4jlzPSpRHvZL9SMRZeCGUfrKLW_Ry365Yn7Y0qQ8nc2uNRFUqSpkYyWKR6XGMGeOChuWBlFekbHdMdrU0j22r0utDJB96VZwkU0zwLBG7xZKNxq07zIed2YyzMQRbDoyHJrl2wHVlEp_t3dQgihdrbbOoR6TH1v9Sh1Agx90iLsNc0lhcHEjBGYCwWnZdHzAL3mYoY2K1fXOOqutjmlw9P3McIFgVO3qeRd4pQW26zsb0lNWH36wXJd3PLrmmv6CUt_VyDXBIqlv1ZxtwMhdIo8mwusFgs0N4N2f-5Nf6a_8qBgH40VUqY8R1tGdrorvRm2Bysr0meby8hLz6KN5mqGvg.wttrkQr5HpSRpbxXph5Tp3yRMBPR5xm6mfzl920OdjQ
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=pxVQHbEY7GUrUfgXrzj3a8ps1sH20pJ9jKfbd50Dr2nlNraSsMHFjEf0ShiXF-DX_csL_wb5ArDJSi-6jf6wn-1uveycbNs1Y0ng4UeRaExCo5vLnKak9v04R7Se3qoK7bp9T_X73U_DHHOeI40yTmHKOM5IhHFCo_jBGr8ALLh9EOzzbkPnyX0XIi4nmMuMCpQXnuiKz-XxDx7wb1D8fBhSckXmn3r6wGM2K7fRvlDlzCShjqLQWZiVyYwQw55YnKg8YhnOT2ByIXPlRXD4xhIACUgwjADSQKQT8lpQjdMDUdklDwAFNmuqLH9OdPXnqGUqo8o0FQAt5D7ZAGliPKu7aBakURGKWfOtqfw15E_VFmoW_rabNPD0snCPgeyLsyZZ7i1CoWm15qUCRXv05g.JW7jdlvDU1L6O93Ud5na4YwAYZUwxHyf2xol-2dzRYg
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",🔥 Hapoel Tel-Aviv vs Maccabi Tel Aviv - SERVER 1
 #EXTVLCOPT:http-referrer=https://player.on7z.com/
@@ -230,7 +239,7 @@ https://chatgpt.hereisman.net/playlist/63598/load-playlist-multi?&.m3u8
 https://live.vivo155.com/live/sd-2-3926525.m3u8?txSecret=f61fc8b6af3605c04276b679df9a927e&txTime=6B341281
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://s3.eu-central-1.amazonaws.com/rausgegangen/StdikrrxRqCvjj0YFms5_oktoktagon-symbolfullcolorbila.png",🔥 JOTKO vs MURADOV - SD SERVER
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=rsk3TuAqDojE8ZOUA2oj3Z5LIFNfulEnmdCGVKdVKmsyfH5fnQiKsjCBnNkZ8vQWFE1DMXHg5HrZjuuW047fsYCpjWIashOIsrJrvkxoRolKlFx713_q445wfTAGU6TTaP-0x0qd4AjygANLTbu2_-3btAB05CXrelVQb_VzlUlk5TzMD7RwkqFcIZo2MBf5IddMlKDLecUHLiXQAiT_OtRN1lVS2afjWaLLjMloaaw.YKbU0fbLLM3L8X73VDuyhLZ2uhtyvxoqAvxppt2OObE
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=g1aa0Wm4PKJca2qUef2HRHdi20_k2r_CQXFm-stFkQMIM3fh89mVS-H2b6tkxnmW78zzj3Kpc_aiAAI5iyEvImSQjWjU7Nobx0jNlvPx0hS0yFdfE1ZNt3buGgRwuT8hfGD60hYpyBRrovCXenmUYft4GZinseD7dd2vkvRemfgb6q6qpJKl8cOFOug4Pl8DAuiyRZSKotZsN1M_0q8yCksfly0OdZc4hSIZYfvMlEM.7820l1H7wKrRPs467TgyVKaipOgNVuqMyJPUdhe5TNA
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
