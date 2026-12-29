@@ -1,9 +1,49 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-29 07:55:23 UTC
+# Auto-Updated via Actions at: 2026-12-29 08:00:37 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",🔥 South Africa vs England - WILLOW - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=551d644ba3f2a7337b1b6d3b742d8f3a:ef8a6564b358704c6f79fd2c3f97de8e
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/nlmibrc3q0/out/v1/51988c898d59478690b6ee815c399b2f/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",🔥 South Africa vs England - FANCODE - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",🔥 South Africa vs England - SKY CRICKET - AQ
+#EXTVLCOPT:http-user-agent=Mozilla
+https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",🔥 South Africa vs England - WILLOW S2 - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=551d644ba3f2a7337b1b6d3b742d8f3a:ef8a6564b358704c6f79fd2c3f97de8e
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/nlmibrc3q0/out/v1/51988c898d59478690b6ee815c399b2f/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",🔥 South Africa vs England - EUROSPORT EN AQ
+https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",🔥 South Africa vs England - TAPMAD - AQ
+https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",🔥 South Africa vs England - A SPORTS HD
+https://live.msnetworks.net/a-sports/master.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",🔥 South Africa vs England - SD STREAM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=L2Wkmn2duRp9aenjpab-IV_fV5nctPsxUDIZtBas44LUEN5N7tM9uihWuHgJZQKvhlMy53LZdZNLl1NA1ijgrT74EbDdzU6M9mmQUUBwZnt2K-YKNOgF-H0XLp6eY7rNxycoFj-qvW9S6bu21qEm2wKFU6bKQg6_X7s6biyJvsK2KXj6fRGIVi1Ar0_g7YtO30IDxWuV1d8ZaHGU5-Vj7J1TyWdumBMzd1ZilId6KfWV1fUEAVRcw1o9cS9fuArbhNn5UPKUVIcnAminC75oNObHYAYxy4atPZxXfYv9tVMVWy6fYmfuQi7dM2S1UQsoZWqJDgIuJXdC72nxIEMHHSDB83-fzYEioZmwSG1SdGM2BfsqZbNn0RJVKqUA2mfAVii12r0oiOnLObBfVwP1UA.oygSk01sl4gnUddZvh52WFQNkBhLMeldekM2wmaWIO8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",🔥 South Africa vs England - FANCODE [IND]
+#EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
+#EXTVLCOPT:http-referrer=https://fancode.com/
+https://in-mc-vod.fancode.com/mumbai/4251129_english_hls_cef01bc31792543_1ta-di_h264/index.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",🔥 South Africa vs England - SD STREAM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=_iOoLog2DNL0fbKvtPwAMbP_ehNmjiQZ_MiiCVElJepvsa2Q6B9WoFHw0eIilbQbiahBlrNt6om3o5j3gtlosQ6IySK1oVWeQRsDMdZCg5IAiIxKJIulXFCCVxCPQPFPnG2AuNPA7ZW9vIUMEywS0tFo_rdgj6_xvBW-wbapHVRE-6871iwwxoLWnQnk6I275ZxHaMNArlFuC-7tEudQWFWnVF9buy9_H3mAcKEmpxfmhwy69VDw1dRJ4DuLUpefT3j9cCmZEAZAbNucv-6PKbQ3jvOjihSSoPPQT13sGOeRcwoDEJABF6JkDzRwe06fQ7wRtge59Vb-DwjTK3rfHZSPu1w07aeHi8qW14sfqVC0ypy6F1fWwnfB5pzjfdyDg5iWIkNt_INb3_btRu9Z8Q.HDzFFH8II1fonNNRoNBqRDhmAsVPWVh77DjDebH7svs
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",🔥 Australia vs New Zealand - WILLOW
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -42,19 +82,7 @@ https://live.msnetworks.net/ptv-sports/master.m3u8
 #EXTINF:-1 group-title="Sports Live" tvg-logo="",--- UPCOMING MATCHES ---
 https://viralclub.top/upcoming.m3u8
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",⏳ South Africa vs England [Basil D'Oliveira Trophy] (29 Dec 2026 - 02:00 PM BD)
-https://viralclub.top/upcoming.m3u8
-
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",⏳ Hobart Hurricanes vs Melbourne Stars [Big Bash League] (29 Dec 2026 - 02:15 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/24351/image/dark",⏳ Bangladesh Police FC vs Arambagh Krira Sangha [Bangladesh Federation Cup] (29 Dec 2026 - 02:30 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/24351/image/dark",⏳ City Club Dhaka vs Dhaka Wanderers Club [Bangladesh Federation Cup] (29 Dec 2026 - 02:30 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/24351/image/dark",⏳ Bashundhara Kings vs PWD SC [Bangladesh Federation Cup] (29 Dec 2026 - 02:30 PM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",⏳ Melbourne Victory vs Wellington Phoenix [A-League Men] (29 Dec 2026 - 02:45 PM BD)
