@@ -1,9 +1,30 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-29 15:55:49 UTC
+# Auto-Updated via Actions at: 2026-12-29 16:00:39 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",🔥 South Africa Women vs India Women - WILLOW -AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be6c318b606777398d364144d1242338:5135a0da31b6eb9da57a52744164f681
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/odpedftj0f/out/v1/44387e104e9c4ce996d5b20c754dee39/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",🔥 South Africa Women vs India Women - WILLOW SPORTS
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tll6uwepxa/out/v1/a7f67cbb33df46539312956427343886/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",🔥 South Africa Women vs India Women - WILLOW ALT
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=be6c318b606777398d364144d1242338:5135a0da31b6eb9da57a52744164f681
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/odpedftj0f/out/v1/44387e104e9c4ce996d5b20c754dee39/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",🔥 South Africa Women vs India Women - SKY CRICKET - AQ
+https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=7bnkGmSODWhSvD7xUkjZYw&e=2075749396&scheme=https
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",🔥 South Africa Women vs India Women - A SPORTS
+https://live.msnetworks.net/a-sports/master.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - DAZN EN AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -26,7 +47,7 @@ https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd
 https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=bVZOAtIMMLu1k1jM-K9VqoHVFWPSBEZGSjuo0fdsHZSDpS01h1pAWZGonY8mmPYUU--0Cn6u1vTfQRuNv6824gIH7Cy8qSDKl4BZ0p-ABZdLwJcIJPKNqyrWU9kD7InI2dzsupZvyun7FAlKbxKOe81Dx8p3QchqW3SuDDYGNNmD_7Z7uiVSJuaXFhG5ucvv7hQHH9V0B8k4HOYmqNBwSHtI4Lh_HeixSkeUydJywL7QysDwgOUmqyfNRQKbwOrxkHqSII4LlJMNT48AczT7_PG1qZuzFKMD0gYNszy8wLFEmV9gFpCll_zfBnI6V2C8ChgG0Ch6_esf082du1QI3pUXu_34TRCM1vp64RDhQ2fKeIkRPcXUToYrCHs5mkGT-LPPxVkzfWGvll5cuz2HKw.rAPQOsERZiihuyL1JM0DYhUx_37ITwWrb3JgXffiSXM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=c0mw61nwl8H_2l4PdGN0AWdlkeTStVil0GHK_29WU_Wdbu0roG83iduMNrX0dPgNcYFUvHprB6m-PmPIVU9TldoV7ZJdz5tGOczwdzHWpgZbocW_bCndcj_vi68JFFwUgm3POrpMbt80slAY-GDQj8CmnbY25034uJ7hVtkxiUFvfHM_uLjkjmGpuqkjRgiADqAV8m_KvDO6URozn8jvK4556VOQ_VJPK7DxbOObF4bu30tehSYBjiJDXgrjXuXXsyCx-wlJA5251OG08uDNnVBRJNE0dZoaqITxdMs6MuPYsldWRgOHfIYfUeghL864HGx_43GDHlds8tp7VIvfG1oAh6l3VMDtzbrgIu4Ao--taPVwWNJlqGes67eiU8UX_XHC6mXkFzAUaS6bGWeCvQ.LpGGqc4I8OfUdBL1d44OU3teKsvB-qtM7tJVSoXV3oM
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",🔥 Al-Ain vs Ajman - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -34,7 +55,7 @@ https://masfi-tanha.la9730137.workers.dev/v1/play?t=bVZOAtIMMLu1k1jM-K9VqoHVFWPS
 https://live1080.nyxelledgepipeline.com/live/channel18.flv
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",🔥 Al-Ain vs Ajman - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=RD9iCmEVxYdBnmFc8Tcik4BmGdP_25Xa6Ng16byHmocdzrbmIggsptzBKc5rquHHC4Yn-m7VDaTh4uTQs0EquxoZ5j6X_13o5ct11YtX0egTGSMo06Dwl3QnzDKNnCBaOhvf6G0pyp7PcXaqUqU3HQPCPWE6hDAtKQO9Qk3xquH_2GTiLqjM0FlD3CMIgBgMvitILRDrZhIlruGTYckbu5nsSsrAH8cZb_Yvep-YkBktG5m5xr_knB60H1UgX-d1fUmV3IEpkxNHu9wCOU0ZJHjT1pMWctx0toQGfLkW20ZODWlggxfKypWVTdYosL5dfWdZjp6Hw9FWwPMmB8dNw7GbOpHVPXTqRFyGByIvxGS7oe3-t5MDJhqqKRvw4PeRUC0L-NnrykzEC0jZNMen4g.LUEAHp2mQTYVZyZeeg4QX5drLUFPL3M8lWeIrUi14m8
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=xTdSCmrPsckjcoNYLWHex9OLiciEoai74eSToo7oV1MClKxygaE-BCOcH940C_NITKEb6REVqDIYTIeLHMmCb0bqDi-O7iX_ldLwjHvQn3HAY6Udm7baqNk-YIzfdYE85Z05L36HMBMZlBaClygPHdgFcuOr-f7plGBaEEOif5QZeZUSbYkwdRR69yLCvVbD1jMDwN71tcSpmbf5wlPvm-eCDxIaGH7LLycAbrc6y5sqpOV_5rw0tQE2jg7daY32PpT13hdOeBu0ezylwXXFdYXbN3QvwEpWsJbVklg7N_OtzdIB7UvllKAGXGdJaA2Ycry0RHo57xb0UaWwsWvLWepfo2pQcTbMM351rccJC3HKlTAloSxxX5LHbk0pWlY2FU91lC8vX2wAHw7GbQkWFA.1JmBc9kujWBfVUwiEd5qaloXJ4xlh7tt3Ihlpcdrvg8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",🔥 Al-Ain vs Ajman - HD STREAM [BK[
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
@@ -52,7 +73,7 @@ https://live1080.nyxelledgepipeline.com/live/channel23.flv
 https://live2.zktsva.app/live/931452.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",🔥 Khor Fakkan vs Al-Ittihad Kalba - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=fx1nAOr9wT7S-Es8j2GkbdzHTsKXrWPx6PAacWY_4J7ZhS3Pm868oTH6GoxPwv2QUpcRMcZ43LCPW-btZhcRx1zhBFzxLXlasWeTl-NJz7RLryi0Iu_lhY9z-rFsPJ4ME_UY6JGBA_i0lsE5VmRo6U4QsHdfstdftaROH2NU6J44v9NskKfNjyqhtMARdXCb3QDkzwX3mt1IzkafDYmzt3zwDv-gj9bAAcHkExrAaC_dm7Sb39C-MbqYNeprsmOkReN-vNY8D3Gs8ez_WwN72ztE424c6S6H-E-ri125mJELWghYYozTwy9f7N0IjFlKu2-93sRdyM-IuA9TOeqCFS4k7WHLDKPZvebmAz3gdfchLnldRTVCk5TImZmakVTHQtoxnV6DmiNNfNfB5Zs8Qg.eAgJavkdvtQdBruSE0oNv0ugVZgme71KJcs_2llifyo
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=ujyx6gfzDPiJHlriyoD_6BxVW5DC5Qqe1Z58dd_j9mANyzQ570dBhp3wwTgAMw2CBU0SB_WDCvDH--Lw1NyPWSG0JUQW-Ey7KqM289g36jJPqFd9fp-0YqNuN_1YVCHXvm_IWxB9UHEPBwUC6WaR3fLhcR1xO-1VMNb4IAR9B24RTIHBf-CgimC86-QbZb0Z_j2FY46aqF2TElJbXl8S0nk9Rpeq0Ms-LKpPGSMt0taetqN1e8iYZXmGWWfEyRiudrCv4m22u0LfXOAan9QysCQK-G4g7P-qdlVsKceQfvt7EcNlho8BgFuVZf0NRwj-TronLFXD2rsiAWz3SM43cpP1rMtTlBtQ_DIjzQZZbj21d-UvY_OF-tFnSMXRzGRNW_bzrZ5uqAFZUPLBQEAwHw.EskODAH3kF4wLgLMIbZIZWr2cM6kRxs96qPLBxJnj_8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/808/image/dark",🔥 Tala'ea El-Gaish vs Cleopatra FC - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -65,10 +86,10 @@ https://live1080.nyxelledgepipeline.com/live/channel5.flv
 https://live2.zktsva.app/live/432017.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/808/image/dark",🔥 Tala'ea El-Gaish vs Cleopatra FC - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=LxMe0PWxbgrykM4_Ot0UFXydUHAZwvXZ6yqU54Wr0xQYULbXTB0nTxlGdkHHAChkVWDjWN17sxvNR5ybRuUMd4RRfxiyPkF9CsMlhX5YnN5gTFoH3O_6Oa9ktuf04W_QI7HFF6WpJJD0n0a6XEEz3F2OI03agMpbrOml61L8IRjYtXSmk9tmvZ91SvsRn4v2slbCwKtu3_kIcWF5G3xn4mBoKwK1ok4Q53j26Z5rQNrz_EneKaMLbS1ZXPKzR3yhzoWBJDPQ2I7YYsEmsu-IPjkrvCZJFAhUv08FDCtMLyAoWmrhiKNOiumCyuxLdUGq0SgzbFdj7oJpKlqwaoa6-JS2X_-UE_kKY3eDvivjeGmcDrtnyjHridYRxcOwxXYQZsUsz9gIcuXcVU89dxAe_Q.roKFkqisIuAGvv4I5R6tofzfaN_K8DVE3204Xwe4f1U
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=iFryqnzZshtCuP2Ixu_RixarJgk1gv7xjbcyOHXLnq7seS9n9OCNmQ0QcYFy5Vmh30vbkoOPvGCc3tcHKTmqNTFtKTHqnTklkT3ik_qdqcaw7pbeG7Q8yLDPlGUC7g0NtXJ9SiG6kMP7wV45w2kBw0PcknRoECLCRrvxdnDvfSZjSpt9XuTcNjijv-Y8JmGmvT0u4NVq3bvDEH0oMQJL1EC0qrguuKPcOADpG_u2UEKkgBCzw32tRvzQPXY5gYiLhs0-B58-NVmMfXttqLDhptsRPtdJl11XDnOqmqmXtfQcUJUu_znoma0x1SYsOUNjQEn1-Eem4kg83ui_oSkkob6B3zwM_PPrjj6Nr-getjuZ42lVRHZa41um5mPF3UHHGCf_nfeM9s2iXWGmrsZCzQ.tO4WzaoWQO4LeCnLF4G0PdDqX0lESpXOvX42jji6Iyc
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/808/image/dark",🔥 Wadi Degla vs Asyut Petroleum - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=fkN9yaClP4MY6td3-MlqNAvMInSRq68zDDhH0NSE5gvmO2JWTyBprauy-3JNums0adfafFAL_JVsVIepYFSt-Os4ONHMdRBxotVAdsgc31mmWYZmOD-IOeAI5IZlxwhfbAB3a9a1cbwCbL8CadDQ_HEm7YfAelmOx-1QHsHhQGaAHn13qI_NP3oOASP4qZHfyFwwdfDhuFPPD1xp35XjEcZLl0jHnhwttH8yKbTJAMqqR9VaZwIz2BscxZd4E2bkWmzQOp3bhH4gvPi6fClFF8mF9hxYMT7kS8PXHonSpceU_ntMPQFe59DXlt5wp4iNdISvN0oqM2CexOl-CT_fzR0poqeN_e3JjFL6Fb1D2VbWkD-OiWVUygOu3AjZgvHpM8nBagc-dxjExhVdDCWPxA.zeAVDhZ7ulXlwINLEEGHn_ypJcktLE4Euct2Rjlm63c
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=bm-rjI4cKStmoNnba-zvvCnl-rYfdLNl_RKj1Yr7hPnywvtdHYhN_blxCIMtXpjCng_BjuEBPnFsIbM41sp7wSCcgFDxaP4NQuqGfcYb2AkUCceMJ-Olu6kQ4SSCxvq79tzXM0D0eBDwdg8ZrAuAJmrFE_gbzr2LhB86yJIRb9hr0bC6fn6ld5zXgpyfkP_lBKDw-JgILy0xcFmpcwIKgxAaiAsYCHBW795htHMO5bA_zBsNBMu9a7PTkCbELgrrawPmeXWIpLS8Y-1nuI1zci-wgBgrxr2Mf18leblmtddY3-AHic4C-7Y3Ag_Htfy3psTIEDX-xwRtBNAgpDVNa3IgVaj7kUEBXi2-QKgCShNkFghqbLGQ-KwIjGpohFqhauK131_0oKk180fLM3GnWQ.G0nTFIfQwW0nvk7I9tVfbUbLPJYwo3W5ctwCbWPIncM
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/808/image/dark",🔥 Wadi Degla vs Asyut Petroleum - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -89,9 +110,6 @@ https://live1.zelvarmediatransit.com/live/channel37.flv?wsSecret=d22179976ed7e30
 # ==========================================
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="",--- UPCOMING MATCHES ---
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",⏳ South Africa Women vs India Women [Twenty20 International Women] (29 Dec 2026 - 10:00 PM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://s3.eu-central-1.amazonaws.com/rausgegangen/StdikrrxRqCvjj0YFms5_oktoktagon-symbolfullcolorbila.png",⏳ JOTKO vs MURADOV [OKTAGON 100] (29 Dec 2026 - 11:00 PM BD)
