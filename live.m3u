@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-29 16:20:31 UTC
+# Auto-Updated via Actions at: 2026-12-29 16:25:31 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -26,6 +26,20 @@ https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=7b
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",🔥 South Africa Women vs India Women - A SPORTS
 https://live.msnetworks.net/a-sports/master.m3u8
 
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",🔥 South Africa Women vs India Women - HOTSTAR HIN - IN
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=30039b6e2c545c01aa84e649875c4977:7aa610c68000fe9ed97851d40a52abff,c2f0a204c6c353428954740d05d73c3d:6543b1984330109886d2864d06096590,a9cb8b39035a5393a4450f56c35b15a2:96f3585aab24109d64b74e9f0c6a5ed3,6a28a05d0f9a5e09987e4267eab5a947:38d9de645400fe2df985177aafb6a248,187e53dccc7c50f5b43306635bc93adb:72f9a4a4ff898de730991ae465d06388
+#EXTVLCOPT:http-user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+#EXTHTTP:{"Cookie": "__hdnea__=st=1798557563~exp=1798579163~acl=/bpk-tv/Star_Sports_1_Hindi_BTS/WDVLive/*~hmac=583491021b946282e1fbf4c054a8d3c378cd73df158dc0a7d5cdb28f07f6bdd0"}
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Sports_1_Hindi_BTS/WDVLive/index.mpd?__hdnea__=st=1798557563~exp=1798579163~acl=/bpk-tv/Star_Sports_1_Hindi_BTS/WDVLive/*~hmac=583491021b946282e1fbf4c054a8d3c378cd73df158dc0a7d5cdb28f07f6bdd0
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",🔥 South Africa Women vs India Women - HOTSTAR ENG - IN
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=a415207154a154e59d6259f6c436937c:56c3bac0e95368220dd75b6312a4458c,252c89dc4b3956a0bb92063740fdbf0a:7f78443c0d44e2ee4e1113bba3a32e25,dbd441bf8f33570f8b99188e6f0dace5:4b7bfd46ffe9c4787baf7693c4802fb7,741063a722dc579bbc83cf968442f0e7:be83cc5e2f9cd5b58620e8ffb1ad00ce,66b9f83c28505d10b0b7154624b91258:eef259ed3a060abbf9dd0bffcd917f35
+#EXTVLCOPT:http-user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
+#EXTHTTP:{"Cookie": "__hdnea__=st=1798557563~exp=1798579163~acl=/bpk-tv/Star_Sports_1_BTS/WDVLive/*~hmac=239a886c90135ed2705877da719ad129c65539f679325bd7ce8efb81f7b36bda"}
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Sports_1_BTS/WDVLive/index.mpd?__hdnea__=st=1798557563~exp=1798579163~acl=/bpk-tv/Star_Sports_1_BTS/WDVLive/*~hmac=239a886c90135ed2705877da719ad129c65539f679325bd7ce8efb81f7b36bda
+
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - DAZN EN AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=9f0eab2af8aef7ca9d50969c8cce98b2:66759453c19da234aeff0693b89e1c80
@@ -47,7 +61,7 @@ https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd
 https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=J4q5jh4qKkpI_f0iqRSriRxCiWjQ99V21xV9fPRvp-L9Z1B8W3-bOmet8dsaCn-5hZcVKULNtCV3OklFdTiUCbo-JP7lcYOjF1VazGN0bXUnvQ8XYeUjdp_xnlvelWZIb3YTYBOvl2xWo9DmoiuVnr1cG0Wo40T5rcHQFL9phyvew52X1-1PqNfKkYCPJBwB_kOOPywrL3xTxQotq_ELTplInBpX9CW1VFKCBuoldWjc-0RhmyTEhOSXE-Ht45GoMiwHAwn4Hv3SLZVMMLmik33sO6Co8vtTaEBG-ds_p0UZhv90O-kN08qmtbwJnT9vCxdp9Qs9Klmah1f3-OQJvSGVK2jnPxs6SxOxSM4i4U43YEkAtcU7V5AmTB1FssNux-Jy-6-1ffjL0NThdDnpTw.BSuVtuS2kcy9OF8uCw52lGwtOhogaNDClUBL9DEKNIg
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=7VHO-4nfnBnQtb0pTvj6kbeeHWSZye2Kw44jj5lKP_sKIsKLa3bYVx31JvGFIUIDugumqwy4vvTCW_tViO5-TtD9SXf38FVUw7uylmFNtTPYJQkcGSmN7SQnsNu62UZDf90dQ9L6nuUVl0qPBN0unzOVcjvOi_X5RuZCL9gnhYtFkOdGZ7D9mxBY5Ys7ai-RJrAZA9AEh2ZSKqcq-oEeLNRbN5GKefD9YNr2e3DrkRQqeYpu81xb1_A3FYacTXBrIsnJ71WU7mNYYMH_Vm9xexETthfEW8ceouqmCoc2DKlIjrM4BiaQr1N4pWq6E5X3PwXsd8Lrcs2eOIwMeW2U17PAYcj9RnBHAAO9nYUDlyM8ha9ziSfN_RYiwA2lOXglPUBjufDg81iemkrlIVxaMg.g1QTx2B_6ZKnmMjIhTIr2LB0pQw80OwUZkR-kPdyhgs
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",🔥 Al-Ain vs Ajman - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -55,7 +69,7 @@ https://masfi-tanha.la9730137.workers.dev/v1/play?t=J4q5jh4qKkpI_f0iqRSriRxCiWjQ
 https://live1080.nyxelledgepipeline.com/live/channel18.flv
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",🔥 Al-Ain vs Ajman - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=qnlIvSYjPvQLeNH3tVncvdOmXn5alYMzwVAHc0fkrnCytfPBR0EvgIzlwPZDVHZVqcbYA0nORmMFBTQ0L_qphK7ISCVGluFHXbvYC5H_u9lFsyX09GwvJwXkyC6mlxg_pMN34x28MPfxJJwAPq3wVD1UuyxqUqMx7H7bEBEJRNKPdy2Faqu64CE76Q4MA_6khUN1n33rkP4_te9xh3qx-h5BL3l2gGEq-fseVFDojuWok0_PO7x1d2k6WyzrfwZf-7ZPflAOSvQGAzbq4H834EsSmqEX45oufxbPzJ8Ptl2lm8T88NTAbQ6t8TZ2AmNQHKVMZs9BexOXKT7r_oUR1lxKqTrhfLkzFva5LhA9ncggrI2i9cHtniaYfEqfR_dA1KmXcAxg1ioD03L3wXuqgw.NsWOQsBjTjeWEdGeKkN1_tiGmUQVGBLrXgJF6aSwcHQ
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=QbCWuKy7SEmUyWNfWwSfxS4q14x3WIFapWht8WJQPrZQJmgbK-azUFUeMjzTcCsp2Fpp_EbWOKEmTJmmJ0yO7dY3Yr4Jw83gd85fYO0U-v2FjeWOkh5vBYIwnciS-VnfAfp1e5bEmSjACw4Mqkg3fIs6cTWCAfb2-IcFogiHozf60KOnGSLtBwp4I7eX_2PTcF3gOGvwiqcCcXbqiZFUVDF__QLncgLttQWmUcmIkWZvzW-IvSV2zIvnWisPJcegokb-nBB4r8UpHwup9AFyyFAnrzAuaHi8ZwCXd3Uc9cXexbwY3CyZUr_zTQUfPoZlpeEA3sgJcwNimwwvZfDX01irNWFYmWp0fGO_v0YUpmDG-Lnny9kolFx71YGYPrc9fCRFdWXGkX7gfI03GoCHrw.yBVs4QtK9FAKczQcqClWBuQ-364GPtsAQwjN3v4-EB0
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",🔥 Al-Ain vs Ajman - HD STREAM [BK[
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
@@ -73,7 +87,7 @@ https://live1080.nyxelledgepipeline.com/live/channel23.flv
 https://live2.zktsva.app/live/931452.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",🔥 Khor Fakkan vs Al-Ittihad Kalba - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=qKRj7QeWdMfBJ6ahLow3As5ELQkEcl0MryLLbSeY67jDPzSBVWr2ztUPTAj0g_UUTKzJHxL2I3GKMZZSXQjVhJs23W9zp3pxnzHMgFjL2oPQAfNmmiE8D_zK5KHvj033c4JOzGzeZ0A5pXGqqaDN7t1Q7EtXEoAFTCx6UfcJRFLL29MqFX9kGYUJ6tESWFLa21YssDf-Y0Zc9sCCp7AteXRsV0gSKPvy2E3lAVkkrTDLOeNw7PbX6A8rrkldsV8DOaFbpRrBanx-4J68LpV8ZBr6JvyHbfJiRwoPbM9PxClb76THBBAN__honenfXjJSr_XpR6PBT-HWglbzQGxzLAC3MqHHO02ZCezInGldlOQmcHqJAsHeh16IhTSIPTV2mwt7_hYL5R67NzYLbndy7A.JK07393owuPgYj0qTSIzi5_6KL-SFCUixrd5nqchtXQ
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=nKK-hHilfMewAtPTnuqdkA7G8ud7J7xkSkn1WqrKaVwa_63Yzn-w-ZSxftaiZzrctvOCv2BZ_QJz1Rm15Fl3a_ZukNbnSGV-jLC4nmtw_aE_Q8Rjzq-1pjp75awgmSKFwwBIk_t5SRG1GxcP5XIx7E8Oo6Qtknve3bpqYuhq7N1fN-PEPaIvEuGL45uB0V0zulWpXah_t9J3BcB1pQSm-UQl00W-BonQdoDXNbj9_5-0Y71SRgZ1AnL1Cs_PaWa2ekwo_AeTJcgPkv-osYgg3mg0cR3nVFMSuKrhEpCqNO7JDroIFYSR2qX58I9NE8owP5x5Hk4rWwUJh4ZJR8VF9CxZgN5h0jg3-o3Qq9daFm51GeJ6rqUZotCcyqRGWvwZA1fSKyY8zv0wa0AuP-TPYw.5TljMHZdJUIWchKtVLrYTXPnXmN-QT8PckU4swxOHbQ
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/808/image/dark",🔥 Tala'ea El-Gaish vs Cleopatra FC - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -86,10 +100,10 @@ https://live1080.nyxelledgepipeline.com/live/channel5.flv
 https://live2.zktsva.app/live/432017.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/808/image/dark",🔥 Tala'ea El-Gaish vs Cleopatra FC - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=h2Ivp6CoZm_ND4eKsY6DjJFsbOQ2kkBGBejrHI30u5PEwtmkukrCn7nAw8n_MCFmJ4NJ772_T8Qws-6og5SuZm3Q-EQEjRRy_sB8pqMCHz9EQkynk3LyWhBkkZKOUsWnxOyT2x7Ej2l7AGNzu8OMoMoviU9Y5QtVRFLGCGX3Ey8Pm_1lNr-imGolUCuMAfnWEE0iMCI3mmt2bp0t-x3CZrsFryu6lDQg8T9d3_qlMLF--WJ7JpRgsKqo728R5NQsHa1KF36_uD5ItvZZWkSydovM5t6XBuyqb7sO5c6lPxLn8BntENj8OAOvgCHiKTi1LS1FPmnCfEZf1qNl5XMZzyhHc8PJSUPjjk8jD0Nf5E0KV1xjr7XmGNYyF8uCiFxd-WZ7VC1i1FzpSeO-6OCIkA.M2p8FqWbbp4aFPcqkF6g-t8geHtbFXcE8JkzcRIqh7w
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=AjhnxthP2gTauqwatqZDjY7mYQdiFWBY7QxF1eXNx08Nc-jTavD03SiWzKvLvs3j_TzEeh4i7vZATsWH9_0LnJj6Ix_TOqiEmwx0U3Pqw5GHy06A0wILPxvN3Y4KVo-uwr-Zvj6-5d5Gf3y5v8DSxfRzE6QsZjYPOcDZToKkG6J4hd3Iit20ypyZZNFVBzhBgtClM44l2nCQta4Nmui9AIV300bI2PsL-G_j6Vb3-HOupH_91zjGiK-MGhZQ_a-V-xjH1g3c1Nzt-7otHeUdMTMl5dM7DNmOyJPXdln_qYuMC1QClVlzcYWJMgRV0cfSHPFaHOT4YHlAiPrrAmplatGpAXy-UCv8X4RMzoOZi2JIG1hiC-rA6IDv3hrwUve8kFpY1QX0nYrPCOc79dKCjQ.SNRBhqGJjlCcNV09_FR2buswLKQIQhW4bY5l7FVjh34
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/808/image/dark",🔥 Wadi Degla vs Asyut Petroleum - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=L6pNPiFuKD6nRQadFea7SnaJRgqlZ8_8aPrQzGZISpcNMtgH-gOTGnpId-_zwAglOlBfghly2x9c0NHnVTdntbI7xpEGhGyeIq-HgfQG58dLTdOsKQ9r9THJM_nkOSsgbxNJLhHAt8v88u7KZfNTGgqY0CEpin8hiaLdtxQNkP0QTlUEXVf2uo1klFIWRjUA5cbCwFWkCLTEUessgNIFzHppBJSIkU3CM4e2YBxG-IACwZ1tjhl5K5pXstPAGYSYEGQRNfHdi2hiiuZuDgBr6VkrhqdTzSgtgVAxXxBEVuOrJXouWcLginq7-flzXN_0TckfB-JXSsITm9lU65zMufGy9pO_vdT-IETnoFBWG_OrKs9qx3crjmYT78ECYNYf3mJz7wKq-I8HoBGUp9ZVGw.axOCkcl6P9r38TlZkj_lg8epKFe4hKG6Y0Hh0o6i68Q
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=fmyVe3y-DDsHAmfxZ-IGJpejKoCX0litPBjUbHfxUX0rVeWhoCfHdy-C0UYjcI_8Ujj0kG6sCEUydUbC85zXg1m8kFRR2ppZdvCu84hVcGmn8YzT9Vs3REIDjqWQB5gE3Icm-kCcUokjoJnYPC1KR-o6RmrNAxUvDPFkU9F717NDBveA_1HWyr852oO3aJ9K_3gKMu3n77T3aW8rTEJwHIhjieDnAi8X-41a3_kTUgSUYQ7Lpb1W2Zzjo05qpUKvsznngbejFIQRGuaCRiIckIvi405UFCkNrpXwCqxnm_pqimGn9G6KuHK5UhNpLr-SSi8NHE1169ZyeDw6G8shIwvYYQf9FTNuGeKowsdPZmjCDcSNhVgQUngkcGJgu-adDWLwPS35K0HU4def7xiCiw.grNcPU6hYneAtrH9gGhWNSgFPuMrRALRVIEQeRcM52c
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/808/image/dark",🔥 Wadi Degla vs Asyut Petroleum - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -747,6 +761,9 @@ https://drk6xq0vhn.gpcdn.net/hls/id_hd_720/index.m3u8
 # ==========================================
 # 🎬 Hindi Movies
 # ==========================================
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/tN7NLrqxwhDsAgXuJSMg3CPmtTj.jpg" group-title="Hindi Movies", Aakasamlo Oka Tara
+https://flixhub.net/stream/movie/aakasamlo-oka-tara
 
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg" group-title="Hindi Movies", King
 https://flixhub.net/stream/movie/king
