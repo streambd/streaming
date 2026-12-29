@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-29 02:05:25 UTC
+# Auto-Updated via Actions at: 2026-12-29 02:10:40 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -64,27 +64,8 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",🔥 Slovakia U20 vs USA U20 - TSN SPORTS - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",🔥 Slovakia U20 vs USA U20 - CT SPORTS CZ AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
-https://dash2.antik.sk/stream/nvidia_ct_sport/playlist_cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",🔥 Slovakia U20 vs USA U20 - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
-#EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
-https://chatgpt.hereisman.net/playlist/63542/load-playlist
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",🔥 Slovakia U20 vs USA U20 - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=EZPkBo-AB3itjzhm63zwL4Q4giZRu3EmxgdARTPaz_plAhEruKAXkcsjoakYvzXibeWlS9P50E_l7ZU5MRyTZCZlURKb4AT59mscDfJGwe1P6-7aJUHg9AwCnqwbEKR4tHEQK0tKDl2_dc0iG9-fFCpkOL1_ZYEdZ-p58LwJ182N5nYNdyiI7M5IIXBcuDFughz3FXoKC1O747tCVjieTbh-Tzrkn1sMLvKNPFklWUyUou9ch76cwkbYXeaYmkRYQfwDU43H2NiKFRvoHforUaGiyXrCWuYxV5KXHteCHUhikVwfQBQOCQj2XVLscud_YUTSSL7rPaWmoRel3VQgezZGvdiDbEqI3pRa-RA79heEugAjkxpA-9vH-dBqNOakpFotm1sbjwc6KH_foSh9MA.lsEwAKXSfbPlfyCj1NrVmeZWHvAE_TllnbK1KScGEsw
-
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Phoenix Suns vs Golden State Warriors - Live TV Live
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=E7bZDb10g2DEFsVMp3PNvLJlA8J1JIvKU5p4vmjeQ7h6QDHd7wjGXZ2DmYsOcnfi8Q-9JHwzWI1ij9EuPfdNS822rJAYEGfZKA9pydjC-Iib2YLi0vmBh3wN5HrqDuVCpI--j4ga1rUN5f-R6z8ss1U2EXxIcM-BDrbalqrFzZlLlkhkGLfCKdVC2mN1aVIYgqs_0E_BvQ-x-zeEIkA8IHsyzQWOoVsMe-jAUKR_k4gDuJ0vtFxEJogBn85SgzPTACOAn4djU5WWgawPNWkWG4oKjAmI0i6vaCSp2ZRTw4LWITTb6oOj9EZhlZQrQxoMzFnTmIYs6PRBM_oW2iz-3Mx-ASkeuv9IXZ4FsDzd02veLR-lM7_3pijOnOrY8E_R4MUgZCsg5KnRi0Mbs74_qA.pnGpHbyqczd1mYBMpgr8bkbOWOcmq_foRsGWIPvzsD0
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=3BaK43XAQf3HJPo3UmSbuwh6QmIpWthGvPVbSaojL2NVMe-V0tiIZQPl3Wn2Zhni-n1KaFeudO6HAkc5MoqR5tpZvYdHWsZg7WeVy4j9oe0bb9aynZYXzgd5SaDq6ODMaof4oyd-emJCiMQ0tY523vjQ8pKx_T-zlMzuL0FYl7U2uM4LsrF2YiQYNDOrSvCteSfWhTk8H1HeHf7xyZBlF_E-m0mI0N3BjrHWuA_K_HsNkgo-RGfIitNNArgMI8hWLRorNbuJCHrFjcOg9um7bZp0eVlaIBzuYaShu8zVKVhZ17TaDOg4bN7w35rzJT_4R6cuGqtQNtf5gfkpsoXZ9wmBhX81b85-qdD1q_-UkuJP_ozN19oQXS31oHz3Xg-9RKDh2j_4EN3OsYLxrJTobQ.ZmdlRHUEBq7N16bWOGCkt9SLf7pjcWTmPUZrpPLm3w4
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Phoenix Suns vs Golden State Warriors - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -100,13 +81,13 @@ https://live-ng.kinescopecdn.net/5d1cf9e2-7f76-465d-a2a5-846ff2665768/master.m3u
 https://ubuntu.fromthyheart.site/dailymotion/live/playlist/1.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://pbs.twimg.com/profile_images/1383079031805972485/3sWoMX-R_400x400.jpg",🔥 WWE Monday Night RAW - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=uRw5MSQgJB_SA_NhW6gfR5NkJPTiR_pZJWFiDI4N4V4yCp749Q_8bcfoS15kUJQjuu_9xcVDx-oPj1j79LKD5gJ2GwLJhV8QYz6oWRbcOeI0Uelz_AmLaleZSobU8a2HsKHMjItcQJQg7he_Rp4dVYT-iGysE2ZKBPJquCrCK9aLAMohvPtMZigRaZ99OKcYeNlTHfbKm8Gr2VuCmRTaXDrnBKdPNc_F62mpDv1PtX8hP8Mw0c1J_JiDJwon64Jw_Qne6OOzgIsks0xWulXRXb6G3raV-xUo5sIS-cUeYvxwv5THoGRW3u7aimZhR5Vbr9QqWusvuQ6AIxAxT1ZSgrKkE9fDasHMqATqiGgFBOWes-KpBJy3_8LF-Ch7Vu_LNkdgZQEpO5ar4ywofkkPwQ.N5VbmnWXMdzM4fHSrLUgv8ABmEoqbAsf77wn5PVoxOc
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=3sg0pP1R2NBSuBKcEz86hCuJTz_ldGYbtwEXmw41KXZ4tNYk9oK2TI7ib-_4Tf9ZR1tkG61l9JtZb6ai1ERI3Y2QXcoLYdLCEN19WGWF6plN--FW91k4pQrHCajHnRg5CJRCu7IWYvu5pzOoZFQ27ec6lwUkox6IOJSN0xq1bbpz34PxZMQrtqGplekz1SOJ98scXbrLDlkcd3LfXqtGpc8rr2EpufEdC0SPoLSNxDPr96oSoHPwBZlLax011H8Ii-OE6epIkpFYXyswagyqilUNV1q7fTBlTS0PaffJUm-AjWWiJI0JjI_36lULqjLOiM664rtKXk2WqwTpCBklUn-nV39IjPIa-qTzUaGpBbOJYYnx9RHDVNj5maX9SltPS294rjCqXnHEx99y4z-qZw.aYK3i0S-er1goSlG41KhGBNUfd1KcWr6LIV0WSnXKxg
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://pbs.twimg.com/profile_images/1383079031805972485/3sWoMX-R_400x400.jpg",🔥 WWE Monday Night RAW - SD STREAM BK
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=14uFqm5wlFhqDOBKo9shLTAqhfPzz2FWJ0Z5aTq24lcv7th030K_WjOxx583Bt3ForXGNzH8K16Jz1AGzuQJujmhim31_YhJC170TFAO1UiMasS9YPKfOpbrm6jmP0q8ZVUtWFK8NgyyqL6oc0Qemz1eqo8cNLjZtbTZD5XqsQZAm9H7q4ZxLvuFhXg6ZSqkoztS0rHGoAFxns0cgeFrY1Fc6D7bCJI7R-6R0DIpMoBtj35v4AyR7RJjElfrZTMCKJWwYyop0huV7dzuZlA3J3mXNN4QSeU8aWbckB9Ih0RPm6noS5e4ujMxLQpO1URIZ3zTAsS3Mi1Nkd5iTh5R6EqbXLxLdh0cMTu2bVQ2m2ygeN2izt95EgJ6_T1EQNgeg2cg7UqXbLWcf79yUXOZkw.--hKsy33_aXydKWx6PuFUPmBL9_y2BepgNHjJ_qkoPg
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=2aNZyJhKjBzj-SDRhSyEnKtzpMfycT5r_vfg44L_ejL6_2wSwziAcJkT2cNPke0u_yIh2GhBTZFkAnSBV2nb9E0OztKffN2le3Zi_1iDCNj63OGnkPf7ARsDlqVOPe1sx92sPJZb1HQab8OMaSI0OLl_WDNV2_dN_4vHfCAJdtD4cOBQ6Z-HJl8Yr8lg4cnMFpQp-DzowmQE7ehjCTNN1AsfnjEaeUlNhlClS6mpNAq-P2f_-mAV6MfnxEncweOIk3t-2U12KP_-wO3HsIagjTI_zWdHkK7pDl_95urbbQaPEb-rWg-RzbQkSc167XCaz2e2LtJ-xaGw2UaFLTso5whYLjlKCxIrQBEqloLR1JHbsJUAsICa6njAqNPcqhuE6cpDtczsdU3ejZ3VN9ajBw.Y79PFFGhoFZKpJmeAwSZcCOhIxdA1GRuWX4PuX51yZM
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Toronto Raptors vs New Orleans Pelicans - Live TV Live
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=OZexMTHy5u5S17Ex09RbKPd8G9Nke3ghICrQfh4pIzshsb-7LQ_b23EanB0GGmB-hHTi0JVJhX5FINbLreOMlFQw3G2VIurl9MV49RD52ZUhvG6S2n3Tug8KvjWjHdtpuxi8XKDNRuRzpJbtuk568tFHgRliGv5tpqaBxNo37zCpQ3GemReudkW6iWh38mtRpuDTiTS1ju44PEmi8Od6GY0M-E71DX-W0tHr-nmgNv_Y3uRhc--fQgNLxbciAlCVJ-mKNz2EHjcj2CuQwaZAxYx1BllZ5E4f-DDoZ43EB4CWiW2JN-xg_MRQDaom368dX3lLm9jcgEX9wBkgHncK4va8qIkHgAkwG0l3D9s04YO4B3jio6LPqk-r8TZjOq1Y_fGJAFP5p5lGwsn0zrWUmg.ITZRw7ztNJuK69TZrtu2CKvHQYDwW1JWOIaU-v1Wt_M
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=8GbcsCNzgo0T9pPyhG1wOuTUqhNtJR-sCLup_G6arZnBwBfVoS1DngVK1ENynayfqZB5YkpI-vgEQqpPy7pL5Mf1sweQXv9ZI7mVYBxVGyNgbbrV-WbFxl8mhsppR1oThB_42j_IcObrPMv5jP7_JM_MHEORFLahjyy2lWP_nHEPPWDP3QIz7DgewFrDL0vXs-VyqDtoPvze3E3GglpyYgUZU7RLrwh8NlcJiuTfJ_nmWLk7YvGn1q9ggXg8eXiSjReXnoQBm6E5b4SbMio9EqK0PGNnWvKeM_rtA6AEo6_6nfRXN_R89bSOFEy4y5umPHFQei8ALYN5oa9yvBt9eXPNgs-naIl-zaaxx_QsVCDTLV5UZFBDp5zElj-GRVWG28yJG2KHEvYaEJNwjkX7Mg._VwrCr7O7AwkoU6NBrvYx2NP-IstQCEhhb6JIJP520Y
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Toronto Raptors vs New Orleans Pelicans - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -126,6 +107,11 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",🔥 Canada U20 vs Latvia U20 - TSN SPORTS - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",🔥 Canada U20 vs Latvia U20 - TSN SPORTS - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd
 
@@ -133,6 +119,12 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Florida Panthers vs Nashville Predators - Live TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
+https://live-ng.kinescopecdn.net/490d93fe-ad25-4a99-8137-2253e90140e6/master.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Carolina Hurricanes vs Tampa Bay Lightning - LOW QUALITY
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
@@ -143,11 +135,6 @@ https://live-ng.kinescopecdn.net/c30a7276-a17c-42ac-baac-ecf3f6e773ec/master.m3u
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 https://live-ng.kinescopecdn.net/001a3ba3-61a8-415f-b370-54165b4ae187/master.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Florida Panthers vs Nashville Predators - LOW QUALITY
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-https://live-ng.kinescopecdn.net/490d93fe-ad25-4a99-8137-2253e90140e6/master.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Buffalo Sabres vs Detroit Red Wings - LOW QUALITY
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
