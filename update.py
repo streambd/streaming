@@ -60,13 +60,7 @@ PLAYLIST_TEMPLATE = """#EXTM3U
 {DYNAMIC_UPCOMING_MATCHES}
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://iili.io/CjUgT6G.th.jpg",T Sports
-https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8
-
-# #EXTINF:-1 tvg-name="Willow TV" tvg-logo="https://i.ibb.co.com/KpXz60d6/images-17.jpg" group-title="Sports Live",Cricbuzz Live
-# http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/22.m3u8
-
-# #EXTINF:-1 tvg-name="Willow TV" tvg-logo="https://i.ibb.co.com/9HNtwDKJ/images-2.jpg" group-title="Sports Live",Willow TV
-# https://tvsen7.aynaott.com/rEBp38Ax/index.m3u8
+https://tvsen5.aynaott.com/TndtrtnASGfsdhGFSB/tracks-v1a1/mono.ts.m3u8
 
 ##EXTINF:-1 group-title="Sports Live" tvg-logo="https://i.ibb.co.com/Z6Y14TZ9/images-3.jpg",PTV Sports
 #http://s1.sm-monirul.top/@sm_iptv_bd/live.php?id=ptv_sports&sm=.m3u8
