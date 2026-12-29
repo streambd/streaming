@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-29 05:25:30 UTC
+# Auto-Updated via Actions at: 2026-12-29 05:30:34 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -57,24 +57,6 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel29/off-tvc?is_off_add=false
 https://live1080.nyxelledgepipeline.com/live/channel29.flv
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Vancouver Canucks vs Los Angeles Kings - PREMIER SPORTS AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Vancouver Canucks vs Los Angeles Kings - AQ
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
-https://live-ng.kinescopecdn.net/bad84a23-5967-495a-b19a-e79673521f83/master.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Vancouver Canucks vs Los Angeles Kings - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
-#EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
-https://chatgpt.hereisman.net/playlist/63589/load-playlist
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
