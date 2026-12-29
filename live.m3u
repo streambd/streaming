@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-29 19:25:35 UTC
+# Auto-Updated via Actions at: 2026-12-29 19:30:32 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -72,7 +72,55 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zavlpgt2tt/out/v1
 https://rrty-sound.hunbiad.cn/rrty/sd-1-4563791_gqzm.m3u8?auth_key=1798569961-0-0-aef95ab2ba943447f5b490868dfa3f05&token=529a3ea751297bf4&device=4&platform=rrty
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",🔥 Wrexham vs Blackburn Rovers - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=l2Km5tWr-DiHpsA2R5jTcbwIplNYjKA_kvTYq-YhJhxkcpoHe_02ovZib24RTKhof7huJmAzvzJqRPLLXCUnOdPRQfZ12k1VC6eYQr2JEZ2hi4ZtKDpGJPqxQXXe83ebZOo9Ip6LAJuNT2nKBPRxToMw60ecFqwaj6PJaFazpxGTP2zAxtwsvd53wfVe4cHt4k-ClvvwK89qXuvOTwIC8SDTOVI9fc3KKG0-tJgnfH6wE07fk0DzHghJuLng1y60MupWtPVOCMr0T6u7FDBZhWCb9trFvzWO_gQsdCFhl16u2qsXZR1uNb89EyJ0JjbGM-NAHxYVdQEVOmJkHJrZHqgFQrxNGvIQaCnZoLawjMW1ociYBnC4QklaX9fWWgI4HF_vyfWkigdWYdN-nKIXaw.kW17DSXohRiJlwL64Ueyai7zQ35wH4gKNEYkhugHKhY
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=dBrBA2-e-KVyo46OhRhtHRxg2w9OyU5S06funT4FVq46K-TVvpNjEaBlEWa3_Vyv3lvpabHmNy-gWU8eU95dqxX70ewjYykX_8kLtCrc9Ic4slirvl4zyeojyF8_oy1T65ZKGWcPmiwVDvMarSl0IrpsYwpHyvV8qkS-Dibjf1YD5eyTKV7blLhIXBJKdUo0X_oYpvfqe_bBwlvcgKEr6nGs0BC1Ne1ZQuxeh2lktY2U-QUR-I3HW_Qeh6Fa6VB3bsaxybM66NNc7yYoznqGzyKa0lJkCgJ6W1pvjMvekjODh0lSJ_duKGojbrQzHfvJZW521XAyrZBODyXAlEo3LyZ0zBCn0tuPOHd1F8fCQ0eVjx2jEKJQVmG4UD0aYm4cVF5SDSo7DkS6twERD_LGTA.ir6AXZQRknS_IeVmCqCQuQu_hyuCO-RCn9TMIG4T91M
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Tottenham Hotspur vs Brighton & Hove Albion - FUBO SPORTS AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yukpgzjukf/out/v1/e9584c6de0d145a9ac1b36ddf7795081/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Tottenham Hotspur vs Brighton & Hove Albion - SKY SPORTS MIX DE AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Tottenham Hotspur vs Brighton & Hove Albion - HD STREAM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558751_gqzm.m3u8?auth_key=1798573223-0-0-264966a80d87b45eb50bba479bc0d2eb&token=f3eee8ada07476ff&device=4&platform=rrty
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Tottenham Hotspur vs Brighton & Hove Albion - LOW SERVER
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=Nu8XrOnNnvjBRT4qtID-eZnzPpxIAC1z2Q9qe8GDmX4E1LAmaDqN6V01I-OuWR9Gh15dxONC6D6jeaP5swLHWPO1j8fvSSsffMlfxcGKm00jvY45_gh4SxZsC2aZp5ZLDtikc_CONBaQvxRoiZ9XDx_BYIiSWlpTORwYlTMlwbEUHDbAgvCB33yo4dNkdRoDJWI9EPa4c2m9h0CoFlcBJg3FY8KbYko6uJAGDX8sJD-KxIODWrqlApex__vrw2eopwbuUjO2qdOTqrucz4tHEwUQGLKFTRMKJpUcD3AAeoqJcITkB5WOWuO2SldYyExKqFLdD02LmazXTNmkypL4de-X2D8yT6q6N41DKbJ_6rci_x19lwZWcn6qVv2BGxuJtMO7cCU3fmxUHBz6HokZpg.Ua078bChrQA5cnt7AENlWiOH-oASXZpq5RTTULHyHlE
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Tottenham Hotspur vs Brighton & Hove Albion - FUBO SPORTS
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/t8yiqifbxt/out/v1/c47b141c14d041398b261ebd143aea6d/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Hull City vs Leeds United - FUBO SPORTS - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=fe0866fb28eda8c1061d549ed39ae0c9:2e1d9ace10bb55055a74f8fd4c2fb6b7
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1btnyyt1sh/out/v1/4379e830995b4993a974c6cd682b8b54/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Hull City vs Leeds United - SKY TOP EVENT DE AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Hull City vs Leeds United - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel15/off-tvc?is_off_add=false
+https://live1.zelvarmediatransit.com/live/channel15.flv?wsSecret=d05414737e69f0d5de0720724b203aac&wsABSTime=1798613359
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Hull City vs Leeds United - SD STREAM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558742_gqzm.m3u8?auth_key=1798573223-0-0-fb21a2763e993bb30347bc1e8444e4d2&token=f24c8e9165204faa&device=4&platform=rrty
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - DAZN EN AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -95,7 +143,7 @@ https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd
 https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=wV9tPh4d_yrET8S5sGz78e2NBcUAv4OxXLh5_UOCrZYUmSz9kY35KALTNJqlxBF9-oJ1RqAqHQNdwR1CnLw4da4gNMtgUac7iFpxbnWRaeNsrOEWlqzg-bG9OSZ5cfTWIrmNY6rnkGLbtQVkf-gCTl1eyTlmLts0X10osJvx2otWTtwRRCbw65adXwdEggQ6CvdeTHI_okrBNAX6PtzJyvz9Z6EMuwmfp86FMdV6tB1y5bsyHA2cmbDGUPpt_GCfVfCGVS2i8S3oBCfXjJEi8UXdugsUK842HuLSiNDnZe5dviFgouYU2e8tZRU3vlQBNRGqtiM9yY1rp5-jqXePInrLAyoFJIoNQxogO4nzRFKe-pGMC6Snj9S-1ZeArhjOObKonhNcNPeHLRYkEvDUjA.r38Jem6QYlJMGh5-4tCuxYMHg53QT1a0zhDA3jhGMQc
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=CFfh5S5HaAo2XD7EojqWn06aSrCpbX35BXeBDZUlV0uzIEzoK9ADDPo5tthMJS0CFLGf5QVKLzEEisWzFDkPOxnM8djyzYLXaLnC7r3nbqek75MEgcnvsfPwR33D0Uc5ZFn451m1IpQgQotE8hRlKoEtHT_frKGF9C0G4kBiXdqtVE2mFIYcZZ4JV4JZBLirCrpq3HqLnSZVrtlrIxIQ6R_prfLfi1aRLpSAIq2kCdeGfJ1eKl0QUZtXiZRa7eClUje7dWxoCu-4rj5y18oI_aDcKJXC-gcRvltJipNbqFOBlgRVJTkkz-JABo_Awv8xxOYwwIQ0liyxEU4x3_eJVRyJOfnf8vKo1nqBOyiGNSB4XWUWdH52kFyCHdH4hFc6MrIu4EKuMwTNrMNzz_cFaA.0uhqo-5c0xb-wnwPcXNF4q3DxOmNDcup1hih_GgYQmo
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",🔥 Casa Pia vs Famalicão - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -112,7 +160,7 @@ https://live.vivo155.com/live/sd-1-4578286.m3u8?txSecret=dc9da776af04f26c4070ce1
 https://live2.zktsva.app/live/303098.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",🔥 Casa Pia vs Famalicão - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=sFz30VFYc-M_5P8pFjEHPCLbsbrQtzTaVGKLMKaCBLDY1BBND9F11o56CBfvQBw0TNY32b2u6WHea0z3J9vk7XwxmK3LALVsY9eoUFBSM67XqxPLIkPnwrbCn-Hcz7afy4Bj_IDlfeJNUtUl8ElrWhLYeQ5rA9KyxGVelnALLTEWg4P2eFxAh-Euf-Z8V2YRkSTBA3A5VpIMo8sdLWhA3nf2bcpjdsIL5bVhc75VSRInqhr1-61dpw2DkUAIMYT1mrmssJQT7DKti-62OYd-8j8luEMyaK6yGlfaL9F1lTxSsbo6AUWz6U294JNa0PpL5mvs24MnBc6FKgyKH6lyRKywb5llcCmrpUUDD6imWFw8s3iJPXeZp7QNQbiQL3vdi15eD5Iy1V1rMtePaMvGlQ.4Om4gPy7Oqll2VwnlAlkZacZ9iKRxzSqR7hNbL5KrS4
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=TXc-bQ-nHx4T5n5PnPulMnj2mhnZaGMDBMP3sN7gZ0mOUIL4cunU8YqcWLCWvWC5s98x1QW4ZKU__PD7OnZG24JUYRY1kZ_oIy5hfeKTDtc9zeE0bVV-YgbaBIakBjPyWEgyA0dAgzsFPH-P7z2Xhx4kRAdpT5CQwQhupd_K4Uf-zWnsAP0ubAnYAzUZxyfuQhQmAexfKIXIDy0_q-wtDz1XPCR8eZ1XEcy-IHL3oTWoMxAUPHvrZ45JuDp3Rk2wSM1DuvxqFd6oav3i10uTpx9V18Md9PGkyJlAF3RxyTOVaD5LddaVCOQ_6ZjCPp63hy-1dKu_bxecEBiIGAjt7nj-tnSlaX6yF0sErdGCcoDaQ-Z1-A1PDSLUcILERcO6WpRLmvpCcKtEtuZYW97i-g.WusjWI-Gx9zjH1XnyBBCetoO-dWNNA8QOYjqbFWGpGw
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",🔥 Casa Pia vs Famalicão - SERVER 1
 #EXTVLCOPT:http-referrer=https://player.on7z.com/
@@ -146,7 +194,7 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1
 https://live.vivo155.com/live/sd-2-3926623.m3u8?txSecret=b2f0d4129f9ae61085409d122642b20f&txTime=6B3411CD
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",🔥 Hapoel Tel-Aviv vs Maccabi Tel Aviv - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=CxKSNKMe6Xh9MLfrB8Eej3TRr9_YQ_p27rLlZWH5m0LLln4CkLZ5s1La28yLFwSML6U-nl1vfjzQcv3h6zDzfN_mnpWjABlis3Qs9qDJysi_U8sFFRVxTcUO_t0fTkb6nAXLeR1KXWoc069eNfTbDZsCEQ5O3NnNv1k54v-Wf6FpFzbqGtHhvJgvlXE-Z3wzO7MJKUqkt4hIV9H6oGp8DwH47mtQnkhRu8q_TF7TInAV8k2ytcYntM-0RtlfKNmbGdofXL_Pt_3G-HSC1G0lKNnUUqtYtuC2ZiXw5JLsAHTcouVqjry07kCMdfgxDaaJlqAmA-_ZY-vkBGUijyzs9jEWR63pIBUwXzD5hopbgVaOH_rYbF8TCFvtNPk79Z98L7tqN0CckEKNTMKx_mZpYQ.ctV07KSR6XsfbYVEB0YrRa-lmKjg0On3055MMqaXNuI
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=Ce8JyDKQWEzuOqETZjsy_HJN15ngxx9iKUP1heEllVg4SCwKOmyuJlD32gxiP4jlzPSpRHvZL9SMRZeCGUfrKLW_Ry365Yn7Y0qQ8nc2uNRFUqSpkYyWKR6XGMGeOChuWBlFekbHdMdrU0j22r0utDJB96VZwkU0zwLBG7xZKNxq07zIed2YyzMQRbDoyHJrl2wHVlEp_t3dQgihdrbbOoR6TH1v9Sh1Agx90iLsNc0lhcHEjBGYCwWnZdHzAL3mYoY2K1fXOOqutjmlw9P3McIFgVO3qeRd4pQW26zsb0lNWH36wXJd3PLrmmv6CUt_VyDXBIqlv1ZxtwMhdIo8mwusFgs0N4N2f-5Nf6a_8qBgH40VUqY8R1tGdrorvRm2Bysr0meby8hLz6KN5mqGvg.wttrkQr5HpSRpbxXph5Tp3yRMBPR5xm6mfzl920OdjQ
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",🔥 Hapoel Tel-Aviv vs Maccabi Tel Aviv - SERVER 1
 #EXTVLCOPT:http-referrer=https://player.on7z.com/
@@ -177,23 +225,18 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net
 https://chatgpt.hereisman.net/playlist/63598/load-playlist-multi?&.m3u8
 
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",🔥 Kosner Baskonia vs Valencia Basket - SERVER 1
+#EXTVLCOPT:http-referrer=https://player.on7z.com/
+https://live.vivo155.com/live/sd-2-3926525.m3u8?txSecret=f61fc8b6af3605c04276b679df9a927e&txTime=6B341281
+
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://s3.eu-central-1.amazonaws.com/rausgegangen/StdikrrxRqCvjj0YFms5_oktoktagon-symbolfullcolorbila.png",🔥 JOTKO vs MURADOV - SD SERVER
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=f5f7fdgexi6yUCbOMl30WSpPPrV4jXYo-DENQzUWlrB7p47oHa4tcnqLoxBPx0vZ1EcXsMpnhBgb7FwEp9Uov8RsjXW68ieNwdFKX9A8Oka7s_duGbbKLxNNZiHT0SuZO1LGmzqJ1AH8KDnfQbutLNjm0FhjcjQq2IsvlP7NRbuIqD4mVXT16c63XCbrH8-iEZMage5SzggZXFU5wnrwCrKtSynnNmmF9kCnGHjaHQA.MSXOb9wah4sXPBNJW-2T8OoyO0AWFix0bVov3MA6Zfw
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=rsk3TuAqDojE8ZOUA2oj3Z5LIFNfulEnmdCGVKdVKmsyfH5fnQiKsjCBnNkZ8vQWFE1DMXHg5HrZjuuW047fsYCpjWIashOIsrJrvkxoRolKlFx713_q445wfTAGU6TTaP-0x0qd4AjygANLTbu2_-3btAB05CXrelVQb_VzlUlk5TzMD7RwkqFcIZo2MBf5IddMlKDLecUHLiXQAiT_OtRN1lVS2afjWaLLjMloaaw.YKbU0fbLLM3L8X73VDuyhLZ2uhtyvxoqAvxppt2OObE
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
 # ==========================================
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="",--- UPCOMING MATCHES ---
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",⏳ Tottenham Hotspur vs Brighton & Hove Albion [Premier League] (30 Dec 2026 - 01:30 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",⏳ Hull City vs Leeds United [Premier League] (30 Dec 2026 - 01:30 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",⏳ Kosner Baskonia vs Valencia Basket [Euroleague] (30 Dec 2026 - 01:30 AM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",⏳ Middlesbrough vs Bolton Wanderers [Championship] (30 Dec 2026 - 01:45 AM BD)
