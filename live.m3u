@@ -1,9 +1,69 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-29 02:15:30 UTC
+# Auto-Updated via Actions at: 2026-12-29 02:20:44 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Detroit Lions vs New York Giants - ESPN MNF (Multi-Audio)
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d563deb8534f042cf3e61e91ac13d199:e4f0979bd5c59bca453ae95d86cc8be8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/4mq3futqw3/out/v1/4a998517421e43f583fb22991d68a5d1/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Detroit Lions vs New York Giants - TSN SPORTS - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Detroit Lions vs New York Giants - SKY TOP EVENT
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Detroit Lions vs New York Giants - TSN 4 SPORTS FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Detroit Lions vs New York Giants - ESPN DEPORTES FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7
+https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Detroit Lions vs New York Giants - ESPNMNF HD
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/63583/load-playlist-multi?&.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Detroit Lions vs New York Giants - PatMcAfee Live HD
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/63584/load-playlist-multi?&.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Detroit Lions vs New York Giants - SERVER 1 HD
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/63555/load-playlist-multi?&.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Detroit Lions vs New York Giants - SERVER 2 HD
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/63553/load-playlist-multi?&.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Detroit Lions vs New York Giants - SERVER 3 HD
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/63554/load-playlist-multi?&.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Detroit Lions vs New York Giants - FHD QUALITY
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
+https://live-ng.kinescopecdn.net/284117b9-a0e1-48a5-a4fa-6f592579c89a/master.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Detroit Lions vs New York Giants - HD QUALITY
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=VnBGURsJlJJi6jOvyu4bmJCxXT-aE257bG1aHh2Kbmn9_gbPI9aBsZwSfhP7dFKrm12rirBGv6pS_yxVe8q-Yb4G9Zl5TOX6Eeg_hotgBZh6SVFnQD8WgjEVNOnILOPHoT7hDppsV6luPNLo_dkhy3PyT-mcoMZdJP3P1wqSOtGUUF2k4gbiSRVdZ_V9SoLChXsHZnfSoS8flXcCNAnM0nXwBd7wJwlFag0tRaqN76SsUbBoR9VSY7zB04SJrmFQdFQRgg3onKt8h9bjHEXuun_lXS6whJC2mnODT8goOk_A90qaC0r6WFsiOf12T_UxNa_9X-l4j9yrqQDJlSziPd5W7ffHGBtS5u_oDEFoQJkrKXOgDz0VHoowcbU13qnWmnFKGTuVLs_iCGezSjBhyg.yeEUMFXgSVq7NvunscDwPqvpG6-9dzWg9yHOK8PLkE0
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Detroit Lions vs New York Giants - LOW QUALITY
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=rImfMn-SehKUHBOrspLvkPpeYISi7Jrd7XiS3zUHULVVvk4FxwBa672KK69dhZJGU4X9r1P65us0fkO6sdwhNphNKmMMojYOZU5HxOZLjHo7v45HrHMz1lG8GLO9SbkC04BzIz-QH_2sA9AG3oViDx1-ScOea8szUnFgQaefcWOSkzeyyilqR_ELP_R7Jh-o2GH3N5d-ACRWEHPEF0LQMiBYuBI94PJ0Q4OHkaR9hGo3tv8JVw328yv3sgAn8UkGf-AKvrh3F0AIO_Ps1aW-RnCbcT6GcMMUQ1zmBeiurPl2f7S9VrAKVndeOOtvNHvc3F2cwhuiF2IEX1JV_Za-pZ1ScpPRcswD_Kdfa4NAGbMuykbtUW6zd29N6HYJxmJ0MIANgJBGQVbI3CDR28Z4LA.TjdDKdtHGVvl7shki1oX4lbqu88EWG7_wGdKwL1nJZI
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",🔥 Australia vs New Zealand - WILLOW
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -76,23 +136,6 @@ https://live-ng.kinescopecdn.net/995118fa-f0aa-4ca2-abb1-fc68678e6381/master.m3u
 #EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
 https://chatgpt.hereisman.net/playlist/63558/load-playlist
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Detroit Lions vs New York Giants - TSN SPORTS - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Detroit Lions vs New York Giants - SKY TOP EVENT
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Detroit Lions vs New York Giants - TSN 4 SPORTS FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd
-
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Winnipeg Jets vs San Jose Sharks - AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
@@ -106,7 +149,7 @@ https://live-ng.kinescopecdn.net/001a3ba3-61a8-415f-b370-54165b4ae187/master.m3u
 https://chatgpt.hereisman.net/playlist/63582/load-playlist
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Phoenix Suns vs Golden State Warriors - Live TV Live
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=jXX3gciM2Hew8r03-2j417g5YScpzyV41IG8H5opAO9gWbJSjqnW9pzIzxtzVBRmvz8eJcljvSI3X8oArBtqEVs8cZY8UW7rjSTHF9-dnJ16J44AA7xsy-MHAhxStkPSJout3LAR76sLSlrqjRnfir-w8z6Rgn5CMQwdCRMyCfUgM0WKpPPW_rt3FUOCAcWHWuBMw0JPMeZKu3qc_k8fqL9dEx7MWwXyKrwen4joyrvrkxyrmB7GzxXuN9icVapnMRMYu4e4J8v42nGvSGPDKUVhswC1PYIMkGeOCzdmwBALwFWmBkZiz3kIwbtx4Yz5C5qKWVe-KXtEA1RC7ZH5YfsTF40hbjyqSGK06O0EkYiNHsqzWTrgqKe0iK27KeWgUGOskSKBI0-6Y7V0GesqHA.wcXzIIydrnNsxTejwa-hFKkrdIC03hsBdv8Cw56zcQQ
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=NTwE1wSjB5Yq9bCVhXb5LIqTFyRsot_NosOW5bLscnQm3dmnnvcqUSSRS4sPW-JSnEs-AR6dfY0iZwfjWSPccPth8I-MWaqtvTFThJYy7p_HtuiT4DxFg-eOTMThUZO7bUzybJK_fZjV_FZy2jseP4P-Jv4eNX5TNnN4vK7XklvO_WQrW77NmaGfUo6ni_prRPJuE5pDo8coSytveLFHXeyPgWmVhEV0JSmIQ6c0ssQX5Za5KVBiG9QgOIeUlIaCuYB2L4e0hf3HHO3ZFfOUsORJTuKI01ALeclmALof8-oWKe5rMqM6oOzW_TJlRCRF0T-wpPC_VjWMxRWfSveGiqNPPOUiBnK1XwVYi_WEkyN84VM33OfOUZEW8YBACu5d-cAqL2iCHaNbmvInGCc4Sg.WtYaPPNyIZ8qRHHg3x_XeCww6EHPXuEBrKN89G_n-88
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Phoenix Suns vs Golden State Warriors - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -118,8 +161,17 @@ https://live1080.nyxelledgepipeline.com/live/channel27.flv
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 https://live-ng.kinescopecdn.net/5d1cf9e2-7f76-465d-a2a5-846ff2665768/master.m3u8
 
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://pbs.twimg.com/profile_images/1383079031805972485/3sWoMX-R_400x400.jpg",🔥 WWE Monday Night RAW - Live TV
+https://ubuntu.fromthyheart.site/dailymotion/live/playlist/1.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://pbs.twimg.com/profile_images/1383079031805972485/3sWoMX-R_400x400.jpg",🔥 WWE Monday Night RAW - SD STREAM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=9q-6Dgs9fh9OtEWF-aWgiG15V48-LDdnJUfLVuajnUQ-3XICHtKrbrc6h4PwZ1q3XNMgYNOovTUKmq6BHt7ikNUxjQpT0KUyAzxFqYAlhaB59HXFqBEIoN-yn-kal2vh_gCBY_Nu3nWvXiT85IP_Uda1Y49lflEiNsqX_sFtRXJ7H-25ES_fXLNyi-n4AxUPVBH_qqWRdVRnHGH1Q-y89sq_GwaauLtOEh0cf6FmYPaCCOfj-IDIU_5Or7IXnxGEpAkuRIK6S13JtZTQI_ecY45bs6UfyFvat0nqMpGxIidXgf_26vJnMIguyVyI1QGKMq4MycmLxgttiXaBQbKCIC1YoYXN0nHByTEIX9GJlo_5hURoLfAyJSNAKwea6kCMnlxbtKncrq1I0DfMsLLJbg.kvUx37ZRpWTTZQ6cvg5-5oU1iJt6sLnCJG6caFJ5aoA
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://pbs.twimg.com/profile_images/1383079031805972485/3sWoMX-R_400x400.jpg",🔥 WWE Monday Night RAW - SD STREAM BK
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=ehTmHkYkyiMc90W-jLZyKgPmAgrFRx6D22ZMhPv2rZxnSxOnL_OzbS2jPHwT4vOTiPKqEdBznHC8OOC1yH037wJ-nQacr9ic6F8pgp0jeqgWymh0jrG8rtogOckoiCZt0HHUn5EZCDK4B8ILJTwyqDu-NcvT00v0YZ_UCEtPuHsBeQbpK9QHVoMz2fI6Ck3xF3SdSRN_I-UCqYnNhR3RW-A4ITjZLvGXVn5_LPN3zmMU7ts3FFxhYGj8jxauxLEveP9rCIn6oQpgPhOFx81XrEpUXjpLP5oqKh9d41pfbwRJt7KuEUDJcFA5RNU_r0B202TWKVZNZEbJnWLWMTbxq9vQ7IrZbhW-aENl6qi0AFKD4TFPEa2VtfQMzhTRrOh-hdsCaTEKAIPibXlwmu70Ag.NvRELTXzEqqJZP-ZvJjm2frhpVZjtYGhZWuB_Xet15w
+
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Toronto Raptors vs New Orleans Pelicans - Live TV Live
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=e0Iq1xx-5duwYCxnljPZdGnNR3cqZRNi9eWniGL9QWkUrp9dD68sS0r2QK1vm7qINTRkRUDGe0B-6_w3XZhYFogniPR9DwbVs9IPeT5vCcsgo7ztSpRrzWPuTHdbwM28RUltRMQcA0K5HiYEyVRLyWEaQcQbm37jAXc-v5GgiICBHimUuC_VTa-A-1otvq7fjsrOSgtK2Hsk1ARhYwKh6-bT-1CIRKj3RS1TyaO6zS0zssbVdwS3HH_pfCFe54YrzYWybXNZN-gADEE3OansjN1-bQhMRiZmPvLpMANmG0NppykNIC-06JsFVyUd5LcdrpsB74eB02t-Hz5GobRWNGSZV8_jMYk2yCLBEhpCXMYXHrJoVuu6cd_sQMkvl-JV5YE2Wqa9ICF7iHHM1YMEPQ.x7oE-CY9Vfd2i7uyyxsikxx_zQ_SvIKJWAKtW5yx9jo
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=I-tXGzEe0il-Xu-L28XcfYu1kY3rDp8X2RHLBHV4IhsbK_vXZ6gbQIGVmapppz5gx3SLvACwfddO1Vym2qvUi57B51xYGLg3EdU-7H0JM9FMI9jepDZAEzrEe55Xm4I4XYVOhOR052PCVbaRdypZlx78mGkV6js4pj-gZmS1ODjZxz4fYhCwrdf84OKvLYV1BymDc25XosnqrA27QJrNvOy74B3kpiruHm2WpuaVSjMVcZvwWR6rhkF4bSUft8sYQvSZ--PhJIO-_Gb-sIcixOGNt60DjAKt06MKti7lbrSDFRc3Bd065h-pMFaLCfAh41hwg_ziicJNu0Ena6ToLy45Y9Y6hYLxwHCuBSz-otiV4a0oJlUL62alfkicFvDe8olTVJRBnMeRoFl7z6elwA.dRUwlrBaOYg6RGPiibG9KkTXK7maZ57b0Mf7W0BrOWM
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Toronto Raptors vs New Orleans Pelicans - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -166,12 +218,6 @@ https://live-ng.kinescopecdn.net/f4223cc3-cd32-4059-a6ec-0d0b2e64044f/master.m3u
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
 #EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
 https://chatgpt.hereisman.net/playlist/63560/load-playlist
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://pbs.twimg.com/profile_images/1383079031805972485/3sWoMX-R_400x400.jpg",🔥 WWE Monday Night RAW - Live TV
-https://ubuntu.fromthyheart.site/dailymotion/live/playlist/1.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://pbs.twimg.com/profile_images/1383079031805972485/3sWoMX-R_400x400.jpg",🔥 WWE Monday Night RAW - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=UYt3u-snGEYYlVt-4xTyQvwMgNn_DFnrzi8mnC7gKQaHwfM1aEqdYMzdcrNKsuPS-an47oGXbxR-EujV5wN65Fxar71yoCB4LtMLg_gpKsmPDnWIG5odUTWl9JroOJh03TuZV4BmFqfavHUxz5PviQOXkdtwdrqoviV-j-Sjo5XRnGjS6ZFlFqyhYt_Z2fKLC6R48H-SO2wTM2iztfXLdH64oyUkWRtaN3KD-ji2rXTa2I0Srask5EnlqBkMtV-hrGjfQQsv9lri_ld2_GBk_H0e_TllFe__bvrDTM9pjmoTLzp76CRvYLfBFQCRWaGlmYy10kG9HECK-Q2EjmJ4jc6ylOy6wliIdE0gwiVnl6cRUD5g-8RgtgN8tc0yTi488xG6KXVP5lL_jLD4M1uhUA.vC4Lbh4lal2l4YKmVGTPYroBFDQX7CL__FG-zaUHTtg
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
