@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-29 08:10:27 UTC
+# Auto-Updated via Actions at: 2026-12-29 08:15:29 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -20,6 +20,10 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1
 #EXTVLCOPT:http-user-agent=Mozilla
 https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https
 
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",🔥 South Africa vs England - TAPMAD AQ
+#EXTVLCOPT:http-referrer=https://tapmad.com/
+https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
+
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",🔥 South Africa vs England - WILLOW S2 - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=551d644ba3f2a7337b1b6d3b742d8f3a:ef8a6564b358704c6f79fd2c3f97de8e
@@ -28,14 +32,11 @@ https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clie
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",🔥 South Africa vs England - EUROSPORT EN AQ
 https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",🔥 South Africa vs England - TAPMAD - AQ
-https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
-
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",🔥 South Africa vs England - A SPORTS HD
 https://live.msnetworks.net/a-sports/master.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",🔥 South Africa vs England - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=hrT4ev8Wmg-OGvMFVba32qgxF1rigxUCkBdB4vQo9fhZ4rgme-5lfyMX-oX5SNLDP-hnZNrEp6wMQMRUzXz88dIFmU1H18KJ5ua6F_ji19_3fvuxHp6p7PRpaBcvZGfkTOMGfC32JEz3Fxuj8gwy8rI3O_C1-UQDjITrih7FA9dTornnZN8Onq_VswLwwo39XaNypN-5kzGWYPJakVTdUD5EEZVoZ0eIpWkLt_TXLEPSgvawqs3NjRcHKpVabIsnNEjKudM5JV_FJKIu1AQHH4mdZ-9YV24e9ffHp9SHq2c_b0IaBc4AIGutV9qohluEjy3bgEvb-KWtjTu8bOSTZl0fSh5CYIg--vD4Cwq9MRRjhQHNszjqwz6ls5rs70FDCyz1fmNuQWJ421tukuSB7A.smFn_VNXhM11_J7xI3p7De-geIApuua-oxVWM-gmxQA
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=iL4LfuAyLZBWYUmUvpeZTfsKAEMGqm9CAJ5oMzIF-o3KDDUQ6X_G-sW3C91vByyoEjMfJOfif3KKN51FqsTBxMkqY4gTvp8AkKw371OW2DMoVA4nw4fcJDHLmRY842nXfGHt0DR94Cnxv6u4JXYpauYWmQxKUT7W1ah_DylubcimS5-wv8RBw_55fqXoFm5dyjYx4sjHr5ypq0wQ_v9HZfGk47mZwMxOj-kz9Q8qCf-b5yHi2AkZdxQt3_x1hbjyrGCkDbSY8Y34aaY5o9F9M65eIDVVko3JT-1qj48LOz1OT1p2LQiF_6s9C-13K8XzGXI1XGs5qIQUQF2y796Xgz0JHsrcj_WKZXCEn9B6NSW6DZYRvyXx2azGbBruVxSUVAEJd86exBAEsvQZBSXBjA.i09Mtw8KUReVrkDwPb-AgjLq-xaEZumjoXj9UcA_SwU
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",🔥 South Africa vs England - FANCODE [IND]
 #EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
@@ -43,7 +44,32 @@ https://masfi-tanha.la9730137.workers.dev/v1/play?t=hrT4ev8Wmg-OGvMFVba32qgxF1ri
 https://in-mc-vod.fancode.com/mumbai/4251129_english_hls_cef01bc31792543_1ta-di_h264/index.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11221/image/dark",🔥 South Africa vs England - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=QykR36LHOi1wMSLAahZOLR2cGQUp2Wikm0ze_wRFLsaEQnhubmR09t9xgaYLt9nlYjPDE0bNGyTNJT60DX-YvhmFIeJFB6znAZL2ruSREAiVk3_rhIjoS-KFpDjaCXNG1tzRkt5lTUdLlVS1cXawBcb7w5XIASgrylm3_wvLeg01Twr5mL0T2RswRsqu7wJ4CrCSKeXH1dtl2MVPm3WG1aQYQT8rO05t3IplMojOLCGGYcK7ysWepAEvXjzJVk6v6SR6Db_Qr_njD2N391xZ4FnAThll-zo8MDD9x4yIuIidwo0Iy_lkCLUHITFGcJxZcCTpktTpwWmfQ7bzj_U2svdn1K4IQQnpcMQrAtI8Xk6XoMDaK-pmn5tJDTZUISD0TEItWHsijbYNJFXQ-TnQPg.n0lbmtt_SWpICkmY2sR3-7FFfnYD4HTi6_Nazd9eWZ0
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=OsrxM7z-Av6IHJCCdvm4SkLHKGCxN2_PiAGxmVaqvhUSImHSWwOBn74Ebq8CC7-IoOKmtu2C4RKoSK3uwe9lUsoAmoyzPUGK4C6NuSWzGV6_kDjxZovdXhS2dRnXkEZYVvw87olR4JFsGXuOjy2Onbh4cFGOK7mN-n_EQanwhQG6SVTFOVBG_ceyzYTyq_zsxK3TwxYjKn6iQ8qTRw4jpcM-SjFcy03_oy-cPifPBpFO8Z4eoSa5t7pZknAnsB8jkdyX-aPmXwuCUKaX35n3et6MFgSvhrsDuC4B0rwlHvRmW5R4avaRNQgmSfdSzyMvRQF0siFjccjDYxNWrMBDm8jLyW_ss7DP-SPzRzggePlpgvDJORt7oWB0tOUFs58SbJbRQXfnCHZ0IzoFqP9rcg.5pYyrrLluldAvKvEZMgmiZGfKNd2QNnlbRZN9c_beKY
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Hobart Hurricanes vs Melbourne Stars - WILLOW - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=ff76a590837f6646fa150f3079b29c03:baaba9f2a0840f84651126d249e0b342
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/dnrddc4pcu/out/v1/1cb8340173e340a69988989f6017f980/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Hobart Hurricanes vs Melbourne Stars - WILLOW S2 - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=ff76a590837f6646fa150f3079b29c03:baaba9f2a0840f84651126d249e0b342
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/dnrddc4pcu/out/v1/1cb8340173e340a69988989f6017f980/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Hobart Hurricanes vs Melbourne Stars - TAPMAD - AQ
+#EXTVLCOPT:http-referrer=https://tapmad.com/
+https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Hobart Hurricanes vs Melbourne Stars - SandBrix - HD
+https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Hobart Hurricanes vs Melbourne Stars - SD STREAM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=00bZaEbJDvICfM3Sszd96dpHl6eq4Hh3wMfPjh1-yrKa0JCPEtrSunV8TfxsLwHKK8jmHzSSDLAYhCoVNe6rSkIAfsizroHPvuFdPH9wZexypQeOYBHWFlP4SghAKJhB2LuywtRQxNeg3z09ioOgjR6QZFdzz3C4FiRHXaLIVyZ0uO0J1J6XO6z12ZcEOLTwW8xHrjneFq5OYQb_fEIoIfGa_fY5Wkh0sRbPeUug47odNB9S__-XDVD6C0wJ4CqzFPKnS9m5a683nUuFA5d5aj73Js1CR1yfvLS20kvhOWJpz-e5vdz3WN1hVnZ986SYNbTfJyIWruNS8pThz36rcle-a9BcsNocxg0k-65nwvqhPmbfgZJ-uc6VV2OFeC37dMnDYqELU6zdRCyMs_n1sg.bvg5iy_71AYmdNsUDk9R3rjBv7P2dNimYd9z0bDRgdw
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Hobart Hurricanes vs Melbourne Stars - FANCODE AQ (IND)
+#EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
+#EXTVLCOPT:http-referrer=https://fancode.com/
+https://in-mc-vod.fancode.com/mumbai/4251282_english_hls_643a1fad0875177_7ta-di_h264/index.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",🔥 Australia vs New Zealand - WILLOW
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -80,9 +106,6 @@ https://live.msnetworks.net/ptv-sports/master.m3u8
 # ==========================================
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="",--- UPCOMING MATCHES ---
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",⏳ Hobart Hurricanes vs Melbourne Stars [Big Bash League] (29 Dec 2026 - 02:15 PM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",⏳ Melbourne Victory vs Wellington Phoenix [A-League Men] (29 Dec 2026 - 02:45 PM BD)
