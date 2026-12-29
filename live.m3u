@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-29 19:15:30 UTC
+# Auto-Updated via Actions at: 2026-12-29 19:20:40 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -27,13 +27,17 @@ https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=7b
 https://live.msnetworks.net/a-sports/master.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",🔥 South Africa Women vs India Women - HOTSTAR HIN - IN
+#EXTHTTP:{"Cookie": "hdntl=exp=1798644611~acl=/hls/live/2123031/inallow-indvssa-2026/hin/1540089932/15mindvrm012f447b34f0024e66af108805afbf13ed29december2026~ttl=86400~type=free~data=ip=NOrJDKLYnuVYuRUe1zZTb2-userid=E2ob5flyPbOSgLs3SfSJOx5Mj8XbJLxAFanDxAGaJ1UW-did=ttvXe02vjJc-cc=in-bl=jhs-ctype=sport_live-de=1-ut=guest-~hmac=0052f7b39f65a02da4b1c44419d9c153a4467ac38ecad2a4b068e96b26ffa308"}
+https://live-jiol.cdn.hotstar.com/hls/live/2123031/inallow-indvssa-2026/hin/1540089932/15mindvrm012f447b34f0024e66af108805afbf13ed29december2026/master_ap.m3u8?hdnea=exp=1798644611~acl=/hls/live/2123031/inallow-indvssa-2026/hin/1540089932/15mindvrm012f447b34f0024e66af108805afbf13ed29december2026~ttl=86400~type=free~data=ip=NOrJDKLYnuVYuRUe1zZTb2-userid=E2ob5flyPbOSgLs3SfSJOx5Mj8XbJLxAFanDxAGaJ1UW-did=ttvXe02vjJc-cc=in-bl=jhs-ctype=sport_live-de=1-ut=guest-~hmac=0052f7b39f65a02da4b1c44419d9c153a4467ac38ecad2a4b068e96b26ffa308
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",🔥 South Africa Women vs India Women - SS HIN - IN
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=a1ce6b9514f35174bda80ddd425bfd88:5c5e158724eced92f92ca8286fb28fd9,dd2fa604afc45e528f8a2283bf3cb628:bf01e6e8ff74797fb5215fead779e8b9,209975f6753d5de1ac26d604dace5313:1c54093eff75aeeccd30ebbc53c0e5a3,7bdccdb3dd015c37a0c3bd70675c8e4c:6f1b59376090d1f7ce33cbd264e87c36,11073b8f426e5092a2effada3bfaf721:5d1c59a8052956bd056810f260161e5f
 #EXTVLCOPT:http-user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
 #EXTHTTP:{"Cookie": "__hdnea__=st=1798557562~exp=1798579162~acl=/bpk-tv/Star_Sports_HD1_Hindi_BTS/WDVLive/*~hmac=d8d916af49719d8592b7c16faf70258ed63bb66793de2804c69dd37958cdd1a6"}
 https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Sports_HD1_Hindi_BTS/WDVLive/index.mpd?__hdnea__=st=1798557562~exp=1798579162~acl=/bpk-tv/Star_Sports_HD1_Hindi_BTS/WDVLive/*~hmac=d8d916af49719d8592b7c16faf70258ed63bb66793de2804c69dd37958cdd1a6
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",🔥 South Africa Women vs India Women - HOTSTAR ENG - IN
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",🔥 South Africa Women vs India Women - SS ENG - IN
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=45825561f4ef516691a9e16d1d35dd1d:3951fe7fbf4b0b33e6246fc401f76797,bf95222d9be85d85a91281e796e99481:bc932276031b3e63758cf67b147c3557,f217e9fe133e5b948c323abef1e39b47:63640dc4430d14003def0c97a2dbab4d,eda3132244745c10920b01536bc8a75b:2b5f8bdba279032943a040078bb22b35,06dd6287c4b956419d15d6c8e513aeed:a82d6b850b5c281c0054fc6d55e1c6ba
 #EXTVLCOPT:http-user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
@@ -68,7 +72,7 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zavlpgt2tt/out/v1
 https://rrty-sound.hunbiad.cn/rrty/sd-1-4563791_gqzm.m3u8?auth_key=1798569961-0-0-aef95ab2ba943447f5b490868dfa3f05&token=529a3ea751297bf4&device=4&platform=rrty
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",🔥 Wrexham vs Blackburn Rovers - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=2SECZnwR3X2w3CTsGcUyoN5iRIDN5C2NaW13XI-fkDthJMMDiHpioNXX1XXtUVc6-tkBUczV6hEYwyFJHUGQs2O0lna9y3OyuvZNkS_hPw51CPZiUIORnTdbZmjxQSUUnBVf2e6a_E977Wf7lNtUdlGgZ592RWpNpsQZcOZdrTJL9j8lsUTx5PREOHMG7UEk_tTvIYWAi2pKmaliSQwT9OAirTkisAqBYK1bfeqS77m4CYp6xMLGtDXg6KiNzGYTA4Nk4fopFc8sjnbm7wEvlKpiIAcRDoMCEJu9aH9va_Vp41hIhrZA6E85wKo68A2LdX2lqA6WxkB_EWCytFNd9SkcqOUUiN8ke-Nj-6Ah2SfalbvmpH7tLTuwRSdSeS05gluNKqlrfukKrjOJrw4jwA.qwdfFJfMrao2EHpkhBBSCwGO_VFETkWqNt92z9XVH-c
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=1QWxbn2L-uBxcfQ8GLRjDYMHcONNlp0qe72E14D6BLUgBMoQAAC2CdzVpuEOHxudMir7dE47j08iRx5BBuiZLb-leAAGJR7Qc5Eu0Mwwu6j0vFNHPWQ1Nc0lzRC_cPLIHlA-WYrWwbqdBd2vl_RwUiHznISD2gOYo58utwxEraRco4sNfmqr35pL0C93pA8KIBHi-QwcVbs7b8ri7vc4qOLaSyzYX2knru4lkXB-sX2lwhMWTFgm3BpfDPccgSw_RTgzaOnOUP2vBQjBe7M-NrHLFQgGm8iZ9D761-RmHTX8SioSDKuVS8w_ZJcYyc2R9A2iz6PV2CFZOROVBF0--NlvJ_1pjV-5W9CBkl1-58sShtIK1quBGXAW3YLnallvYbQEYBs6Nn40o71Ab0aP2w.Efkn8_AMphLSnqD0x1udwyUG-9pl1OtQY4n8JiqehoU
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - DAZN EN AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -91,7 +95,7 @@ https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd
 https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=q2nsv-2n5k-9F2SSfoov9wS-PvsDNqmfzJBmphXH6P8SoA9xwcmpoyXA6PmZ4diGOz6EiBlyDC8dnNFs7DnN1F64SQN5ss55OK3qtdTtpMoCr5T0tVnlVHAUpqDlSzbJ-Qsq1d-a8fD1IwmPwgU1NU5gTFA9hh0J9csA1ruKpVfDxOxcOWecVH07k41sMU6qwZAgJim4UenXJyaiEsHdOLGqMW7HrCRgp364oXpJsV__eW5v2esgm-CB0DF-YMD1UntchmZAfDmj6D43UaoaXhEe1_bRz2RnrlWJguljydZzGtkj7_lt8Q4cNY36UV8bgex7iSgOGtwDcW39BSzqnthLRv4h3H6-F23qYplQCHUAb6aMhUtKB2Nw9Ebmn7jdkhOkE4Q1EA3jbA_i6b3GMw.r1touY9F5UdcPyfOFon3sfxCbqI8VtCKd6i4CxqCeow
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=Jxn0_SyGnXoikLmE1WiZgfQGfQsF3alukJ_JdaULTZZob-FeAFqFllj3Z50A08q0f6jCm7YvH1VCEsYQ1EwHp69lHHTXqjEsVjXL9zKWHTUR4evyGxbE2aYRcIdGV4GsUi0MTG1G-0tij6I0uMuyyU3NH3d61J3xIbwnnM2Ke01OsC9xAzJfpTiR1Qib6iY30A_vZotm3waom6x7tMxLA5nesEgfJMnB5SRQwv2iY6SfPAQuht6GxSfbqEsi-mEKdxrThNgxON6NyhTMj1Z9wrO6le9wN22OD4Y4_M6jTRZDkvFC5sHI8ac7r8urqQkKURsv8YHolNEQlJEIDqpIxjMc8lMFo_8w57qs8OgixDwSKoXRXqExqamraLwQeliClLzPmSmwZ3-TTG--dcI_nw.SL3YN2foia2uZT1T-7XJhbfC0B_RSnsV6S6cSnsqwLk
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",🔥 Casa Pia vs Famalicão - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -108,7 +112,7 @@ https://live.vivo155.com/live/sd-1-4578286.m3u8?txSecret=dc9da776af04f26c4070ce1
 https://live2.zktsva.app/live/303098.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",🔥 Casa Pia vs Famalicão - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=lK-F1QRBj1lL3mf5RuFVEWu8UAKHYJgTAJT6k7Sw27NK7746BHvB8rdiVlK4XHK1Ie8wZIroQrEWZ0vUQfR-SRlaMplbrjaGhot2zmJJjOCLc3kkVNWPDM9TkAqG_A7A0b0ur7Zg7TnJdHeYaAeEp2PCjLuTrT0fWgO6o7gvA0xqWzKQu-nxAjV-ZN6zGXhhMHNdtET6NGb1_hzkaRLTVDYUT3iAaMnj4CtO3yqN9aCGsw1CtDyaC-tTr6d1LQDpYYKbnmnUYCE0lL_3OVn7RYWxw6bPbFLcjwcoS_2PSI60BLBWkcUsj-j0oSEdg8gAYeYT12Je4ivdUw7siAPzPw8DkD3ncgoIFAawppNQbe9jAqA861FU3n3Xxs-K2eJiT0VD3EbPAOgdfzkkp32ayA.kwBWFOneTVwymrYLWjW7_CpwCHXfQDzlclVwT_SxulM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=pdH8nFYNcvx-FSuloxGdYWbNia7Rpu64DyIA-_wyQ66LyRP3kvkIJdc5aZcMJKqHxoc-JfSIgZnuDGGtsOSi1ydMyDvryD_xhy3v1L0x8UeEEoRiQyxg1gvuEH_crzoTxcsjh1d24JjZAM9qZo-jNQcWCLeb4XE3NrJqx1etF1nuSM_UtsMOVm8aLcqCpJo053k9M1iQvuEkivqZGk9_YKljmXE1D4TCwh_CMLGqu0G5HLOo8MdwgLHCb4NSSFNEyevilbdsebZ_V1rJUKeiEM1PP7WP2mK-J4tOrNMki16PlDodrTd8RExgnMI4cOZR79V8wFnwcEx8OikU3UD18C4u4yuF3YV6-xLeJepodM-oYwvDr9ksCUCNujIG9lhwAp_3JHJ5m1TBpnU5bf4h7A.sZZyZpKm9tY4J8feIy8kDWwYTIXxGPVvs5yc8Jhb1OI
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",🔥 Casa Pia vs Famalicão - SERVER 1
 #EXTVLCOPT:http-referrer=https://player.on7z.com/
@@ -142,7 +146,7 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1
 https://live.vivo155.com/live/sd-2-3926623.m3u8?txSecret=b2f0d4129f9ae61085409d122642b20f&txTime=6B3411CD
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",🔥 Hapoel Tel-Aviv vs Maccabi Tel Aviv - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=muTzBpxtqZ3W4eDlTTBUxnhbQHujGxs-R3HsC11aV8gXc2GDv9Sx8Og5yKUCcn0-XbdBQ1xY7wndY9SWWIVhKkZTn3dO3CDU6eL-_EUuaBuIk014AWaUZf0aUaNyYWlJv3Ef_jsCODckH0vsQmJP1SmeA0NFsgcMFCHkmjMTTEhemAOGr7P1KgL_f9WxnrjAJWtj7rE2pncXF4IcnNN6aR-dXB5IBwmrjClc6cbx850xzpOAxZgq4TuClDcT7VGXGQV6m4flo4EXp4vqZ17aRSyVjv_bfEWl2dKnEeYnchWKFrSYSRelqWG8JMYUjNmrOaB46F71erNQnXGMHHkZXACPHj6rkLR1CTZZc0UNLRds_L-T_NoQCmsucgrAGU4GOCvsnNydULGnLKGKANvilQ.wohW0wDdgwykRRR4AqFHn9NRQ6to475OZpO7UL1FXus
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=swUXqFo0fGjplxHPFDwFRB6cLRoUDlg_HtyWMIRlktGQ-PyZXPWNHfzy6CfrpbqY8U-veveV9ySN1L7_njUK3I72V0_4OEMV75b2MPMEm8aoGNC9AYM6rjdPNtfIx0opXIyLAwHT16XhX5G0LExUz85GbvDjpP5J7ljR4YVgNKN1pkBjNEaE5otZR0Zf6tbhVlehXkqg0mJfEE0-x9Ms25L8-ZUAsm4k3M-m0YRy6RZY67BtfFuhynigVcze2mZHKThjJ5MPoFLau6NTQrAio6ZfK_LXasALstyddfGdB3mkTPi3pY-ruVp2CfxJ_xfZFTgIp4plSUXtrvrihE69JZvVbKCY7OxvJMVtkyX8eMNphwL9gr7RCfWxj3gdoEwMznAbkDK_Gizzh7cccd9rjw.9LVL_CBEvcl9PIFWkykSP9vAIOyKnq1dSKgHiTmlBHE
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",🔥 Hapoel Tel-Aviv vs Maccabi Tel Aviv - SERVER 1
 #EXTVLCOPT:http-referrer=https://player.on7z.com/
@@ -174,7 +178,7 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1
 https://chatgpt.hereisman.net/playlist/63598/load-playlist-multi?&.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://s3.eu-central-1.amazonaws.com/rausgegangen/StdikrrxRqCvjj0YFms5_oktoktagon-symbolfullcolorbila.png",🔥 JOTKO vs MURADOV - SD SERVER
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=Uy-qBfNV92qa50ofXQHmCeDNgqk2Nt9Syy19cL6yNpHAd1N3XMQIx_bYnSNNK6h0IHVSeF2i2ZwBVTiYXi6zeD1HOOixfZj2I19OBzNLN-NuZhfH1dFtzegq615Lw6IpLF_ovG3I2tgIA0fvQP5UTUtxQz9jgs9OSGVBVFTF3gUHrRGt6KOxPld84BuY7wodh_0UjcgRqKWxpoodTcLpSmAyJiKWNeu55zGESjJyOe8.fkIH-l1ESuKmREcW8gSuSk8ICoCiJ45LSpD3KLp8N9o
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=2_6Q9Q3XQ3ab02cXSSmvswE1LWJzQB95vO7sLUzri9oBJJSwyifh-B-b-TMEoa2aiAO-cR4_am0CtkRx5BrTdyRz5MOJKItq3ZvW5K2rf4aU2ZLOPTU-CcM4fCm2b_ZCiRzsjKnQsYRUVHV99335e2srwvKiB7tOag6JhwyveRRAujwrCy0T2aBnExf_BxhZPRirFKiCx7CRkxCHiXJnfyHlPMXydD9lkxNZ2bAxJi8.EpfzLgONOGbOTL8c47c1vd6SKUiZqmzvAvzXCMbxb_k
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
