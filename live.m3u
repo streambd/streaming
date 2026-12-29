@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-29 17:40:31 UTC
+# Auto-Updated via Actions at: 2026-12-29 17:45:31 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -40,13 +40,28 @@ https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Sports_HD1_Hindi_BTS/WDVLive/index.m
 #EXTHTTP:{"Cookie": "__hdnea__=st=1798557562~exp=1798579162~acl=/bpk-tv/Star_Sports_HD1_BTS/WDVLive/*~hmac=6fc9967a697a9c1b75a7b04d88eb8c359925a5acdb239f1b6a66ed416eea72b5"}
 https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Sports_HD1_BTS/WDVLive/index.mpd?__hdnea__=st=1798557562~exp=1798579162~acl=/bpk-tv/Star_Sports_HD1_BTS/WDVLive/*~hmac=6fc9967a697a9c1b75a7b04d88eb8c359925a5acdb239f1b6a66ed416eea72b5
 
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",🔥 Fenerbahçe Tarfin vs Panathinaikos BC - D SPORTS+ FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=83f81c4cc1443991543de4e22eea7586:ddfd7ca653d6f35543d8edb3c688e20f
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/ud6bnhthpj/out/v1/2639a2f4480f4269953de466d5f46463/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",🔥 Fenerbahçe Tarfin vs Panathinaikos BC - YAHOO SPORTS FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d6b2a631aa11e559d6afff25aceb1a92:46850a955085e407041827e8fa127f20
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/u64jsmcmni/out/v1/e515a6193dbd406490e8bbad214dac55/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",🔥 Fenerbahçe Tarfin vs Panathinaikos BC - SERVER 1
+#EXTVLCOPT:http-referrer=https://player.on7z.com/
+https://live.vivo155.com/live/sd-2-3926772.m3u8?txSecret=a5417c4fc95de07d9071f3be7ce69562&txTime=6B33FA01
+
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",🔥 Al-Ain vs Ajman - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel18/off-tvc?is_off_add=false
 https://live1080.nyxelledgepipeline.com/live/channel18.flv
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",🔥 Al-Ain vs Ajman - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=aBcTTBsvxJKjQTU49klolyAoyDdjHtDErPrPzoopYAgmL-IFOg81EvZt-GP8xWKiv8oDYhQIT9Y_e0dVcUbouym__z6kGs6BvfdvspB91hzacJJC06wr--wa499_JnQyxY-UyHia1ywnLSgf_Wq4zTIkh-tdxK9exfawutUSdakV8M5s2PYr3ZwnuZj8NpnBEI1ooXhnFQey45P-vEnD_R74i0wmrQ1ZHcRp7MZx-4Tf3TmeGBpjt4aZyAquVgZRSp0bh3az6lKxqgixTqP9JdTw5VDXSVNBQhHfnt6vSwEdI1piWd4CZ8mtGC9kJhzF5TQ_YyIG7SQC9r8bJy8n4f3mZyzkspSwQbnRSKdLh6RSAXbNq2MDoxm9RM-UAqZ2paWMCdz_GkRuVfTX0yPKZA.FRPWIvi4j_Fdf7HZ4KEJaxDgbp60jAx6zUpOcCi5E4k
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=og1h-KfYhvINgwsgfeBDTkYARZ3DaulMgqNvQb85y6ygN93-SwfkvFxEIXYmeeMDN70oYZ1lkiAukshQ6rjcy7y9CYbqGuc1AKBZE_Wa7-hhLckklx7DW04xD9D5Xp3vrGy7EItVNBg6kEXS2YeKc1DL9eSkmY4mFNRtLTHuM6pSer57Iwki1vJOqbapO0nIGuHLD_F26H_pKe6nun6wrTk1N01o7uznsB7gtk3rQBpuYA7VtcBP03Nuj_ekKJeZ7QdpeIZ8hD11n2Kxrn2gB6eMaj4sqhfJUL8d1pffIYzij7E1nN_tjHP3lExyew8P3dlV6FR5VTYjJLzteZHIe1ZXIo0Hr5C2TLisYh_umejAhfPsfSJYbut3wvRKsU5atKZwGIFG74WlRfb_zQ1F7w.uwqdhB49Y1iYPWeFXYqP8Qb81kFTKtdWywVXlWUZUTc
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",🔥 Al-Ain vs Ajman - HD STREAM [BK[
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
@@ -64,10 +79,10 @@ https://live1080.nyxelledgepipeline.com/live/channel23.flv
 https://live2.zktsva.app/live/931452.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",🔥 Khor Fakkan vs Al-Ittihad Kalba - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=b01gTrAbzp74RtVoZ9b3zCocx7clL12ZwElKA5yChfpFdLn-t8W22dOyrAo72KfBqtX_93WORqkNlq54RzXRzLzVvJLuNJag-BzbHR7cqSdBGjKEbDaijbuJRufu5tFmyZA_3helE-v8OTWjZrz9f2gwCV6mMHvgHJPeNdwCpEBZ-qjeo14HezNKlOhLv--kQe-Y9TH3ubsF0t3i9d_k26Mr1nOk2VZhLawDBOIXDTDcLvRK_paywEB2lvPmpRGeETg0U1p9d-WFtCKSdiX3_5Qacx117C3GduwslX2QE9KJM9qdNbdIXtFhqa3SxTB349NaBw3yZ4vQmNm3e8PYr_MYEPuq35sMoHDASs11Z1CZ1JxdODjZNNHsFm-Azw_9KB0N6PlXNLHVGsBtIzC69g.RkVwUCKiDgDsoVaUO4_BvOJ-jXqw_hcCuaWe4NSJpL8
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=szQq4rUnpxhrAZmsC8SGZ8ZSVTRO5wylY3ep-sM5kwskVvDosHYTKS5z0RLIrKs5lm1dXs7neM-XE1E-VaHLancrEXxt25TNjA2RrRZ3uylgBPmFKkG7TSzewY2lfhCG1STNdO1YBj1f0qwlR3-GUPRT9M8EVeGj_lOzk5DEDYULU8gliIB0BeI3nsTkJezPahM_YuTQDKW7DrpSjIC0f1EWDrYtL08ULmV6G00gEheFAa03zHx9Ulcb2bB-J-G_vgeWF3La2IsOxHS-kYh3zVY_XycDSS1GlALhlCy0jle_N_XDCL2xnRl0Qm-4jpEwNJLHW0s6Nt6MIeFAptLQAd6q-_c6gCyK7JMq0rGf_BaTnc3aMQlbxyXaxSrnqTzA73bG8tzGq7QoThIx5V5vRg.0VYs898e1L7r1LwFcXK9jv09vVR_vjNgHe-IxLgSTus
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://s3.eu-central-1.amazonaws.com/rausgegangen/StdikrrxRqCvjj0YFms5_oktoktagon-symbolfullcolorbila.png",🔥 JOTKO vs MURADOV - SD SERVER
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=DliIhdIoWMGvbZwyhBnUjPIzPiSKh24kb3foPz4IU8OIYKPY2yt2DoPRV98KRXIUmv8fgkzxxg7EXPaCxzjUYZBLMs5GIjwJSm1RMPZHBI25Hr-yZAOo69977d1_8keSOJCkalDKZ0N3Ci_F1XZKnJ8Mw7_HbjxaV4Ovi7hjLukccyDv6QOu0f6dHOV6B-OUE0qbNzaZlNlcFI0FbE2M8fuWgBpcA1s8LhK1lFHXO7M.VnNb2lE7bhEFozbOVZz_gdATZIKHDnZlKlfgdj_Vy3o
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=4Xae-pQTTaCbuM_ceYLHT8LewR5m-EUjvUzkR5uZ_ruXccWoewFVNblk3VG8BVzy8NrItd6jC1SbmB7fKh145JlI_dW_E0OQrMST2uM8TVDPliQTDgsHMKOMbCLbwx9z-Q9xT3J25wutwFf_j9bQez7OVLjU6rssxy8Ny4y6KAIUWV66BcSObljgghEAWV36azxXya5aWnAkwxl4nxk0wZCdx-E5X_9fwH8Fq41bax8.bRUGKt3dsupWBhpcA8tuy7hmiuTvJSK8lBRdCu0V5vA
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",🔥 Al-Wahda FC vs Al-Jazira - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -79,9 +94,6 @@ https://live1.zelvarmediatransit.com/live/channel37.flv?wsSecret=d22179976ed7e30
 # ==========================================
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="",--- UPCOMING MATCHES ---
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",⏳ Fenerbahçe Tarfin vs Panathinaikos BC [Euroleague] (29 Dec 2026 - 11:45 PM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",⏳ Wrexham vs Blackburn Rovers [Championship] (30 Dec 2026 - 12:00 AM BD)
