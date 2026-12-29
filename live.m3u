@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-29 18:00:38 UTC
+# Auto-Updated via Actions at: 2026-12-29 18:05:25 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -40,6 +40,24 @@ https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Sports_HD1_Hindi_BTS/WDVLive/index.m
 #EXTHTTP:{"Cookie": "__hdnea__=st=1798557562~exp=1798579162~acl=/bpk-tv/Star_Sports_HD1_BTS/WDVLive/*~hmac=6fc9967a697a9c1b75a7b04d88eb8c359925a5acdb239f1b6a66ed416eea72b5"}
 https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Sports_HD1_BTS/WDVLive/index.mpd?__hdnea__=st=1798557562~exp=1798579162~acl=/bpk-tv/Star_Sports_HD1_BTS/WDVLive/*~hmac=6fc9967a697a9c1b75a7b04d88eb8c359925a5acdb239f1b6a66ed416eea72b5
 
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",🔥 Switzerland U20 vs Czechia U20 - TSN SPORTS FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",🔥 Switzerland U20 vs Czechia U20 - TSN 3 SPORTS FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",🔥 Switzerland U20 vs Czechia U20 - TSN SPORTS
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd
+
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",🔥 Fenerbahçe Tarfin vs Panathinaikos BC - D SPORTS+ FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=83f81c4cc1443991543de4e22eea7586:ddfd7ca653d6f35543d8edb3c688e20f
@@ -55,45 +73,14 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/u64jsmcmni/out/v1
 #EXTVLCOPT:http-referrer=https://player.on7z.com/
 https://live.vivo155.com/live/sd-2-3926772.m3u8?txSecret=4b4b589a9dc62f34bdfe7f1f50fc7267&txTime=6B340823
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",🔥 Al-Ain vs Ajman - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel18/off-tvc?is_off_add=false
-https://live1080.nyxelledgepipeline.com/live/channel18.flv
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",🔥 Al-Ain vs Ajman - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=CoHDK4pNgo551KTG7qQlErV1p2pE-4-w0IyCY5tPM1nTtX80pFES9Q6orarCtbr-Y8tkg8v_S5sReqk6qhTjBjbWAUUGM7ugIeAOHkwxHt1_64iQAl3frJP6DM-0sSgxvE5nAR-K6nZaagR-pIsoZKWMCywRSElWh5B5naajNr55BUUJ2hzwjAz9c2lea1EX-kDu8UOXLoGsUdq2QAIX5anHg_VKPjMcnGVfLmA6vZCO0UzZzlSbTuIxPXnSWIXOPEhjrCi7QOCLoKg2vkBmJH6WCb815sIaYMcj6IWRflg70RWVrOiU9M9IEb7-HzTXN_6t5MgERb9SwL0onoYE4DO4qYeYj5f0l8joEiAg4YtYgDMx14QNEEla7I6KS5S_9wGgwHtZohyKY2pf772zVQ.0M3MM4oRYH7BxFkUN6p7tfQo-7pQGfVvoH-YRKes8Ms
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",🔥 Al-Ain vs Ajman - HD STREAM [BK[
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://gavang33.live
-https://live2.zktsva.app/live/304565.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",🔥 Wrexham vs Blackburn Rovers - Live TV Live
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=JRowrK5FDXlCRNJyjMKGA1RPrwfnMTu9XQgJjrm7qlvbnAYfug_873siR7LAFXOj4IW1z2RQ6-aCcgbyNr2GzLojIpCSfp1KJIwA_hrKN4xJN8J9173XuO-4WTVs_FICAOGRWxOmFktQ9qZNjaEjFaNh8CAPR-86fBAa6pSOmV9TTQuUm6cMD9K2YfHr21hj9UO1B9Q2CfuVYDs3hc7N2fbrRSlSLpm5p7gi-umnF7lXU8HDkEACgZSzrmSSBGJsQqtL7VBqy1uO1Yi3cyyYI_b1NmpxThT75ll-ONXrh2-V_ncJ4RxMa0wUIEdK1XzcVuw2axVg96T-LIiDyOTjkj_VUq1wKNPuzecLRnKE9djYxesik0-7L4gDQj4Ti93QKNPc_MNb08r_UwapSLCqSQ.2e8rLLlTdnKjGMDC59msGf6Hlav1oga87_c2s7FJMZw
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",🔥 Wrexham vs Blackburn Rovers - BeiN SPORTS
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",🔥 Wrexham vs Blackburn Rovers - beIN ENGLISH FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",🔥 Switzerland U20 vs Czechia U20 - Live TV Live
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=nRubxS3urlKxMisalJ_AHMtOsgHmjfDFXCFAG3EuKqu-b-irjjMgN6StvivHA7NdJOVn9QLld1R50lCqcsx2cWcKT3rYseeRxTJpZj4vuIM3JXQNWeinMwe1XLSCpMRdcPrz3Oa7mH9kgs5EI1UkjnCDruxMwp4C2dGIUnfcWrF0b2l-Fxg20_ae2r1_9_5tBbuFlVetE1yeeCyStzAeTWfPituxQn-mD3wPIYJ2L2a5W-SYNaRPSzfQBdEsnjLMHGjqy6b4IncgfzNZ0d5_qsSgF-4UYEWCWOzcoBvVZW0ZYAZFGNFdm8-2wya5Yd6bvkludGNIOJitPrdo4qbl0dGUwVprPd2z4Roa-FMMcvkuEgXh8TvBznlCBwqTCRMt-VEcLQ8NH0131LzlJkFDGg.j--Ke71wD42QIwaX6Lf8OZ8LZS8jTA3qCVdzJg07Ldk
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",🔥 Switzerland U20 vs Czechia U20 - TSN SPORTS
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/808/image/dark",🔥 ZED FC vs Smouha - Live TV Live
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=1fJlkaKlPcOng0yQLe_lZgtuTJh6DQa4L12g0vHvqR7iTzcqhkBacxMtSv5u_Mu2YjpwVNHD6japlBpq6zNBVU_WgLY4F72Et6HyfY-BhxkcDfSmN6VJInSNx4g-bj5omgTrm6BgQVB0Ve0jJv0V8pvov_8KmoSQzbq0VwqkU5UX4qnBfS8wD-QOgbxy6vXgvGUorIWNEEp_aXI75I-c-eJ_rbP5iosbiX6Widxvd4jg7ppDCRE2UkIzuvmGfHqF0L-q_F8vNpo6z3QZmWADhw6sjgnSP9uc6ffc6vpm10Ovq4nksvOT0EoUR9sPzDkepXeazW7ZbQtEPRIghwWTz9fS3rWvwFp5Kpamn3US0_In4k_JGxRhZzJcowJhhwuvYQm4Mtcln9tN4DoHBdjwR8vCnfhCKG-kK78tE9FivwU.c7ycOYt7RerQY6udlNAbcxQ3lQAsFcTsdJqi7JzkdWE
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/808/image/dark",🔥 Modern Sport FC vs Al-Masry - Live TV Live
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=F8faAg_hGjZ7sCffMM9jyroP60BVFD3-GDTSH8qVLOP8doHiAQAjg--CUAcrfKKga-DG6LXRtDamNGOPMFg-g1HbhL--0wbCAh_CZVlwqb_nw9mSD53OmISmDJS-ukTfa-Bj5aAORamXmc3WLOkuAfpPSRhMfXBJJIfnjlGRewkthl4td50K00vtsbpOYc6TiKrRHOqNP5aJJYz89h9JVlyhJ9kh8LtUNcZpuQ4mWAipxS3m3850_P7zNS0hIKUTDJuzC794remOw5t0tEob29hRrqbjIjxMaGJ2Y1T6wJtRl_IkoihXgjk24I8cpCTSnyK7mrCHIxLE9NXAF5vxC4KB7vuCQLiTgV9SQnRYG0YBfvuuefoObpairqbukNijSAAXy4CQUGBJW-x1PGSl2S4KTrn2NqvmxpkfA71-Bo8.dRm6kZ8l8avMRygVXa2h94k6pWOKVEl0BOCk__IXFZI
-
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://s3.eu-central-1.amazonaws.com/rausgegangen/StdikrrxRqCvjj0YFms5_oktoktagon-symbolfullcolorbila.png",🔥 JOTKO vs MURADOV - SD SERVER
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=2kHmc3eJSwFPWRcdcS5MYwG1UaQNACDy2W1hlpnpDfteHFg3eoZojLBZjPUZpKT7_uF4ax1u5roR5RU5hJbHbqtKf2ob27xuhy2uBBXbcDc0FACLQNhhI0GkzogwsZqVYO06BtGyaV2KcgUtLneCzk3DeMPuEavvmLndU_h_un_uT0WYRDaI3yuKYVuAGUL5Bt3ujPZ-uVjhLDGzA90zr8wChjYn-mcbxtxAzCu1nEI.eLI2qCbR4_TwWfEpL910sK9UA7opKc19JcxnBgzfTUk
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=_I1zALaJcEpIxcWY5dlXsdlMJDXALtlpSIE7zek8hxOXgst7TOuI6xeGfY1P4utLj5M05uCbwgL_tHnZmEDaN6PLO4ji52p5Lokqb9yUVTk23CnVw77cclljd5TB2ynPVIrVDgfbbd7Pxm080Br2RyDDJD5Sr09BP3CTnwSFgKBdP5hzLXWIHEWzCo-ogMsu-Ne1a05CqEzOvx06T67l1Zigj4uqaGUJc2zW9bWMCBY.f12D0UdYerDMnoRqyCS-V9ZotOYemDDcXa2OaFlEsXI
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
