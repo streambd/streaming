@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-28 23:55:30 UTC
+# Auto-Updated via Actions at: 2026-12-29 00:00:44 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -22,7 +22,19 @@ https://dash2.antik.sk/stream/nvidia_ct_sport/playlist_cenc.mpd
 https://chatgpt.hereisman.net/playlist/63542/load-playlist
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",🔥 Slovakia U20 vs USA U20 - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=LtHKsDXqcEqVupxJyM0HD0f24TC0MSygZpD5DL7c9SAfyKkMLgo_HEgLxvblUH0R5q8YhONr_H-VtWE2dHLDLrD2k9P-xTu7cZoV2f_8aFaJk2UOmhkiJPtgFzeoBzJKvUdz7tgOHZosUs3Sgmsw42AGyzsw4y4uW8o40PbUY5F80A6MDYpARC90QbObVJjfrJx04S_5S_pI6KR_ZvfqMulnmSWMLQmAZl0IsZWjwCNbI5pTV71nyQ6vFbbbi0st5cRjANzN88Acr-tV8G4LTwbW3WqH-ZXGPHLxzmh0QYqEBfv1ibNaYgWu94R6NwsQAsLNqdVd2xfqt8XeB4uAQyfQcxZi5ej0NA2ECmUZB0OKjLFZPSgl4H-HgD3lhB9CJNxJNBpjzJwpZcPX8PQShA.SdxEB0jJQeGWxfh8sH17fIvrUYe2PZjb7Lz6js_fNEo
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=H4Xfyey-vUlr1ZcbjKIuuv0X9vTQBv8T_W6ddDOoj-byWyrW2disb5yQ7p9ciuqk_FgO12N0x84wJyFMSoWc4SgvDr2O1kOhSPP0rHvMUaIWiLqrCT-5GQih3to3F-Mv_-9GtnWOjNfzu3wt1mQ2kx9JRpoaa6M19rGJ-7Zayei0RqZY7-7BYBFw8dtHSmP8-OCrD52Tb6tZBl8T6E5azR65uY7dbWgYjUz4IbkKhALX-7pS2X2ckZR-4Bt9_pD60oc7wsSJDIHnq3HWlsETC7W5K_PzPevyIpEZn3mEQp6e07BbFJmzzvzt-s8KR5OmoFj6mArS-7Z9LOgMP0bu-a1-xnIGHl2g3lEZ2TmLxcxR4X7Sj0D0P54JURxNayRqnsfNO7Mw9oaBw8bD9c1thA.aRwBK4mlKbvsDuMBFKGx2RBU4MnaEajjVMsuYrN-zIU
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Washington Capitals vs Edmonton Oilers - PREMIER SPORTS AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Washington Capitals vs Edmonton Oilers - SKY TOP EVENT DE AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",🔥 Canada U20 vs Latvia U20 - TSN SPORTS - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -41,28 +53,35 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1
 https://sportsbite.org/selfhost/cdn/s-00005335412de50ea77d.m3u8?cdn=1
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 Arizona Wildcats vs Duke Blue Devils - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=hWnLvrXG9ljJZ1RKrSLMhBF4c6f5RVhE7jvmJgUDPP3a8wno7rfI-ZGmIPkqZCvwLOr6eZEud34hzp8SR2XiWzZktkmqpR_Iyps7ITRATxdeJ2nenHswdxRei6OUXfejyib3WgHi0QWP4xNN_Pw5yGsWu8psiseu6zy5Z_l4b1oYuxyHgu_HKEaOF8o7gULH2FzIQbqgIdsbMiGySJFFItvFWL4mhhMFT-whLAG4zEgWkCMKe0m3f6SGeESY-Y7kx68TLkTnUU-K7q_2SQjASCcJ3jcCqWAGEASLu0z02hHwKAa8BNL-PJUFMu4ZyktRhAOm5a7IZQBJQL3r-QXTDTC6bLOPH_u4PFKG7Vf2wIw.Iz5bQq2t8-CvmSJvcbCcE_g-XZ00n9qnTYL9Rnalkq0
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=dvcxs8FLZ8t90hXELwxaxB8qti7lxJ_m8Sa9VwLHG7R7sOBm1fM1pfj_IFaJfD0FDfkAXc7QwjmsuG9HAgGr95RGM_VOf9TubO8mSK7g6DZnlxRuJ8E_SqrH9wM5o6AnYx2pcSTLBz7iFDmSQoC3_vULVIP1o1EC-sLZC0bEBKBinTIQXOsn-UBSkO5pAfwBHU0Uy3K3sCuxwXg3xcYQO8vlI6T5bmnV9ClmxLEdKhPTx7WDnypTaBk8KAiprkjXgfKNZ9y8PtNpbcJ04pCSc9ouBgSWZgfFWCLintILp7Os2JTIKxdaNMbT-KdQyJTRIDxoVXm--oMoAptHUNlO9ixUafz1j36Qd3RVFfSThoI.jjIqOc6Cpdef4J7CYcVHP7k75OIuBHl8yaPldSRmy_4
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Carolina Hurricanes vs Tampa Bay Lightning - SERVER 1 HD
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/63564/load-playlist-multi?&.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Winnipeg Jets vs San Jose Sharks - Live TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
+https://live-ng.kinescopecdn.net/001a3ba3-61a8-415f-b370-54165b4ae187/master.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Florida Panthers vs Nashville Predators - Live TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
+https://live-ng.kinescopecdn.net/490d93fe-ad25-4a99-8137-2253e90140e6/master.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Buffalo Sabres vs Detroit Red Wings - Live TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
+https://live-ng.kinescopecdn.net/f4223cc3-cd32-4059-a6ec-0d0b2e64044f/master.m3u8
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
 # ==========================================
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="",--- UPCOMING MATCHES ---
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",⏳ Carolina Hurricanes vs Tampa Bay Lightning [NHL] (29 Dec 2026 - 06:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",⏳ Winnipeg Jets vs San Jose Sharks [NHL] (29 Dec 2026 - 06:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",⏳ Florida Panthers vs Nashville Predators [NHL] (29 Dec 2026 - 06:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",⏳ Buffalo Sabres vs Detroit Red Wings [NHL] (29 Dec 2026 - 06:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",⏳ Washington Capitals vs Edmonton Oilers [NHL] (29 Dec 2026 - 06:00 AM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",⏳ Australia vs New Zealand [Trans-Tasman Trophy] (29 Dec 2026 - 06:30 AM BD)
@@ -620,6 +639,18 @@ https://cdn4.mjunoon.tv:8087/streamtest/84M/chunks.m3u8
 # ==========================================
 # 🏆 Islamic
 # ==========================================
+
+#EXTINF:-1 group-title="Islamic" tvg-logo="https://i.ibb.co.com/5gMzQmLm/Islamic.jpg",Islamic TV
+https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/islamictvbd.stream/index.m3u8
+
+#EXTINF:-1 group-title="Islamic" tvg-logo="https://i.ibb.co.com/ynGHYLH9/download.jpg",Peace TV Bangla
+https://dzkyvlfyge.erbvr.com/PeaceTvBangla/tracks-v1a1/mono.m3u8?sid=dyNhNcg1VEi3XupQTz4JtA
+
+#EXTINF:-1 group-title="Islamic" tvg-logo="https://i.ibb.co.com/hJ332kvz/Madani-Tv.jpg",Madani TV
+https://tvsen3.aynaott.com/z24qLsqV/index.m3u8
+
+#EXTINF:-1 group-title="Islamic" tvg-logo="https://i.ibb.co.com/84cYwzVL/Sunnah-Tv.png",Sunnah TV
+http://m.live.net.sa:1935/live/sunnah/chunklist.m3u8
 
 # ==========================================
 # 🏆 Infotainment
