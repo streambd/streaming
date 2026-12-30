@@ -1,9 +1,59 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-30 06:00:37 UTC
+# Auto-Updated via Actions at: 2026-12-30 06:05:28 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Los Angeles Lakers vs Houston Rockets - NBC SPORTS AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=36a385124dcdfb2f0969935065e03afa:ccecd65514dff22eae493b975ccf9a9e
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dx5hfbpk7u/out/v1/c14185a397544650b9761d43ad2e8e91/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Los Angeles Lakers vs Houston Rockets - SKY TOP EVENT
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Los Angeles Lakers vs Houston Rockets - SKY SPORTS MIX
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Los Angeles Lakers vs Houston Rockets - LAKERS CAM. FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://digitalstream.nba.com/s/q/iq__HbJvsN71CpFc8D3Wju1cbWExD4N/rep/playout/default/hls-clear/playlist.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Los Angeles Lakers vs Houston Rockets - ROCKETS CAM. FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://digitalstream.nba.com/s/q/iq__3GBfKhMyQzMNdEZakesNBzNRXNuZ/rep/playout/default/hls-clear/playlist.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Los Angeles Lakers vs Houston Rockets - MAIN EVENT HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+https://walterfile.lol/cdn/sky-sports-main-event:gb.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Los Angeles Lakers vs Houston Rockets - FHD STREAM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
+https://live-ng.kinescopecdn.net/2016530e-45cf-4a33-9bbe-803e0540157b/master.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Los Angeles Lakers vs Houston Rockets - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
+#EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
+https://chatgpt.hereisman.net/playlist/63682/load-playlist
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Los Angeles Lakers vs Houston Rockets - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel29/off-tvc?is_off_add=false
+https://live1080.nyxelledgepipeline.com/live/channel29.flv
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Los Angeles Lakers vs Houston Rockets - SD STREAM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=aUdSlpFQjXYHFgvkr6o8JfhPPGkuedssggEecZmfFnn4FdQej8N0Ij8PQMcre7nkCYdfaQlbENhFze2qXuIjwWXNNkcvSrgog99sxKRWTu0bo1cyyNP70jrUbtBtw1D_-2jJaQPq06N0zTchQrQVkTDBRACHSNc-kXe3gNTmRySudQVUzIt-Q2x5Q9B05zejzAN8eErR7CNJmZ0X0m3UlCNygQN1II-7DWYzIGS0JZzzJUY__vwn4T-JmnzGA-6d2xh3rJYcDEFbMq9TXhTOmfs_dx0jfsrdfAsicq287CJGKaFNtelTAmS0d9muWS-gMbJlqaLgSO0DSZELnlV9bz7eUJW9caL1z4nFKkdlOqDvkBLWjeMaq_13_VO48hUnFm0lm0IEpEGbNG_GXurk1g.nVjMQOa5-kRumokRuZRdBvYDVwddasib2euYNe_NkeU
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",🔥 Australia vs New Zealand - WILLOW AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -39,33 +89,7 @@ https://live.msnetworks.net/ten-sports/master.m3u8
 https://live.msnetworks.net/ptv-sports/master.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",🔥 Australia vs New Zealand - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=mqJpNHzKr9Ca8_dU8xZ5etvUh04CO-EGp9osdmQRaln27Urz8o2SZp0lDH18porya1lJD3NJ5BrL_PNgnonfHaDrh0GFPZh7Vq_PnHDeSq-Z-GzjPcjT-V9FqmxDJi-O52z5lK_LYIQVif7wxdw7GxEm2Ua3F7BmBScCrj0oxIGSVmkEVdFT6XtW7zfYJjqGlJLzfLvghrP4Yp6gJJjvvLwUSgANIYa-NFanhIYVbRc_f5Fiec3eGCQergg5HBX5wEHFBW-WqIXYgZ48ifs-bg6znzwpyglCmdBHV_W2ESgZ2U28ovkqoFwT17sKMvFX75Jj7jXbE6hNIHgmclSdTbQLZL23wS4Lf-o4DjJk1PkzoDxnpHCAawhHmFQCaaWfrWhWD-aThBnse3K1SZJKMQ.LdblSqaC1w7YvfGpWWqQCh0XdXbR4tkR4-URfvPXZNA
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Los Angeles Lakers vs Houston Rockets - NBC SPORTS AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=36a385124dcdfb2f0969935065e03afa:ccecd65514dff22eae493b975ccf9a9e
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dx5hfbpk7u/out/v1/c14185a397544650b9761d43ad2e8e91/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Los Angeles Lakers vs Houston Rockets - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
-#EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
-https://chatgpt.hereisman.net/playlist/63682/load-playlist
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Los Angeles Lakers vs Houston Rockets - FHD STREAM
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
-https://live-ng.kinescopecdn.net/2016530e-45cf-4a33-9bbe-803e0540157b/master.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Los Angeles Lakers vs Houston Rockets - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel29/off-tvc?is_off_add=false
-https://live1080.nyxelledgepipeline.com/live/channel29.flv
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Los Angeles Lakers vs Houston Rockets - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=kBlkNpXdArxgz0mtAU6lAjP8UEUBMWt2a-nRJjZFIr7nUl2lP1SjB7MlNhEK3I9moI1wj1BvJ22IFAzC-NLT_2-UZPUEWxuTuJdCCr9poUpVQ3O8WsISGdhoMDOi6ndZ5xftazhkuSSHXK_M0J32jgvMvYewpbt8g00xCyplRm2nQHRHalu0w6G_qVAOgErkT2dp1UVGDorfP02oVre08HZgFeaHJt9XfPDxE8XMTRCInYcSbWppAJ4td577La_-wgCpZKk2H7uD78E1Vw9HgxngTIC9HPG8CWJGftCyxhPzwuYTMAii1GCLLQ-AUQkBi2azBfRmAcy6g7kSBYzqmYGZ1eVJY79xUhBl6EkyuKZzf-1RPDmHVxzhRzGWcTlm5wVKPU05mR5RdkxSDLGXEA.fReJzG77kHkWlnPQoHsI8FFdBSgE8LU6fT9Xc2-iuVk
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=8wQyG7n5Xek9FIfceJljKeFuty1qz1VJD9xPTpFveVqtGta-Dy_USL4hLryx_MxlXhWPXShJySgIQ6iOlC8GZWMneiCo9Dz_CnfR8QZ3Yv6VMaHepLlDgmmfkL7aBlmdQ-lurYlNZrF3tFY8Retc3Gw3KPcMmJ5y4zEjAsN_ZXiCcfjoWXra3om7drEIebJq5e8h-1EcsDIS6_0Oj8in2dHw8WhNjqNuae74AZgVOWcicosD035Rk6He88oLb6T-IuR4DSI_GnYPhVFt1hhXtbkDKQ6LooYMDmtdOOXmWzWdYvBsDYU8BNemBnPoXImYSnevIejIYc7iRal7vYjccot_UfQ-zWjU-sI3SkB-_Pzkbjzhdf3UV2MTfHZQfPgDfYwT8kMbsfP9yDEXUwypcA.advKvx-Arxy0x7VdnG3nJJZfYChFbWBvQBrhVN_Hwmc
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
