@@ -10,7 +10,7 @@ https://mtv.sunplex.live/MAASRANGA/index.m3u8
 https://drk6xq0vhn.gpcdn.net/hls/nexus_tv.m3u8
 
 #EXTINF:-1 group-title="BD TV" tvg-logo="https://iili.io/CjUVOHG.th.jpg",Bangla Vision
-https://tvsen5.aynaott.com/tgUzrtunAFgd/index.m3u8
+https://tvsen5.aynaott.com/tgUzrtunAFgdFb/tracks-v1a1/mono.ts.m3u8
 
 #EXTINF:-1  group-title="BD TV" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/09/images_2d79e97cb63739feda3a7b5390cecc36_goplay_channel_s_bangladesh_logo.png",Channel S HD
 https://drk6xq0vhn.gpcdn.net/hls/channel_s_hd.m3u8
@@ -31,7 +31,7 @@ http://premiumtvs.space/live/YqXTywueEV/damp2purchase/391.ts
 #http://103.190.133.68:1935/news21live/live/playlist.m3u8
 
 #EXTINF:-1 tvg-id="NagorikTV.bd" tvg-logo="https://i.postimg.cc/Z54fVGww/20240822_230947.png" tvg-chno="90" group-title="BD TV",Nagorik TV
-https://nago.mirpur.cloud/nagorik_r/index.m3u8
+https://drk6xq0vhn.gpcdn.net/hls/nagorik_tv_hd_720/index.m3u8
 
 #EXTINF:-1 tvg-id="local.264717e2eb106e90" tvg-name="SRK" tvg-logo="https://asset.bioscopelive.com/uploads/images/2025/08/11/thumbnails_58ebcef1efcc65837557de15952d2643_goplay_srk_tv_landscape.jpg" tvg-chno="108" group-title="BD TV",SRK
 https://srktv.net/srktvhls/cdnlive_srktv_360/index.m3u8
