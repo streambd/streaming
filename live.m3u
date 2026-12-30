@@ -1,98 +1,9 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-30 22:30:57 UTC
+# Auto-Updated via Actions at: 2026-12-30 22:35:34 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Aston Villa vs Liverpool FC - FUBO SPORTS - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cj9ylmqsf0/out/v1/0ee8b60f8f9f4da2a4ef153a1c5df21b/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Aston Villa vs Liverpool FC - SKY SPORTS (DE/EN)
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=c57aa2cb9150c1f1c49343c737b89029:2265fbcec041d21051dda859af2b031a
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/ktrgrxtyqq/out/v1/6d0899ddc4384c33a18d9b014dde0348/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Aston Villa vs Liverpool FC - DAZN SPORTS (ES)
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=45600d28bec83166838a96f6165bde45:a78dfec067c97ee847a507c079af255a
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/ephibdegam/out/v1/c11771bc57454951b8ccfb9d0be30bbc/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Aston Villa vs Liverpool FC - FUBO SPORTS FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
-https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Aston Villa vs Liverpool FC - SKY SPORTS PL - AQ
-https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=eXsDq9RXXLqUQkamaHEreA&e=2075749056&scheme=https
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Aston Villa vs Liverpool FC - STAN SPORTS FHD
-https://dovomin.cyou/web717?x=.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Aston Villa vs Liverpool FC - MYCO BD - AQ
-#EXTVLCOPT:http-referrer=https://myco.io/
-https://ml-pull-rtmp-pk1.myco.io/EPLBONGO9/hls/index.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Aston Villa vs Liverpool FC - BeIN Arabic HD
-https://21iptv.s3.us-east-1.amazonaws.com/bein2/720p/manifest.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Aston Villa vs Liverpool FC - HD SERVER
-https://hdl3.zrcpv.com/c3ba7447685741368796b79f3c809eb0/%2BpiplQveUpV2x8kuM49ts9hjQhrkVLaevBxkYKTxBYgQYXyGnfPPVJ3CzQDeB4K4T3flr%2FQaRL3PqmmnfzXuQ5hC9wA3Gn1Oo9EcF0EIatY%3D.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Aston Villa vs Liverpool FC - LOW SERVER
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=-Uk2JbYIIAvk_F_8es6cRh4o6KYrAc5izMFu-8nLG-5MZq2HaDmKmR1TR4XFlCBcE4F6Zj0yBv6Ekmj1vPu4BBUOPgxC7qVe8-wI0hQ4bepXT0Aa3jAdO6oxYZO6UDE0ayw1kZSviu2O-Hf8nMbegd3QW6-Xl-KSadSvfxOPPLGPUh8Di6gBQV06i3PWWcuWJ0_rKYOUvkGGhCY3E0NpwAh4e7UUgdKuZlZwAy2-NnnhVTAv8jINx8L6rKFp0VItQDJTV_5WbOBhLO0TKS1z_RsnQA9peubZ5MMB3TqDl97KpOooEIA9sLcJSR-7N9NbandPu-VDwK_ekWK41t3_zbccrJgQYR1ou7ZQDhIoY9AiDF7eKZ4aEjPlr04nf6zL0dy0O7dP6KFPq3W4xZnF4w.jzLU2CwBwbO8V-6uNDo0ynUbFbNu47L1Wq8CrD7NyGw
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Ipswich Town vs Chelsea - PEACOCK TV FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=c25e6558bbb03e456c707c132e48f68a:84bba512d64f837d4efb5dbe5d6f87c2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/u501scj9j0/out/v1/75696a24b71a48c892a2bc22b5118715/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Ipswich Town vs Chelsea - FUBO SPORTS - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=88276cdc89f2c4905d92e2d3d56daa16:022ba2a0798a747a746999b0420382eb
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3fsywmomtg/out/v1/959c0e797f864fd5a2acfbf924cca5c2/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Ipswich Town vs Chelsea - SKY SPORTS (DE/EN)
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=b8c19d2f81220f4c7d7d763ab87f03b8:73e1f55473567a80ec38bbe7e03aa2a6
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1jrovdukda/out/v1/132b63c561f146d0aebf2cff9dbe53bf/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Ipswich Town vs Chelsea - DAZN SPORTS (ES)
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=a5ac571d4908dc45013330368d23acf2:c15c8a8725eea8b2f31860cfd6f152ce
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/quu8blm2wr/out/v1/d9248fbe404a447d93adedf05bce000b/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Ipswich Town vs Chelsea - CAZE TV FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=34475edab991ad5e92548aebd710410a:501b209cccd323ac00bf5ac15b406cb4
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/3ynrpdanq2/out/v1/81fd4c26584044d2b1a1cc5b32fa9af0/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Ipswich Town vs Chelsea - SKY SPORT - AQ
-https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=7bnkGmSODWhSvD7xUkjZYw&e=2075749396&scheme=https
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Ipswich Town vs Chelsea - STAN SPORTS FHD
-https://dovomin.cyou/web718?x=.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Ipswich Town vs Chelsea - MYCO BD - AQ
-#EXTVLCOPT:http-referrer=https://myco.io/
-https://ml-pull-rtmp-pk1.myco.io/EPLBONGO10/hls/index.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Ipswich Town vs Chelsea - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
-#EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
-https://chatgpt.hereisman.net/playlist/63702/load-playlist
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Ipswich Town vs Chelsea - LOW SERVER
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=jwyxPk96i8GSrZ9EDJ8m3LNXsoxxxMwEAcmB8ndezpQm_-tFfoSILP10TVcf_uLw3Y5RJP_fnoi01O4M0MasOmMATMm1Xl3b60lzKrG1eHCQZVhmdZX8zg4lSDiZM3coW20xqq7kQxeZ-unQOjV0IsIaTS11GdBjf3a9861bfoCxFa-5gQV_3inrTBjUWfqjsADfgmgWRO8qrFwSMNjI1DJsdvSekzgkGYQg4NEKpqFYNYtUPF2XKv_qpUyGIhGNQlVIHrZc0sg7pU_J0skvGfWTAwQetLb-w_SsHU1ZmWLQ2CCKwH94bJassbiFFTG7kwrmynBSvk4C7CJO5hVLZtCrNDJRYpE3h0Jcy1yXZS6_ZJ31DNHGSuVsLqA1_DP0KB-CrwEphus770NuoH8DgA.jf1LySTc1JAE6qC_G98O_XHSmyAhFkfCKgLb93zRBbI
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 Kentucky Wildcats vs Penn State Nittany Lions - TSN SPORTS AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -110,7 +21,7 @@ https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_
 https://chatgpt.hereisman.net/playlist/63701/load-playlist-multi?&.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 Kentucky Wildcats vs Penn State Nittany Lions - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=PMGQC4KpbRjNR0nC56bqcWC1Yg3xyB4bR__ZnEFmLeBF0KmnFzkWoaTP0G3qRBUka9gnxoAhZFQHFlieOQkBzIEsc9AfA1dv_5MM6RwyRLiDsJlq--DfBSGyDqexFB8m9cwRAk_VPUVzXxKcvufOQX_XG1KNh1fAts5OU-3HjFXWQ-v__lRVm0biFR5HdvlcdwWJo96PGu1X4cGpy1wLaHGQVwXnOsHrJAqSBVk92n8A59-0LU6yMbfA0r6dkhaNkxyALj_D40o4oJ5qqJXLqSKVapqCUK-_2rRh87YD7x_4_GCZJu0J1oXyJbREKPVDGRWmE7d8-dXmlJAtJeJJAp56rA-_gWUadfSGFiosvYsNDp9tKayf4OCr89s7JH6V1bt3UwX0nB5a9uiG2BP2-g.s1jqSW59sIrofmZP5m8GpiKLtQ9wuZOJ9mWYKPXCswc
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=7ResPPgIzX_KqL2tkjHqRFg74YKGOZTzUThExn-baIWPe1Z5FLnr1nKUbYcsySLO3VWh0XmzibYQBka-kThV5ilO_6bTVw2ir0sQBQHeG4zy51qzF7iXafgh0kd07vwuF-ZUJ2-meTz-_e0Xk3UXrN4mAQcuDbnP7Ix0FhceLo-OdqHgUdgjqMfC3TevjuVCbQk4hK89aFj5LrATLZqVojw-fTlNP4YI5xS7re2OMofdqcV6dMrTjn-dLw2nLtduwatV1E2RqB9cP8vi8WjA2kO0yIKA0H60BK3iV590pLc_fvr78I0G_YJE7A60x01D3cRIMSuSazjvTQ8B8xxNvc6p-RxgNPHLFtwb1zqzglLmE-IHWabs4hyvd77YB22rc8kvRD1yi1KPfjnPbh6FFw.BixL7PK_gbErMtDt8imsfQZEMdr7T2DFSfp3vEPy-QQ
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 New York Islanders vs Washington Capitals - SKY SPORTS MIX
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -134,23 +45,6 @@ https://pl.playlist6.space/playlist/63708/simplefuturetower92/caxi
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",🔥 Estoril Praia vs FC Alverca - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel8/off-tvc?is_off_add=false
-https://live1080.nyxelledgepipeline.com/live/channel8.flv
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",🔥 Estoril Praia vs FC Alverca - HD STREAM [BK[
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://gavang33.live
-https://live2.zktsva.app/live/301263.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",🔥 Estoril Praia vs FC Alverca - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=BQGXDaHuCXEVnEpF_X6TY3wajqEpeuQxB-rOsmU7P92AlcTp5IbcbRpcpHy7npXpwAZ9n0KNoY_Eyi55429Typku2kL9KPckufh4khYzxkeBiSYRLU4vdGMZNVPVi7T5aJzNhEKqcY8LdXuAyvC00yfxNiI8m4KpW4zJ4V861dFPuuCg2qTfqNKRz85ba_uiOJjkMaje7uf7CFMATQGoQXAyqSGRTyMD7C7Yzn8wgvjztjWeQqGcUdgulPj296azItekL454BWP2cRiXYu__SAdTw1qgcp9bKySsKYIE9v5d5sriteIq3V-uTFNmzcR0YB87PK6UOdLNee-q_QmY-fIY2xooN6F3ypur6MuNyQWW3aHdXxCSDRrMPuZo9SyuZNKp0mPTEWb67KIXjyOBlw.cUUm-IYHAt_PJ7UWgQhieaakQXxODcdGNOPdOxPdVvg
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/238/image/dark",🔥 Estoril Praia vs FC Alverca - SERVER 1
-#EXTVLCOPT:http-referrer=https://player.on7z.com/
-https://live.vivo155.com/live/sd-1-4578287.m3u8?txSecret=881c12687173b8be2c438b7a51f8e88c&txTime=6B358A53
-
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",🔥 Germany U20 vs Slovakia U20 - TSN SPORTS AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
@@ -169,11 +63,27 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1
 #EXTHTTP:{"Origin": "https://ppv.ppprb.workers.dev"}
 https://khala.futvivosk.com/global/dsportsplus/index.m3u8?token=68fd27943972bf2d4c08ca07c312f4f51e93d98b-08-1798704020-1798650020
 
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Aston%20Villa%20vs%20Liverpool.jpg" group-title="Sports Live", Aston Villa vs Liverpool - FUBO SPORTS FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cj9ylmqsf0/out/v1/0ee8b60f8f9f4da2a4ef153a1c5df21b/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Aston%20Villa%20vs%20Liverpool.jpg" group-title="Sports Live", Aston Villa vs Liverpool - FUBO SPORTS ALT
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd
+
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Aston%20Villa%20vs%20Liverpool.jpg" group-title="Sports Live", Aston Villa vs Liverpool - USA NETWORK HD
 https://chatgpt.hereisman.net/playlist/63703/load-playlist-multi
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Aston%20Villa%20vs%20Liverpool.jpg" group-title="Sports Live", Aston Villa vs Liverpool - SKY PREMIER LEAGUE (2)
 https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Aston%20Villa%20vs%20Liverpool.jpg" group-title="Sports Live", Aston Villa vs Liverpool - PSN SPORTS HD
+https://hdl3.zrcpv.com/c3ba7447685741368796b79f3c809eb0/%2BpiplQveUpV2x8kuM49ts9hjQhrkVLaevBxkYKTxBYgQYXyGnfPPVJ3CzQDeB4K4T3flr%2FQaRL3PqmmnfzXuQ5hC9wA3Gn1Oo9EcF0EIatY%3D.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Aston%20Villa%20vs%20Liverpool.jpg" group-title="Sports Live", Aston Villa vs Liverpool - MYCO FHD
+https://ml-pull-rtmp-pk1.myco.io/EPLBONGO9/hls/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Aston%20Villa%20vs%20Liverpool.jpg" group-title="Sports Live", Aston Villa vs Liverpool - SD SERVER
 http://193.47.62.50/hls/UUUUDD.m3u8
@@ -201,6 +111,11 @@ https://play.lacrima2000.com/live/2c6a21117ada0cd9.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Estoril%20vs%20Alverca.jpg" group-title="Sports Live", Estoril vs Alverca - SD SERVER
 http://193.47.62.41/hls/ooooA.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Ipswich%20vs%20Chelsea.jpg" group-title="Sports Live", Ipswich vs Chelsea - FUBO SPORTS FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=88276cdc89f2c4905d92e2d3d56daa16:022ba2a0798a747a746999b0420382eb
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3fsywmomtg/out/v1/959c0e797f864fd5a2acfbf924cca5c2/cenc.mpd
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Ipswich%20vs%20Chelsea.jpg" group-title="Sports Live", Ipswich vs Chelsea - PEACOCK HD
 https://chatgpt.hereisman.net/playlist/63702/load-playlist-multi
