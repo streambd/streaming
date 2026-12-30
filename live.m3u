@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-30 16:25:26 UTC
+# Auto-Updated via Actions at: 2026-12-30 16:30:37 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -32,49 +32,26 @@ https://live-jiol.cdn.hotstar.com/hls/live/2123181/inallow-indvssa-2026/eng/1540
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",🔥 South Africa Women vs India Women - HOTSTAR HIN AQ (IND)
 https://live-jiol.cdn.hotstar.com/hls/live/2123031/inallow-indvssa-2026/hin/1540089935/15mindvrm01ca6508bdee4244f2ba12163b3e5f4d2c30december2026/master_ap.m3u8?hdnea=exp=1798730436~acl=/hls/live/2123031/inallow-indvssa-2026/hin/1540089935/15mindvrm01ca6508bdee4244f2ba12163b3e5f4d2c30december2026~ttl=86400~type=free~data=ip=R22fj57S4aVSjfvZqS36Hq-userid=PJvLbBeqDrhmZJYzYJgVbCcRGzM3J0qpGLnLlBdwiaF6-did=bF6CGJwOxwA-cc=in-bl=jhs-ctype=sport_live-de=1-ut=guest-~hmac=c5465d0f05c44972ec9b050ddcf4bd5cbefa1e7db6dd650fb17228b561e1522b
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",🔥 South Africa Women vs India Women - SS HIN - IN
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=a1ce6b9514f35174bda80ddd425bfd88:5c5e158724eced92f92ca8286fb28fd9,dd2fa604afc45e528f8a2283bf3cb628:bf01e6e8ff74797fb5215fead779e8b9,209975f6753d5de1ac26d604dace5313:1c54093eff75aeeccd30ebbc53c0e5a3,7bdccdb3dd015c37a0c3bd70675c8e4c:6f1b59376090d1f7ce33cbd264e87c36,11073b8f426e5092a2effada3bfaf721:5d1c59a8052956bd056810f260161e5f
-#EXTVLCOPT:http-user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
-#EXTHTTP:{"Cookie": "__hdnea__=st=1798622364~exp=1798643964~acl=/bpk-tv/Star_Sports_HD1_Hindi_BTS/WDVLive/*~hmac=df3a929fb43b97d0282fe1fde3f8fecc9da1078122a2a0184e9add2380694ef7"}
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Sports_HD1_Hindi_BTS/WDVLive/index.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",🔥 South Africa Women vs India Women - SS ENG - IN
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=45825561f4ef516691a9e16d1d35dd1d:3951fe7fbf4b0b33e6246fc401f76797,bf95222d9be85d85a91281e796e99481:bc932276031b3e63758cf67b147c3557,f217e9fe133e5b948c323abef1e39b47:63640dc4430d14003def0c97a2dbab4d,eda3132244745c10920b01536bc8a75b:2b5f8bdba279032943a040078bb22b35,06dd6287c4b956419d15d6c8e513aeed:a82d6b850b5c281c0054fc6d55e1c6ba
-#EXTVLCOPT:http-user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
-#EXTHTTP:{"Cookie": "__hdnea__=st=1798557562~exp=1798579162~acl=/bpk-tv/Star_Sports_HD1_BTS/WDVLive/*~hmac=6fc9967a697a9c1b75a7b04d88eb8c359925a5acdb239f1b6a66ed416eea72b5"}
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Sports_HD1_BTS/WDVLive/index.mpd?__hdnea__=st=1798557562~exp=1798579162~acl=/bpk-tv/Star_Sports_HD1_BTS/WDVLive/*~hmac=6fc9967a697a9c1b75a7b04d88eb8c359925a5acdb239f1b6a66ed416eea72b5
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - DAZN EN AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=f923ecf6c156a55f6a1b743125087e31:9d756ce558618cf90fc804f91a40bfd0
-https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/8lcwohawn1/out/v1/23da64e6323c460dbb5596506c1bf521/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - DAZN DE AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=8813f526147148d9bc94ad8c2455c196:ba4f52b1e25577a0635f5ca13148dce6
-https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/y3vc0is0aw/out/v1/bc2ee3f39ac84392bcb5d54a7df2b483/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - SPORT 1 DE AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=98f2ab49605f0469a4b97de40277fca0:7ed06b6908edc372f2cb8ef2df2615d0
-https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - NOVA SPORT CZ AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
-https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=trvbH_icpU0ukYYnj06Rt14aYKr1bwGTTl7e1cbWZiBXxeWKEDeKnjMOtG59IFadTD8NMmXBBALMGklQvbZOLAuqSjDnEy8YEAMcNbv17CNwTD3ykQOwLB53IFUJcvv5bdE-irbLv27qgWPpn0T3PwioRO0CBQl6S7ZvVvdCT0KNuKJfdXy1t3pd4XbS4Gj6XQiPLqYz2LuX5yv0bWGunMjswl6TVcpE_0n0T5CAonosh36QshT_SnhFjhjbjFJlmLz6J_dCPPKF7pd4jHJqBymRSLgJH_COITtYwQhM7Fp2ZUL9uBtqnRfRZtcCsddc10ydeohXoGjnzSxx7wPWTexFOYKW7uI-gW-wplp7az_EKU2yAAVuYEArv0irzvU74lCVb9nmxob_oCvB7KHpgQ.wtWMoMKUEP8raMUyOzh6yzd6zIXMmV1V5SQVKbukpS8
-
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",🔥 Al-Jazira vs Baniyas - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=mQwYwdjSQoakgEIObUXmZtwBDLK6W4rFvIRop7BvINHtXuxpDfW2hsoXNO2ATkJ1BlZDf3RTmZA2nyhucwnXo3b6AIPtSj3uh51FDpqd5eFpDShFpanKeI3npueGkN_XZyE7pv0We2C70kiOwbfGKGliZ-ArEZPqkuBhb-au6dtgxrNJJ-0BS0nJYZeWcjv-gkv6P59frP4PRWwxlORNZ5bIjCsoE-cXYa6IsElgwsdHxTqW1KR2vh01lJ9uucA2AQHFqehjrgr88eXRpmsLL6b2no1Xy7R0s8j8yCAuUHyA191tXeq0XO37-wqYUWapHEvTsyfw1hC34LcFWMCkh7c2QlF7smwL4SwQnSOccifva0yyZRYWksbJzKOF48Lq13anwwlueUuASafYgGqMIw.UvrPQCEtazK43RmxJbYfaotsnNFmtDZ0tLhrh5vFCI8
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=D0P6m9VAKtsAvaQD0p30Rk1r704liw2zYJ38NFW3HLj4ADPzoBVN8I_N7ziblCzPQvJQzajCad6VOVQn5_Y7wBcnnM7ijmlLwlLivrQWUh57JjMg5TlDhWpe2W_WSHRty5vQV-2lmUiVvVx2SA5o0q8Bn-f4ZeTWBpuV8xHzHP2rkJWfmBt6ZvJj2QyaIFppCCftVfAWkG4gKu2bsi8heOCQhqLBzOEyYEYkrvnNeNa5mu2o4edZKb9eN9wF_NCDTQbgHwBKUfn440hqVxmHmXAJwfV4aUObXEiMZsFWrDf314R2IDk7oMjD1imWrYAP1W2TAJ-vpYU18sJ-90lnld-TKi6zoXXD2-L6h6G2jAuDcKS0Y5vmWD6DetCODHo5lt4CDyb2192rLBf_lNZagg.wdgERz-DZkKj71ltGg4rEAujJ_dMuCo8HFhiUyetAqU
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",🔥 Al-Jazira vs Baniyas - SERVER 1
 #EXTVLCOPT:http-referrer=https://player.on7z.com/
 https://live.vivo155.com/live/sd-1-4656904.m3u8?txSecret=95a808c88ef409768500ecef17b52b7b&txTime=6B353E82
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 Auburn Tigers vs Louisville Cardinals - TSN SPORTS AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 Auburn Tigers vs Louisville Cardinals - ESPN SPORTS EN/ES AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=64298075107c9dba8cef67bff7e76e2e:087d3e03b2e5647230078b6dcf078a11
+https://vi-cache02.atnicdn.com/live/edsche/viya_espn_hd/dash/viya_espn_hd.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 Auburn Tigers vs Louisville Cardinals - LOW QUALITY
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=P3yU4f2xXYsPjdv6WD0GPpqW03TU7w79ld7WdMsY55IBWNjW-3-n8AfrbbStspUSgVy787VnFZBcmHIIw0Jolxr_CVdBhu2zVNrUzhN4IJ4_3DztFHZKlAXXd0e9Rwy-NLx1wYTr9NCmYgOF27xrr18C60dEVG8eR0zf0AoJQaN9KcDyXJuVu-bNezBdqdVsb3UbdTxd_wxQdmZCepTUSTGcmA1dHaHKGkigHkBoMyfq9A_q_f-e57kRMv6R184JmHJYYUMBRZknYK6LhHbjiRS8duwJiSYE8z3_aMnLCyXpNx0ssetn1aY7i1XYxFqjB5AEphEHX5VzGXQJV4mFDTYB_H0fTpE_zRFu7HagIjo.jIzJPKGyQzt_x9WCmNTDPnKJwfbxx7poeW--Qhaldm0
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",🔥 Baniyas vs Al-Sharjah - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -87,16 +64,13 @@ https://live1080.nyxelledgepipeline.com/live/channel28.flv
 https://live2.zktsva.app/live/301238.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",🔥 Al Wasl vs Al-Nasr Dubai - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=tiq0Pyiw-s4m1F0WMl2D-C669EEZwLBm5ydq_BxaVDi2XzOLVdAQmDAW78n910fAABomN5rtYfsQjk7hsQuPBLnpgT6Ex87q7dFguI5ly4VnWkqTVPvrUOqfxSWCANYK1vFIdcaoVoAs3P6uCuBP0g3EIRWpQ4GrQQwERS0LGKPjRF9NNJGzxbdAL9l7HLkUjprmDY9C0CkpyeofkQR7-ZBPdeNhArl6tF53p95aGViZlUgIOq9d52QnyXh3e__T_4IDAqVGH0sdUjgo60h-KMXnrFJNpXUXcK59bmscgtsBWdYaE8JKi_7fDLlZyxI0WuH-oa_BnmVNiANuItEGmcW6fGK1jlx2lN-17xWxSTbm5JUqdKG0AN0591aPDQgk5BwFA11f9SLLyQ0hvbVa2A.fAGTbLbtlTf-D6MVv7yqECp3hfyctcWVQ_hdWL6zkl0
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=9_jrIVTs0J3x_chJ--jWd3IiqW6ljnzGLmMMg42So6dWxkW0MGJ71FN9HjOiwegi4Jr3lOufg0DdHF3FwWDFzaihRVdnv36Y4u551kLm04jfbnuU4t3RqOFAm1APSiGmCoB1-RYqBd2lNpVpw2erHH4h4iUibiVxmU9KebvkegIcg9-bEpM05JaYl6jr3pxA4K3lxljdy05D64pflWaxUwt_EnUeReirkfp0-lrLHhQgYVHI1WMLlDII-6A036ZLgIEMJkcZf3pQ2pkXBiSoGTs-rt_ZSCpv0T3VcIXAq1EhB6iLrkwtiZLoVlAEt2xSXQtJp09q_UI1n7kRid1J7N9YMqiWb84T9mnNPZGs4ht0IjtPFsm9s-SU041KIOBM5VkqbGeIgxU9jvtrtN4onw.WE-6jU0L2pVKgVVp6EUd5On2pP-48wTZoczxCuN5lgw
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
 # ==========================================
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="",--- UPCOMING MATCHES ---
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",⏳ Auburn Tigers vs Louisville Cardinals [NCAA Division FBS] (30 Dec 2026 - 10:30 PM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",⏳ Anadolu Efes vs Barça Basket [Euroleague] (30 Dec 2026 - 11:30 PM BD)
