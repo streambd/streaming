@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-30 19:55:41 UTC
+# Auto-Updated via Actions at: 2026-12-30 20:00:41 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -43,6 +43,9 @@ https://ml-pull-rtmp-pk1.myco.io/EPLBONGO7/hls/index.m3u8
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Manchester United vs Sunderland - BeIN Arabic HD
 https://21iptv.s3.us-east-1.amazonaws.com/bein4/720p/manifest.m3u8
 
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Manchester United vs Sunderland - STAN SPORTS FHD
+https://dovomin.cyou/web713?x=.m3u8
+
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Manchester United vs Sunderland - HD QUALITY
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
@@ -50,7 +53,10 @@ https://21iptv.s3.us-east-1.amazonaws.com/bein4/720p/manifest.m3u8
 https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558748_gqzm.m3u8?auth_key=1798662296-0-0-d26014822128b8ee736459745ea59f6e&token=e28fff4f1b04d467&device=4&platform=rrty
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Manchester United vs Sunderland - LOW SERVER
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=8isOBqp3jgiY6K3PRybHvaCWcxvOUvSoO9f59CATjRq_98OGbLNRD2RAUKk4XUh4dE6Tbv3SxiCB6AACTJ8ks81WXMhssZBQFQhNeIyKJqEek_KgBTO-MZEbUim5hNPCZkZqfJyJNKupztCFsgjNTP9v2upS3YE7BI4GhQiYfwk-SFEBNiVY4BH2rwz4MIfNQWhQctdOCnL0GCH_-yr0SDRG9FNhpyuq7o8jLCMYPESAiNmpap673IldmSfvY9CQvHNtk_sh-wWDspNiQdzH0bA_bvyR0y62KlE6ifmD4z0ooRGrbeyQJI2VBsmlpUYNMp5GjFKuNj__UwTwfCrFF36hKjXqm2KEavw35Y2wb93ODdFXcNukQHgDp5u1IGSSIBfC9utksEcyKFTDKxj8kA.ziyWl8sFqHsVc_r-_jAjZFOW7RvirWtfU_49KpdrncM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=dx4rKiBsGQ9NRyxGDbKPrexDbOqWDZDbYYQDFEtKk7w2mP0vezBvwDA5gLE4TynzTcuH-T8-RF0qUL2yC1Ajso-tAzWiXdutzidHAQNt9lUkc9QFlO7WFcpuBuV6wyEHCHOpguABkzUzpBnwwliuW2qyq5iDo4koHMwTLpk2iIEKkoDLIbt01sS_BXv3Ilr-GsCUBht8Bpt8IooSQoaNRKwlS2fp32YKRFfGHXh2TgzUwZGPG9flEHfYT7zWhEwWnh1XaS8F_QSeUvOC_8S2r2wDbFfoK6oaB3QV-GMZQDTiWx0NbslrYqA-6EUzarmCPbPpeUthHYF6lCmJnc5lQKnDUt_YudcnVqmhAWno0JUHuTapCQ6a4YZTGJugRdlZJ79VDoMNG-RUA6vQl62t4A.h_lmvGuLF8bNCHsYvBdcbVmSiauAI7uLYU-z1KosShI
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Manchester United vs Sunderland - BeIN Arabic sd
+https://kolos.354564.sbs/hls/kora4/480p/index.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Fulham vs Arsenal - PEACOCK TV FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -91,7 +97,7 @@ https://chatgpt.hereisman.net/playlist/63694/load-playlist-multi
 https://21iptv.s3.us-east-1.amazonaws.com/bein1/720p/manifest.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Fulham vs Arsenal - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=aopEkzTkVnZDYbE46sKQcutq3YKfnZ9-jjg6X6lzRAkSU-WxQGZbOL7EXuEDSa46HKSY0ny971utKLTSYvDAfzXUe49LGwepDIkGDVywaiex_lPBOwqatsvxqSss0TL2KrWSdLfIgm8ngeOZaApqNbV2AYAfvEqBX5i0JND8gsuSLUyzqEjEVsGeP9EwHA3IWsZ5TSNMm7YjVVHXbXFnHarpHvvfPQZjrGh_T5IaNTPKquBFbxxBbn6C8FIg0cy8cPcR0dI8m7DW6nM2Z9Gr6UA-0mTs66o3ngTwEIBQvuwBSeOLc9xDARa34YFMtmUT1Os9x3wSOxWOD3_rXFXF3jGf_MuuerF_1SrHYmhog2Ds-fS21gwFIgOLUSVvXDUrViVEr5RGvPAAEMYsmpbk_A.sxYRPcYjMYNoSzpcVEVtt6HSPvaZwr5b9Q5dx2enawA
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=e2RiHm7nXAyFg1nT1gL_pEoAi5bRXcJxgA6QChIzwbcs1e_vc-KGEeU6Eajz9WYdPyfHnSptuI3bdla0xSWVAhHPz8-e5_UrC3lGmthWswDwEhsYTytL8Ag91LbD9RH4sPoF6qXUi6Zw2ED--3JKkCXyKsDgKT3wPDMFW2VGScJHDqZp_67L3JAZVcpLUSgA7LSr50GKnsgTFuwmA77zen1xgqpjtl034NV2jqKSoKyDIj6ebH0vJ-tUZbyHZxAv4hbDff_dipAWq7C9nloBV2Wb0hZdVIqdu5-TCtCSs-MGPCV-orhK8H_juiAaLR-45qcTBjl5HsIHpiqvIzHNefCP9tygmmnl31RCUbQYufuMCeXo4H2vVCx_qkKS5xrMBgd6j_fVYOaiw3-cs_MgXA.P5SwF4wyT5PR0CFCgIiXrgncwOnSK8Ik7cfL2Eg4Z40
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Newcastle United vs Nottingham Forest - FUBO SPORTS - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -108,7 +114,7 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1kw2e0yi13/out/v1
 https://ml-pull-rtmp-pk1.myco.io/EPLBONGO8/hls/index.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Newcastle United vs Nottingham Forest - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=rwBcyeswd_KD2iXmXIdW3xcmGCKqWmoACz6f3W2TEXU4OClfxPtX41mrhVspoRMb2piWx0D7bTanbsEDkQRz4szJVr-ZJiOECFHhBGhlqbf6FLwqibBeljDwFVeH2AR6KU-0IY4zDfgFsrh82v5Se2CGXz7KyYFSOiqc5xRrVn5ViF8Nuin5zL8TiLJME-rYDpkCUZxh07ihnaBgpewFEWFn55-k6GOftqJeBelBGtWYnm-mqwfCM3Nnx7hfDgQjgMxiB7P93c451i49rXsEOuUdF6c5efJ7h1jNLma_ZvEDe4uq70O4EvDu7Lx7fXE9KmAuG55fmXpX3KG_BMm4vGSWgQKvCc0TaESzCNkBRCFyo-qgoS5TMgJA_gcYTuiyXFDhypimZWDZDGv1SWIgtg.HVV7UheAdOO27ySX4ohW5vw-iGFziZfvS96K1zQbIQY
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=TFgyFctFVRnM8epAfUAjfmEXa5w6zmGzjGp9XKdOGgjR0PgbrJbpc8PsLD0FbKBw7mY3NUFcvhgbqzJbQ_lEPjsKoq_RmJpewlhHUgPbLBePXalEH_HFDuBPXWdlSU9OcGxDLkpC6DUAfSR9akHaKK_eaYGJRGonccWBrjrO0_EztNAKbjT8X7BwE2WzI4hUdIKaJ-ScfwZn24Qm1QIhNtf1XXbZmkQ0XFp0YYkGdRkE4twZUCHz9gWv-nxu96-R28jKO2YaC3ONT9LsAUdsjAFdHBBXmId1-1hV2MK1-hONMsaR1KlNTzW3lRrmWxCvSGfSpx07AtuYB5Vwf6vmlVkWhKwzhOEUKbRYGcq5JaCqa4B5PAB6YbzmITBJp3BUfKa5_pf9eaADjvLPWpiOqA.VNjGx5kV2Z3Gr4qhnvPmnokDX7uuQ5ebGACV2xQO_qM
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/36/image/dark",🔥 Dundee United vs Celtic - PREMIER SPORTS FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -152,13 +158,13 @@ https://live.vivo155.com/live/sd-1-4557674.m3u8?txSecret=a60ad9783cfe9c1f687dcd4
 https://live.vivo155.com/live/sd-1-4557677.m3u8?txSecret=4731b79b208f4417fc5449f37a50bef4&txTime=6B35757C
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/36/image/dark",🔥 St. Johnstone vs Heart of Midlothian - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=ikVaRyi1pFRQoM_JIC51Rez5-6PSTCtM7S9e9T3u18oz5_PT2IoaONoflYlcD0TUx1m7Nt2PslJzGuTH0LDpdI5L4KzCoyPn24KP8B9V9EqMzP2-qi8G3qz9G2A7857Rsh9-5Qq6hPFQPiL4vHUW8Yk-bwWjVwEmRE3s01HyJAP__kmkL72YXYnQ8Fcnplx_hKFfj1iFKr3ZU8DXQgLhU4UxdYfp7Fh_P3q5YglSbbjSK0BcuKQLXaimpFIaEg_Xx21zCnRUhJ8A5OaRqY3lvM16VVVStngW-E8lICDuRiDLDWdsfM90w323TPwzGfaPmnhj3RRb1XvrtEwbmXw33GmJtsEhQgi8oxzNbru07Ub9Pcm9DE_BDNF-GcpFALRxnk6fv_8-jzWx9x39D3zZCQ.lxQ4xpXtdDDGme5VMuGnd0NR2lR-7452TV7wN7G4kjw
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=NIzRyL8ATmpVJqhGLhr18dX5kASMMzNDhFX0iwpkPGyYUHCF2uiHOp1rKZsHqVAW26HmnOg-2fiEOrrm_431YjVoxupkgGrqhYtqD17rcrdP_r_rQ4N-I22XXLL7PZq9RSHuinmQjk5QJcEN6zkzBQMsSZPTMXIZPofNn7h_xRhoErWY0dCU4uwiJ3MQfILEFLslLopaTFN95KrxagZ4ir4dF8zrF_ryhAmHzP9XvbqgG7Z24YEOmk-rmupC09J6MgCbft8jGDI3duWctXL_Mhq4JsF9LoqeaXhxzgBrRB-RhUHyBKr_m6lUwTRzHxM1efgmeePw0kVhX_WClDFZmksdPh1pLp3cDgjLJ0MQ1Uyb4k8pRI1T2Gcz3E3ZEdz3wemXuVtluY7-3T9zzJ9wPA.pLzBkyjvPdcvf-enZw2BlYVZyvbno3W-qhjJ5nEvo9c
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/36/image/dark",🔥 Hibernian vs St. Mirren - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=RahW7SohFX2O0IbI84C1tvicxNORzE4v-_FUZowm0oaSuCRHokabCsF4ADDjc5UNahjIGVBDujRmSbhuO-1poC-HHCbf-iAM1lsQ27IR-N0crmIFU2COloj09lXv0374nZ4Wgo-w0jkfOXs3oiOcGpUBn4sLQm3wn7R60RAY4hX3vM1Zobdhb1tr4fmaZQIXcNWnNNDVy9ZHWas6K5y2T5ACASJu-uLX32ZQ-omy86URzwJFF200RfbADMxeKwnVyOm9PvDo3Ny4LSTf70g6jEO07fepxivLc9HA1wV7jXHneCae2p7ZRwlqpmOQ1XvHg2hwns7zL9ZYMwsoxxnL5s3kr67p3OIs-rE6flma4qWTU8ST0r7q6f-sar32cK8s-GGVY76Yr3oAnBBkj7E4BA.K32wTID5fWOWhk9bx0JOtLWypHIDxH9vYlQiYqOVGNU
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=aGfIbOHJ5IkjxH13P8DZhaKUwf6WD-L6Fw-ayDIxR0n4ZrElpvoC4ZUT7iH816jn0re40GtFVMJMXIZ9SJvZ4uiq1xdvo8P9mtqScDkQrKFIIhXDitanrbsWyuvM_6eCQkjHONxUZlFaP7gBkj-n7C1yL0NNZB7E_O-X2u9iPJJDrXnVr8AaXNjNvxMvHe74uXo0XDBOx2HD5c3a3JErdP0NX4Bf_pORJc1Yt9DjstBiEliUf1ZdoElu8xu0S8bvc6TWzDfzt-QnJB_4M5II5uQ6vXrGyrxzm3Z_BZuc4URlEUluaVGyJSaNrtsnHBCW_NaXg7VKfeXQDLMJDIR7vdSj_ohMmLZzxUAhcHkm4swBF8A9Ec48qnOWgp4HRA75XhX15DNlQSh0D9J6qoT-0g.-5FFiPdzShTWKN-NFufyOp4IJPYB468DHEwa4l14LlU
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/36/image/dark",🔥 Rangers vs Dundee FC - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=bdiRcTswJ2KxpUADinfw28MOXPaD1dcuV7JlpoIWYsx96ghCQFgtHzPn-8xzcPXyClggEbCdOjzx2QjEWI6rhQfYS27273NPSv6TXmIWALwtNdmydD6Po34Vxhvw0lgMWGMcEJtzdjOBsQLIiddTAldc5XMq7TdUp1bLBhVhDuqTkcGS6tAC00ICGNUYy2ms_OcaZLwBQuJ0sWKPAN9ZCM-oyMtrel5IS5_0zU0mWqb6JUgIuemgzNu8dFhQHARFG7xeisb5jf9dXUnnQaTknKIR2G3Fag4SW8INS6OHltIr5wmsmIU6rqi8rtP3II5I3jXimqsLWbOt1BRVV2ElxUZaWbrwIwULvijl4yEuMqdB9PVZ7-Gg9VzA8uXYKGbVAiQzU9ZEy-4xXm6k4gGrWw.SoGFkHotWQtn2_PYfgIzGYnRgXYYyECWHW1yl3VXL-8
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=7qIc0CNBWlHiHg5iFfOs6VF9YHwt9OtEzFAn5djbcG_u1zYhWIWVw5_r3zkU5JgDfYL-HsKytyf7qyoy_xg_qVBrApGIzYax7nljaxdPEN_Tc5I7D3rmRcBYOhJPERXMt45kqenbqPG3_ZYH23wSluHDwyidu5ZqU0es7wSsDBh73-tJm0uX-qEpBghM5SkWWNMDxC-pNwxRdQtMPUSk4DeVAUe-62TL-RrKHX_GsaYUpy5Ghdt2c7ZvgJc50RlqLonKP-RvpEEfW3UIc5CAir-ITKBl_vKbvoHTc4m_Z2jeF6xOVuEmZLpZqw8GtHa_9XawIdX6uayWjQoB5unNJuJccq9m1DB5HhWm4gk7ptId7wMQlK8UhSsKuKMekEKr7QzUtzU3vsyGoLAS5LrCbA.-Gm1ARBlJ1PLs_dRzY_ygrRbDQTFfO-d6gzgaIn1Dw8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Coventry City vs Brentford - FUBO SPORTS
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -251,9 +257,6 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3eyutz3sbr/
 # ==========================================
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="",--- UPCOMING MATCHES ---
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",⏳ Kentucky Wildcats vs Penn State Nittany Lions [NCAA Division FBS] (31 Dec 2026 - 02:00 AM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",⏳ Ipswich Town vs Chelsea [Premier League] (31 Dec 2026 - 02:15 AM BD)
