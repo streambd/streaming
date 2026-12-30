@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-30 12:50:30 UTC
+# Auto-Updated via Actions at: 2026-12-30 12:55:30 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -26,25 +26,44 @@ https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd
 https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=iSivDQN-WxmT6hyBjRsgevY4rmYYufF0gfYC3C7XyF0R_V8Cdv5gR40Nn1GQRG60_Xuk4h-TnhVI_3nYRnkKQ3iQOQAOPH-6f8vfQCwDfVo35CIIzJbuNO3VlzC7DQFTlrVJFdsLxcK1o6YfQBz1LrbAGe4xSo5O-he15LcLTd-khGBRGTLXY-v10xuAYxvlF4VW4Vm3nUbTOGVdIa6c-C6_hnAW9VJ4JQijVjlbABYvJ3AETCwfhym5thADDxMlAC1US9YTsatQxrmWHLQsli7ckYmlzH-i8T-gsP2yqN45HnO7CDNqPUiCn8KPyDYsPAYbzBvgZ_JA74I6SQYDjCi5oiHd9TeS1wJn2x2rfYwGmaW4AjHoM5YTonhUmnogrV9nH-BVrfWla4QX4epQ0g.T1yy2E7HUQYysdWal7U5nhWmwgiiEDHYLffPSvwASCI
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=NNcuKD-VpoAC54IyH0ymeY1dLMy_xgmCDKer9ZKXid0P1y8plaLv_BO3kJvWFYLPYvpPL8xgoxO__2zayLBcf80aoukWc3D2hNV9VE4BPiZJEb3yz75vVbaUcTVZFl2q0kPzX7kWmb_mBZlhGGnoLDFtyMSKuqdBJxQbWghOR-uvHNa09Xldhw-tywDtsVIp_B_2TWc5784Ij4WY_V42YTR9_B7sC9qdPS879-GhJpXrfQy2V_rwPTZMsTOdez6qdtaAkQbXP3GEx5Jsz42KVjuRw8dw2tpm_56kXrEtXAFJ86bBpbDZEnlI297brKrefLnmhjG7un6bUFOl8fphoazB1KQv3b3EuaXyabkpNWRUwBzDQDed9lOmMzbhqCaoEA1XqeKXBeD-VLKWu0HwIQ.DyxalG8sin5DRc6GW_kYl6apsTmTZ0bHuI331XvY3V8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",🔥 Al-Wahda FC vs Hatta - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel9/off-tvc?is_off_add=false
+https://live1.zelvarmediatransit.com/live/channel9.flv?wsSecret=9127c9eb0adcc86cdb7dd58088f06667&wsABSTime=1798671766
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",🔥 Al-Wahda FC vs Hatta - SD STREAM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=rSV3PP-j7hmmoK3fJvBoGgyPx9FyJEjBBzzuRixu7ANeFgybDjg5EXIEo7WIqb4SVr0TAHZ_mLhCbLtqhC-gdwAr2DX3h0XhfpPEZvpyXx6TpmHDWCRSeJY5sx9vcy0hUJWLk0JOxhAiaTvTMjt4rOwSEjww0Ha4gleutiobZRlgqheXmjURpOnXDsjBjQpcfPKG8Qmb0mIb5_wXnXUWLSmEB3iFT4TERzdSi3dNtHxZJumHLqkw4ZpxPieaj-MXm9NO98X3VVp3pvdcNcu0VIWZJ8gWuh6UjYdEw2csswRNVGG02PmgC2sN3s4DZwAKVnKjTPwb6hXrTwwzHDKiLOcjXI6ahD52_AxIGxVodxqeql2px-C2rmBt953v26Ob1uZibevimlBEEnm0bRT5MQ.fs0mUS2J_AG24Wr3RJ6Fm4c6-MJj5JEloNwAMBLJpG8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",🔥 Al-Wahda FC vs Hatta - HD STREAM [BK[
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:http-referrer=https://gavang33.live
+https://live2.zktsva.app/live/931452.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",🔥 Al-Wahda FC vs Hatta - LOW QUALITY
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=hE_ApFTTnYQOUwUUfidUecTnz3KsPo6SDZHVLiHE5ghqr2xlmeCDRHwYUBjirkNAz59tEwGHshhg0cz7sm2-F4DwMXUl602Kp9fL7Z3AMZwxkC-o35-YG_ePGoODVN5P0x0_xyBVycKgcuZGb5GIS76_mdACMb4rKRGTSHK-n7_iBUiljafRQnLrWlhO_n4WNRZUZBM9s3J1irEjjgciKqEnht8pu8wzLKbpcszedPW0-rLQ7fayTRUQPKw_HuCw-JdLR-v5Zos5cyZNemRay8SYmRfcu3fQvWuVAg0r81wZffQsZk87OsRvnhXaeKQDIVIyZRP90xur4thUBl8JRZpSJW3H2d8_Xox15NAIaeI.rxmD_WvufO_TmJhybwH7GPAn6QTESxpYSOpOAVPFFYg
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",🔥 Shabab Al-Ahli Dubai vs Al-Ittihad Kalba - SD STREAM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=DyZcImnxBtgKEKZCFeWjWHjlmHBrernFxlrg5pg2n60ZdwcKXSdCB-MRwXNjCjJOGm-DMBSeFaA7A890KqqiajVmPaKtAO7YQF9aspfXNyc_y4n-YzkFv-YQBYUzwIiISt5hFTVV38TFhXBTxPvWDbVCqYBJSzskOqhiDk87Mr0HeltK3XNj6tPPld9v6POtwB1eJOFPMCIf4AgwJlziwTAoh4ef19qK3ngUAgyjY3dLUt76ixhwmfSR0am69_V1N-Qi5fSLmoAiD_75L7PFJEuhJz0IZHn0XEIoP2MIwczwdXJp_uomK5GjX8aRJKhSDH7ZGcjtqVYzBbF9co-CqEYCh1SZKa21QCWI-dtHqIH1G1BaKwXuSR583pq9esF5lrhduENLpKJ8O7eQEBahcA.fiFjwszpPvbyqcJEgmpn_Bw2GZHjgJNWxFzXg_IKraE
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",🔥 Shabab Al-Ahli Dubai vs Al-Ittihad Kalba - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel14/off-tvc?is_off_add=false
+https://live1080.nyxelledgepipeline.com/live/channel14.flv
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",🔥 Shabab Al-Ahli Dubai vs Al-Ittihad Kalba - SERVER 1
+#EXTVLCOPT:http-referrer=https://player.on7z.com/
+https://live.vivo155.com/live/sd-1-4656902.m3u8?txSecret=0517124502fc3dbc7d33e98b78bd9a8b&txTime=6B35074C
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",🔥 United vs Al-Ain - Live TV Live
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=Zri5DHEzIDivwxx7m3yk6YHwdbAuVsbBKqYVCtOufdktDkAG_B2bdcWmc6R4R5Oo0O_SO8-tTb58XWLeFdnnYORjAIqM8bqImt7JAVgk7deTylIolUmdxdazcRp3rIJ7xAkgeT3vGKieb2XNWb5K1f90ptn0spqY-eolH2FNGMWbQ_SiS_ufPy8iLlcL3anDSYgmfG9U2XD52x0-Ik5ESWyM603FDjnauLk5wgFdwAC1uFqxJJ7YVAiHCtx7ggg2SshdzZMGLdI9cYp7HueG8zw-ffC-IdkIwinVlJvF08i_wT5--ZdqodpWFe2MpJYvRu72trSUJ_63NEUqCgFB3yK90u2GQt8WdH54NOqp35e-Z8-dzkV69GKU4LbK0_7L86QKXXlYPc4jKzFqJXgMUw.CocaUHPZ00Vx13AgdJgfa1K4ANVE3rqrCY8aAkDO6q0
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
 # ==========================================
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="",--- UPCOMING MATCHES ---
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",⏳ Al-Wahda FC vs Hatta [UAE Pro League] (30 Dec 2026 - 06:55 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",⏳ United vs Al-Ain [UAE Pro League] (30 Dec 2026 - 06:55 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",⏳ Shabab Al-Ahli Dubai vs Al-Ittihad Kalba [UAE Pro League] (30 Dec 2026 - 06:55 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",⏳ Al-Dhafra vs Ajman [UAE Pro League] (30 Dec 2026 - 06:55 PM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",⏳ Baniyas vs Al-Sharjah [UAE Pro League] (30 Dec 2026 - 09:40 PM BD)
