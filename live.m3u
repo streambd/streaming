@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-30 01:00:49 UTC
+# Auto-Updated via Actions at: 2026-12-30 01:05:24 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -31,7 +31,7 @@ https://live.msnetworks.net/ten-sports/master.m3u8
 https://live.msnetworks.net/ptv-sports/master.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",🔥 Australia vs New Zealand - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=UUIluhzBx7n6ls_kFa3x_Tf2hWFxJGm6-vycckk0aCBPE-S2lJEPV9tjhbyzwQPUuh_owhfk1aGH2nxOwvrE3X8V3ZJ_J4Y2I5mNNQoNvy6qNWSyB0gAVS_RTbsq9UncoNH1h4BGtdizmX6dLFAX69AQi85VM79NWeNlN_zPMjN08WcSy8U9v7CDK87pHIxHyj40BOPVLMH8mTdPJ2ORZ_p5dz65_KifpqzgfxB4YsGR2Ovl93f1BQJ_UOPz4jSh9CzTj7NzpgF_3KCMPyXzPLmKJhd7YJQ0tAIzN6uiYHAYQQo8LdecYcMjpOtBXuqSwbz5x6Kitm4ocuLMWA2xA7Zd5ubEXH_Hoct8qYOacuzZrNr-dHoKowUpAgpulxuudFgm1AHqL_Zky0fMAOKy6g.74y_NYiP4ziG8ugrAPIqW_FELhFo_Z61UFqFXOUdbU8
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=-gCq3kn2BubI2qnxSF8EXmbt0vjCIn7jMYGEVp0khPjCr5wkbRKkHaBX0Wv6dUynwbPI5ihuWIDM08ZPs35D0w4cTInOg0Jg4jHOCK_YGu7Jj8fZsZC2tiRdJjp2RAhn_cQjblUsgNhw9honvOC86F32e8NJfuRtYA1lIW0VkpjbVuf5W6tEGKAQ2CONOIFoLeEqgZbjgk9HE3pkYlvonIyWD5y0CQWKCvheMWAA-BELBKKmyPc0KinSPVs_NaMiBkSv1zUAiNi4_yP_IZyBfbAJApQwfD28-LhVfFnE5sI-MiZWWJZZWdqIXd6sM9TdeeY_W0CArI0hmuVQxVY65hvax4VlYQAfOYZ9Byav232FmOONBZMzVz0Ffujj_TfpTQpNxe587dJqxUX9HZH88Q.J8W9iUM0J3egewsgUKrnrVqVOcgPMhaM60C5ef_wBvY
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://pbs.twimg.com/profile_images/1383079031805972485/3sWoMX-R_400x400.jpg",🔥 NXT - HD STREAM
 https://ubuntu.fromthyheart.site/dailymotion/live/playlist/4.m3u8
@@ -72,6 +72,19 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd
 
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Memphis Grizzlies vs San Antonio Spurs - Live TV Live
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=VlmwftBE7HMbbXgbs90C8TAlpbk7xELPR12vst2k3a91es12NJfL3438lice9pJ91pKoFNDNCibDiOp5_RfwY2lEVXEQkNVLvqU5ogt8Q2ao_1Hnfu26PAJCyBgI0GUr3XyAY-Vdhkbvz0n7ybguJP7Y9sFnlq-VqUvocywAg834zMHgimvAqRKLz4mQHP3O7CVqS8gy3UOhkTbBtkSv4-Fx879_jG38Zk-wDcmEoGkHqWS_kz7MRJ78e3vcQ2tVRo3Y0n7_ruKWnFwAeoZToFU2VoZ2hsvUlhiYigemfujBIEL4akI1649YKUq1SDkpBQdRLEiVqTrimzPMUSPsFSioY4czRIDhifPV5jRxCzs1ud6bdJPIYh3jlj3FVNbNOqEeINvgRa5eBpMfP12OoQ.NQ7XietVdOGYgINKmCtoz_YzQIDOVxSphgBaHd-MwiU
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Memphis Grizzlies vs San Antonio Spurs - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel31/off-tvc?is_off_add=false
+https://live1080.nyxelledgepipeline.com/live/channel31.flv
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Memphis Grizzlies vs San Antonio Spurs - HD QUALITY
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+https://live-ng.kinescopecdn.net/91e94cd6-3b23-4e25-8025-b9a2d93806f0/master.m3u8
+
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Dallas Mavericks vs Miami Heat - NBC SPORTS AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=36a385124dcdfb2f0969935065e03afa:ccecd65514dff22eae493b975ccf9a9e
@@ -97,16 +110,6 @@ https://live2.vortexstreamnodecdn.com/livecdn/channel-25.flv?auth_key=3000001798
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 https://live-ng.kinescopecdn.net/3b1763ef-a9c4-4ecc-b3b2-ac66c50f84b8/master.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Memphis Grizzlies vs San Antonio Spurs - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel31/off-tvc?is_off_add=false
-https://live1080.nyxelledgepipeline.com/live/channel31.flv
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Memphis Grizzlies vs San Antonio Spurs - HD QUALITY
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-https://live-ng.kinescopecdn.net/91e94cd6-3b23-4e25-8025-b9a2d93806f0/master.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Charlotte Hornets vs Orlando Magic - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -138,18 +141,6 @@ https://live1.zelvarmediatransit.com/live/channel41.flv?wsSecret=fc44fb8a19b1b72
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 https://live-ng.kinescopecdn.net/423d6498-18b9-44b2-8748-9e7f395dc3d2/master.m3u8
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",🔥 Finland U20 vs USA U20 - TSN SPORTS FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",🔥 Finland U20 vs USA U20 - TSN 4 SPORTS FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd
-
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Chicago Blackhawks vs Vegas Golden Knights - LOW QUALITY
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
@@ -180,6 +171,12 @@ https://live-ng.kinescopecdn.net/7038788b-d313-4645-b718-1839a8c3f3c9/master.m3u
 #KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",🔥 Norway U20 vs Canada U20 - TSN SPORTS
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
