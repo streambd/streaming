@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-30 16:20:47 UTC
+# Auto-Updated via Actions at: 2026-12-30 16:25:26 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -36,8 +36,8 @@ https://live-jiol.cdn.hotstar.com/hls/live/2123031/inallow-indvssa-2026/hin/1540
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=a1ce6b9514f35174bda80ddd425bfd88:5c5e158724eced92f92ca8286fb28fd9,dd2fa604afc45e528f8a2283bf3cb628:bf01e6e8ff74797fb5215fead779e8b9,209975f6753d5de1ac26d604dace5313:1c54093eff75aeeccd30ebbc53c0e5a3,7bdccdb3dd015c37a0c3bd70675c8e4c:6f1b59376090d1f7ce33cbd264e87c36,11073b8f426e5092a2effada3bfaf721:5d1c59a8052956bd056810f260161e5f
 #EXTVLCOPT:http-user-agent=JioTV.Plus/6.0.8 (Linux;Android 13) AndroidXMedia3/1.1.1
-#EXTHTTP:{"Cookie": "__hdnea__=st=1798557562~exp=1798579162~acl=/bpk-tv/Star_Sports_HD1_Hindi_BTS/WDVLive/*~hmac=d8d916af49719d8592b7c16faf70258ed63bb66793de2804c69dd37958cdd1a6"}
-https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Sports_HD1_Hindi_BTS/WDVLive/index.mpd?__hdnea__=st=1798557562~exp=1798579162~acl=/bpk-tv/Star_Sports_HD1_Hindi_BTS/WDVLive/*~hmac=d8d916af49719d8592b7c16faf70258ed63bb66793de2804c69dd37958cdd1a6
+#EXTHTTP:{"Cookie": "__hdnea__=st=1798622364~exp=1798643964~acl=/bpk-tv/Star_Sports_HD1_Hindi_BTS/WDVLive/*~hmac=df3a929fb43b97d0282fe1fde3f8fecc9da1078122a2a0184e9add2380694ef7"}
+https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Sports_HD1_Hindi_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",🔥 South Africa Women vs India Women - SS ENG - IN
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -67,10 +67,10 @@ https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd
 https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=ckP1xMqHzr_RoiD4wuKTPBgp4Me0j1OaRKUedTqC_8FuEEtEus-il48qajheob2Aerpb6nHPgpW9UrXFzCDB74G2oV6_kfcXU-kN8HB_5_M1_VLN4Ffoa8aHx_46-QKRajvAzRP2NRjbz43AHMjAv6cZrF7zx5hRHfZmE6JPB5l8xpAnJVskVpMT1_-ErGyxGKIkolrM2kpKYl1jTyBvwpa6h3tenpKUlpOoNBNN-s77g6Zw0Sctpqo2_kqnrd4qwbNQBE3zidFYO1iYi_wrc8vcwfMfRDTrb--_C8ub3p8WdU6NHrP4ktocYI2RI70W0w2d-wDFafZIu83oTp3YPRrd2mDVDV7QH3SYf_XZKsyYyrZ0bYbO_Q5qIW9To7ZxZ8-Pf0HXgeW-SwnKxqpskg.vZzxpN37dpALgZeTxgWwwzZ1sVQFN_F2avba0BlgXyY
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=trvbH_icpU0ukYYnj06Rt14aYKr1bwGTTl7e1cbWZiBXxeWKEDeKnjMOtG59IFadTD8NMmXBBALMGklQvbZOLAuqSjDnEy8YEAMcNbv17CNwTD3ykQOwLB53IFUJcvv5bdE-irbLv27qgWPpn0T3PwioRO0CBQl6S7ZvVvdCT0KNuKJfdXy1t3pd4XbS4Gj6XQiPLqYz2LuX5yv0bWGunMjswl6TVcpE_0n0T5CAonosh36QshT_SnhFjhjbjFJlmLz6J_dCPPKF7pd4jHJqBymRSLgJH_COITtYwQhM7Fp2ZUL9uBtqnRfRZtcCsddc10ydeohXoGjnzSxx7wPWTexFOYKW7uI-gW-wplp7az_EKU2yAAVuYEArv0irzvU74lCVb9nmxob_oCvB7KHpgQ.wtWMoMKUEP8raMUyOzh6yzd6zIXMmV1V5SQVKbukpS8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",🔥 Al-Jazira vs Baniyas - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=RcPM_pdSPKmHc3CYzlCgWisrW4STPI0BQYO8JZfaW7KVWucDp2PaGiXWjgIPBXwEIFevzSrBsF2JdIdX6f3v_Zy_tDSsuOOdMDv3zzpRhWxP_2jFXtXH-jczWDjJNihPNLNXjnwSbk5aasamc9AsWb50Crj7lIwhBsUe2Xj4CuZxpKvlXPtmZfkjva9_DhHi8Q5QFOceQyPdcUftP5dLQGjf1mH1qTjPaWVazD0QsUlelZCr_SIsBqwTGM02ks_XZXah3ZZ05kLOWxJhylsZEcSHjqRmBNXdGKKgawcPQoCGpj8Bjx2d_j9HcRoAfwIo_bjCol9H-mVttiArofESayPZu8QpO1KAJTM-HxfjjontY4jaGW_yRVdjd235QxOyH76uLdhnKVvuhu1Dt4L4Vg.JQWttpdDF4OEsyunRhOSTr-FbJXNpP67NmjOQLd4oEY
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=mQwYwdjSQoakgEIObUXmZtwBDLK6W4rFvIRop7BvINHtXuxpDfW2hsoXNO2ATkJ1BlZDf3RTmZA2nyhucwnXo3b6AIPtSj3uh51FDpqd5eFpDShFpanKeI3npueGkN_XZyE7pv0We2C70kiOwbfGKGliZ-ArEZPqkuBhb-au6dtgxrNJJ-0BS0nJYZeWcjv-gkv6P59frP4PRWwxlORNZ5bIjCsoE-cXYa6IsElgwsdHxTqW1KR2vh01lJ9uucA2AQHFqehjrgr88eXRpmsLL6b2no1Xy7R0s8j8yCAuUHyA191tXeq0XO37-wqYUWapHEvTsyfw1hC34LcFWMCkh7c2QlF7smwL4SwQnSOccifva0yyZRYWksbJzKOF48Lq13anwwlueUuASafYgGqMIw.UvrPQCEtazK43RmxJbYfaotsnNFmtDZ0tLhrh5vFCI8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",🔥 Al-Jazira vs Baniyas - SERVER 1
 #EXTVLCOPT:http-referrer=https://player.on7z.com/
@@ -87,7 +87,7 @@ https://live1080.nyxelledgepipeline.com/live/channel28.flv
 https://live2.zktsva.app/live/301238.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",🔥 Al Wasl vs Al-Nasr Dubai - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=ksGU7R6NgoFKAysLce5xgNrC2RiAkOXaN7HWRkKh8638iq4DNkhyYcXjXbzHjj4UEwywGSOlxv6ec7pQBEq-2uyHeXYzmG3pW0ZtfIpw8-S8vIJFZA6l4vvFiDkTyZkZtZASnQdo0Zr0ykwbweSyKmghvnQSTIbOKGKmTz-3WBrpurVDcxC5NFnnbm1VuJazURQAwZw1md7C8L1cW4-dEsn4AUG1H-IOyhZU4eYhVPvXis2Un_EJLMPdI3CfnLTs5T4j8khV6obu31x_4WVklbCirfZX5c5ii-LV4C8hkF_OX70JPCeFa68eg7ZEjkCVbcC8Wlmuvbp8jM6ZOUCE1MsToyZniKyetGUG6RtN09asCnEPzPFEZ5-8Fy0dHLpUszpOIhOzwv3TjQr0_iUrBA.6bA5zDkSA1ro2M4lzQugDf2o-Hf8E7YOiPbdhpt8Ugw
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=tiq0Pyiw-s4m1F0WMl2D-C669EEZwLBm5ydq_BxaVDi2XzOLVdAQmDAW78n910fAABomN5rtYfsQjk7hsQuPBLnpgT6Ex87q7dFguI5ly4VnWkqTVPvrUOqfxSWCANYK1vFIdcaoVoAs3P6uCuBP0g3EIRWpQ4GrQQwERS0LGKPjRF9NNJGzxbdAL9l7HLkUjprmDY9C0CkpyeofkQR7-ZBPdeNhArl6tF53p95aGViZlUgIOq9d52QnyXh3e__T_4IDAqVGH0sdUjgo60h-KMXnrFJNpXUXcK59bmscgtsBWdYaE8JKi_7fDLlZyxI0WuH-oa_BnmVNiANuItEGmcW6fGK1jlx2lN-17xWxSTbm5JUqdKG0AN0591aPDQgk5BwFA11f9SLLyQ0hvbVa2A.fAGTbLbtlTf-D6MVv7yqECp3hfyctcWVQ_hdWL6zkl0
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
