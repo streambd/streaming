@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-30 18:55:30 UTC
+# Auto-Updated via Actions at: 2026-12-30 19:00:34 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -32,6 +32,18 @@ https://live-jiol.cdn.hotstar.com/hls/live/2123181/inallow-indvssa-2026/eng/1540
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",🔥 South Africa Women vs India Women - HOTSTAR HIN AQ (IND)
 https://live-jiol.cdn.hotstar.com/hls/live/2123031/inallow-indvssa-2026/hin/1540089935/15mindvrm01ca6508bdee4244f2ba12163b3e5f4d2c30december2026/master_ap.m3u8?hdnea=exp=1798730436~acl=/hls/live/2123031/inallow-indvssa-2026/hin/1540089935/15mindvrm01ca6508bdee4244f2ba12163b3e5f4d2c30december2026~ttl=86400~type=free~data=ip=R22fj57S4aVSjfvZqS36Hq-userid=PJvLbBeqDrhmZJYzYJgVbCcRGzM3J0qpGLnLlBdwiaF6-did=bF6CGJwOxwA-cc=in-bl=jhs-ctype=sport_live-de=1-ut=guest-~hmac=c5465d0f05c44972ec9b050ddcf4bd5cbefa1e7db6dd650fb17228b561e1522b
 
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",🔥 Norway U20 vs Latvia U20 - TSN SPORTS AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",🔥 Norway U20 vs Latvia U20 - TSN SPORTS 5 AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd
+
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 Auburn Tigers vs Louisville Cardinals - TSN SPORTS AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37
@@ -43,13 +55,24 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1
 #KODIPROP:inputstream.adaptive.license_key=64298075107c9dba8cef67bff7e76e2e:087d3e03b2e5647230078b6dcf078a11
 https://vi-cache02.atnicdn.com/live/edsche/viya_espn_hd/dash/viya_espn_hd.mpd
 
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",🔥 Bayern München vs Beşiktaş JK - Live TV Live
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=Xy41aDjc9xbr0spQRdwP-z0yf8hgMdNL1tnIDeiWvv0NgiILxu7rcGVY7KDUNMivXXJtn4TNXWF2TCXsCi_I1XQCkaSg5Tu3IxxknGh0js3dB0zAojHOboGNdYVevGO28jau5as2GmoH06J5wEMjCS4bG9LTjq0KuyHzOXJwtotDJKuPSXyFsUrTzH3_rzcxhjfxrWsTOeNQvojmLdXA9DxdrX2g95ojXYYpINFRuAXT1MTxE1Xg7KJqVRLqARSQno5pjWp1jZP3mNyvNwLy0saPb2sh5PiPcMobHgwNhuPQsdFs6j-0seS1_ggtL6BIxXVzgUIR2sYoRwbraEsF6FoyGxQoKS8tbC5u7_sSxb48FlZvMV6q2FNIJVnCK95tKtOYPxLgf5bUGcIXuAfT7Q.vQBzwnm93oK8BeZXoKNx8EHRSn_QhhnBm31YQC4Wkiw
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",🔥 Bayern München vs Beşiktaş JK - SERVER 1
+#EXTVLCOPT:http-referrer=https://player.on7z.com/
+https://live.vivo155.com/live/sd-2-3926765.m3u8?txSecret=3a53841378be6958565ec7cc5d475bc7&txTime=6B3562EE
+
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",🔥 Anadolu Efes vs Barça Basket - HD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=dd9Iqgb_5d53eJuyR4wo65NHTXjTL1vfyY2K7TYrJgJjv0P7PyaqXIv7C6fh0DCdGWpJTjXBWEnH_JvoNWoBMCbxo5P-ajeqhnYQeVX_fH4aYdvxWayNjNMMyGXP0gKguMtRl7SzDJbx1IsS3hUoygqZXDAHZ10iO4TafFmt-QwGvxKfHclBDRa42LIcFEevC6oM-bVUN6he_dlv2KcdXG0pZxE6JErJfiB0V5X1k37XNazqryw4aOtiSPJqFs6wsGKa_kN4WrTIe9eQen6EvxIa1ygBPDYtyanMWmOgEinwFIfo4UaLwS6kPbh1UYlt1xCYwLWm-9V7ONeXmssZU31AFIUR4OR1Yptd3ysFoisEKb4F32owPC7eBLz89-eaUxwQiZ2WiCSZIyKvTqcHXw.yohCDBGz0x8LjyE1Jxg8yGfY0pwYKwAre9Oxq5BP_lQ
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=KvNNoAZYvGGCU9V2VvOmMTucvzshSwjZL6H1zqw0EXtP25LKDORQWTVUbtmh8hfLBxM-kCVxUcso2NrqF8mfk6n_V2njOMA8Ta1JBC35nLvcHxRLBmTEBK1lUCUZcFHOCGuGBYnIQ8PxRZmupbZHZfPur-aPHWJzM72N0HYdDCzrY1lDwXRoATaFWAtPr-cwdOphTHM0YcFyyRYBfwiddH6Iu53_Ru8oWhXFaUvb_qZuGtZbpF-z31hlycDpccpB9KOB6w5ZUNTN97lAxC4U4zoeEK5vvdpffhPewD8FqbjYxJUOC1X9O95Fat2U9FkKrM_Il7r5ymjKvTg7uYxpk8mjpH5SPVskohR34Y6GhhSy6B8_XEz8UgSPBK6bc2f09bbG2NCu34vHQgJoIklf7g.jmPiw1ZI-A3WX9iGzVui4neqi0xuH-UqIWlLuOlgukA
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",🔥 Anadolu Efes vs Barça Basket - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel42/off-tvc?is_off_add=false
 https://live1.zelvarmediatransit.com/live/channel42.flv?wsSecret=ea6268114c45b2d18159df3ad27de4fd&wsABSTime=1798691581
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",🔥 LDLC ASVEL Lyon-Villeurbanne vs Olympiacos BC - SERVER 1
+#EXTVLCOPT:http-referrer=https://player.on7z.com/
+https://live.vivo155.com/live/sd-2-3926532.m3u8?txSecret=538a613833ffb0229adb6ec628e23ab4&txTime=6B3562EE
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SA-W%20vs%20IND-W.jpg" group-title="Sports Live", SA-W vs IND-W - SKY CRICKET FHD
 https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8
@@ -84,15 +107,6 @@ http://193.47.62.59/hls/UUUU.m3u8
 # ==========================================
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="",--- UPCOMING MATCHES ---
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",⏳ LDLC ASVEL Lyon-Villeurbanne vs Olympiacos BC [Euroleague] (31 Dec 2026 - 01:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",⏳ Bayern München vs Beşiktaş JK [Euroleague] (31 Dec 2026 - 01:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",⏳ Norway U20 vs Latvia U20 [World Junior Ice Hockey Championships] (31 Dec 2026 - 01:00 AM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",⏳ Newcastle United vs Nottingham Forest [Premier League] (31 Dec 2026 - 01:30 AM BD)
