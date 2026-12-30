@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-30 23:05:30 UTC
+# Auto-Updated via Actions at: 2026-12-30 23:10:40 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -21,7 +21,7 @@ https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_
 https://chatgpt.hereisman.net/playlist/63701/load-playlist-multi?&.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 Kentucky Wildcats vs Penn State Nittany Lions - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=O1r939QomhgHEFCwID9IYt7kgkqYnXQ-Ou84n-yxpT1Uli2bK02dYXE1T3-w85eCvZwMVRthwnzgkqLG0D7NmYSiw0lb1LGLsWsam4rGe4Y9LxCzo0K6BkUoihr7HpOooiNKq1nJ0559QlM-eok5yfCyEfkNV9gRttZtacsyFaSNuo3BAsG6lOHmtM8VeauSK8PJoFczasCqqN0ivB5fve1NFNrtxdMhoxCKQxSuBHWMkNbOT0pMvMbR_dDUhyZSsvRrH0H-smTRlQxL9oZkFtEABLCkcsU8gsCmIIBm2-iO9MfxniMO6BN1M-ajaaHb5yJEp-Iw7raLU3cOVcXoZmEYVllwFPncc59itAE2edBWKNETpTBgy6iOMXe6_5e0J9sQftX0CYWFaOs6LHNIAA.-u0xJmBqRkpl4XPCAK8fPlxa4gTgcFWC4EIvVfPt0i0
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=-c-ChJcTxEEVdToVYHFxgxKUverIGXTizSDlYtfQ08ffrpPQc6et6bscM5trJ8kPRcxC2Cd4yhNHYEQUqgGiOZVxGISV1RwHDmIkS7c9C9mERy3gDv3bN2O2S33Y_7gZpjSa98bIlfW6XGexwRUpoONBotX6tVEZkt4O0deZ2qS9wn16EBhKQNR6vtwtVtdmt3JX_6sGdKqoB5svb6Ma-AtVIALKNGLib3H_vTgEbZLf3T6gGoOp-hJJCvqDbLt2AZX_u8ntUNIim7kmdY9gPCBe3npmbtZ_iCf4DCx9GpkNgRIi56RmFDdQb9caXBeoz0UjTAikQXJg_jWW_Gk0ITQu0ubKN_zNj9U-YQCV1IdZ-QvcvK-kgKgAq1ySuvVERCgRUkz5029ZdHJ7F_eKjQ.sWMwO6_Al2FcCJz4hDzeosdqGKyCKq3dVIDpULLvpqY
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 New York Islanders vs Washington Capitals - SKY SPORTS MIX
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -57,6 +57,16 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd
 
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/AEW%20vs%20AEW.jpg" group-title="Sports Live", AEW vs AEW - TSN SPORTS FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=85b277daf5aae05833fe43a68f587968:d52d7e9bc0bcd98787efd547ac91eca0
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/AEW%20vs%20AEW.jpg" group-title="Sports Live", AEW vs AEW - FOX SPORTS FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=9f327d24c66fbd84e15ab5c9ead7c7a4:83837185529c0c4048f81386c2d36426
+https://otte.cache.aiv-cdn.net/bom-nitro/live/dash/enc/fdx74zqzhu/out/v1/7d7a8c6981a842b98a683e9fbfe51d17/cenc.mpd
+
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/GOLF%20EVENTOS%20vs%20GOLF%20EVENTOS.jpg" group-title="Sports Live", GOLF EVENTOS vs GOLF EVENTOS - SKY GOLF FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=5583887653a2df2531c22aa784c3f5fc:ab47a175b1912a7985daab1ac3ea160a
@@ -69,6 +79,9 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3eyutz3sbr/
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/GOLF%20EVENTOS%20vs%20GOLF%20EVENTOS.jpg" group-title="Sports Live", GOLF EVENTOS vs GOLF EVENTOS - SD SERVER
 http://193.47.62.59/hls/UUUU.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Pistons%20vs%20Pelican.jpg" group-title="Sports Live", Pistons vs Pelican - Link 1
+https://no.link
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
