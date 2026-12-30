@@ -1,18 +1,43 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-30 08:10:29 UTC
+# Auto-Updated via Actions at: 2026-12-30 08:15:29 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Perth Scorchers vs Sydney Thunder - WILLOW - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=ccc70ca9d3515c4d4328cc818c29e9f2:e9f52066542deab0ed9c5fa3a94d1bc9
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kyjcjs3arh/out/v1/e352c30bbcae4c71988d9f4a39c621e3/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Perth Scorchers vs Sydney Thunder - WILLOW S2 - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=ccc70ca9d3515c4d4328cc818c29e9f2:e9f52066542deab0ed9c5fa3a94d1bc9
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/kyjcjs3arh/out/v1/e352c30bbcae4c71988d9f4a39c621e3/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Perth Scorchers vs Sydney Thunder - EUROSPORT EN AQ
+https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Perth Scorchers vs Sydney Thunder - TAPMAD - AQ
+https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Perth Scorchers vs Sydney Thunder - PTV SPORTS HD
+https://live.msnetworks.net/ptv-sports/master.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Perth Scorchers vs Sydney Thunder - TEN SPORTS HD
+https://live.msnetworks.net/ten-sports/master.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Perth Scorchers vs Sydney Thunder - SandBrix - HD
+https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Perth Scorchers vs Sydney Thunder - SD STREAM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=YKS2yV_xCXQ5DnluutayToCFnvbuiJLTUOQSuSSgvEg62fugniPAswafBuS1aE_CZ_9Bs48tLnARj3cBxeA5pf9GkIAQBQVwDAETrg75Fn4rvRA9B5oBF_OqGesV9iSwnOy-ICePAwulI3CMcfG4lO5D74E6BBVUCqHNpWG8YtgzGhhVenkP9NdvvYffT9SEn15AdHTJlDRyBQqenMDZ3wX2fffgHZTwVM9ddipdNsFSfgNDcRT-M4lj2zZH9NZCc__7tkNvisBKS6qDgJkvjNNKLcsCULIpectksKUISAbbyRxfAmYom3L9yu0Yr8BPJ64-doeIvYG16gOP5ukjqWVYggmkitLTHn7ZTlO9te2CF_UoGOsLhEPby0CdLnsin7x36epbDYNZUiLzrL0C1A.Sx2vJOPX7MibWgdv7yX7sIzMEjpAhlwDbMDqiquk9q8
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
 # ==========================================
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="",--- UPCOMING MATCHES ---
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",⏳ Perth Scorchers vs Sydney Thunder [Big Bash League] (30 Dec 2026 - 02:15 PM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",⏳ Brisbane Roar vs Perth Glory [A-League Men] (30 Dec 2026 - 02:40 PM BD)
