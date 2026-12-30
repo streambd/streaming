@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-30 21:00:49 UTC
+# Auto-Updated via Actions at: 2026-12-30 21:05:24 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -53,10 +53,60 @@ https://dovomin.cyou/web713?x=.m3u8
 https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558748_gqzm.m3u8?auth_key=1798662296-0-0-d26014822128b8ee736459745ea59f6e&token=e28fff4f1b04d467&device=4&platform=rrty
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Manchester United vs Sunderland - LOW SERVER
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=bIiWDXTR93B1zAATaIqv_wjGQchMXklLY3pYmMncgFmB1sQo9b-ur3Jg0soUOjlEE5IXns8SjAF7UlGqDfgOSpbuLJmn0jdPYCqpQKNpwrNhgndnLCMli-oiGUcpWwhKRZEpM6GomfaMNXv76aD7eCvR4wY3tuiQDiPusBveUPXR7HlYcr-f-dgf_uGoAmENDB7yWXC1kdew2QZ9ML-uHBDzk7AYJC8lxRp_tfXnD_8d5psQVnEXuDeTtejzBDQMQ-BlAV0sJenYS75xGa0Kswpu6E_Ezmbr-G5TOb-dEmBMf55dPVkw008Ux7RbzQF4y5b8jwwmBxKQc9khSsn9Yl6-pxN-C0igYJxquI1PIPxVOnmdAjp7rmZ0rmOX3c9UPjBTzCodRqUC_0AkTGT12g.FXbztlIbQpi7IJUIZjdhVJpDPGSk8-HC-erOQl3qj4Q
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=XkBZWadCVEDG4E793GD2zHsk5O9dVgbwvn1HN7xgCVDZLqAlffM-s3iKb4X4m2beG8JVmFJJSzr15208BRG-zBf8d9-K6QDD_YW3JcQCmNg0ASwCwdiHsI3Oi5P1LQ8nn8d6pGt9Sf8Vj38AUfjcpXmwXmeVmOgk8hOp-bxbblpYI8f-Kxv4NNznSPmWiDAE9ahaqwORNLKL06RncZHXjayDE06S1sSQCdTLxn9VkpLOmbBkbNQbnU5uLPOSRFnOThsAoXcDRFOXcC7GlgUVwpchxM96J5OpbOaeQrsFHZJRv4zYlWsDpZVU0kKVWILG5CQbh6YD2Y1EHAPOfIrrTvZxJEtxI5GA-MEKssIjnHqB5RwGicNl0aaW1kTNxTSJX1p0pM2zbZxj8QxPcDtEFA.f5GUiNcHyGQWqlJKcrKEbxhAm_bEfMBVZWORP_gN1iw
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Manchester United vs Sunderland - BeIN Arabic sd
 https://kolos.354564.sbs/hls/kora4/480p/index.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Fulham vs Arsenal - PEACOCK TV FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=aba711ef5876d5687583c1771c9bb7df:60d505ff17ddf51d982035b22bda1b8f
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/lv7aeggugy/out/v1/363f099610da4a6c860dc0e524a41be7/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Fulham vs Arsenal - FUBO SPORTS - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=6a3e17a0b165805f692b4bdad4bb5a77:d41e00acf4f2a82209101ead1adbe461
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/a5dd6n91il/out/v1/ee234bf8b2854366834b938725860805/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Fulham vs Arsenal - SKY SPORTS (DE/EN)
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=91565164d4913d938841e7f93904c3f3:d236a927234545cdac6e916658366aad
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/8yj32icorp/out/v1/3320b7dfb14e497084c2cc300cda1aa5/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Fulham vs Arsenal - DAZN SPORTS (ES)
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=ad698f979aee425587eb20586445306b:7aada3f60a8cbb04bedda1a8f47eb2d3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/eodwcusqyu/out/v1/13df193b1c87469096b9cf69b4fa6991/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Fulham vs Arsenal - SKY TOP EVENT
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Fulham vs Arsenal - SKY FOOTBALL HD
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/63699/load-playlist-multi
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Fulham vs Arsenal - MYCO BD - AQ
+#EXTVLCOPT:http-referrer=https://myco.io/
+https://ml-pull-rtmp-pk1.myco.io/EPLBONGO6/hls/index.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Fulham vs Arsenal - PEACOCK HD
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/63694/load-playlist-multi
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Fulham vs Arsenal - STAN SPORTS FHD
+https://dovomin.cyou/web712?x=.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Fulham vs Arsenal - ARABIC HD
+https://21iptv.s3.us-east-1.amazonaws.com/bein1/720p/manifest.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Fulham vs Arsenal - LOW QUALITY
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=8qu8ZtZUInk_tYVHrtLBo-PCzEqvFFUXOvKznbkd1s-3SNEX3bfWwv2bukAYm7V6Y8ivJJmrbvMQuGl3fGDWuoJ4AecHGuJDTrMY_QVcTAck-TSYIqCGpgvP2gTiHY3KXZnkQOFQNMRwEvQVZnXjKd2wHzf87qhUUTsRl_MkCuXYib6vBJXMxxNwQM5M0B2zOTh6-ilsV7KZuw6e2PBbLLj4V3QObG4RAwODQxoYlgPAEw64QEXZ8jBczsu_zn2yBzDbZy9bXTS9Dd8P3_erFlWzSZ8PLs0uLD-vic1Dodku-Yq5UGxIYINg3PiHMG9UM3398UWn3JII3BlSaSYUVqPOY4sbdp7-XvR_s9gSbwrzHaqNDqoHGLPRAXL74SUqs-0R5iRNt68a91NUt1Om9w.AB5zsUKjFxHTvSbPrw83k7L7YCHIiu3cRR2Qa1G0z2Q
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Aston Villa vs Liverpool FC - FUBO SPORTS - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -97,51 +147,7 @@ https://21iptv.s3.us-east-1.amazonaws.com/bein2/720p/manifest.m3u8
 https://hdl3.zrcpv.com/c3ba7447685741368796b79f3c809eb0/%2BpiplQveUpV2x8kuM49ts9hjQhrkVLaevBxkYKTxBYgQYXyGnfPPVJ3CzQDeB4K4T3flr%2FQaRL3PqmmnfzXuQ5hC9wA3Gn1Oo9EcF0EIatY%3D.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Aston Villa vs Liverpool FC - LOW SERVER
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=fjon9epVhCLbVbrPDrnDy_A5i7Jr9IkCRORa71I0zmCC7CAYynrzVlEgewyz2BweE_rkNXibaM0umWooWxVDgHG7NCtMO5K_uqTK8-yEBomLeXkUwxfp1N4gVrHzJ7UA1kjMhF0Niaz5o9ENRNI9oL2TNg_sJKz9fQni1Ka78l4nzNem0cmI2i2iyhhN_0rlE13hALk7pZt55653QGN5vPLpjrX6-OgyhqzndpEyA4k-aMJAc09D7_OjdV2jC60oIBCDQvlUdVaDp8t0XzlfZRlpP1A9t3eDGYU_KGe959GPLmJxREMA1Xrp4W7kaN2QrTd09MiW8_ZawIazQYcEa9Uvux1aC9E7-ngORgpO9nHWuUGIxGsI9zrb1p6Eh7u2LHf0Fn11CJf_8Ndk8FrUZg.ig6KvMOSRbonJXbP7kqvl3XXX0-0DD4NcjGx25_UApQ
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Fulham vs Arsenal - PEACOCK TV FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=aba711ef5876d5687583c1771c9bb7df:60d505ff17ddf51d982035b22bda1b8f
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/lv7aeggugy/out/v1/363f099610da4a6c860dc0e524a41be7/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Fulham vs Arsenal - FUBO SPORTS - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=6a3e17a0b165805f692b4bdad4bb5a77:d41e00acf4f2a82209101ead1adbe461
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/a5dd6n91il/out/v1/ee234bf8b2854366834b938725860805/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Fulham vs Arsenal - SKY SPORTS (DE/EN)
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=91565164d4913d938841e7f93904c3f3:d236a927234545cdac6e916658366aad
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/8yj32icorp/out/v1/3320b7dfb14e497084c2cc300cda1aa5/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Fulham vs Arsenal - DAZN SPORTS (ES)
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=ad698f979aee425587eb20586445306b:7aada3f60a8cbb04bedda1a8f47eb2d3
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/eodwcusqyu/out/v1/13df193b1c87469096b9cf69b4fa6991/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Fulham vs Arsenal - SKY FOOTBALL HD
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
-https://chatgpt.hereisman.net/playlist/63699/load-playlist-multi
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Fulham vs Arsenal - MYCO BD - AQ
-#EXTVLCOPT:http-referrer=https://myco.io/
-https://ml-pull-rtmp-pk1.myco.io/EPLBONGO6/hls/index.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Fulham vs Arsenal - PEACOCK HD
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
-https://chatgpt.hereisman.net/playlist/63694/load-playlist-multi
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Fulham vs Arsenal - STAN SPORTS FHD
-https://dovomin.cyou/web712?x=.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Fulham vs Arsenal - ARABIC HD
-https://21iptv.s3.us-east-1.amazonaws.com/bein1/720p/manifest.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Fulham vs Arsenal - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=eEEb5VF3WTD-3kbfhqJEiT5zINTWslgHSao0ngMKCSh28vWIJgJG6tZU7-_oZ8D8j4H90nuTzatG749gUzQZiEop7Ipwsyu_WmTu_T4rVzc-CTf9QLwz0OsN0-viqHSNv2-wmmGgFyGtTijmnZvvokCugF_LlUFv_dA0p3P4jqXEJaICpIzaHjbfe6yMQIMbcbaVOQpLU-rzlV6ihopIwkhgoh9oT7e3Ydc08NsQg8a563BD49c1hfyI8cNiP7GK0s5BnyXtS0mwwyDma7AeeQgQO3Hew2QDVhEcTZ8Ox5FIk9lmq9-OgOF98xJbL84k4zyW6qVLgEuy0rLMsotl3KP8fxv4r2yKxWbwwoKtLHOM1duGGtoOKUa2tkpRzSRN_u5pfncHO9pecJmOXjvavg.T9t0EWCmAjrWCerbUaYekI8sZbICK9696houZKj6LFk
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=3ZgK6t4ztiUeerrmjB54snrqZ2zZXucrKjOERhwHW5hGoYU7vL5uO_YwiG1UbYCYH_AgOYMcKD_E1EYg1LEVRu5Hkq52oq1AEJyZo_OjT_hP_V3TR0LXUt884X1J3a8WRgE_UeuQEVVxnmJaZLTtNH2Ycn7Yd2dMQL5blum7KwC0_Y0iDSd4wBtAzbKrWE6rifHWKx8N9pYQVANga5R9zjuni5GT1dIu_0uGIrvsm5S0tPxtfWg_eEOSQoMQLAu7c2Hm-0YhnyuZ7dQ7VKDyFCqJ_Tvnu_X0StV6FOqi_qXd_dU7ed8VGzlLpWLFjyKYdTIOpLA49I2n9lWf56QmqqnFz6u-V1GSufAoFiySIjjCMQbFDc0RA4l-mDEY-mEFQZ2RLHDSwCr0VUtDrUT8JA.aa6RKeeWRQwPalQpo0Zer2UhCZlhqICYpzNy6ElYzgM
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Ipswich Town vs Chelsea - FUBO SPORTS - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -165,7 +171,7 @@ https://ml-pull-rtmp-pk1.myco.io/EPLBONGO10/hls/index.m3u8
 https://chatgpt.hereisman.net/playlist/63702/load-playlist
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Ipswich Town vs Chelsea - LOW SERVER
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=Zd-7yhq92ETqW4ZrWYvNVjrvM1zVjUh7M97zoQRhjyLjaGFVxMU275TJ_TBRFCIkWaWl9UBFiADF9ol4lwRJDjFX_RCteZIliKYEvxgcc06K7vgmbpNnFhrP8qmOCaS6Z-KTxeDMrj7vycRAVX1VtmbV4YVNeI57JbSo5GA_vx4ceklh_wE-tN6TcdmLJozqAnaBQtpmVN18zAY_hc-G_0AV630fqFciPOVY_c0YXNt8KZWw_fiDf9NkB_7qPCubekC_Erka96kbJvykbxwF14_PDo8rNnLXQirIor-TeXICG5qX1n3eGp9siPzotSIP6-2bBJdWOcYZJDm4N5vKT_PR9v1GYlCZIaHcfknrgBmMn5cX41otwPLaGosbNOmfq9QT4BXFJ8M6WExXiB14Pw._DCFo5frhR43C0bjYgRPJTZuIQe0AYxTAsZxctpDjxk
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=W0AYHz-A8r7ZUdWZHtctK5ygtgbwI831d3SYgKsiWgdN6XmEExU5LPwwkW3sb1pWsZwF_bWN-sEEPxcnKpF9oQGgUhHPS6PxWHVsjEP_tuQ9eebwo5d-UhHDzNpH8hxVBbb6PEwIYFm69pi429ow4lcukqhLDCgD4x80NxAFG0KjwYDT8KHx7UXouK6_-6sipClTVYCZBkqb-feCo6aGvlSEPSyfwuFUKO-3oRgmpOeSj3EV3zzZiC8Daetcej_paseAzsGee8-YnW4XeEJGfB7yLMunv6kmlPoB-ccYEFwikgECXahEAKz-Z1ApXgYLRqoG9pIXb6l1p3Yf_jXlga0k-0eUpnrNqGItMfkzMPNlB2dEhS3LWLBHHED67lREol3mVViSEPBzNaIFG9wTaQ.Mwz3qE5aFxeoOGko1wqzyG-cnJ6CMyzNuOkXGwhZ4uw
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Newcastle United vs Nottingham Forest - FUBO SPORTS - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -182,7 +188,7 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/1kw2e0yi13/out/v1
 https://ml-pull-rtmp-pk1.myco.io/EPLBONGO8/hls/index.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Newcastle United vs Nottingham Forest - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=CLhHeo5rlcvpr63qyjULs9ckgypTEU9r9S5EU9oLDuq0pTwtoj6TkHJih47ylLbTh-cBmzbvlkiqLGJGq2Qls2NL-AZS4LRbwE1Rc1xcdJUjAoRIBK7EAUn2GUQQGjh3R6HbiMe3hsd4OhUuiHYZCsclVKEJr__9Xil9xCuaI8_fhZfG2GvwGUakrzm5q_MsVJJRIdNMXVGQVGo9sMgly_UVbdODo3AtyObEXpR0Kdpd5Adrr4wm6fSs2Anw5iC_vdRD0KpeeukQadb5os_Jg3dhkvlPwGoStnpI4DZYaXwTSZ-3uIxyHqRGXYIua6Dnwxu2SYpUMfeidb-cGRHMYrSNDtHctpihDtEd6a7vfWQRRab0VhFHBjKMWyV-FbOMfVOXtL3C0KUhAq2H3PUoPQ.2yZrtSxzJv8NppuelZyEraP_FlRp_kHKJ1tSmCr95T8
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=XfqHQdp2-xN-FTKJlpdWDDJQNCzue56JlAHrlZ6PpKYZhYMN9bFheqm3eaNQriMt_7jR6Veqo9PyMfGxWnTPVEYZJt2TcIq6k4CbCaWD1ZEMOicd4stqYM0VV5SNwmTHxqGfnCgNECD1jy174320Eejd6DbXoSyb5M1tYFk-Ht_P_3da2eJ-WFH3xzHYTr34ly-NeLmcTJXMzvOMRK-m1gOYX479vVuIL1G7-pmLZ2c-P9Ytz_krzYW3RvEJS49QVpQQoKUYCLHc-nC6l9PWPG6etAemk2CnXIsC4ixvoliNOL_otRzkegSUKerNQApzE0j-MF_8XdWchCCYmGL_oD53Woiwkz6HjgyHZcmAXYfeoFZfxxA89NrNJ7Pmx_E1sBaIr1uJRKd8WrmMbsuy-Q.bOftOhXU6i6DoE0dM11mHFUGOuaDUuBG6tqbSezA_Qs
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Crystal Palace vs Bournemouth - FUBO SPORTS - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -203,28 +209,28 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gwidty3lfs/out/v1
 https://ml-pull-rtmp-pk1.myco.io/EPLBONGO4/hls/index.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/36/image/dark",🔥 Aberdeen vs Motherwell - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=_qyCj4sSwYzvTCphBsml5NYFxl4ShH2znD60z5-zxaJQruaCYRtFQzOOV0Y0rETo6t_r5SXevU3ASuM2asDiuiKv6CQM2WrwxLCjRRM7HNEL6t4JliZF78Hli3YcmleDpDJAA79ALD_-oZHDB0UKleAjTPJQlJ5cX96rjAizzujkb_RX8wUT1TU2ACS2CSnfBLOcSP5r57vWgYwR1r1Ns_LpGxNF1N0uhThEfPCR0zAjrJYOCFaGL-pn_HwQK4Zc8R-EwPrFJM1GqP217D5h102dPxLSbCAvRj5nK_qn9111spkS7yuOwLgSBZDiZWgz0PkRmbVL-KlIGXmXsjV819x2GGRpKzactlHw1_H-f8ygZEMWcJcSvca_izcnftmSKWDCFhLELjPFvv28JVgx6Q.bTNBzGBBYMvaItovSnTPONEuaU3qHUFR4cvGXaQWQVY
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=Okv9av4sG1RfkDcdXIOdiE9tRIi74FI-2_63u_7RZuLwmYDCy5uQd6AC7zEo5SHWZYTB8cUfqR8k0QMXYTVJPxG3pYM3TuRl_0Rxk5Zq58cejipo0fjvczuNreHEdp2OjarCPmLBM-N---c5-ZLKW9YaCIdkVeXD54Tq6_Ngb3oDT7g9Bi0uq594mxiWD5_pA9awKQIfZVPLwH1_9pf-nf4T60t9SsOe_KuPHmM-nvRgGzwOGIMzHJpmlVEh77dqFwB6ff1IEdahJ9rMfeyETQH1jzPdo3iTV7RZ0vn692CaKI9_RnABlKpkHU_VklvKVM4Blb5B4PEYAm5S5YhlovEmOgmPwInMEBmarsgaFd5v3G1nYwXkzrfFr_YrMBrbvpYF3TbBXOIu6jzQMegprQ.SaHuwqJCBl5zRX8y_b8gx0_BitxceOkxAZTTKisZxvg
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/36/image/dark",🔥 Aberdeen vs Motherwell - SERVER 1
 #EXTVLCOPT:http-referrer=https://player.on7z.com/
 https://live.vivo155.com/live/sd-1-4557674.m3u8?txSecret=ec66b8b57a41fbbc93bf01eb852cf7d4&txTime=6B35838B
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/36/image/dark",🔥 Kilmarnock vs Falkirk FC - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=uxXf1fFzHE_tFhdHmQqEe3W2HHEu4OvihRRvhrO_8s2_xAJj3r1xpsAnO3Jozk01WCWQfJrTJ6hRTGtJ8gGN7AyLDUvJGvKNU0tfdZnp_Qr4-GBxqKwQS6h4pBwuEImf1R0AZImFNREMIFfLv0YN9GqC8w0J9ZaZ76LdTl6L2VFfLGcu7xJmMGnSBn8e4eyLt3y6gkPebxVChFDZKmJddBR-yZicmrJkvmjycKVS36x_X8nGA1AjbUd-eQKai4YFCRjfYEMLpI13MEX0P0PR1KducxmggmqTF5cpN0vyjS2gZ-5WposyR7Ad81eLL1UL11hIysmtSBoEWeozjBcRg0y7hqCUUniItHzChuPqEwRb2TPu9z4my9HZkWqN3zIG3vs_ptxqWwKQg6lR4vHSDg.6KV1GvummqgfjeVgef-9sd5vTvbETeI5tRM3VL08Ti8
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=7CdLnuClH0MbN7NuyLAQmQ--2UodCgBsJcOUFfG4xPUqKYnKrJI8HdyAO6kZ5vFY2m1IYXFNCjTTJ9G2gqPC3oJehTejvdV-lxlDVCUJpI2uhQumEcMzughlaWQIdcnChrUK8mdvkjZFHnv4ZNEw1DM2Qz8FYtFlCoQsys-3oJK5-rtH2uGIm1l1mHaLIN-1Ss3GRDKNluYrhWvmd-hLmy5IQjKqx64ibYk6-jEdRw20_oEW1Pgkw5t5st5oJGzobn7RMy7yFqROESnqPOI9BaXs63IVBqsMy7-fy5q9ZjvTGbiLnMZzMTgjtK7bbcG2Btjl5o_Yty4O22PXhuSPblYzbcyFE9_WzipSEqN0qxwdRd_5yG7xqIoDwd8sBeET90zcngXNtezryLm68Yp9dA.lcYn6LVQAJ3ZF9GiZAB88b3fZZej0j67A_AYSaFr6vQ
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/36/image/dark",🔥 Kilmarnock vs Falkirk FC - SERVER 1
 #EXTVLCOPT:http-referrer=https://player.on7z.com/
 https://live.vivo155.com/live/sd-1-4557677.m3u8?txSecret=fdf023ac2f20120bffde7440dfbd661a&txTime=6B35838B
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/36/image/dark",🔥 St. Johnstone vs Heart of Midlothian - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=NRSQ6FJdxr63ycBPz-VaFcjukEZpD2CQvZGlV2NJRP0hfY4Lw24kQ_YlPTtEH3s53HY_vGTqQyNUYaXuZ2vXL3BcnAbLP2fje-1mi6NnF3pEY1G0goz984DjK9dhOmJ4lYJIic4k-m3ILNh6NKDJ4uHJtfMp8Tu3GUjHeemjXyJapVQ19CiGPH2czmLApiDUCZB3hazhofRb-nZcdtISFD406zJyvndttKDdiBWQxUonlSlwrWYWLkrd3nimhhwLXZmqlDAVjhDgxBStFUsEG-a4w_eCoK0RNt8ytBCZQHnPVWlDqyrvzZF9Gq4-viUptDPK4JE75l0z_TYbPZEiqc5qLCVippS9kUK6_xeVfi2pGfPvnUT-bKk3mVFCFCRL-n1WbaM4NoAXHKVzv3YJPw.t_ic0JkhSfGc128AYG5Q7-v6S0_ID1bHI5kZRC9CP2Q
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=DD9dHXL0xsCHo3UV5xbC1NSKVDA-rPwaDixGUG-IGmF4U9QLxkvvc5ZuPqk9OR8FAJ2MVBQZ1g-Y7-2lTzCYZrLEHi3j8CdwHgT3-aoLyIwU3UzJfwfB_2UHeMXvjpwAR05m_pwws2p0O4AU6UzvvBwngK7yf5Mdgz14v_A09q7yCgyXDJmy99dCDECrEiYkmxoohrwtLq1Kl4U3C3hResOmC1r40YUt5Y2kR_hs5uog2Y_Vu624-NrebszNe6T7j8-yWcNcT3wdi9IyiVbyl1qyuj1b6cH_GQJ8vjuaVamwdTi-hUg-d1YrCjhV_Pkw0IhBIL854nRrIHJ6g4w5oC06KiU1nHsufFKlun1vGu2K4AZTBMRuWdmvFjt4nVpkpC9sML7iA9ybn32iBVB4WA.Qfrp9ca2yLEQkYZEAkvR0gTB1naXKjDHIkY-DpZAxsI
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/36/image/dark",🔥 St. Johnstone vs Heart of Midlothian - SERVER 1
 #EXTVLCOPT:http-referrer=https://player.on7z.com/
 https://live.vivo155.com/live/sd-1-4557679.m3u8?txSecret=9014b517544c882f0a65cdca48888f9c&txTime=6B35838B
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/36/image/dark",🔥 Hibernian vs St. Mirren - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=Mctfz_7gT7vxswkvBxivO-d1eTbVtpQCtYXBldwpSlc5YPA8e2dgzmv8JcG84pdpnmMJ7JU4YMVsi7K6zhJjYOs6RWXi4AyOtFjvl7a69KXYBFsrXOsHtbogoZLdYoUrFBC1EcexW1uewhtqWE_Fn7sdfhIK0yPhyPUmq5xNeJOgM4e_U3UkhtJJYG3RX15kQoPK42ASE0tiwXaghBF2ankLFkcZkNSiAvIEQtB_bzSdkRJFqBT9NVzPyp5NuoAMJl6duW3RlrRihYOATfxJSCzq-zMR3Y3Y0bMUr2aLG7mLrBP_OmVOgjvK9Vic10QJPILFMcC8S7eJlVO56YdMLQQGBIBgdsysNO04422keAFnrONz5mDfnbNO_QhhdhkkypG1K2X-Bfns6dDjCOhm5w.C686YgVJs0WErAYFzCyi-eewCUsb7IJ_zbGKSwnkU_8
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=7gCvwvttKMya1u24v42sohznRPWpjl3fWuXP8HT5ve9VjdpsJd0S06zCAc9iA9F68kjgHHV3vTlQNNcv930DZS3RVWpDr_iM2WJvnx7uJ4W7bA8nDfITOshiOG7sJEuwdP-9hax35mzNFIsJZggoMssmklbA20Sh_H4lLPqvf7M7CGJlY6YpOSeryBUOlhSlczOQXoCBSyyAjmfXyhObrN04EjBIYRkAuVAg9d7fdXcjBaCS5PXXDWDnIdb1_UK4Gz6PDuBjBJW9hP2kolCJVF-HcWHuOl5-ux9kL9vXevzuBLyMMSrulHI8MvNtW-Y-2e6E6SHhCWj8yYgvvvTGGN2pK157hr3xMTPzc1xxRCVpapqOje-iImAG_Ku73LvZo-opu-aZCMJYxDDF8ssMQw.NWmv-2gKdtwe0dYXT2ceNyUkXIZQRa2Dc1x6B8yoRUU
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/36/image/dark",🔥 Hibernian vs St. Mirren - SERVER 1
 #EXTVLCOPT:http-referrer=https://player.on7z.com/
