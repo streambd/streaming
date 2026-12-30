@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-30 18:00:37 UTC
+# Auto-Updated via Actions at: 2026-12-30 18:05:26 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -32,6 +32,12 @@ https://live-jiol.cdn.hotstar.com/hls/live/2123181/inallow-indvssa-2026/eng/1540
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",🔥 South Africa Women vs India Women - HOTSTAR HIN AQ (IND)
 https://live-jiol.cdn.hotstar.com/hls/live/2123031/inallow-indvssa-2026/hin/1540089935/15mindvrm01ca6508bdee4244f2ba12163b3e5f4d2c30december2026/master_ap.m3u8?hdnea=exp=1798730436~acl=/hls/live/2123031/inallow-indvssa-2026/hin/1540089935/15mindvrm01ca6508bdee4244f2ba12163b3e5f4d2c30december2026~ttl=86400~type=free~data=ip=R22fj57S4aVSjfvZqS36Hq-userid=PJvLbBeqDrhmZJYzYJgVbCcRGzM3J0qpGLnLlBdwiaF6-did=bF6CGJwOxwA-cc=in-bl=jhs-ctype=sport_live-de=1-ut=guest-~hmac=c5465d0f05c44972ec9b050ddcf4bd5cbefa1e7db6dd650fb17228b561e1522b
 
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",🔥 South Africa Women vs India Women - DD SPORTS
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=38ffc6b4d0a65a3cbc933d2f2242a23e:9a35f59afa5d3f268db53e529f163115,bd4ad3d5f8a253ac8923b0a152d7a7aa:ea6502e3b7c7da870fe8cfa0479eca74,e4531f8b623353d799e2f694803b8dbf:6aab02998da26cd8e7d54684510b3766,4aa21219b26b5a01ae97d511e658f3cf:114c6b595dcf04802b91f7dde076bb5a,866bbf32e5845409ba0a2b54fb6ffa78:222d88a2b94956cec3713febba3269b5
+#EXTHTTP:{"Cookie": "__hdnea__=st=1798599848~exp=1798621448~acl=/*~hmac=6131936c02daa0ca5e1fbb04d0396388cb92e9071173dedf44cc7d18dfb32f07"}
+https://jiotvbpkmob.cdn.jio.com/bpk-tv/DD_Sports_MOB/WDVLive/index.mpd
+
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 Auburn Tigers vs Louisville Cardinals - TSN SPORTS AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37
@@ -44,7 +50,7 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1
 https://vi-cache02.atnicdn.com/live/edsche/viya_espn_hd/dash/viya_espn_hd.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",🔥 Anadolu Efes vs Barça Basket - HD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=0CTAQQxpK5FMaUq7am9FNy0xqW2zkMGTg1oMzbDdMgyP8qqnxpcbL-Jhy4mziStJ59DWWJLhOjBH-7TdmyiusgDLC-qfAYRbXce_HXlg2jpzF-5CU10mJ0Byc8TPnyI_feVaKItQPP-U4IwtJaKpw5e7u8LKlorKu99ppZLYAHhVndsHMycbw6KUzQIwSrIF_dUJ9lZbAqf0qTjivjgoicUkoo-8bhT0MzOUkVfTV0RuZF1t1q5_v392So45Y0UcVQf0yebYTwkWBpxcuGiFGpBiItXZ_tJN4KbiZ9wHQD0BpQawFRMZHC3Hj1Nx6ctFCTuHiGNaRqjMgaGBcRNrR43AQzzMFrBg0-kNUupOqz0XcCCrXuZfcN1j_TkAjB3_NHnCS4LCNeliwq21WGKbNA.POdztDFBAiKsWGi4TB5F4XcCJEMsiKadBlLAcofgB-s
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=x6L-uIgLsZJY25n0wsNuXeuBreIbBxRkZAa3Vua3JvcvGK4bMOzaz_6jnllzU0VOFS5vKx6wpPBflFkCt2PeqYXLg9sVl1Y3f0U7APTw5pqf6ICw4NNVcnq-rdeM-aEikFlYQLIT1EHZwDSBW28187XVw4nZtm5EY9KPaeTyuqHAYaJP7JoA8R6jPV9t6Ap4eF5nwR0GbBumIkJ1ykU6FDYsoyCuBTl6dI4Ws02BJFMgr04nLHZlexlWaGzBDogNhjuDSuQ741GzsxuE5pG-EC601533uRRJN-mNBxM_KJZrLNylLCIwfj1bsNwkSIUgwIloFAOhOD84b8IUBu1Y37VIVKoxUlWDkNLe79AY0B9YB9GTx8NuEDpGmsxNMAledYM_szk7xCowTZbS7VSoaA.pNuGrVdUWXiOnBozABP3r0ZSgzEhynKHtV0DG5hpQFc
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",🔥 Anadolu Efes vs Barça Basket - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
