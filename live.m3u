@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-30 02:35:26 UTC
+# Auto-Updated via Actions at: 2026-12-30 02:40:29 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -31,7 +31,7 @@ https://live.msnetworks.net/ten-sports/master.m3u8
 https://live.msnetworks.net/ptv-sports/master.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",🔥 Australia vs New Zealand - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=_iDbaSskjtOwHfBNwhvqDJlkGRRIJqiHCUzXFb8M8xyQ-vCTWFF-aEaCQc1-9ePywMUl-tDXC7hKVhVv-k_5QQSLAWz07LVqjkXNnOjx2UNqDOZAEQkMPS2sdAceDdGYRE9zEVA48Skh2vstqcdbuyb58OlDTD_3yywsI57BgrbcDCOkopdSUtX8acpPqgphR-IbBhLyiNDu8Gb6cnegNE4g54_DLSyCHdaKU3JNGJJYu-TkiGLD0w5pCqlYZSCqe0SJ8sH3NMX_De8kQV8ClpvLzMK8WMKY_FukcC0YDlGqNO98kUmYtfmxWP8fwpwDAx6O6hfs2WaXRt0nqpAoapHHEzGfgyHmkOpU_DaOtMQUAkhSZLFLKacAiTBzlpAboD75Z2WUPw1iJuZcAVFD4g.HHEqxRSqIaHqCHxRBOx9_YvP0OtEXPwKy-p0sPtNlJw
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=t0dAHtcoDx5uEb4tiS_nriRIga7w8gHNRYFew7-kHIuqZ0VhkOTQyhpmi7x15_PdWk88ep6032ccU1EMhBGP6G6nLT-3_QpYgQHQ1rY9PWh9_6LKA3evVDaDjofikroTjyJ0N8quO-DNoYC6J2qBDefDJ_E4DNILvsC3bGeqjrof3UnNbjWk-7JlrGi4X-beva33WAmwnazTp7_rgi3SiMVuvrVamlSRHxlvwgMO_lf3L1WFfX1P8NZgh5Nf4_bW5WElpM2D8W6IhgWoTYMn0drxQGd25D31Preu2Kq4Yp-N6P0OlnM5jSjzM1uRjhO0OCqxcgs_vB-rInN_L4_IFTLCqONJuft-LLnj6oxy6VSdde7gHc5BF6Uv9Gu01z1VkMqg0z6MOLKTpyNYkKTUlA.F68qQzBuUpEM7iBZYidRSwEFCmgaYuCIJniMhs0zzV8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://pbs.twimg.com/profile_images/1383079031805972485/3sWoMX-R_400x400.jpg",🔥 NXT - HD STREAM
 https://ubuntu.fromthyheart.site/dailymotion/live/playlist/4.m3u8
@@ -47,30 +47,6 @@ https://ubuntu.fromthyheart.site/dailymotion/live/playlist/6.m3u8
 #EXTVLCOPT:http-referrer=https://roxiestreams.info/
 #EXTHTTP:{"Origin": "https://roxiestreams.info"}
 https://admin2.formaturamaxi.com.br/wwe.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Montréal Canadiens vs Columbus Blue Jackets - PREMIER SPORTS AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Montréal Canadiens vs Columbus Blue Jackets - SKY SPORTS MIX DE AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Montréal Canadiens vs Columbus Blue Jackets - SKY TOP EVENT DE AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Montréal Canadiens vs Columbus Blue Jackets - PREMIERE SPORTS
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Dallas Mavericks vs Miami Heat - NBC SPORTS AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -138,6 +114,12 @@ https://live1.zelvarmediatransit.com/live/channel41.flv?wsSecret=fc44fb8a19b1b72
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 https://live-ng.kinescopecdn.net/cec480b5-db2f-4250-8baa-1310cc1f7c04/master.m3u8
 
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Montréal Canadiens vs Columbus Blue Jackets - PREMIERE SPORTS
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd
+
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Pittsburgh Penguins vs Carolina Hurricanes - LOW QUALITY
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
@@ -159,9 +141,6 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1
 # ==========================================
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="",--- UPCOMING MATCHES ---
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",⏳ Seattle Kraken vs Philadelphia Flyers [NHL] (30 Dec 2026 - 08:40 AM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",⏳ Portland Trail Blazers vs Brooklyn Nets [NBA] (30 Dec 2026 - 09:00 AM BD)
