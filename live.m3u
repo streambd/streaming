@@ -1,44 +1,18 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-30 11:45:38 UTC
+# Auto-Updated via Actions at: 2026-12-30 11:50:30 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Perth Scorchers vs Sydney Thunder - WILLOW - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=ccc70ca9d3515c4d4328cc818c29e9f2:e9f52066542deab0ed9c5fa3a94d1bc9
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kyjcjs3arh/out/v1/e352c30bbcae4c71988d9f4a39c621e3/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Perth Scorchers vs Sydney Thunder - WILLOW S2 - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=ccc70ca9d3515c4d4328cc818c29e9f2:e9f52066542deab0ed9c5fa3a94d1bc9
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/kyjcjs3arh/out/v1/e352c30bbcae4c71988d9f4a39c621e3/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Perth Scorchers vs Sydney Thunder - EUROSPORT EN AQ
-https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Perth Scorchers vs Sydney Thunder - TAPMAD - AQ
-#EXTVLCOPT:http-referrer=https://tapmad.com/
-https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Perth Scorchers vs Sydney Thunder - PTV SPORTS HD
-https://live.msnetworks.net/ptv-sports/master.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Perth Scorchers vs Sydney Thunder - TEN SPORTS HD
-https://live.msnetworks.net/ten-sports/master.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Perth Scorchers vs Sydney Thunder - SandBrix - HD
-https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Perth Scorchers vs Sydney Thunder - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=Qbcu0x-hyKEAF4cijU_VRHUKTq9wBVOGVjRdEL5FrjqSKpem-BWlZMr-4gryEQsdo9PHwqdGi3g-9zeaqEu3wnx1DJibmMApjHX1CqiY2RJpH2lIhdBYHjxN5m-drdY-mfIHkjWZtNyCRhqRgqgiXB1QmUD4a7udsxWr3TegSyhk7atrl_aWnfMXGDFr6cTVF6igpYeGE2UhBXrfRXP5qZlujb_jglul2mH9woUO5sUxVv_PVn22uKLXHSNozGSb-X9MK9RKyL7flr9WSTeb5MUz-A_cS_zRNoYi-rI9JbCnTgg0vUl-1qp6Ax-gEQ6erCwd1cmFgEo3oP61Rj1uRf1r-uQu70EN5AdvREkQu5qt-PwsFmffVo-x9-CIs9ZiY0KrXfiTcKdz4OUtwKNO_g.PNFeReOeaXeK8TdPz5qAUTTM0oevxJdSoQO03BT1aEQ
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
 # ==========================================
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="",--- UPCOMING MATCHES ---
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",⏳ Darts Live - WM (30 Dec 2026 - 06:45 PM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",⏳ Al-Wahda FC vs Hatta [UAE Pro League] (30 Dec 2026 - 06:55 PM BD)
