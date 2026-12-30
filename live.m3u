@@ -1,9 +1,14 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-30 16:00:43 UTC
+# Auto-Updated via Actions at: 2026-12-30 16:05:27 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",🔥 South Africa Women vs India Women - WILLOW AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=31ec9241115d814ae6ec4bcc27e7d39e:6ec72aa63bf4885a7a5d014cb5a4f14a
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/6wmgphjhcf/out/v1/40267886357f46538b99e2feac7cd896/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",🔥 South Africa Women vs India Women - WILLOW SPORTS
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -12,8 +17,8 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tll6uwepxa/out/v1
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",🔥 South Africa Women vs India Women - WILLOW ALT
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=be6c318b606777398d364144d1242338:5135a0da31b6eb9da57a52744164f681
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/odpedftj0f/out/v1/44387e104e9c4ce996d5b20c754dee39/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=31ec9241115d814ae6ec4bcc27e7d39e:6ec72aa63bf4885a7a5d014cb5a4f14a
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/6wmgphjhcf/out/v1/40267886357f46538b99e2feac7cd896/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",🔥 South Africa Women vs India Women - SKY CRICKET - AQ
 https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=7bnkGmSODWhSvD7xUkjZYw&e=2075749396&scheme=https
@@ -39,11 +44,6 @@ https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Sports_HD1_Hindi_BTS/WDVLive/index.m
 #EXTHTTP:{"Cookie": "__hdnea__=st=1798557562~exp=1798579162~acl=/bpk-tv/Star_Sports_HD1_BTS/WDVLive/*~hmac=6fc9967a697a9c1b75a7b04d88eb8c359925a5acdb239f1b6a66ed416eea72b5"}
 https://jiotvbpkstb.cdn.jio.com/bpk-tv/Star_Sports_HD1_BTS/WDVLive/index.mpd?__hdnea__=st=1798557562~exp=1798579162~acl=/bpk-tv/Star_Sports_HD1_BTS/WDVLive/*~hmac=6fc9967a697a9c1b75a7b04d88eb8c359925a5acdb239f1b6a66ed416eea72b5
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",🔥 South Africa Women vs India Women - WILLOW
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=31ec9241115d814ae6ec4bcc27e7d39e:6ec72aa63bf4885a7a5d014cb5a4f14a
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/6wmgphjhcf/out/v1/40267886357f46538b99e2feac7cd896/cenc.mpd
-
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - DAZN EN AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=f923ecf6c156a55f6a1b743125087e31:9d756ce558618cf90fc804f91a40bfd0
@@ -65,7 +65,7 @@ https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd
 https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=TzIdXSBj7bLNmInTXOPpTdmNmly7osIt04YQHLVP6vUmiVnLhlyLqfq-YzoltRRnBSC3NSsFctz1rrdLzybA53tBiKlBwDUe7oMqzE-YyMnOabtcG7NeVn5YzY3wlvrFZS7KfBeQpAUOLEclBqXk-ycDUukqQ0SixoFdjNzukTc19t8jaNJgWZy3C_57p3LdTKz_stVqDUUME76qpf-FJOUiV5R6wTPiIagpmUA8p7lM5ynGFo-97zD90AaC7sjGUDEOeViABPbUSt_LQWMxcuR0aZx8cuFre_XHekQ-3RYs5azUQV3g-mdDd1N_7F48D1SIrDs5tBFTNBUK09NdBo5_o0ne26uZstjBcMWcXZ589dEYftW0CPCqe5A63j4DeZIswvt-2eb7-4Sj08FgaQ.DHQDv53R9e9ABq1LVhUBKpTfDxe4RJcuFI9wVLvyZuw
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=iGopiEmZuHVibao-DQhWZTa7vcZwHWDGia9a5eUUShrX3LJyrW9B3WwhVAYt4N1k8j3id6WiUXHnZLc_C7Q-J7Y5ja1kujPXL60dXWsNtp9-zsn4Va6U7BzZ86QZPJtbx_YcMh7DuUTYPxxajd7oUuapSEvITwPTslzBixNB5gAa5mRG3Ie4_YKWPN_bRvrqWHxtBUo0jERtQui2u47hwj9pwA7AK5LM3Dw5D4Jc9g-5q7wyuHR5ePv8Q_3y-oBXFhpOsHA12tza7Rewfn9G4S5M8L7hpeTrWY_XqkLvunfmxWMhut2gYR46_rRDpGEKpKpZlFgO1sSWfwkJMM1iMfL1kVzgXMhQDaTHzHAPIkAf7I9f-FQSc9wrD8DUKbfuWtFiDN8q5RXiHqpfttIUhA.RR_L7__4Ez4zLbXCemLaS0rys83pz72LihKolCkCJJo
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",🔥 Al-Jazira vs Baniyas - SERVER 1
 #EXTVLCOPT:http-referrer=https://player.on7z.com/
@@ -82,7 +82,7 @@ https://live1080.nyxelledgepipeline.com/live/channel28.flv
 https://live2.zktsva.app/live/301238.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",🔥 Al Wasl vs Al-Nasr Dubai - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=mY2ohmPy2JSmqTRraovcCEwYFTLWH4o8JpnULKtQTht6N3IJtvcw2GdqlbteGUfTZ-cFkwzyhU8nY59uq3x27CC9wfRhx_VuhIZcIvwhXz5LNKY-vHz2Jcm0InznJiXQ4YJ7pLyBPxjuN7BBnmJb8EtXDgpg5RIfECsOCksIX2Z8kwk2eGqlvolU1hH0875p3zk0LjgtHGXDFAvw0QDlL-6vMVAr49AA_EC9BjCyqoO68QdjmmXeZjlEfeoujAiWHprukgEX7VUTY1cuY0hN8m4cZlU3SbFJi_U6mgOtK_mFQhXSHFVr9j6um_iUBeuIMsN0R8C-9vuSpnhN7ucRFEkUS5HuZSDusEMTj96prELKLLq8hwY-jp-CJQhJ2m6B9aExw7KabQt6th0N1ZJeyg.Cw8sie4OVK4alv1kiUvC3m3kAOGbffk-YYqPaX6s5bc
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=Gxbig4Bq0QvcqF65-vX2mcv0qEjlXUGvK__dx-S__Mtta_IfA6WQqJGvEElnQLs4lW9JZi1SOfyAK43q985tzZOf4jmflbTv-CmxfnLP90Y3ckNNHLaNum1J9jP_gZdRSd74KFGUQpKNiW1MNEu-k2SEeMOVZnrKUkuNl4YKfjrYW88VKGmN0fJb1kOrIc8jYQG2_1p2YkITsm-65Yq1Dg18PX30lZWCDbEKWWLr1TGHXwJdo8sKHsA-GwdpgzoVVxmCGEeNUqMcw0704i0p7yq9H6nRyqaYxVySeAKfs_qT4wdWf6uamnWiSkBSaiLpdd9rOhIYoTZHCWOU53E6Z_ig63xysZfPn_pomc_n9CSQpomFiQqYuAIMy_pND7iWTu-nuXkTV-UQ09SfcUnSVA.hfxzKVK4f9YrUzz5COSFlD0WQQPqwiJch2v4FrtzXUQ
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
