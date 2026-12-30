@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-30 19:05:27 UTC
+# Auto-Updated via Actions at: 2026-12-30 19:10:32 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -55,24 +55,27 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1
 #KODIPROP:inputstream.adaptive.license_key=64298075107c9dba8cef67bff7e76e2e:087d3e03b2e5647230078b6dcf078a11
 https://vi-cache02.atnicdn.com/live/edsche/viya_espn_hd/dash/viya_espn_hd.mpd
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",🔥 Bayern München vs Beşiktaş JK - Live TV Live
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=0xbWsGKTGxuXbHUKuts_-IR7xWmQaxorQRwOgAJ9eeOI_Hg660D74ydQCtQYDlVj97HO2w7f2UECxDVEZhO1-8kCTIs3proDariBxwg0gU6tCfjqEk2Wo2jxhZt3ieEtTGDHsYYDYwr9Uxxep0q9SCMNwraZKChUXXC007xtf-aCjNIhszkXV6DR4KvjpzUjRlpdTpppmbO-OPd1FFMwM8x1zaC-b8N3X2ffwJSh5izXb0J7YYNNgLLIRDBVLI3tKiUPL9DHjfkA_WXDms2YCyivRpj0bzNg_tIrEHSTSolT32gdBp1tuHZhaVjI7J7tBk8aJ3Qft00UfJyA2WCPJTezmzR4jKYsTJc0uw0Dsne5pw1e3Q4iTIO1OW1wcLAbVqSwWp64_z8toQaHd6I_mA.0w5Itw7U0PLYekJcznXn085PRudJ1FVRiXMJG2fw7uI
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",🔥 LDLC ASVEL Lyon-Villeurbanne vs Olympiacos BC - LOW QUALITY
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=unO72LKaV4ciwCJ-gSWN7Dx2tr5CsoUfFl79nI_ICklUHZ-wIMBriYlh62wiyOf9da_-gMnB8uzM2SLnXd89m_VX-A7-naGDIMM6vcDmwA5SLKyWMXJUSDI6Gw_LfmKwsWeeXPxTEjkSWasjjE1ho_YFIGwcRdj-rXHzJ22ayaRA9RAi609Mk_BuU72uIf-ZIrpFObs0l_FmBW-yb-6XcCTirbcyYleNbzA890uvnSSuRdI-cFge3PpDry9zpSoGZeyIg8TwK_OPr9PojRlRRGqlZ2tkkHpkeIHXy6jw6M61po-ht23k5NvDENPHLw6SOtISKigmYlFrp_eoXV6_hpcJ6oVBhIUi0d6TBHMPjhZFVh-I__hCu0CF05Esom_0XW-0e_PrJbH9BaYP3fGnIA.wxh6qxgLXJFRXLub4QlBUfJ62a7_bIAHNtdfYi6eEj8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",🔥 LDLC ASVEL Lyon-Villeurbanne vs Olympiacos BC - SERVER 1
+#EXTVLCOPT:http-referrer=https://player.on7z.com/
+https://live.vivo155.com/live/sd-2-3926532.m3u8?txSecret=538a613833ffb0229adb6ec628e23ab4&txTime=6B3562EE
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",🔥 Bayern München vs Beşiktaş JK - LOW QUALITY
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=WJNwiwXtUCfqeQn6z-w1ZDWlDRtS-EDAjq0Uf8F6IhMl-Dvz3LkPd1oKFjZVgvsfv1asiMn9_s00Z_z4SI9fRmxf1ErDHTyijDsKgqIawVt9iWIMe8xMp_w0bX53ZtJItadiY3kd0mvoy3j0AJHU4m6VpgWKTfJ-3kzAyNJxrZz5W-41YUvMdHxckBwJpi8d4DJwHMRP5cUBEuzUWMSk_xK1O_iU-WYqydmkU6zwZKfD__4dxk9wxW61hi5g-v0-00sPHwt6_6ZrJqUZYGNnVx-sICkk_dWVxf53-acWl-uCQrYwqYbvQ_-rCiiiU2Z3NrLnWxBi1elIDWG3eoDV4d6t_RMeozXCf8JZbe4UC6ibsob_Q_-Wn94NumwkExGn9ayKDVdEbNSgkvBfB2U0og.zVQiaM6kyKBNqP78AF0GyNk8Qs9LbraMLFOiK8ed3s0
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",🔥 Bayern München vs Beşiktaş JK - SERVER 1
 #EXTVLCOPT:http-referrer=https://player.on7z.com/
 https://live.vivo155.com/live/sd-2-3926765.m3u8?txSecret=3a53841378be6958565ec7cc5d475bc7&txTime=6B3562EE
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",🔥 Anadolu Efes vs Barça Basket - HD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=qXDLA0_nyc-2gkDySxoV7t45ME_aq2Z0yRUDnsZ6fn7V8WKlOyUd4qOPcd85hUt47I7h16Z73mwPomexeQuXuB8LGuL03hXFaSg7IosXhKbf87rXoMnkNZQe8l2Va1cb3xFciKWTE3CghfrQGr08QpgAGev0fisSqCdALVhmn3RGq7llmNDQ1DXcXey4K6aNvryEhDtSXBtjSTmB6X8cpjxK5Qbol1h1vZ33jo49s6hQ5x9PPysmA0aYmGaJhacyNmtnFqDOtt1wKCfeY3SlRLBv_GRmvKrcweJ3BJmY452ZvJMA5CKntXPxHz4J9JEafIWSxcvy1Gmr46Uji90a4b7ubgJ1vawsaKTmmzlvJemlGfoyDkhA56bAzgcMPqd7gYYx75fuOuh5IxgCYqrRdA.FbFohAr3YlyGMoQ8he-NzguciX1_SnOtxSi6jxwgvCg
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=LS6W_nrsuUzjjo-m_wFZAWdcSjMPVTtmrAQqT_RbAwQXatD-o8t-9prLJadH7ABcFmkLtFJ7D0_kX6cC-Wv2t6uSmKbq4cfG2DspljfmhQcgcg3nSA0kDWqp3dwusqyz82d4ZiE8Gpew9O9HrIY9abeSP0jR3Z0UQiQ0BUvGB9lrByXgnAEHFRtzdL3i2HKsjWRYhiYVGReN0xRAetjw7mShQYpgXCk2o8hv1qHVlPkkuaiFbR_RwNFWJac83IeVunsg-2V6GjOhdFupQMUWLA9erTJB-B-FVvgOr-peGzYcsmIPoMqANdgKtxSbnShe6kIErhHOLc-oiVaGS00pv6SxD7-rhb-X0M38Ojm8QSpmdrG9hUBQF5im99v-V1Ku20i6-pQifsEoexWp3fz_Uw.f24FPkkbJ0fcXTcgvEHVO-QPartBfweZk0cClVKv7rg
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",🔥 Anadolu Efes vs Barça Basket - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel42/off-tvc?is_off_add=false
 https://live1.zelvarmediatransit.com/live/channel42.flv?wsSecret=ea6268114c45b2d18159df3ad27de4fd&wsABSTime=1798691581
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",🔥 LDLC ASVEL Lyon-Villeurbanne vs Olympiacos BC - SERVER 1
-#EXTVLCOPT:http-referrer=https://player.on7z.com/
-https://live.vivo155.com/live/sd-2-3926532.m3u8?txSecret=538a613833ffb0229adb6ec628e23ab4&txTime=6B3562EE
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SA-W%20vs%20IND-W.jpg" group-title="Sports Live", SA-W vs IND-W - SKY CRICKET FHD
 https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8
