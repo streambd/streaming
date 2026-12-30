@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-30 08:35:29 UTC
+# Auto-Updated via Actions at: 2026-12-30 08:40:27 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -31,16 +31,29 @@ https://live.msnetworks.net/ten-sports/master.m3u8
 https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Perth Scorchers vs Sydney Thunder - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=2P8iQlb-N-NYxY1nS6sxfiAf2lzXtmXWIeA9FNmjxO39MrY0mBUc8odOvOsisCnYNWsNxt6ty90wFnK2K-knlqtDTTdF9-CAD9jFoS07wMgrORsU4wZj8ejAcVjyDxrBHAbjgIuf0e6SV1L1yVxQ1Otf7YcY1yQ4GvaP_JHxXptI1s-0XVYrLDnjp0GoJjs9MYvFx1MwEbontbzrwq6Eii2T_4YdRvOKQJ1o-tWCIG-5P_m6seZl4MJ1bdBN9ENF_8Pu1HihYZMDYfNi5LAT7svonebFQXux0ocd9xOi1SHRjZxmIzAm0EqUwpgFgxTXaEFO69r9_KTQGXnvgo_KFsODmdxBlESdXSa-oEdG0UV5je_pnWWU5uMEzLnyLrEcfOgeSjhDao7rGSlffrKXwQ.0KUPD76mqmxpu8OEPG6Uvf9HlZ0PIQr_S4TK5-HJNBU
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=lh2SSlkzQZeAerG5fO64t36Qhz6KQ7rJwu_42PrXN7piQ5gFuL5zqwJ7CvGKwISlmJrJXtZT6L68lCQFAHPy39_4yj51cv3fd1_NKJnITD4ku7pZ7tAdcZQed3cvHZXRLtOp22TwuL_GOiBdh_MYRXJ9Pm9p5F25uR6vut_qPDI-FKx3H-EuSlajO3cRBjSNMOC_9SPZvNSEeA4YcW9yT3FXHe6ujdHea-B7iEfIxe3-oXR3pMIm8zGIFK7sF15Os050_fCQGocAQddjgDuePOsetrVUDDQZg6G0FnZY0R3_U0nGCmJB90IU-5BrLIk9MaWoUnJbYIj0ljLIqU3DtNZPKEfD6gjqEWX3xKG8CBliA8W-hH9y-FOtmU5Fg8ZuXt4H4nvdaLhgDO8d0wo2tQ.hoy62il5jX_S8JdgyIF6v7btn7SFzRQ_KMbMbIp5QwE
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",🔥 Brisbane Roar vs Perth Glory - TNT SPORTS - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",🔥 Brisbane Roar vs Perth Glory - SPORTDIGITAL FUSSBALL - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
+https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",🔥 Brisbane Roar vs Perth Glory - TNT SPORTS
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
 # ==========================================
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="",--- UPCOMING MATCHES ---
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",⏳ Brisbane Roar vs Perth Glory [A-League Men] (30 Dec 2026 - 02:40 PM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",⏳ Al-Wahda FC vs Hatta [UAE Pro League] (30 Dec 2026 - 06:55 PM BD)
