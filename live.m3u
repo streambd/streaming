@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-30 14:30:49 UTC
+# Auto-Updated via Actions at: 2026-12-30 14:35:32 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -7,13 +7,13 @@
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - DAZN EN AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=87834ab43ce8792e9b4dddd20d8c2c04:0929c683fc7479098ef2fc67b227d078
-https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/makkz6jtvf/out/v1/30c92491963d4647a4c7771bd4356968/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=f923ecf6c156a55f6a1b743125087e31:9d756ce558618cf90fc804f91a40bfd0
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/8lcwohawn1/out/v1/23da64e6323c460dbb5596506c1bf521/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - DAZN DE AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=063b570960ab411f2b1bad1d26920cab:019bb7dedd75df049b3326b19992f074
-https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/wdsuxcviqy/out/v1/29884726812e4165a4f0835e76ec679b/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=8813f526147148d9bc94ad8c2455c196:ba4f52b1e25577a0635f5ca13148dce6
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/y3vc0is0aw/out/v1/bc2ee3f39ac84392bcb5d54a7df2b483/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - SPORT 1 DE AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -26,7 +26,7 @@ https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd
 https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=dKK1h1GaAtvB1GHdg9Ro1WXS5vUShEawc8BC7_EWiZTUtElNXR29MKhTzOgefkHpqAxGuCrmXFPWOzS-QYEEzBJR07y3ehmooJ_LefPJsp2NmRXUckUYw6C2UN6PksG2nUsNBaG3V70hKUOtlvfOIWBaFF7fLHZtrBziCERAKEvC9lODk25-xXyNqbngj_lSWbdN6tJGJD-B-_2W0B7o-o5ZLAaL_B6rPNzRO4StZA6B4wkHWNyEV3UOvKRVtN9mAJPTuj1eve5Mcof2GYq8Iq7VgpAhFH0qoIelxzckAr2NDOPYLdQtNaZYldyh9bLXx4YS-hSNAVYY7-CLZ47mm8JGr7GsGstfXJXLmJRmpccTvbzauPSSze0jWZMWO0wrmViiVK2mruYzeeP9XYyGOA.mAv_7hq_klCrdSsW--zjTLzZa9V9gN4GtftYYH-IQaI
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=onNotlkOqfy_Baj1uzTiewtzqgs9UL5XPXOqNtBrKqNhs9Eh_7yxiGdW0AddB75UMm-LWVvOJIY6qa3iwiRHZHTIIJGVY4h462102xbJSK4zl7Q8UbpWBLKV4mjsRrPaKp2_y6ifEQgcLT3wCHAiEeiwmZdv_bA-gOqsteamdJOxvoeex_d35KcNOIO5fLIl8AmmdNBBcx4jeCidbNa5XdDOGV-C0BjEM6NSUOrZ48QKiJuiMioZP0ppdmDGbrXB3LYr2JosiHOQ9p5qkDNhmzldA6lZiVEXwEJVkgc32_SggtfvrkM_Yg7ODhivt9-EIEIN8Xlcb1_HBqvgjmVhJKwhFCvMLpRudGY03g6wEX9tJLCIdOHebAHORkII3DXKcIQgLrKPDgfezipuEp0ogQ.w7mFsBhI06uKwJTmDGbmd4BOY8_eBel48dgTlanaVBQ
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",🔥 Al-Wahda FC vs Hatta - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -34,7 +34,7 @@ https://masfi-tanha.la9730137.workers.dev/v1/play?t=dKK1h1GaAtvB1GHdg9Ro1WXS5vUS
 https://live1.zelvarmediatransit.com/live/channel9.flv?wsSecret=9127c9eb0adcc86cdb7dd58088f06667&wsABSTime=1798671766
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",🔥 Al-Wahda FC vs Hatta - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=_o8EZHj9uAVT11jrfJ-6ShL-sZQBAdGUgD6_vDWYNJAJf8f0FgkXsFAxQweQfOjLAZISOuv7nBnICHiWoG086pX3fdCSLDBFT1-wBmKzLphz3CLCa20lJta5DZryQX0hGw8HtKnp24p03QO5NpRC_qga6E54mvV27LjSTuRLyFRAz5GEoIRHOwhmNapy7h5Ke2tN9BivgLYZjhEmmtE__QDCS1Ul5PjoYiFKF3L7To3qx6QjTknpRNXVbwloYtECxREiUM_Ax6ZJL7A69Dz1YSpu-qADiV_o492XAT8WvUcz2gyR2px0_DH9wTylfoOAwEqNU_YoLuCeF_U5-mWbqp7sGUUTCVZxXFx7pvU7xTJOlS2Zldp7WovEMT9KLO6AWKaPIJiCYt7UAVvIy828TQ.GaCi_Pho_taLOcjMdS1XPyvIhJvzfvUmdAa7JAM-Fbw
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=83D-VfsP0EubEjd700r5KJAe-TyQ1ZJPQZ4oI2WT2pY8OsaovCFP4V8mTExuzG-_4dQf2WnviFu2D1exVmMLhhGXT_xfTC6PZnTkppGnihUcUd84cVH7fAS2krclP1AbJlMAbpTx6WAyIStKCaLQ_GgS1Kh73z_-5__KEWTZf_FcXZL53EOtdd92ohJt8Pnf-7EqDg44pxbi3sY928WZLmk8B3ypOZrtKc6cLc0cbI36yopuHGzbSSQukuku5PMYpoVMs-uyQCgVP67SRkKavv-CM46Aq2s_96QQe97qey06mmlm9mnBM0c0fcLrTLckEjt76yRd-3YLAaAb5FkO5FgRHIR0kBf0HS6nUDr8wg8gZXMW4JCM76OJ2VB0U0W7cSm3rT_a6GJdfhm5ccvORQ.Lz8Et55vbplWxchP1kwPxGVT9VloQNmw9BmxRvP9g1I
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",🔥 Al-Wahda FC vs Hatta - HD STREAM [BK[
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
@@ -42,10 +42,10 @@ https://masfi-tanha.la9730137.workers.dev/v1/play?t=_o8EZHj9uAVT11jrfJ-6ShL-sZQB
 https://live2.zktsva.app/live/931452.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",🔥 Al-Wahda FC vs Hatta - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=PWr_LRMEyyyx_hjj_6Nd_bbyO2WxVS9nkWaBKo-UALNWQv_-SPAvA83c7IBl49e6VoZHJU68lX7Aiuik6uCD3jQFnUoTHXLgiMAsNq5kB9mJJ1rW1jT8R4_SBgyoQ_3lY-5hyePk2H7KGabxx7eyNnxADoTyhbXztNZGq1v3P2XzaXiTtqGS7tiMVWl_oB2JNTQM-CHDzolGZvyIHTnTlqgPvh8K3lhJKsEh7lc5-kU65Lx5zxMXuFxdf1pGyzIrOtMrmsNa9gEiph9DCOMbH-tmyaeXLDG3lsWTVznZRkqTKRiECAYm6AsgyM4bG-WbgfsqosODWYIbdJBZgiEri95NKIJ_PBbmmPOo7z6YKhU.NFu9IgagwCv_th-4zGtgNEykbVeBUQLNtMH2M92ssNI
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=c7atuqnFCj8jtb8cGOYDihg6DnM6eCq6V4X0kzocVKXDsEWxJuYIpMub8ogHMe8FNV41AN7fD9CXtGAzTNhn6COfU6yL33dViV_Gs1VmJwXHKs0uA39LUcDwYP0sGWVtW2fl4yYXPR_iB5y6teLwN6QaNtoarESCl6U0c_GdPQebFgKgwK-PI8zJeaGgkIMO5hWcTt-9Qy0ZSW8MSgxTrPjGDmI2R-eHIRGzKqQsvcn5T7ad2OcJO0TuYGGJQJpzfFjBO2oKx_rE-8wevtOUtO5gPllG6nJlJ4-XDthvkm3d0ytzXQ03S3O55OMtcUN0GK2Xaj9njW3s7Kji8kebuhOqFxQwWW-1AHWMZzL692o.Nilvctf0iB2Cks8-C7NzcF-2Hv5QULaLHN7GNjvk00w
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",🔥 Shabab Al-Ahli Dubai vs Al-Ittihad Kalba - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=icvatztLnxLsdjlHx460M3XR5MIWDI0rWZkZLxkrpMsHxwo7T0ZtnsYSwS68on7quDf_dgMtl8vAeyNsYufn1z91NGjEv-kujNLYuZV-9p2vl6zq0LSMe5NQDAsdcQ21JO_teYGqZvsDUehEhOt4Os64RrpTVFsUpJKBuoYnbYecwHM6e8PL_oyxIm3CqE-y1-ce6AeujPf66qRRMwDnp5wqyK6qZOBwg_rTmTxKgPDOtIjXQb6hk6IUomvAChAr41BMToiNEN-lUJM8t_hsVBdNGCxub9xZrxd9PFFm8FWK3nBRGaT2vX9Wf1VC54VtCGBbh0vcOIqRHCBs9SVcIuOSTqBgsmx-0vIHuPy-X7DB4fUj2YYR_sdNW0upA2VWRcmORa1WDlQRi3vwARTUDg.9dCOKDc9MZXQ4x3ecWY37P1o-_opLAS_HSoSiVRTxrE
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=b6-EwpCw06Q6x79W4EkQF8xOHWuogXzKrSJUgv4b3w7m-ra_le-AbYpjqpP3xrG4naGLBfhaMr-viteXTcRbC17-PuUB531GJV40NH45h4Ix1hnJZ1abH9XtBlewqvMwPD9xu9gfCHYT4Om7jh5l31061QyBY2P72XpBHDeBvXybkJNL_DSbhmfzobHuQBhVz8F0V40f74CmPN9wT0feRLcdqxN6rymuU1VNj_XQRs_FEYCvEnBUbbZjucXZisal7-trsFOlPEII6GDapJmRtVi6JX-qoe8xOy98myUw8T6XOUeRcOdgzv8ImGXYkBsq88ZiDFoT6cPB37MlWLa1dEYSxA47JvES9Nv2i_l74kl-wcmtfLmfg2fzD233WhSouHY4xZUFc3eXC9LvP0cexQ.P8wB_ZEXk0LBRvmQvfLCeAS4wlY4kUoQOqKkbHnpMXc
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",🔥 Shabab Al-Ahli Dubai vs Al-Ittihad Kalba - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -57,7 +57,7 @@ https://live1080.nyxelledgepipeline.com/live/channel14.flv
 https://live.vivo155.com/live/sd-1-4656902.m3u8?txSecret=0d4676b85a49fa29122f7469811f8305&txTime=6B35236F
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",🔥 United vs Al-Ain - Live TV Live
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=1OmfeOsyGELEnHgXR3RMvWT_zaK7KBlFbTqXolYOCXZuVZrkph1b8kCSAwL3410FCLBqYOKoJxFwmNjhxGL4unE7XFr3hWos2UWZ12sJTd-TzAvoI6FYwAVgdelXichZ1tRrjLMvb26SN2DVG1CgzO25ECUah4BadSOPzYkg37PRmuNNZeKywPGEB5vmvf8JKni4A1gYHRSZmBPsSTxpY23i-s5I1OfzbjWNc_M4r0pV22xfLn4kNrm5SaKQVnvoDGPHGXGd2U62xeXe9gL5YNfVZbWyrEohBcVysj2A6NoA1HaaXR8XwqVFF_MPlO00i5OnTaqzqGHqhOTLQssY_MKWfIa-W_f9VeYjs9fJckIsbGnczGa9zfpOpX_fJYo5qzOdJNytstyef-eMiMe58g.6CxdFYYjd1M3Dqwizq2mwnlChQMe6Vqzi7Qdb-M7M-0
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=RdfHptCKQOhp26U-Pmo2Z1OYNlMBi6GYVXGs-KWMCnagMiif0gmPE5wdvfOKXW7aaSP28TAEUY3qhHFDuNHZQ713aFFuOvMPfIeKvZTB1qqclPa8XiT7U1od34mRcehxhfqEr4CqWCKwzQPDyCC18ndiIztw5agSw4_YcNzLeTTn9q-QhM1t36_Whp-K0iSFprvPFxax7CbMQfXZtXVfFNgcrNFa3aDGRoh56s2_YWS5BEAh8SaUQA1-VOqZsvpSo68oZP8yJnWmdDyQ22F5e7L8e38pQGazNuYv5rFK5Ijkh8DMiLiFYSjt8_w4zkLbYRyBhEKumJKIytn-Klem0NEh_jV4865YNy-uIxqWaiITfvfTqO_ESfVpKhFQbarogABt07R3tb2zkKr7dcKfGw.viDPms2hgGiGxi-aba81Rap0A9eZugAE7Bygr1ERoHs
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
