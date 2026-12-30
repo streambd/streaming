@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-30 15:35:48 UTC
+# Auto-Updated via Actions at: 2026-12-30 15:40:35 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -26,19 +26,26 @@ https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd
 https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://images.vexels.com/media/users/3/258879/isolated/preview/6ac50fa7f0785b5ae27955f8496fee70-dartboard-party-game.png",🔥 Darts Live - WM - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=VKPQnK6m3M1fqFBdelnrSq9Tot9c8kGkvy3dXJ3_h5K0Bf6QLyFxMGgOmkQ4gLym_oSDMESN1nF0OTEJQf5ZeP0w09_keGyjFE9Qd3KdP5oD5r4WUybQMUmCV19lFlRcAHZZuqncI9aU5sqIlcVQG7r27FsYsGnW6BA-zV6T4X-6XLiIK2JHwaWg8Sk4kLxUNu4eCwcKjmySuSFQlmJSo_EfsLIu7ogkr4ModqhPwma5s3vlgpiEXjQTOwXmkdG3o_kvGjpF_oN3GGoWvl-uJHQbS3GK7tep2XlglYnzzzwM5g7tOKocQhK9k6FsqZR4sbW9SKQ1WtQRlZHbUrZeI05JRBp_E2Y_byFoNdHo0dqqQS30TeiR6XsCaRl85QfjBDH70evVfq6Pqo1pZFRS_g.s5BrlQyYGIeTSFSjHg43TJ4mUidr27-2RIVobkdN4Fs
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=DmepznUCjQX1CNukx7Td6vqh8sojfXDm-1D4teAWvH680fslMaDdD1XVm_m9KhWSI3oa4N93APA7TGvDVslE1B9s8e_M6qNBHeWLZRpjqpaKklcQ8BRTL3S6dIQYtUPQWkpDYhsI0zd_UmNh2Ivg6tgW8lqFgapKjMkm4J8Zd3IxsFsfcXPEfu1tSXkwb7PhqalkccaRTkbBQj3sqfV6yyr8fDbYDVbUoxSS3KM8SPsblwnrD8XKvKDZ1wyqeYCBJzr-dQIO28r66KuZ--ebd6wqyNk-fhHZfbJyrA6NUIyJwKnfsmw55bG9TfjrgrBdJO_1TIeMklCq23rSEXIrKQ4Gnszj0vpCl2YDht178ILSgPnXB9B4rTQrn-bIlPvChmn9PtXNa0yEWXYL-WIb4w.qHpoMk1kJ-WWf6cmhlDAtV7Ha2-eN4V_8OkNC8bAq9k
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",🔥 Baniyas vs Al-Sharjah - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel28/off-tvc?is_off_add=false
+https://live1080.nyxelledgepipeline.com/live/channel28.flv
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",🔥 Baniyas vs Al-Sharjah - HD STREAM [BK[
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:http-referrer=https://gavang33.live
+https://live2.zktsva.app/live/301238.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",🔥 Al Wasl vs Al-Nasr Dubai - SD STREAM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=98OmFpYxKMkCAtLYkBz2aH7tkkTsJXzvbhLC42qL-3xriY94YDVE4lMRr1LD4rRiY17pxaDtL8BQSuBNIiamkg7W63PENGVRUWILWsM95-2mWruZKcPmLaSEh2-9ijQgPfo1VWAcydGjLyp8xlitmilNyJg4DTJlA3PMsShxsF5T3jb2a3PJVnhXVTKJbwp_1-mM7bMOZt696IupRjzWLLuHOvwxZxDA0B3SGsMhj9g9gIqhZsChriqJDINyCjD-VHDK3E6FFNecGuVMxfK9HKg39goRYdyau6hqwv-7u9d4xLmDXrjBjAcqlG5P7hnk4N6q8asFkp95R_TvmHW-8zyCiYzQl8Rfzd9ITmR5WSxWqyUDv8f53pYWeoyJsBXnBVfwFAULHczeLmNHg8dVAw.Kwrk6V9-unLeIubskpH90_CFXLOFdkQ1JQHqH4-6O14
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
 # ==========================================
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="",--- UPCOMING MATCHES ---
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",⏳ Baniyas vs Al-Sharjah [UAE Pro League] (30 Dec 2026 - 09:40 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",⏳ Al Wasl vs Al-Nasr Dubai [UAE Pro League] (30 Dec 2026 - 09:40 PM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/971/image/dark",⏳ Al-Jazira vs Baniyas [UAE Pro League] (30 Dec 2026 - 09:45 PM BD)
