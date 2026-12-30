@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-30 09:25:25 UTC
+# Auto-Updated via Actions at: 2026-12-30 09:30:34 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -32,23 +32,18 @@ https://live.msnetworks.net/ten-sports/master.m3u8
 https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Perth Scorchers vs Sydney Thunder - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=GjXeSJtI6HUZ53tS3XDtkMX99NLNwqiIQegnFUdmu_UR4Rg4axm9EWcSDo3bDCiWxFy_jQDxJLX_EhkjUQaFsF2zTCX6_sXJl89RFoXP0OOoxCdrbzQVHG1Me_kLBpRLJd9DZzUhQ285yyROalTWPqCAroOfEWCypEF4ajC0bFUfifXd-pOpX1zSQr1LdQzfi_LwAuEtDOMTtKdApfrIZbf9c2ZEBZD5qKxK8vJtpJNqlUoZJKn56r8c-DIA5DHoWTFLFxfrPKAl_7WoXCDUfGJtfyfPvGamf6N1qi0mbaUN1EUIXiz5DhKhu_O4_RbMqIhh2X14z7PXGEnbP3w7BA0kKz48hdcVEaklgqywNxcS2IhprtOUONp-nAEsmsCmGpKe0JJSI66KdF6yqY2V3A.wd1bW5IYPE2h8Y-ZT5kbPgeOyrEZbDq9lMJPxSimmtc
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=mIc8qdyBJSboZusB2QGu7ieKRNvsmDdswKMwV8_y-ajk3PsrSdg8NxSqgFDD4IwOdLtNeJto4OkiOpVR2eozT0BYzoGf0QiF8jkFm6ZfHXLbF8PrGU4J8sIyG6fEizmBd6oFvqLbzCS5ZeLoMsO6OkZRn36bi3N8un3cVWywj9sIHmH5TaY1YZb5va5sUpk9PdjqR233SmNrbq-YCjw0fovOeO05YNIUSGML1l3Q58WLn-SgAgQRgySIKcH7_LSqoiwg3KmKLw7BdrzxZrP_t9VFFmdqH9EUYUmPod_3EPRQ2yc5aoPIg1f3DKVDXu6NyXc2YuzRE1SGhEmGT__xyNYtHPiGjn02kZVNq2O0GyDRzZms8a41VWMEpBFY2DM0vXT6R7BYz4USNHBrHJBwgQ.T9N9BwuTLVSFxooUsxlM4vLwImrjLNeAwCKwjNJJ9os
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",🔥 Brisbane Roar vs Perth Glory - TNT SPORTS - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",🔥 Brisbane Roar vs Perth Glory - SPORTDIGITAL FUSSBALL - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
 https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",🔥 Brisbane Roar vs Perth Glory - TNT SPORTS
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
