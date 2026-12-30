@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-30 04:25:27 UTC
+# Auto-Updated via Actions at: 2026-12-30 04:30:34 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -31,7 +31,18 @@ https://live.msnetworks.net/ten-sports/master.m3u8
 https://live.msnetworks.net/ptv-sports/master.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18794/image/dark",🔥 Australia vs New Zealand - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=pl3fB0Uy5NTNCLfOL0efdlDjVBk5W8TP-AILoTr-PlkCMh26LAsYDqvqBfpw9JGWfSp9zy08b9K2LTaM_-OFQTPyDeginzgFNapQNIus-lyeL4nsktCHm9oSxjGDE3xrQL3WLwwGHxDTrsbfJScaOemIJjQoY5_DbMDEVW6B7DO_DVf-4grw263x382sXUbB-CM1yslSRqAyjmzBBYEppgWbGdStDFqy-_3eJZvMF1yyNPeMCdI_QdL5aPIbCPOTopxVNKwjE4uzaluP_Zhux4vpWvQuJfkgH1UlYE_135eDBm3e2UES2-EIKvTLQ6_ewCkcHdVTo0AOWyTo27YY5t0n-xCjBxo6NmTv4jD7Wctn_0f185kDuyeclNI31qHcDxxXb7RvHCimSmq5YCLK3g.47x7lWjsVo5eyUn8w_qBAVeeV_gtTqgOC6g2ueTYOO8
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=iZApzX1TkWrBbl8udt06UV42MZwM_xl6LZMks7f2mM-g5C63A7EyqMCPwpERK4M99fF-DpFHMor2y5XzocIuQzn1brMogsd8rBJCmDMlQzOvq9rUC_2jrLWcAF8cq0b4U0R1iflZ-M3qLZSLi1SGf1SH9gKXlaECj-Txp0pHE9vZ-f2Tv8om29ovVkJXs0OzsliN9dSGyyo5aFuC9xddjZUAVbY6ureFaoHTshc451n98aB25wjH0rFgeu5iUDsQjdt2q_p6dSN6gg0QDQewXuaZXtSZQT4e1WAf_4ctgWy0-H9QNP20NlaTkGOV93a7E2l8NogAOS9UcA-R1zTWynAQPZD8Wk3lxKJP00SikWiuzYwz8_PAPwig5_06o38hXxuznbILGp1pJGf0t5aArg.lt73CrDlB9Bpt7QO7NNoQPU1E8kX8RK47V7F8Fn8s4w
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Los Angeles Lakers vs Houston Rockets - NBC SPORTS AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=36a385124dcdfb2f0969935065e03afa:ccecd65514dff22eae493b975ccf9a9e
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dx5hfbpk7u/out/v1/c14185a397544650b9761d43ad2e8e91/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Los Angeles Lakers vs Houston Rockets - HD QUALITY
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+https://live-ng.kinescopecdn.net/2016530e-45cf-4a33-9bbe-803e0540157b/master.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Montréal Canadiens vs Columbus Blue Jackets - PREMIER SPORTS AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -76,11 +87,6 @@ https://live-ng.kinescopecdn.net/94250e8e-aaf2-47fd-9db9-8ce22573ef6a/master.m3u
 #KODIPROP:inputstream.adaptive.license_key=65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7
 https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Los Angeles Lakers vs Houston Rockets - HD QUALITY
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-https://live-ng.kinescopecdn.net/2016530e-45cf-4a33-9bbe-803e0540157b/master.m3u8
-
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Anaheim Ducks vs Toronto Maple Leafs - PREMIER SPORTS
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
@@ -102,12 +108,6 @@ https://live-ng.kinescopecdn.net/9e9142cf-707b-4257-a7f0-54b62dc82846/master.m3u
 #KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; Pixel 3 XL) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Mobile Safari/537.36
 https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",🔥 Sweden U20 vs Germany U20 - TSN SPORTS
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Ottawa Senators vs Dallas Stars - TSN SPORTS AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
