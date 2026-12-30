@@ -1,36 +1,9 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-30 19:20:28 UTC
+# Auto-Updated via Actions at: 2026-12-30 19:25:24 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",🔥 South Africa Women vs India Women - WILLOW AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=31ec9241115d814ae6ec4bcc27e7d39e:6ec72aa63bf4885a7a5d014cb5a4f14a
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/6wmgphjhcf/out/v1/40267886357f46538b99e2feac7cd896/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",🔥 South Africa Women vs India Women - WILLOW SPORTS
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tll6uwepxa/out/v1/a7f67cbb33df46539312956427343886/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",🔥 South Africa Women vs India Women - WILLOW ALT
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=31ec9241115d814ae6ec4bcc27e7d39e:6ec72aa63bf4885a7a5d014cb5a4f14a
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/6wmgphjhcf/out/v1/40267886357f46538b99e2feac7cd896/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",🔥 South Africa Women vs India Women - SKY CRICKET - AQ
-https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=7bnkGmSODWhSvD7xUkjZYw&e=2075749396&scheme=https
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",🔥 South Africa Women vs India Women - A SPORTS
-https://live.msnetworks.net/a-sports/master.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",🔥 South Africa Women vs India Women - HOTSTAR EN AQ (IND)
-https://live-jiol.cdn.hotstar.com/hls/live/2123181/inallow-indvssa-2026/eng/1540089935/15mindvrm01ca6508bdee4244f2ba12163b3e5f4d2c30december2026/master_ap.m3u8?hdnea=exp=1798730440~acl=/hls/live/2123181/inallow-indvssa-2026/eng/1540089935/15mindvrm01ca6508bdee4244f2ba12163b3e5f4d2c30december2026~ttl=86400~type=free~data=ip=ZHU76kcQJmTtSSUVKPGuRF-userid=PJvLbBeqDrhmZJYzYJgVbCcRGzM3J0qpGLnLlBdwiaF6-did=bF6CGJwOxwA-cc=in-bl=jhs-ctype=sport_live-de=1-ut=guest-~hmac=8d27933f5c78dea9c57bd4894300766663a2b45e3f88918db45298b25dae9365
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",🔥 South Africa Women vs India Women - HOTSTAR HIN AQ (IND)
-https://live-jiol.cdn.hotstar.com/hls/live/2123031/inallow-indvssa-2026/hin/1540089935/15mindvrm01ca6508bdee4244f2ba12163b3e5f4d2c30december2026/master_ap.m3u8?hdnea=exp=1798730436~acl=/hls/live/2123031/inallow-indvssa-2026/hin/1540089935/15mindvrm01ca6508bdee4244f2ba12163b3e5f4d2c30december2026~ttl=86400~type=free~data=ip=R22fj57S4aVSjfvZqS36Hq-userid=PJvLbBeqDrhmZJYzYJgVbCcRGzM3J0qpGLnLlBdwiaF6-did=bF6CGJwOxwA-cc=in-bl=jhs-ctype=sport_live-de=1-ut=guest-~hmac=c5465d0f05c44972ec9b050ddcf4bd5cbefa1e7db6dd650fb17228b561e1522b
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",🔥 Norway U20 vs Latvia U20 - TSN SPORTS AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -56,29 +29,42 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1
 https://vi-cache02.atnicdn.com/live/edsche/viya_espn_hd/dash/viya_espn_hd.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",🔥 LDLC ASVEL Lyon-Villeurbanne vs Olympiacos BC - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=bnLtUjRTywx-FjBAplS2VpwJ_OiaPPNn-DiQOyv1t8j5DS9U0LQjdoAN2HQh7tLCuguKGynI1W8OibIVlOk4qthd2I8MBr72yNCtFSwYzDD9RxYox5XY-V-jWqyu36sZd_QABlt0PwGXX2oyEuoHMzGII4MAgghMWKN2aOfIr2Ewxndy_slJeODRFbB9LzKFyRN02C9R35TE_jD6wHmp5uUxafM7by89wR6KzALlJxxAxDnfbj_vwZm5Zs0RL2cTruo0r_MsTK8BpT_qwIN6htnj8tx5MQCzazDwv9iYoATDxke6tTAyXpvCurGhrvONBoi5BA_AFwIOLrE6T1C1HwcM0cDwysG5VCF6B5TYX_FdSmbqMdgBcAmbjdvN7FbPWWF6BeK7InlX8Vf6YYTvFg.BNUu2tAqvHx8yYY7ch_MtAOMM4HdUh_k-fHr3Wh3_8M
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=spmmRnPhXiHzHeSX7ZQeg8m6AAsfTyddSWvidkocLnqsNlkRogGHqGuWjOS5c4_GtNh5fGFNjR0UFicRAUouuO-euqngiPTWNklC9vvs0duSXBIpN_XycqKFjrX8VLAZpZQfkFJc88kuk8lDdTPTJzs_IoJjQNPs1hoFB5M2MoQfEPpETS25JVcUIz6yrKxkM1fN22qxF96PeRHxM5DoPicPwGUXDBHyXn2BZ1DGsmTY4lqah2bJby1Jxky4doFu3mVTjV_1jl1XLLMCGFV9EiLYOg3tk4iVqVpZBVc6GhPApsnXgUfPw-jvfqr-lrfgF1-lb_0-P-i2_37LLeI0NPwJI69A-VVwGGVp-tAQHWK8Us3KQFMaM_Mx5U6uvJqw7m86-PyqYb05toUWzm18Yw.gs4I8HTzMzdC5z3dHMlBbCbNGjrtIMQmSi330ULJEIA
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",🔥 LDLC ASVEL Lyon-Villeurbanne vs Olympiacos BC - SERVER 1
 #EXTVLCOPT:http-referrer=https://player.on7z.com/
 https://live.vivo155.com/live/sd-2-3926532.m3u8?txSecret=538a613833ffb0229adb6ec628e23ab4&txTime=6B3562EE
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",🔥 Bayern München vs Beşiktaş JK - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=AwQegusce134LiHw3pMH1TpNS_RZh6i2NmkfNrlMnruWQzyUa8K5r5GPjqBjdmQflTCY7yw0tRpNGPn7jthhmWUF01ct2X4QVeVKvZgcrMPDfOanbhuI6LwO5L4g568fQPotto16OLYeGNeX-iUhozWHcyA_ggzMuW8zV4TQWe_lL7tmnw7mf52mdVST4h0ugNjM-6G1VEBkDEn03MkLW7NPO_DtWb71y7zkW3q_J30IwzzUpibcfD27MLKtnumvqEQZoAtoqy_KpR5vF_Qxb1PzndNY2uNVHjU7C6gMuKEHHFKRlBwWKqD3BX1qGtsu3OOCJ_exTh2ASBRvutxVIz3J0sYj9jQAYo7AvWyN8uIhKPNwBhG_6j2sMoebhDkCz0ZCKjIqNTalOXzZzfsZeQ.YWvzq8XudmZnUOk8lkLYYmQTnMRS0-eLI4v7m_-RpGY
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=R1fER5mgDu1od_RwNVr0jY2CVJIvBTl7LqTMYYt-Kkj8cJB7j0BIIwFo6buitXontJNtilRHXtwd7OXOx9R4hyJ-KqKkFg1ZZl2wm43_aEKljEdWpoJqH4K2mlPHr8eLtxmbw8ZOanjbDi7NwfSy8uRqlRGlCpd07tWiI_u7QrQB-TyP3oOhsHhP4JfTytR2hx3wMcx1XJq0yxVeq7tCcszWxTsKbKgDv_eIk0mkBHXRDfnVzFBJdUrQmg9dtSO_896BZGNA1gF58-a_V5jsECGYx7R-dENuNeZcNywSCBxH9aHjlMAoVH0d8ECQPMiklJIntVORaR134CONCOw5xBQsDJOmO1QDoosv-qWrTtHNsz6SYeFQmogmRMLzaiNSclAEFvBtQ5559MaOdqNAFQ.Ih3_pkK4fEohODELnDTeFaLkgdd0FcicbGPsjNQ7tMI
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",🔥 Bayern München vs Beşiktaş JK - SERVER 1
 #EXTVLCOPT:http-referrer=https://player.on7z.com/
 https://live.vivo155.com/live/sd-2-3926765.m3u8?txSecret=3a53841378be6958565ec7cc5d475bc7&txTime=6B3562EE
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",🔥 Anadolu Efes vs Barça Basket - HD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=xZof2ikoq2S3k5wI6U33wbvI5B_KHsEAz1O4x47kCRbJjGSepNP1n-8nAYXfM45c1Ac5n0KeDC2iHegtd6ib_KgwuB1USg2c3rRcVP6LmRzim0qxcYas0Exju39bS2Sq1xS32WnCr06kDwMspSC7PyNftUE8dLKEWTPPfTpg3F905ZqBs-x7hKRrDzw0JSy8U-maLIjE5WK5StBkwqd0j9nWd9s_wf2KDYkfZ_LlnoWwkGhmVyGL58hU4H5e0643bOM-huYPt0lawOqqwh0GG8tpgwdndJt8fn-TkKTxBp8HWOHmpRqcQzA2Cw4K2yR6ZhcXfXnzZyKI_44zVPTyrcR8KgEfV1S4MxaL7qf13C5M85LnCUDnlR0tL7OStc_gonGJzvQaQ_ZWZyYN3nFMkA.s5ES0qyu1aoMbYZfCLs_h_HSNxGi965mgyDt_w0L_e8
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=W628g0azYavPEoyMrCnIOBp7Tksh4xI9rmbZpMfEd6WwN7SwulxVN4T1r_iYOr19QGQHrdhCV-cxTp8eB4HtZqUkkyohVxPycrxuRNwt_lZm9rUds8RqEY7CXPJp9n_Gvt6Inxq6ui6yEahwxh_JXmxZA5QyPNOQKhojPb0Q0ER_bEYRgIrtUQuG0s6LMHjvF_IvSqWEdBb9ek1P67A28Ai6l9XISC2cbp-Rb8Pu3Olug39ZHr_QhwuculonwJoQ8M0xGqhOKGmISievTUPPOD4BW1pubxNj4X4RxV-DXDkAMlXbSky6f799P98UnwQuiyRVWHzhtt-N4DDK0mk919ujEIG-9IIZrbADFcSuxP7rGJIueHqCQKA5ouZWpkHLTTMjxKrY6vCkAiwozkkRqQ.-n-1L-Vy5PWUeet9u6Qr4hvKLDuVxfF8-l9qYIJjooM
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/138/image/dark",🔥 Anadolu Efes vs Barça Basket - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel42/off-tvc?is_off_add=false
 https://live1.zelvarmediatransit.com/live/channel42.flv?wsSecret=ea6268114c45b2d18159df3ad27de4fd&wsABSTime=1798691581
 
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SA-W%20vs%20IND-W.jpg" group-title="Sports Live", SA-W vs IND-W - WILLOW FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=31ec9241115d814ae6ec4bcc27e7d39e:6ec72aa63bf4885a7a5d014cb5a4f14a
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/6wmgphjhcf/out/v1/40267886357f46538b99e2feac7cd896/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SA-W%20vs%20IND-W.jpg" group-title="Sports Live", SA-W vs IND-W - WILLOW ALT
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=31ec9241115d814ae6ec4bcc27e7d39e:6ec72aa63bf4885a7a5d014cb5a4f14a
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/6wmgphjhcf/out/v1/40267886357f46538b99e2feac7cd896/cenc.mpd
+
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SA-W%20vs%20IND-W.jpg" group-title="Sports Live", SA-W vs IND-W - SKY CRICKET FHD
 https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SA-W%20vs%20IND-W.jpg" group-title="Sports Live", SA-W vs IND-W - A SPORTS HD
+https://live.msnetworks.net/a-sports/master.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SA-W%20vs%20IND-W.jpg" group-title="Sports Live", SA-W vs IND-W - HOTSTAR HIN (IND)
 https://live-jiol.cdn.hotstar.com/hls/live/2123031/inallow-indvssa-2026/hin/1540089932/15mindvrm012f447b34f0024e66af108805afbf13ed29december2026/master_ap.m3u8
