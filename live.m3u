@@ -1,9 +1,36 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-31 18:55:28 UTC
+# Auto-Updated via Actions at: 2026-12-31 19:00:50 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Tampa Bay Lightning vs Montréal Canadiens - PREMIER SPORTS - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Tampa Bay Lightning vs Montréal Canadiens - SPORTCAST - AQ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
+https://live-ng.kinescopecdn.net/eeaf663d-1337-425a-8802-bf12ef1efd1a/master.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Tampa Bay Lightning vs Montréal Canadiens - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
+#EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
+https://chatgpt.hereisman.net/playlist/63754/load-playlist
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Tampa Bay Lightning vs Montréal Canadiens - SERVER 1 HD
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/63754/load-playlist-multi?&.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Tampa Bay Lightning vs Montréal Canadiens - PREMIER SPORTS
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; Pixel 3 XL) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Mobile Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Charlotte Hornets vs San Antonio Spurs - SPURS CAM. FHD
 https://digitalstream.nba.com/s/q/iq__2EeJXQDsoBsNoYDjguXdSBck1uRT/rep/playout/default/hls-clear/playlist.m3u8
@@ -21,7 +48,7 @@ https://live1080.nyxelledgepipeline.com/live/channel25.flv
 https://chatgpt.hereisman.net/playlist/63753/load-playlist-multi?&.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Charlotte Hornets vs San Antonio Spurs - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=k5hDVqs3dd0oqgA64gJ68rbph0167qdy36N5R9ibQ8QDENRnz19jie9y-PcMLQSftVoevuPIroCpHa6mV5lOEYi5XaXQhYZaOS9rZVaZrMjislIJlcU2CYdaD-8tdB_uInZz-KjrNg1UpyL0TE1yvTRCLqg5wyRv0xpzuQYorackAj7DqY4KwWUZIrZZCrGUXC_tUuZzvCOJ83ZTnvTay0BxTHv4jTzVzf6ib_cbrEDZUmMUhAV4iq1y0x4LcyBLdgeWDe6u_LODWA7IXq9w-4BVirJ8X6rngHUETnMLW4XlNNtd1eCY9QULsLO1wjnXU-yqwOW5Rx009Oc9a1kuQW9wn6pqDhE1ECao36YBXET_c35LPMg8w8RTS6uuUUiF99Q8L_1iVVSo-fQqVjhn2A.s09rYyYRgPymhPk_xlndZpUUoMc1viI3qhU7zy9rD_o
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=_kUGZ62NIiSf3X4Q0IMR1ZBLjX8X5V0w7bpiRMxSBI_u1p2tZWq_fswEq_XeCTm6tn4Uuuy_gn8V4RpVb3O6FDOoTGK8okD8ntlt_j30APNBy8qPBwRzODcZIHjS90U_vRG__Ui1n_Yf-vzRdstB3e8d92vMa9XvM2CTNbWouAD-Ciu-ddW4RXoRkYD9gtuw7SAHyOGbzE2xM22lgNBuWhV3fYXL1uqh1IQLnbLGVreDZed7hHo-k9l-fgxEIp7GodmzVCbUT2RZd75CvbFxv_Im1RGkJpkSFRK97ElekH_dRd_hdsP9XYx8gU0UPlmddK0-xwoORo5siOMqTvqWL403hHt7KoTgJvGnKd-r_2RnUMKVLEYv43yub82HYw2zI6GMyVsOEZqJwAwPhdggnQ.KzCQ7MJmdeIRLUK-mhuQ6mgZzxIYTFIJe37XjfaA8IY
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Charlotte Hornets vs San Antonio Spurs - HD QUALITY
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
@@ -52,7 +79,31 @@ https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115f
 https://live1080.nyxelledgepipeline.com/live/channel18.flv
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",🔥 Al-Ittihad vs Al-Taawoun - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=3VLNaQhWGmjRzbiOksW8BPgeyBnbluhGDrpgyPXmOjClhR5fGHwX0psehBF0fSCIj0rbzblnFLl9s84FULBbvK61wc_x4L8jrwC6lh7mxHZQVKO9ul82eww2cc5BkWb8ns12-GX5kPGHVmvNHzPTiORpma2CZ9dCewCBHmqs2NImpDDiGj-IQpNBHfiMXi8qC3VLD77N8dl8ppXSdZUJhl0JkFrXLftKHiUvMR6FnYSsZvM79Ph8PMHivt7RtSUmtktrEIbghM_Onbicom56YfAKFvOMIpvHhQZ5OudETWTwkEfa3vOkH92k5g0qKv6wsPVcl3A7PAfyHPaQfDXR7OBgj6yBJkmmTdBzn7xhj9B35dKEs7HtEt9BVoz3oY6xEDvZC3ai-Jy96Hl1fU14Lg.r7pDK4wa4-KTRM_MApCmAzIHHiqEqznbSY68GXMPJ7s
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=RVZjpZG6Xz_jd8YZKwIMd7TCgocJ-Mhof2g_HqQ7Z55qu7VWrkvkflePCOpZJBlfF06JKzed0eH7XK_pj1cPA-sH4ApuPx6WItctTTFdV1fdmmsiHL5f1axjt3ApbFSAwwwCj4rYhOURBcci-suWB6ypMb2ZZ6pw_nOmKIFStXvtCwBARMeDN4Fq-0eGSWhkpkn1IsCSxmRYLF80Ngql9E1R-yEYr2BBQs4OdXtV7ovzwmRuz7Q98IcNpu4Xfy5aPFykM1KROHD0umtq1irLpkaQzaL-LFc9w4zGuNOD6FXuch03WzGswc9cOpGhf0b-WyuMqaRqYAL2FMKvAq3khdNhNmDcLWwNttCuXaV3jak2Ewrtm6lhKVohiKxk9VMt1DTcE65WrIY9sVmEWjJonQ.6X6w5zAbK199M1pB9Z8fKFHrhe7es_aabAG_NL_lsTE
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Detroit Red Wings vs Carolina Hurricanes - SKY SPORT
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Detroit Red Wings vs Carolina Hurricanes - SPORTCAST - AQ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
+https://live-ng.kinescopecdn.net/5a08031f-075a-4f77-b2eb-25d20df59b19/master.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Detroit Red Wings vs Carolina Hurricanes - SKY SPORT MIX
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Detroit Red Wings vs Carolina Hurricanes - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
+#EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
+https://chatgpt.hereisman.net/playlist/63759/load-playlist
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",🔥 Latvia U20 vs Switzerland U20 - TSN SPORTS FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -67,13 +118,46 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",🔥 Latvia U20 vs Switzerland U20 - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=YkOzJfGRjlpg5BJ1qmGLnPaqVxzPaXoU0zyecmny4coyP2uOHOoSTYfaG_Fb5lOHUR7kXn28NjZknUGSPtEZbd9vG7Rm0-yfBHYHhr-ZCwdU5SlnsAL63nKSWvcRjSGhwrUtTSePUXylGSqucIp7k2AQ6-zpVSIPhPLzmi4EWeofzdZqPCgFNz0zb1SV9sRCM9c-xQkUAYASLqMBesd81E66s08lSIAXxrj6fxe4qd4nGik49jshV0Hm6kRAkiuLXdeyHn6QygvOZ4p2uU48tDh0zXZRq3Cm0Vt7RU3Fr-Le4hgXhOBiBYgHvutfk5lKCDumfC5Fs3YkwbJoFpIi9vmR4gtS0KUXuQFsF68BUrWsBiZ1ZWYPGuicG21x5GetQvw0DSaO_gRR_UmLFEiJIQ.9bLqmn-R8dRV3guKVovna5RCIKNm3eVxTfyWRURUk6c
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=cTz8PKjECAdnm5nGP4zfjCFYffrZAhVKXX5Vo86c8n8fdWE78GgAgjXQcTAOx_PN7O5LOOEqaLxhG4PSivc8sTNCbkR8vgYyVQNPHBeyJ2dSmh1zbZsfXsUYGBFzgTAHtkHbW_QEbw6Dspo_T9P8VaJwvBmIEzqmnTwXc3aOoIPHn3e64VABzLAT_ysFYqXhoA_oveFBmgkYYHJZsDGZCFCQCZj3FwHSGPoc889tvDaegcd8iDlLr9o42J2hsQLMbbKp3Uc3p_oLwEKX81GXVZw4JwrTXSdQUUoQ9W1ir1zJbC-_NitAAV6P87LrxTxigo0wKkKKDCg7TedYSttyq2bzP9ZSRK-QoKgALAGeuIL7zRh4Wfsd19DnmyAX_kc8hCvn7QO_5ahjsJuZ6s5SPg.lzjQja1fRy0IB29tuQfYSprysi81lufLa7SHUXKxzqQ
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",🔥 Latvia U20 vs Switzerland U20 - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
 #EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
 https://chatgpt.hereisman.net/playlist/63748/load-playlist
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Columbus Blue Jackets vs Washington Capitals - SPORTCAST - AQ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
+https://live-ng.kinescopecdn.net/7b808676-7b2d-47aa-8a93-a5c724ecceb3/master.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Columbus Blue Jackets vs Washington Capitals - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
+#EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
+https://chatgpt.hereisman.net/playlist/63757/load-playlist
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Columbus Blue Jackets vs Washington Capitals - TV QUALITY
+https://streamer.st/embed/nhl/2026-12-31/wsh-cbj
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Ottawa Senators vs Pittsburgh Penguins - SPORTCAST - AQ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
+https://live-ng.kinescopecdn.net/ab58df5f-bf33-4b23-8d72-4e152aee7cfb/master.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Ottawa Senators vs Pittsburgh Penguins - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
+#EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
+https://chatgpt.hereisman.net/playlist/63762/load-playlist
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Ottawa Senators vs Pittsburgh Penguins - TSN SPORTS
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://iili.io/CjUgT6G.th.jpg",T Sports
 https://tvsen5.aynaott.com/TndtrtGfsRGB546hf/index.m3u8
@@ -98,18 +182,6 @@ https://bein-esp-xumo.amagi.tv/playlistR720P.m3u8
 # ==========================================
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="",--- UPCOMING MATCHES ---
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",⏳ Columbus Blue Jackets vs Washington Capitals [NHL] (01 Jan 2027 - 01:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",⏳ Ottawa Senators vs Pittsburgh Penguins [NHL] (01 Jan 2027 - 01:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",⏳ Detroit Red Wings vs Carolina Hurricanes [NHL] (01 Jan 2027 - 01:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",⏳ Tampa Bay Lightning vs Montréal Canadiens [NHL] (01 Jan 2027 - 01:00 AM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",⏳ Indiana Pacers vs Orlando Magic [NBA] (01 Jan 2027 - 02:00 AM BD)
