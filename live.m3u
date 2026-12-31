@@ -1,14 +1,19 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-31 08:15:30 UTC
+# Auto-Updated via Actions at: 2026-12-31 08:20:27 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Adelaide Strikers vs Melbourne Stars - WILLOW SPORTS - AQ
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Adelaide Strikers vs Melbourne Stars - WILLOW - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=c9594ed5c4e17f1c021a1208fe6b5e95:957c2f5a60e6ad341befb4819fc7339d
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/is5ueytjyk/out/v1/b1e49b17ae494b0793c70c714795c8da/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Adelaide Strikers vs Melbourne Stars - WILLOW S2 - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=c9594ed5c4e17f1c021a1208fe6b5e95:957c2f5a60e6ad341befb4819fc7339d
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/is5ueytjyk/out/v1/b1e49b17ae494b0793c70c714795c8da/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Adelaide Strikers vs Melbourne Stars - EUROSPORT EN AQ
 https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
@@ -27,12 +32,7 @@ https://live.msnetworks.net/ten-sports/master.m3u8
 https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Adelaide Strikers vs Melbourne Stars - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=eTwB-wjULEgm2YnLwONSIYO3_fO9biBUrnCwrEywJHc8popi2qVi3G_Oiq9Uq1A5IQf1xcTYBjdAOZp3TxQo0HIy8Sv0LnHzY9KDx0AEuxo6Fu9XMLSmT_cEk3B5Y1RvNFhw1KP4tqSnyWJAawEbVzoldEpRETMHwrqZMUDDfuu7RmSaXzMcfnnshQVZkrv104INVWO0d8GsMwkMpgwE9i8AFJTRWEYbaxLljvpB8NrS7JgyqRpRETEIRd-uObmSghhez71NUEesrTHUaNCzP8aUOAbDQCxoOqhnSxFZqDMmqB_Ra7_E4iYmVIEpn63A1_7SNT6VwjcW5Qwer69ECDp1uuEA1ysOHzr7YXrcq7-bUaSFEt_OCCRXd7M4QAVljq6qJbydFXh5MU5Opdg6dA.2pe2YER_HXkd8h-On4vpH2-qxvmbtvin5CbMAnIie-w
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Adelaide Strikers vs Melbourne Stars - WILLOW
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=c9594ed5c4e17f1c021a1208fe6b5e95:957c2f5a60e6ad341befb4819fc7339d
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/is5ueytjyk/out/v1/b1e49b17ae494b0793c70c714795c8da/cenc.mpd
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=pgumDp3sGBExPEKCjd1ebN-57SWeIyXClX5z1otfF-pmXp6fzFDypMwQiRtNZyKSNrhb9Bjdz9geQVSyugjvw6njmLENAPmFdZwMwaZKrbs4hEz6zLcqMbHlvARZ9ZI4eswEW5VRToUOmOIZbaNerAmjEGW4fYgIDU5pMkyDOETzyImhGOphy5KL9Vo5M74nY9wzi_mBjmryQBLEB2wfD2WBfbDRlKPsUcPtB6ngzCkqqlJQN_fDoz5yn1TjaR0hFm853c-X0vpJrGdJ81oWnpsO8oRelYaci1O4Y0cD28Yr1hBo9DHmtzfgumyRdmctnzFJH50td15pHB_Dox-faJ7nnrkYNajr6WMa3EM0tZKRK2EhOJmHgDR_nik9Hr08P1BoUaan4rrOb20hRYXqeQ.QYWq97eMgmUO3j-SXpt24dWn0a2FMeyrSDxnkvQSUi4
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",🔥 Central Coast Mariners vs Melbourne City - TNT SPORTS EN AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -45,7 +45,7 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1
 https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",🔥 Central Coast Mariners vs Melbourne City - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=yibVECG68KW5V56yhIGcTflHZSmFYgo5BdF2Ay2DlrDTaikqe5cdWxTuI6vv81SOLEtrEVP0svWSz3-whYBwxEkWPde_7jBXzYugevpYbonkynyUkVfkWgzfFVgDr4Lc3WWkC9mbAmQUjRN7aFGc9lpmNte7hVk1PcqQmfyhDy9V0I50XWjbLfjXcxM0QCo8EsD6X87-BKPaDzyZZkf-BDWLZlefJdNSHgog3XZZzC5mlsXmZT3TR7UObPDZ-B0FBwTjUPxtEYsWWz_MZR-CFboxWMV-JUwwKFriAdNgWxsd2ZQnvro3rFDCtTLu1QxBqMT8_UEuliPass0Z2RxBdsP_rUIesnv60r5GB2Cg-PK0s9wA85fv_fXetDXOKmON0Yk_bQmFOSqQ_oRTSwccng.eK3cOb37RLnvSG0437vOkSxF4nth369bxrTOCHUxftM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=RMifphv-HjRubUjZUOT9tauMeEGarWQuAwF7oakDmNhzPkH0_Tc8tsdHtYum3Z0pBBIXpX8x3eNAQPOsnicu0cC_HunmmsVS2BSVUIyXw3MXMDqEYqMX-uTp73qZXF_BSfctBlcLD8Mj-ikq_SxCJvqmVmPwDWHFGIA8ONdY9_kY0D4NbswVvNeW3x5zsi4WeVrEC9HQTxZOQqTplOfXmNbBnte9LimnXrnRbPLbYkjg1nrWpVfMY9Q2RFEBJ1iCt12Oo6ajncF3XryCYKR0UegbTFXneYNf-KUIVeTcZmfuLx-Ut0bTlY0qXfKzjs1Y5UJ8oCkCRqpJn12WpKDVtkWInlSyL4rKeVMjHeEiL8SZr8qS-XuwhK-z5Kz324Eu76-Sosut5J1o-jutPafutg.A7oJ7i868zw9Aflj9uYX_JK5rnAFHAss7x1eAaQp9rY
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/D3%20T20%20vs%20D3%20T20.jpg" group-title="Sports Live", D3 T20 vs D3 T20 - T SPORTS HD
 http://103.209.196.22:84/feed1001/index.m3u8
