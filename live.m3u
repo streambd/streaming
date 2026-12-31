@@ -1,26 +1,9 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-31 05:55:28 UTC
+# Auto-Updated via Actions at: 2026-12-31 06:00:37 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Los Angeles Kings vs Toronto Maple Leafs - PREMIER SPORTS - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
-https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Los Angeles Kings vs Toronto Maple Leafs - Live TV Live
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
-https://live-ng.kinescopecdn.net/7fd4a1c2-91bd-4714-a420-2836d8e1b2d2/master.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Los Angeles Kings vs Toronto Maple Leafs - PREMIER SPORTS 1
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; Pixel 3 XL) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Mobile Safari/537.36
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 New York Islanders vs Washington Capitals - SKY SPORTS MIX
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -38,13 +21,16 @@ https://chatgpt.hereisman.net/playlist/63708/load-playlist-multi?&.m3u8
 #EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
 https://pl.playlist6.space/playlist/63708/simplefuturetower92/caxi
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Golden State Warriors vs Houston Rockets - Live TV Live
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=ZQnCY429-eLw7y7H8lLox72pTcJrF7a5I5-t8zeVV0uZQana2jnU2-NcY3I65bm8Djhy8JLoVmJvLMUZ_ejmlo7u3k7_Uq77tMJxSMGyFHSKkpYzSiU89Y5w0pSwU4vVO2hWNf5eCTlC01d-R47gSUTWjlAQMymen9ILFMJeXhVPZTlGCLIVDwpyAcj_EXg3b97v1q0mmulZQTdJ7cSMASRcCveLXw4D0CqIu5fSRyPOe7uF-NrPddKBs6Rh-fMdMuh4PGdN1nrKrxJNrncdlla0LiCA7L_KIkXlWQHW6bE9OGvR5CRlnIVih9MpIp8ZU2fnzz98dEMtYeFezDTid32MKqhqS6CVmuXZeUJhDzvuwmg5KwhoMchgRmlIzP0Ndn9YEYryJmfETrLDfVN7vw.SxUbcxCFhU7Vke0Df8VgJYf3j_b-FrbSCE3zG7zGPEE
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Los Angeles Kings vs Toronto Maple Leafs - PREMIER SPORTS - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
+https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Golden State Warriors vs Houston Rockets - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel29/off-tvc?is_off_add=false
-https://live1080.nyxelledgepipeline.com/live/channel29.flv
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Los Angeles Kings vs Toronto Maple Leafs - Live TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
+https://live-ng.kinescopecdn.net/7fd4a1c2-91bd-4714-a420-2836d8e1b2d2/master.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Boston Bruins vs Edmonton Oilers - PREMIER SPORTS - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
