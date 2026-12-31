@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-31 19:40:43 UTC
+# Auto-Updated via Actions at: 2026-12-31 19:45:32 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -9,6 +9,11 @@
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Tampa Bay Lightning vs Montréal Canadiens - TSN SPORTS - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=85b277daf5aae05833fe43a68f587968:d52d7e9bc0bcd98787efd547ac91eca0
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Tampa Bay Lightning vs Montréal Canadiens - SPORTCAST - AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
@@ -81,7 +86,7 @@ https://live1080.nyxelledgepipeline.com/live/channel25.flv
 https://chatgpt.hereisman.net/playlist/63753/load-playlist-multi?&.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Charlotte Hornets vs San Antonio Spurs - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=RpglzowcXuh0TL4aYHRA6AgpekRCUW7Dw_6s8MbrzoQBmab9MfHRjZLRLJRP9ga10RKpOm9jUQI2T_QkEXwYc4RwEwK2xCa3MbaKhHbAJGg5bXSpmAa9mDbbyXKeAk7vHeD5oInV3jtBvfmcOLTmijU2oX4P5E3WprVO5OCxaPQjxt94STzg9hweGD94uZxBVUg-yi7Ypd6-FDoTNy-Qt9TfV_gtlG6_K4qPxXT9pMbvyci59U4NloAv7o1oX6tt-wEY9ArsIu05SXm-7cptLeHEagR9El_xVgNX54BLL_cW45uvDLlwonkPMGx6sVKMsqGLAUR-EXs5uSrIVvTMqctXLrhBQ8N-rsJuBsRVdtuu3avv7yCbzbDuL1BV0nVrgnZGqIvkXkxTZImV1TjCTw.C869OYwsFyxvjEBF5hC346RY1rMv8JDlW87ThvQWtFs
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=cu8O40Blz-stx-V5SZmwKkRdh9XOlEx2MKNgUUPtZKLlJFFRRzUFcJ1dJIjJswwXHbzFTvb8IHVD1RmWDGfY8_07t90Z1PmEl3faNqlVtHuwozwoii45tKTTUanRpN0-Fo7Lsz01lvVD4D9azJ2ovi-K8ZTr9NXvUi8RD-IKIDiGL6xAa3HYqcF5A3jc1QeEBLWNk9K14ua-vVzWyl_8c62OZVVo3A779cb0T0l8W73YNn4KCOVzJpBUb210UFw5Ll-ydTY58RTpvA0u26R4ocKZb-KugIvEUD66Wo2KFsaSBtR2c5V0TNAIWu5E4-NKyfJHzwk3VVMeN4IkauWMiXi5HEZE7To1Mv_2JQOyMAtn1U3NU9k6Jtj0L2bQVUmOz6Q3U5Ye6qSdDOsmazvO-w.BZWuj_Tf6hQ7nNE7KI7zYKKLbCIlevoZ-KCeRvwa23M
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Charlotte Hornets vs San Antonio Spurs - HD QUALITY
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
@@ -131,7 +136,7 @@ https://chatgpt.hereisman.net/playlist/63750/load-playlist-multi?&.m3u8
 https://chatgpt.hereisman.net/playlist/63751/load-playlist-multi?&.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 Nebraska Cornhuskers vs Florida Gators - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=mowvT04js0na4ZDF1_hgI2ir3HLwjS0-E7ukHR5CeAVH3UbcjxtSmcpYEhL-iKR7qAk0YGeK2bzbF3QHVnt4pM6YEmeYUoANwDX7p1KNtBeqdkUq90qhzEbfiDTOaShu8YYwuDjN_17AN42ocVVuSp4enJ_n5R_zR8m20LeTXCe_ciBi-gp1QSnI4sItniSN893PZ87UV74mxJLfFNAcNRoRIZQAya1JmW4F8Yogj6jNKpqZFxznuMjB16AzZgBEEyyxoFjxsthsz3FTnlxAJ3tessuNljLBrxseQPDfHjYShqKQtGUGZ1S8A9P7przyifayhCVhLpA1p5jzLT65-_oD22wXtZxGEgWHf47FqJTe1WW_7kKNnzBaFuDw_Md0gA0ZR57PT6CY_LmI8L1DIQ.pvIH60Dn9Xbm12IS8_e7VMVHzax0g_hDYFHECpV8XjM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=sczfC8mGpHSfLTaqSkL1dGPRRWnvqmgyEh6Ei5FUHMMhG5t0RX9SawXr0QIIhPpLb_gPrkSUhKtWv-45SNfZB5YT8JsgWKg0JMOdhxWhHfsJcFOufPD9sVuStLcHwfVEJcxlxUUFJxnOK_FSZ43t9AGWXWrBwEujzWBccp--oV-xUQPXvVKTnscHSRSIK1jTQJPzdlV4FLuvJ0a7q8w8-diMSBbHxPl-fyu1W5uFhGC34TCP8uEQq-86x7TShBvdldaLrV3NMPvJCSyS3X-SLfXWmGDNrwsa7UjE76LquvxiQEYneHgmkhYfF9YIVpuT6qMFwU3nAyPKXeiVVlO7huM1MaI0NRShFXE9Nv1Kq2SiQQWdXzQJP7wuJNM87_LbNEXDx1dpiJWxLmDpQhaMQw.HI75FlntPzRN342j8ZMcYMTWD5mblq5b_xNqMER9xYk
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 UCLA Bruins vs Southern Methodist Mustangs - PARAMOUNT+ FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -148,7 +153,7 @@ https://chatgpt.hereisman.net/playlist/63764/load-playlist-multi?&.m3u8
 https://chatgpt.hereisman.net/playlist/63763/load-playlist-multi?&.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 UCLA Bruins vs Southern Methodist Mustangs - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=X0xm_cxtB6yH-h3ljbn6zgwyQzGir1EqdbEjLAZhIqFsP2Ow1RncDsZUjVfyxalX4vUIosAGtL1COXlFWogss1wmEydZNg16NlYLKcaAmUt7ymcbNY_xlF3p6oA2Z6bHjkn9q0PrARL9I_N5D5zDrrphuW4FPTAXsWCQ81s_gWlMsCITqcMppOiYgGaZybDw2fXkSoyvrwtOV4SDlbVOTWB3HOel_wcSSf6Y4R_C5m62zE85h_88fwcsOGEa2GZYi4zVhf40M2gkOf7BKdUw53MbJiaexQNfogODXWMqNmOr1AbEmQVDU8Yfay5rWEu6zQonSes8odFWDTB7kAIi7L2tY9cPIfMbv5F1hoTKiVG6zo-UoLkFoPHN4xf4hVjQ53CepmIN8GCMmnN8YqbPlA.ADrXJP7lMfgrDT9AAwhvuER_fuTD9xP3VwkOf-FR_lg
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=PIBnzKpalWp2UcpQEj3jr33mtQsTRASy5sau038_tJ68tz_3bdNKJ_KpPo80FCFIXr8BooiP_rQEfvlYFxEe-n5PiiMC6WSoSC25i0iI8881_3lNWOc38IQWRWJMyQnJs67LCJ1k9G_yqHYoX-opwXi3HYO7ZSau2516KJEmwoxf4pVu_Rqu9jpaWujGtMpSaf-D1nMudeKedtRsnGdF7W76NCQB4OHa7ruQtx44X7DkX9xvWIUnMbSAUavZSIOZdVGc6a40cAO52awB74lDY1Uaq9py5ON0lRo0Rm1vX2Wwdr11pA7nTT_GkxZrCxc_E1eiFUK8V9D2y-RoRkG4Ttgf2U4sK5MUW6tYxh1hsskWugki_v5pB9dNmwjLfRJC5TwzWGZa_wo8_ni2COzqkA.P_BlcR82pqqwCvS7csanhKuzdswSkn8I7TT6GqpXZEU
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 UCLA Bruins vs Southern Methodist Mustangs - CBS SPORTS
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -168,7 +173,7 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",🔥 Latvia U20 vs Switzerland U20 - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=3iErsBDg1DMSJhKRKYC1aP5gkzuVoXVIY8NdCirbGU974fOMilOQ9tQNtwOjGlwapqcD2FPWXNBKn1WLMfbzwwwRd3JT92bh_aBeYzio-CVIFIJKai990DX_Mpw1qiLygLLR-uLouY_K4H0Dp9qSyCqFQsecPNAgQnQw1EsfqEQeu1ZpGXzPigPr2tX0XlkqkUabvphaIhW18q0KdiubCYXQiuulkk4YsyYbWWDjr1n9vjLjKh26aWUmyGqnadAt0nD08CEzpPTOwFE3hdHx79fu_EMi1PZwFJy8iOhqxNZFaSglPaQe6z5hlX0Uc5PayugwPcn5f19dVjEO-PnCGxPOGW7NHtFG9RTNKx9sKN95UkOmx9BCzCY8ZbF8PgBPoO0yWzNGa6Mv3oesXtJkMg.2A22PGfB7VZg--4kdXPhRtjvEXLhcTknzQWU27afius
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=KC5DB0D05JFpHn_Bg5J_r1PRJgcwFvvQgElsXYi7FiOx0PW0LrdtrIVLNRHZpOsf2yjYpFaPpUIj9-ajtHoiISB2jhQQPV3wMnbhvyUyumWhmmvs79iBsKWjEa_jUHoCte_5qx_LLSjur5k1mev5m1-sgaXaJv1GXZcjRbk2FEMi-edMAg5sXr0malee38BPIxcSDd_iHqfDeteAdJX3sf7owke8fS98qaCRXk8wdYzyrhntEUtacCDJgL16qTQbyL519B8nooZ8gefTtT4HZm3gGmtssxMA5UIuneMF51cyb5ILCAd6h8fJbivBZlV1OlERPWk62JNovChPQbeOl03IS4sCpT7S08GEU04iLdWpV9ho0fO98pgaWUVGcre66TvFLYNbXDALe7Voo0y0Rg.1uP7rSvci--lxP4fyktmuVPbt1olFhYffd_-43nzBU4
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",🔥 Latvia U20 vs Switzerland U20 - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
