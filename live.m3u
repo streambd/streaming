@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-31 19:05:29 UTC
+# Auto-Updated via Actions at: 2026-12-31 19:10:28 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -60,6 +60,34 @@ https://chatgpt.hereisman.net/playlist/63759/load-playlist
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net
 https://chatgpt.hereisman.net/playlist/63759/load-playlist-multi?&.m3u8
 
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Charlotte Hornets vs San Antonio Spurs - SPURS CAM. FHD
+https://digitalstream.nba.com/s/q/iq__2EeJXQDsoBsNoYDjguXdSBck1uRT/rep/playout/default/hls-clear/playlist.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Charlotte Hornets vs San Antonio Spurs - SPORTNET
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=439172e8c77933a0419c25c30848da9c:784238a05f3a7272212098507fa23cec
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/teuqbscmzh/out/v1/219c180ddff04005b8d6acdba2583398/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Charlotte Hornets vs San Antonio Spurs - HORNETS CAM. FHD
+https://digitalstream.nba.com/s/q/iq__hzuF9K6ktzEF8jhpQNq6fxovsaF/rep/playout/default/hls-clear/playlist.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Charlotte Hornets vs San Antonio Spurs - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel25/off-tvc?is_off_add=false
+https://live1080.nyxelledgepipeline.com/live/channel25.flv
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Charlotte Hornets vs San Antonio Spurs - SERVER 1 HD
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/63753/load-playlist-multi?&.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Charlotte Hornets vs San Antonio Spurs - LOW QUALITY
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=xfyf8-QjU93qTrsY-mtNi4eCbuwaDGMrZGeV3ROgEG8O76ADe-xE1msvCKf_MkiJTaR3Vuez9P2fnmD4Phs3_2SrF-4VZZEkSohg4vgBQYjheksIIc17bu6CksLkAL7b1bixGorA1t08hbZOWJ38XlHv76hVmlndMEVTNE5U4RhhOyGYWt-gZG7wEDl4Am1ZAeNiDNZcgfbe9UTkc-T9vSAWe4XxEJZzTNS1VwdkTgDRObMSXQQcG3Bpb4ANMqdFzE2nz8xEB0mVvZvxLN9lkt-izaTMl5wIlrfhTf46SAE0enX8N_eqQ9u98Dj_1uWQrnyzMsS8XwbhCExOp0QHXaLnjVMEHlxsLFVnHHh8ZXTKeN0zg5x0pTqg4g1mHjRYxD1eZfIxhDGVmtOziurt9w.D6JgDILFhUpI7XyaAE6Zd-j05jZa2qT8Qe9uJSfYDZc
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Charlotte Hornets vs San Antonio Spurs - HD QUALITY
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+https://live-ng.kinescopecdn.net/d67425d6-f418-43d7-9726-3a9472e9e892/master.m3u8
+
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Ottawa Senators vs Pittsburgh Penguins - TSN SPORTS FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
@@ -81,29 +109,6 @@ https://chatgpt.hereisman.net/playlist/63762/load-playlist
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Ottawa Senators vs Pittsburgh Penguins - SERVER 1 HD
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net
 https://chatgpt.hereisman.net/playlist/63762/load-playlist-multi?&.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Charlotte Hornets vs San Antonio Spurs - SPURS CAM. FHD
-https://digitalstream.nba.com/s/q/iq__2EeJXQDsoBsNoYDjguXdSBck1uRT/rep/playout/default/hls-clear/playlist.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Charlotte Hornets vs San Antonio Spurs - HORNETS CAM. FHD
-https://digitalstream.nba.com/s/q/iq__hzuF9K6ktzEF8jhpQNq6fxovsaF/rep/playout/default/hls-clear/playlist.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Charlotte Hornets vs San Antonio Spurs - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel25/off-tvc?is_off_add=false
-https://live1080.nyxelledgepipeline.com/live/channel25.flv
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Charlotte Hornets vs San Antonio Spurs - SERVER 1 HD
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
-https://chatgpt.hereisman.net/playlist/63753/load-playlist-multi?&.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Charlotte Hornets vs San Antonio Spurs - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=SxEoW2fkhj0LnookDbhdsK0TgKkykrfCFCSAQ-QCcmp1Je41gopPPAOsAfCtq-qxLUbu1OaqleO-TOH49-gwUfZSQtuYwKj7A_dRnbp-NuVkj8cycih3La0Am_Iu8hr_95QIugwJ4T51QIt0bWmbOWNmAwnvgbqdH9gs-5JC3B9aorKBWiuYz4xXGXBOu8m1Z888T5m2o5f7JVv1ek0x3BERLGaSTN1bRey__O85BM-Ldh7WzsAfG4rkGxYDy7VDnlL091BGRJiv9rRN-tFbBNUB67t79ZTtmIw00b5yvk-9fCb-BdltxVjPcv4jJh6JT-Q483K5o3pUdX2aKKpbsAPDomWwb2pwiYjyQhNpXlRDQ1_TkN8W0Z-2EPwb61Lb5xo7oMPIOZ7EVWb8DcmazQ.jFJhMrVzmouZfNYoCX93KgeAd6zaND_ZDoLi4B1xpyY
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Charlotte Hornets vs San Antonio Spurs - HD QUALITY
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-https://live-ng.kinescopecdn.net/d67425d6-f418-43d7-9726-3a9472e9e892/master.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",🔥 Al-Ittihad vs Al-Taawoun - DAZN SPORTS - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -129,7 +134,7 @@ https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115f
 https://live1080.nyxelledgepipeline.com/live/channel18.flv
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",🔥 Al-Ittihad vs Al-Taawoun - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=hC3INlZBWh3YxK2-ZHxq_fXWZZkJYuPNMJ0FiDfH0q5U4YZ-cbCpje7BdfMYx0W-OrmChmrdsJXmxnMcxn6aopWsW6IVHjjAt-IBqsR0YM2fOxAdBi9n-mp-C95-7f9U760DxSXNC6k0szP7PK_PjpoKTXe08O27hf-jfVetNxVyM4D-4ZmY8kBex0nMUO0OYeV3N0wXxlMNNJifilsPlKwWqHH75mNncTHiobnnssr8qt_VhRHReWCqJcTpo62eSA60vldn_QO2DP4n1n5srack2rEgS-py4Hjz1DJL9KOlmezuu9n5STAvYuonouH3Tr0IzOohNM4scQeUvA4_gxZEMkLgVnPLAoi12ubKVZkA_2o1yD9_SIFmif_TNHqNohd8gRvje6qDha-hyPR6VA.vIW2QVsqdjNPnOa1vjG4Xt5f7q0gXE_xsyv2p38YRu4
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=0_zFah0P5ofY_sn1--6cFpj98Ltm9Q_N--n98HQCbKGECICRVCX5kZ-XDZ5WCtaB7zjEeUxWjMyOhAidrPyoYqE4zBU2ROyhLActDJKyeAkwzCQo72zEBmT3nX6YSDcaA04fcb854v-dLVPvY3YH4yFIQ4tmioqQEvkfvjO_V43WFdLsJjfel_4Hr0-PYXPLghnFYf2euFEJNsuXX2w0cTr2A1IPBDybyojZv05Ycw9mtuVQ6airdVmBW94VEdQj5dX9mYC1oJ4zsfECrrN_U5ApGO6KykLqI0MO8uxMoiSc5I_XTzF7wEm0fUNEWlwgyqYglZ2sTVWIzYvKUswv9jmjvxblw6agB1qbOMXUz5fKWnnU6sHno9NB9l1yxFlc2qZBxM6UsETtBk2Q644byw.jsXu22pqhaJxnyYejf0-jTWjQ3qV5CEu-M90dO3NuFg
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Columbus Blue Jackets vs Washington Capitals - SPORTCAST - AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
@@ -163,7 +168,7 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",🔥 Latvia U20 vs Switzerland U20 - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=MAMSNUVjjhfyUnSvCPLAK2rxxbBKyVK3ql3zMrmnh5GbbWgnyBWlkZwgfg8q7bSZJQkAw6ArZulz93Mf2lu5hmvROHDu7icad4tWRiQ6yCn-vZNDxXlTdcnODNQDSxpL3Qvw629s6Di9Q46nCbkfl6FIc-fjCpnh_Txo0uChXkYJ0C2BVDQWilFHww6JxGPZzeCIRv5b22OfIpW3c_4hwpcoHFU0tk2NLCsDAGaVF3SWEa9CA-zIcPRsZDityhZJV-Y69TPHx1vaWCqGlXwsKWYLefOel7IAZXZQNmiiuflsQq9ErSr7daqkbeiem3-_Ka4yR6ZPVBHW3xcuDatkRWlNHOUxjvaTYc88uP-lF8wKS4fwP8YDo_CosY3j2e9VdXodurSbGWv_OTG3a6HUrg.Y989fwjQQ2sTRgXNDGk4e9_Bk5dHx7eBMznjGPmfXZM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=yjfxuaO_aC36mU4FqyOwFcaHiPfI_FYe0sJDTxUKk2gREX0grHZMd9LC1sdTyOB2q2oZIuCiXsVUX7xLAcNJjKRej1hAuo7KRt_DYaoAJ6Hm7cgAeFmawbCerNVVjReae81CmuTAVTwzkgUlrGt4Hru0shnpDhBpQcgArqzzgaMKInb9bdDevnCJUwYIwg81OgkKOjTZu2UXC7qQnY8OexTg4rE0mmJxOGHMy0wC1Pw5ek3GcqovK3E8B3ha1A17mPC816TlcsAUY2sDIZ6fbgiF2u-SmqT0XPEIfafCOWZtyhdnBINc4iB3R4vklF6d59fQcHU9X3Eg43FyGzLbCqT5DfWSzNjAs6HLns4Q9KTeviIRW4IDnmCsRwMtdUAqcrB3YBKgRI3fQ0qqciNHfg.n7UCDJSD5ImUyq6gqs2vfRr91zT17bbQ-ZhOm0Jx2z4
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",🔥 Latvia U20 vs Switzerland U20 - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
