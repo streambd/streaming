@@ -1,41 +1,12 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-31 13:35:24 UTC
+# Auto-Updated via Actions at: 2026-12-31 13:40:47 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Adelaide Strikers vs Melbourne Stars - WILLOW - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=c9594ed5c4e17f1c021a1208fe6b5e95:957c2f5a60e6ad341befb4819fc7339d
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/is5ueytjyk/out/v1/b1e49b17ae494b0793c70c714795c8da/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Adelaide Strikers vs Melbourne Stars - WILLOW S2 - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=c9594ed5c4e17f1c021a1208fe6b5e95:957c2f5a60e6ad341befb4819fc7339d
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/is5ueytjyk/out/v1/b1e49b17ae494b0793c70c714795c8da/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Adelaide Strikers vs Melbourne Stars - EUROSPORT EN AQ
-https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Adelaide Strikers vs Melbourne Stars - TAPMAD - AQ
-#EXTVLCOPT:http-referrer=https://tapmad.com/
-https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Adelaide Strikers vs Melbourne Stars - PTV SPORTS HD
-https://live.msnetworks.net/ptv-sports/master.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Adelaide Strikers vs Melbourne Stars - TEN SPORTS HD
-https://live.msnetworks.net/ten-sports/master.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Adelaide Strikers vs Melbourne Stars - SandBrix - HD
-https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Adelaide Strikers vs Melbourne Stars - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=lhvUBQ29TGiZRglTcs7H8bI3frXRvCvWA9VSWFYLpY9p9Jk_ar6x_qSIGOhAiKvTkQvRCig5c9PWm1KVtgW1O9Sy8-QYwmOSqLc8Jfn0PkNHBDwq7Fnx5zyHvudbP8F6c3mZY9_rkIwBVWKYBIg3BpBNSo4Vwmiax5CJ7RmupcToz4eQskIWpwdROmje3jA1VctTV6Pto11s-_al3hpla4IlHy22jhqxqdWt0uu-zN478FFLFXqaL5KHHXhvPAAFzijubgbIr8NVJX9kuW5_7rawYld8Gwb8r-9Jl8lkoepTt_d5EcK5s7Hgf2n_Qb2P6Yv4OleRlN3z8t7lReohM0NCi0pgwxzjV-R4lICE-U14nLIQdPpdPCqnWb16E64x7CCxIlo3y1L4uuNqSAMz-A.6F8heMs9WlkxcSt4912DLxL3oqaZNIgZX7NudDrLil0
-
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",🔥 Al-Ettifaq vs Al-Fayha - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=G3xH7rxkjY8Ha6z3FqnKSyFFUGfrqMDR4tVo4qus8H3VhCdPpYykrq6ClIlxe1RJBBblfPwsuwFMIl1eoEKjuvKDpzkQcLljuL-W6QYLS8zvr28i8F7KR38s-ujVx0qDoYZXqMemFSLeAr2gFeNHqDAD0Fraa61mBe_XKkRQ4JZO2n1pAvZmURo9FEZFz8-WJH1nylY-UJ8KjeKVpJoDUOuEFV_fpErj7KRQvct3iI5foPP6jTfiHfMEcRLttvX9xTFbfykbvyKakbfxoYYcxXc38RXnvANtI5Vl9-itn-tHPVS4bXu2u7ZoIdDFDK0D4qiAmLTvPNgO2Ri724vp01xUCYQ-wNiKIL8FXYRq9xEaWlBmVBmDM64Sy30BJxNpdUMzFtItyCbCXK76Lcd4IrLfeclrSbe7fNWRXX59jJ4.Z5o1y9v_8OscrVssPjoIZyXCwAwMKiDtlZJGux7en0Y
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=dQfoC9kGpVV6ICqoXZ8t-lRR4hntn3P1bYpVXEGa2pfXTcyt5Lqbs3cZKwgY7kFXP13zWmL-GZx03ipcENpN36RoNQQUq91Svy5Syvb7rHd_5by6thFGbq_9pzEvLcL5ji4YU2E_one05-H-eRdU1QVC0Sj61JuiCHYON8s_gqHYBfCtZM7OxFe89VNXosWcev67bjnV5bInaTQSjA4_w5VVORC-DZllosMNT1lPUOosaoYZL4VfNfvn2wD4XCCvoLyvUdOrQM-tJ8IlhOSxIPYdBarBZ9GRJ9xvhl9bg7diAA_087UDb4ZDUUxmlofFmolFn1LRlOz3rNVtZcqf9XotsVN2zJDJEV285rWw2rhnc1GROutODagm0uYHZMBWPAW2HinxHOzPMremMippB9Xq2Qss37l99xqdjZArmKg.WFUxzJx7TR-w8MXJqOOvMXxzMUKoqhuRgbBvFLXEAmo
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",🔥 Al-Ettifaq vs Al-Fayha - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
