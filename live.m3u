@@ -1,12 +1,12 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-31 15:05:21 UTC
+# Auto-Updated via Actions at: 2026-12-31 15:10:29 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",🔥 Al-Ettifaq vs Al-Fayha - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=S1pdhVaNxbTHpjA--byZxdC3AQEQmY3D0fQDhx93wKOdt1uz_9qWx750jn0LE7-d_6UwzHBQbHAwJotjPGnaqeE1Pwh7JVoMNIplr0h3O1_G92wWbG1Hpq6QmR2hPAIboHovgfTjz0y5yJN_S6LOnbn6rOR4bBbtm0LrXPVtH0zgn7b0PhiCArdzUsX3l67AhjIAwD8P1qVl2gks4ivpG9bohohS_L4vpjm9M7je5g1VTe540RryaL75ohkH-yF51da2JzMX66FQJNbGK_j0KmSs82sH1mWH_T6Yvj-5HrGTYYBMfVYr1H3Sci3MF0CYGiIZGcQpl82j07VCzub3XsSpG-UJLb9YOO75mEwHLjbtPEDCSOguG_NhxmfJq9edTsZL6C-sGOOPbRwId9AHmMG-CNfbOiQSvsDXrHrKJbA.ogmGpSeGEMT2haQoy41zqWj73ttGFZsthFc8rNOXzwg
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=0sWEddEz1MPU7wjLwcFeLtQwoSoJGjUSDX9WOz0XwYqvC6yGfAsIaOCo9MctRsw64wfRZNtcEl0lBD_3SFwBauHUrHmX3LlpQMmTAhchNIKWNU6Ch2T40QxFpjXUlRPOF5cwToNKdfzkPdnNurQhs3hTy4qmMNPJLNLlls_-vXgUyQFLG0YiaQUyk7n7nj_uxHFu20P3yCk1mo0JtEfAq0Ron80-HXi5WhKbWNKK2IbCTAEkFB9zJ6RM6gKd5HjmBdj0Tq0qeG99IxfFoGIv5nudB3BiaHJXBdv4O1K9HhJlEPbfGCji7Kq0AcHo24rJ7C4wC9oVJNNDSvUlcJMbTkF_EPciIR1Z5cs4lk3sprOmfOr0hL9K8d9wmYw_HqhXlKfsi_8zsUPtDs6-34MC5VIsFS0P0W9l2aZD8nbpCeA.ubLwdklI9IDNH3oV3gNcXv87s-4yt5yKXkctt_h59qY
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",🔥 Al-Ettifaq vs Al-Fayha - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -16,6 +16,15 @@ https://live1080.nyxelledgepipeline.com/live/channel15.flv
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",🔥 Al-Ettifaq vs Al-Fayha - SERVER 1
 #EXTVLCOPT:http-referrer=https://player.on7z.com/
 https://live.vivo155.com/live/sd-1-4599686.m3u8?txSecret=028b20bbc9a0bd22832a8e21fb28afef&txTime=6B367846
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",🔥 Al-Kholood vs Al-Hazem - HD SERVER
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
+https://live1080.nyxelledgepipeline.com/live/channel2.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",🔥 Al-Kholood vs Al-Hazem - HD STREAM [BK[
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:http-referrer=https://gavang33.live
+https://live2.zktsva.app/live/304565.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://iili.io/CjUgT6G.th.jpg",T Sports
 https://tvsen5.aynaott.com/TndtrtnuAfsdg/tracks-v1a1/mono.ts.m3u8
@@ -67,9 +76,6 @@ http://103.114.11.37:8081/Sony-sports-3/tracks-v1a1/mono.m3u8?token=sbox
 # ==========================================
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="",--- UPCOMING MATCHES ---
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",⏳ Al-Kholood vs Al-Hazem [Saudi Pro League] (31 Dec 2026 - 09:10 PM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",⏳ Al-Ittihad vs Al-Taawoun [Saudi Pro League] (31 Dec 2026 - 11:00 PM BD)
