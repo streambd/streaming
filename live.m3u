@@ -1,9 +1,33 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-30 23:55:27 UTC
+# Auto-Updated via Actions at: 2026-12-31 00:00:39 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Detroit Pistons vs New Orleans Pelicans - Live TV Live
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=KS0wgxPEtugQ8Res47iF3c-Q-GRG9ItCiApeZe54rMq3n2OBsY2GM0Olyd00YNUmwdXPgU7TrouWvDO1avA0sfj8jP4SSnMd07Y4vgYFO4G-4ZCm8HM8nNDuPxw9pZ_1E379Am7gPihkqUSF585EXGldFA13wz3-vqOu1fXOPs3SLYcLC1ev1Zmo7eY1KmwRGVXHA2Uwo3ATZA53B0VSh0u2z0OpZrcwv1pohnvufB5weFRU6hlCPsIsWUsvzqufUThqERW942njoz369WhI-hgQmZtrdQeum48YGs4jwrCj-VE8KSf_VRlNzVC0zN_arRhqO7iiuE8_5-VF0eSw8TSDkbGbj8q-IdRHhkkVnkAhW90_s44VcUnr1wvA-IOKl8UIF3Rb3iT8Ale4Harf1g.lN4Luo4mP03O6LOo7PwvK18-Lvh9PXHmV87jgcemkh8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Detroit Pistons vs New Orleans Pelicans - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel29/off-tvc?is_off_add=false
+https://live1080.nyxelledgepipeline.com/live/channel29.flv
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Detroit Pistons vs New Orleans Pelicans - SERVER 1
+#EXTVLCOPT:http-referrer=https://player.on7z.com/
+https://live.vivo155.com/live/hd-en-2-3931913.m3u8?txSecret=b3664b02fa3cdc041980dbe3d2589063&txTime=6B35A919
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",🔥 Germany U20 vs Slovakia U20 - TSN SPORTS AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",🔥 Germany U20 vs Slovakia U20 - TSN SPORTS 5 AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 New York Islanders vs Washington Capitals - SKY SPORTS MIX
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -21,23 +45,14 @@ https://chatgpt.hereisman.net/playlist/63708/load-playlist-multi?&.m3u8
 #EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
 https://pl.playlist6.space/playlist/63708/simplefuturetower92/caxi
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 New York Islanders vs Washington Capitals - SKY TOP EVENT
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Florida Panthers vs Buffalo Sabres - Live TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
+https://live-ng.kinescopecdn.net/363e7f8d-c91f-415e-acd7-ff3a44711f8b/master.m3u8
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",🔥 Germany U20 vs Slovakia U20 - TSN SPORTS AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",🔥 Germany U20 vs Slovakia U20 - TSN SPORTS 5 AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Florida Panthers vs Buffalo Sabres - TV QUALITY
+https://streamer.st/embed/nhl/2026-12-30/buf-fla
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/AEW%20vs%20AEW.jpg" group-title="Sports Live", AEW vs AEW - TSN SPORTS FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -96,12 +111,6 @@ https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5/live.livx/playlist.
 # ==========================================
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="",--- UPCOMING MATCHES ---
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",⏳ Detroit Pistons vs New Orleans Pelicans [NBA] (31 Dec 2026 - 06:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",⏳ Florida Panthers vs Buffalo Sabres [NHL] (31 Dec 2026 - 06:00 AM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",⏳ Toronto Raptors vs Washington Wizards [NBA] (31 Dec 2026 - 06:30 AM BD)
