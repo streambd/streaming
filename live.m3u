@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-31 19:25:23 UTC
+# Auto-Updated via Actions at: 2026-12-31 19:30:30 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -81,7 +81,7 @@ https://live1080.nyxelledgepipeline.com/live/channel25.flv
 https://chatgpt.hereisman.net/playlist/63753/load-playlist-multi?&.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Charlotte Hornets vs San Antonio Spurs - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=tlh-jgUCzDtRH-NYPNj07ACIZIDFNRwvzhwJR8b2EPbcjbsU5DbC-RRi1t4qraaUxr_Qz6ssbyPsxb5AfURxDq0lEMTRQG8SIop-uHOn0SBsfuDi6I2b5BwtQs411z8oC7AjtrX798RiA115JqlRO-da5Bop1CBa4RYAj8CXyYwtD2vnbn0LVzmluMlNcZPV3Hq3DccOvcr8VvAPjp0JC86KBgafDi85SgBxw35lqxM83JI1ATVDk24bQsNYtoJEa_6IdrksI9OtZ2Y-RYvMEX28Y6qwG3H2AExUXM8kO12o0GLxdpOWJDtu7bSZVr1CaMAwX2DJ1CuwwzuCrMQ0SeXmO9997b3f8cBHeXjKd7n6bagdyVK79RMFZmoFgVDub9Qwq0rQJs4drHKib6pgIA.WQf9LCurNI0bSsklsOCir15JgRfEb0vNo3lWfVRCYyU
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=uSj_XJElJ_ytzWYExZaV4XJBdUg76KCBydeovB35JCPuYm4HRBJA540UnHmrVLtEdnZUoqHsnorIIFPOURblnHm7mcPt4XhenhJW1faX4ZkpjrHCphlNEShZu-rp7hmx8cYt-JfKD9LkhPpAzD0EGnzwlEfiTpwnjGDLVCu8MHYg0S4GLXjKdwJ5yZooLDdfisB6UpCnrlFBzHiSf8azvMtfX3R-Ie8AO8Y-Fiwnm_qt6kRsr4bpSMzN6vcfKzIWCYoKQlzcOhHpn_pevxg_FbuMVAZizPBZalvOwEuRQKvOhOKceIRoKbXlcmO6mMHS6FQUc02_I7_rVtv9BHioCldl3ceae2spkVOYx5Au-3qmyZsF5fuNuoVHlF70-2oh0aNlRXQnRRfMXj0006oM7g.QoP740fNB_goxxC2GhutXX7DuSSf5YemGlitOQh51II
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Charlotte Hornets vs San Antonio Spurs - HD QUALITY
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
@@ -110,6 +110,27 @@ https://chatgpt.hereisman.net/playlist/63762/load-playlist
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net
 https://chatgpt.hereisman.net/playlist/63762/load-playlist-multi?&.m3u8
 
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",🔥 Latvia U20 vs Switzerland U20 - TSN SPORTS FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",🔥 Latvia U20 vs Switzerland U20 - TSN 4 SPORTS FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",🔥 Latvia U20 vs Switzerland U20 - SD STREAM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=mzjMvUjstZKeH9H2TukvhwJIhBYCLjsS8dbEJBccUgkhIKFysg8ejXyJStqzZXElppRfGOdJd76vEBqXeTv6Md55aUhHDOEEvGJywVxwuUqz4oF8INPkn7Wa5PnStbGNSnfAdHqYQhkB-qar4SNXbjJ3Cap6UoNzwdj8RcHarqqaz1WUiryjdxFFMVxTpPojIwqaqeRiAs8a8LqQtuy4_Em1QCYDhT_urdplp0jMsP7yAthDIcbzAAvXW6Sl11lxA-wJuyz3D14dZrG3DmDd-bkEs8tSJUPliLLp2Sq9tkr7kZhXZlcssZVYNpCzn7zsybU2Ic4r4j3CeaayCLEdyFrQ6AtHLvIaPvI8guIQpHsQqhDpS2VN8KCRGKNoLki26jgvFrdDlVV_o1_y4XBmhg.xdHgQ-s_pOLbd_RJpeT3NU9lC2txv8_8AMxn0nhAcRM
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",🔥 Latvia U20 vs Switzerland U20 - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
+#EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
+https://chatgpt.hereisman.net/playlist/63748/load-playlist
+
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Columbus Blue Jackets vs Washington Capitals - Live TV Live
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net
 https://chatgpt.hereisman.net/playlist/63757/load-playlist-multi?&.m3u8
@@ -125,27 +146,6 @@ https://live-ng.kinescopecdn.net/7b808676-7b2d-47aa-8a93-a5c724ecceb3/master.m3u
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
 #EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
 https://chatgpt.hereisman.net/playlist/63757/load-playlist
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",🔥 Latvia U20 vs Switzerland U20 - TSN SPORTS FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",🔥 Latvia U20 vs Switzerland U20 - TSN 4 SPORTS FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",🔥 Latvia U20 vs Switzerland U20 - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=OSYOvfUdRDLx0eRE9hTZygiOS6MP8wq-bevrMs0raChgndTvs0DELDbcdetYP-YzcwZGyquUvF7zJgEQmB5tw4IHLdjks7ZGqi1ay4dV50wRmPglPQrEPlXokRukt5tHfdYwDvhBkUhAinYvBCDYrO176HqgHp8GVWuel5HPUxPUPaYHnW-XWYVtoVrrEn1Cth_GJUL6zHIjtWmFCNb3nH7vCj1OIDf02VPNa7_30DHH5RLDQQrCrycDjASW0bmuxoMb_ehW2kBRoY7XX0UGX_KJgRhQ8EikesINdNxyEus3DCMuuEhbNzR1XRbV1uBZXSokk76RedbEnj-B8eR4s0K05vSNuoHReesdxE82Ek0Sx-Gl0wJpj9X3vmAFRPwbvyj15JxkNLlrMhISmrVjXQ.kH47dJ7oF5f8pDITg5KwjsXSnlaiBIkouNFbm5kA7LQ
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",🔥 Latvia U20 vs Switzerland U20 - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
-#EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
-https://chatgpt.hereisman.net/playlist/63748/load-playlist
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://iili.io/CjUgT6G.th.jpg",T Sports
 https://tvsen5.aynaott.com/TndtrtGfsRGB546hf/index.m3u8
