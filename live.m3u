@@ -1,9 +1,30 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-31 17:55:23 UTC
+# Auto-Updated via Actions at: 2026-12-31 18:00:36 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",🔥 Latvia U20 vs Switzerland U20 - TSN SPORTS FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",🔥 Latvia U20 vs Switzerland U20 - TSN 4 SPORTS FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",🔥 Latvia U20 vs Switzerland U20 - SD STREAM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=lnc9AHs7Lc_lhGFafz3In2S3w2zlR8xvUI2Y_UysiPnI8Eoq5lZmPY60AApWpThLBWz0Cx3f08sUxVh9gx9tAzaVsy6syHgeO1Tyzr07lTPhD4Rk3AkFNsBYdiS_FMuN0mfHsJch3dhx1fHUWdmtWODrmNnleCBqR-0LdEt90DBhv9S2YhCr04IPNgp1Vi1-guVuM9XY_UfdGM2Nx5OSvTNywwIRDHpfMI5IhS2dNwlkanmvm-wSpujQv39NXZ5gy2NJcf41y0Cg2IaabxiAwD5Ykk5zKxnVVQmpacVYn9ULSdgdOqUAMBwcodfOny87QxAYcqG69U_dIdt5A3QqT9-tYkKs9gA1TFvVz_mah9a-NPATzi1b-j2ineksd77ohxI3nN87t_3PqJeuPWrwEQ.mcODGcLZjw3WzlHKt5pVEQ3Eeczaua-5xjKiC2k5KUI
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",🔥 Latvia U20 vs Switzerland U20 - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
+#EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
+https://chatgpt.hereisman.net/playlist/63748/load-playlist
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",🔥 Al-Ittihad vs Al-Taawoun - FOX Deportes
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -24,7 +45,7 @@ https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115f
 https://live1080.nyxelledgepipeline.com/live/channel18.flv
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",🔥 Al-Ittihad vs Al-Taawoun - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=Fjmy3QDgOYUtU_L_YWqwICfgjh0Xc-yx4VbY_zOIHx3plFVrNkieZ5NxDSAzwukbUhha7OoDi2xIKvSkbgIlbRfPS2QuEeziEFqzuImV6C6sfBRgu909IOwXI2EYYU_wx7KmZX2dTU0mXCEoibMvLwVkNa6Qd1SEJqG4HMbWux4narwL3xp4S6p9KmXHTxgAJLplnK3De32__S9g-V2ZgF9lkVHe0IkFXMIlzhQF0RXQjox6RR-yDwuIYcgadg9CD0crO2uQF7NOhEv1X71USogkqIGPolSi5AhZ58CGyNdVmoKqqR2A_aiMbjsaPYm8mI7aVR5eyqIU0vJjBLRtgtQjd7OHLGDkAB-Qw6QCZAHKq-UYYUxX3hIKaQlrNzhS2uZDPCr2vx3AQBrD_l1mVg.BIrYISDrQWKOzCVwuAHxOrHW01IjYXKR5GNmd9o5NTI
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=2_Jg-NEcfTlEvLrcirxqV6QqxQnq0kiuvvi6HW78YSvKQHVBGxyKnK8ere9fUa2pAARVHL7MDtuiBEh2fpVkARO1_Wf001gAFqUbWblGrYF3HxIsxeKf0KiAHL2X1YXGv291J6wdshhfPhoOUb9GBSsbPXVsgg1YKaDJ5DsgIgoORrQ3gp7xiVkLlPdYnLDCYReDhuQCFdaGfOnV_Ubv8aW7v_mGGkKzVO_28DQi4D6bQ0CA0V1sLK9NCXBJ2qlK8XrcZJCSHutXFFOXRXr3MEXIQNXK5l-SpYFp9Qa2NQvqJrHK5BQZqy3PczNpAX343j1uKqHstfsSnO9eJPe3Xj3gLufNKvFDYuyMm76mLsYmJXjA3RHdd8t1hE-ArEHZdqn-FaRIz0plrgppndiWLQ.-0bThWUVysjzmux9pNjwy6V-IhtKCLhv0Hv7yRzajk0
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://iili.io/CjUgT6G.th.jpg",T Sports
 https://tvsen5.aynaott.com/TndtrtnuAfsdg/tracks-v1a1/mono.ts.m3u8
@@ -76,9 +97,6 @@ http://103.114.11.37:8081/Sony-sports-3/tracks-v1a1/mono.m3u8?token=sbox
 # ==========================================
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="",--- UPCOMING MATCHES ---
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",⏳ Latvia U20 vs Switzerland U20 [World Junior Ice Hockey Championships] (01 Jan 2027 - 12:00 AM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",⏳ Columbus Blue Jackets vs Washington Capitals [NHL] (01 Jan 2027 - 01:00 AM BD)
