@@ -1,9 +1,22 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-31 07:55:21 UTC
+# Auto-Updated via Actions at: 2026-12-31 08:00:39 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",🔥 Central Coast Mariners vs Melbourne City - TNT SPORTS EN AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",🔥 Central Coast Mariners vs Melbourne City - SPORTDIGITAL DE AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
+https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",🔥 Central Coast Mariners vs Melbourne City - SD STREAM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=7TNFhtqOs1iU2ivksmIBJkixuf76P_RnIHLXx_qDq6-rX7__yw64SOaazDysPBW7mKd-BUWBV16cu1W3eSnTIQAVVhWLLQddlYO44bJcT53oKr35hder2lcbfY4hnBAsCb5leIbZGsRDmOA7B_PRieRFTxCTY-k4YpPfvd71rwhQZFPD1WlTpUDcld6BQumiqR42hJ_KhUEQJunYMrsJzHZ6YZorM5d2tQNRYZVzB0RQifuUqeuw6gzAgsELgwuxwQi_V1BCNsMvHbOakgvLGjZW0L2vyq9_4-Ju3NuLzvyCuimtw855RoJbZFuZwh975T-uUyCqgqcCWjuvgSQ99MxdlqdaSy0srNjmyBtwMKtPpekUqtx2JU-Cr73sGWpzd58ZHbpc7FMXrt32iljDwg.THbP-LzE3UeDiRlWACjzi3nNzsBMZTwBJCl9ecFaslI
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/D3%20T20%20vs%20D3%20T20.jpg" group-title="Sports Live", D3 T20 vs D3 T20 - T SPORTS HD
 http://103.209.196.22:84/feed1001/index.m3u8
@@ -38,11 +51,6 @@ https://live.msnetworks.net/ten-sports/master.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/STR%20vs%20STA.jpg" group-title="Sports Live", STR vs STA - SD SERVER
 http://193.47.62.44/hls/55666.m3u8
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Central%20Coast%20vs%20Melbourne%20City.jpg" group-title="Sports Live", Central Coast vs Melbourne City - TNT SPORTS FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
-
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Central%20Coast%20vs%20Melbourne%20City.jpg" group-title="Sports Live", Central Coast vs Melbourne City - SportDigital FussBall
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
@@ -66,9 +74,6 @@ http://193.47.62.59/hls/UUUU.m3u8
 # ==========================================
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="",--- UPCOMING MATCHES ---
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",⏳ Central Coast Mariners vs Melbourne City [A-League Men] (31 Dec 2026 - 02:00 PM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",⏳ Adelaide Strikers vs Melbourne Stars [Big Bash League] (31 Dec 2026 - 02:15 PM BD)
