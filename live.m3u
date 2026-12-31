@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-31 19:55:24 UTC
+# Auto-Updated via Actions at: 2026-12-31 20:00:39 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -36,6 +36,110 @@ https://chatgpt.hereisman.net/playlist/63754/load-playlist-multi?&.m3u8
 #KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; Pixel 3 XL) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Mobile Safari/537.36
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Indiana Pacers vs Orlando Magic - MAGIC CAM. FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://digitalstream.nba.com/s/q/iq__3Rc8c27avwJ8qxpuA3FcPB8eYHyS/rep/playout/default/hls-clear/playlist.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Indiana Pacers vs Orlando Magic - PACERS CAM. FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://digitalstream.nba.com/s/q/iq__31iUSJUMuzZW4znd32fT5XVfq1fK/rep/playout/default/hls-clear/playlist.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Indiana Pacers vs Orlando Magic - SERVER 1 HD
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/63774/load-playlist-multi?&.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Indiana Pacers vs Orlando Magic - SPORTCAST - AQ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
+https://live-ng.kinescopecdn.net/5caa7394-a6fe-479f-9abf-0c99ba0838a5/master.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Indiana Pacers vs Orlando Magic - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
+#EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
+https://chatgpt.hereisman.net/playlist/63774/load-playlist
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Indiana Pacers vs Orlando Magic - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel42/off-tvc?is_off_add=false
+https://live1.zelvarmediatransit.com/live/channel42.flv?wsSecret=2b1dcd18045451de5e8dd65ff656d593&wsABSTime=1798785819
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Indiana Pacers vs Orlando Magic - SD STREAM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=3uUzxB8ZR_decWE5hgWUoBFfr3HEadOZFsChIrmc3KWz43RqO2HOyUC7pocL-n8aiaWPP65nJEuWuQjNWO2uuMWYNMYMwMSG-oteEI_1oShStPDHTECt8PG6wO5uPLGsTalodCAL5A5lgoFEpDN33G9ndO7LRps71S0I7E7i8cspPujtnPXASOxYataXMuY1o-J9fQXXu8EZNX8Sy_qwpT41EuNY_WDGTQOZ6zO7fFaaR0RFa8yB_KTLzcFXzEkBaktpJYArXhxG1B_Wa9RQGc4zFQ0Rla7FCzxeKpQmHIse3ld6ABXFQEv7RGlq6cWTOnFf3vRg99ek9-aMvQ7CQyq7h0RJBSS9AhLawgAj5RLzxjORxc5b0WVt5aPB9tbBjCGkRCdFV9rmGM6zlX7doQ.HHF-GekEtDAeTUK6P94DCk4ViQgg1dytDy6QYYMfwZY
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Indiana Pacers vs Orlando Magic - SERVER 1
+#EXTVLCOPT:http-referrer=https://player.on7z.com/
+https://live.vivo155.com/live/hd-en-2-3931922.m3u8?txSecret=8b66a79682f19cccf751906b0409be1b&txTime=6B36BC5A
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Cleveland Cavaliers vs Los Angeles Clippers - CAVALIERS CAM. FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://digitalstream.nba.com/s/q/iq__48F7bPD4MmCqFrF7VwrTmEMDPvy4/rep/playout/default/hls-clear/playlist.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Cleveland Cavaliers vs Los Angeles Clippers - CLIPPERS CAM. FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://digitalstream.nba.com/s/q/iq__2iKdUpF5T12LKekQWnpcUcqxM1jX/rep/playout/default/hls-clear/playlist.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Cleveland Cavaliers vs Los Angeles Clippers - SERVER 1 HD
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/63773/load-playlist-multi?&.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Cleveland Cavaliers vs Los Angeles Clippers - SPORTCAST - AQ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
+https://live-ng.kinescopecdn.net/6ef6da13-38b4-493a-9dd3-cd220ee79819/master.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Cleveland Cavaliers vs Los Angeles Clippers - SERVER 2 HD
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/63776/load-playlist-multi?&.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Cleveland Cavaliers vs Los Angeles Clippers - SD STREAM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=LcVaR5IVgrFYaWwDCB898PCxSPe_QmVOvAN4eTBa_z3005F0GmKV9g5YD17oJ2-3NxutsRqMwWOb3FdMJnA6qlD6drTw1SOgslVRXAOcxmDsP7Ygn8wMRPF1rE1uRsW-TvHUnQ9vyDTf4_qX8cJirZfXdVz5FT_646kYI_9gTD0PcmWeR5idYhjuPX7Ez52_ZDtOTAR50P_C0wzzIAkgq-s6wi_VHT11h2tPHEunvO3ASjWoB1-fASfyUQA59lzxw_uNE1H8Y1F45lrPUGuc_aOvl6T9qV1-rlQJLv4HcU8KOMwInorKmOFfp2LghlzTF7VKKrHVgonUhJcOMSIqXnkZtkPhH0czfzd1wKDI1WhrUxA3slCP4rIqQ5PN-aI2Bd7ZMPm5kpA1DwXT7SXfeA.l288mEqlYFWmgyJRmiAcsBwAYA_ojq95lpqBEbTY4PA
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Cleveland Cavaliers vs Los Angeles Clippers - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel41/off-tvc?is_off_add=false
+https://live1.zelvarmediatransit.com/live/channel41.flv?wsSecret=5f8d0b2bd02fb07a987c097ae0c9580a&wsABSTime=1798785736
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Cleveland Cavaliers vs Los Angeles Clippers - SERVER 1
+#EXTVLCOPT:http-referrer=https://player.on7z.com/
+https://live.vivo155.com/live/hd-en-2-3931921.m3u8?txSecret=52be292bccac63b93a9cce7925a91474&txTime=6B36BC5A
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Atlanta Hawks vs Milwaukee Bucks - BUCKS CAM. FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://digitalstream.nba.com/s/q/iq__3R559b3fqgxy3xAHvf5rkjUakVj/rep/playout/default/hls-clear/playlist.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Atlanta Hawks vs Milwaukee Bucks - HAWKS CAM. FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://digitalstream.nba.com/s/q/iq__35CHddszVeK8R1pRH9GLruoeHgQZ/rep/playout/default/hls-clear/playlist.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Atlanta Hawks vs Milwaukee Bucks - SERVER 1 HD
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/63777/load-playlist-multi?&.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Atlanta Hawks vs Milwaukee Bucks - SPORTCAST - AQ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
+https://live-ng.kinescopecdn.net/68f88f8e-53e6-4570-b34e-bb5cfe225619/master.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Atlanta Hawks vs Milwaukee Bucks - SERVER 2 HD
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/63768/load-playlist-multi?&.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Atlanta Hawks vs Milwaukee Bucks - SD STREAM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=Xk8UURJijO6LPEXatCgGWug_k5oyav36ZFyrQbDWaDsFzXMV7q3tfzRF0exGlQB-iCxuw73A-mF7gPLZqL-IflphV9qwuGLWF235YNCB-1fsnbVwCdX1ha6ho1-dbtAc9lQWj5QtOU_jrLh4yGyyCeGq8SobLx8mY6rSaNjcQhmqpgnqwBbWzOddPtOjbbW99olwFK-mghY3Uqc8JFIbNloIeKcWoaqYl-rleCMZv_OgFw3N4F47JSjURVUytQC-yK6aQHZITv5qChDoSlLZyGrA9Oj9eKDjc0-2AZNbb5Lm4HexG1S2sOeShUlJ-XZPrGrya5gi1Pg73O-ytgeeS8tWlvV3MrxBehdkX-uFU_QlwOs67cKNEKZru9HLcKhcEK97FDz3DeayRqbpYT8z_A.JBjfjJFf84IVeEgssDBxLwamQ8pIITqOuymsAgL8lKw
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Atlanta Hawks vs Milwaukee Bucks - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel27/off-tvc?is_off_add=false
+https://live1080.nyxelledgepipeline.com/live/channel27.flv
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Atlanta Hawks vs Milwaukee Bucks - SERVER 1
+#EXTVLCOPT:http-referrer=https://player.on7z.com/
+https://live.vivo155.com/live/hd-en-2-3931920.m3u8?txSecret=6d55d4a2b79b23e62c6f84cf4096e014&txTime=6B36BC5A
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Detroit Red Wings vs Carolina Hurricanes - SKY SPORT
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -86,7 +190,7 @@ https://live1080.nyxelledgepipeline.com/live/channel25.flv
 https://chatgpt.hereisman.net/playlist/63753/load-playlist-multi?&.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Charlotte Hornets vs San Antonio Spurs - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=69nbdA77c5apuqchmTI3DQDJdSlp7QBAOMNs7cVhKspyVeNGNKnfSjYqSrQCItpOra1Umq4Q5rteVD-HmxwfdHQ4JHsQ4WTCadwOiAjtPkfI8pFU-xUhZauMYBzy2bjQNENAT7iiGZ5E4PTakFYjdm8BY78zqUv7eCHv8hNvUYDE4Ms_Ob1dw4g-MThruGHY_QOdTDNT4v_Wo0XascZ7UdD5NUYbAAn_Ar8ZglC6_F2LGB4thtT-tuvSjIkR3CbMFuaX5CNL5gy-0KkcuWJn-yAN7VaxTTAeuOldz0X7w0eYkx_3s7g_fUyfkfcuqPfQQt-NDe292xu-HKVmtJWhyPZTjKuRdWKSMuADwxdb8FBdtctncauMX09MFRfZpAZjFYcNlrn20LKAdIVS1kBfuA.82q0EpErOScM5G9guim0ldT5-HVvt2FP8Fx0VjI_LSs
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=kDiMKE3sY78ay9pG7s-5OTYHmGzThrsUUVhZRua8FOWMeEY0uSdKU3fquk_9AErCvOQiOZVLEym5P7ul92Np4sUKxkGCAZTLh8WQXpr7KTs1IibVB6YPL68r30YzWmeWjW9T575f7Xw-14uDkv30MR9NiydR-7SF7qsgk-31kcV9O3d6bEyG2QQzwZDTjs4l74jtyosGLGBXvriDWTylvrMwQFDhY2JURsCRbTBPznk2QcdMQVuDyncMX0-kZrQWs0g2QPNsQdy0wTwD3ri14CUWEV7cdSkGzhG2u8fGaaPRFayMdqpmoKpOx-sEehOaovZfJUy2muFUk872zqa4qLmC7oRnweVLcAna4Pba-bRwN162cmeGMpF3fz95j7mlCE_1ah8COyVF9zzv-cBo5Q.BT3JcY0NESwziP1OhXSdhjjMrBJ5_uHSlatfL8veOic
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Charlotte Hornets vs San Antonio Spurs - HD QUALITY
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
@@ -136,7 +240,7 @@ https://chatgpt.hereisman.net/playlist/63750/load-playlist-multi?&.m3u8
 https://chatgpt.hereisman.net/playlist/63751/load-playlist-multi?&.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 Nebraska Cornhuskers vs Florida Gators - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=TOipZTudk6uFScnVqlUg5iC5OfPTJ6ZyTc1IVFXqnjlxjgc9asYifT7GfYjoRAUIBAQKX8NffPktp0pFsFs8pwECSC7io8DWKU8xhOX1YOFjc_-8JEQHlfNNHgz9DNBGEgk4bsnD-mjZVYsJTqo-sZcWYQ4oeqGKm7I3isFeGMCVDE1qaafbzbfFc_8gqoHu3QtM_IiohuJmnYJKoRkX-QSuYIfzsV6Uwh9NUqSLGtSy1VWgOKfrEp5sR49U7-0dggnCxUm9mHaFB53lkLk_OhCoIuxppJ7zyipgjhZItJrspFmjm-FWICZGujKXBrSP2dq4zGrpdzN0xIBnQZd5FB_MeVjYmz0_LNBTBFUdfcn3g9kJlT__fFLnz2kct-VMGghJdnGatZwgJE8guIHEIQ.DhMuall1p0hXpcEAMwNO5Q9Y3rYPw7-9L-AOrtAPYlU
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=GPig3eVaNiMIvYabf63GhMi5JGmyUYkAP47FUgKw8BSvOs_vPW2VxAe7Rn4oC3kI_smCnWQeXOL4MhnqLxwXsAQ-b5bH8ACchonSqI1b5DjoHSPVjcnUfBiFbva83Ek2a2jSLE188yLue8upFc-QAWYHzXVX0M5ng5nfLh2ZMXtl16B4XFra1ZkBN9tNAXUTDu2qe_57ZdKlu_L4NST8qglsOSrnMDkcRsV42Wis5b9xPpHU5ipx60MqTyLyIxOlqvp_hhMXE3pcecpdScvBJ22SxRMbnYngHZgdWH5CxonS4DNsw-7vvWpRNeRRFuCVYSjuIkCjUl_r8z6WUq6CiwAo07h0VR2W7qoyWjtjrUCHveTqx48Vc-ycHZxf0Q8mhiSkT9-Sc1TdTAbnxfTnqw.qeHiinb54jfG5BV44n6wKt4dZYPUnjR30CYUbrtZ43I
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 UCLA Bruins vs Southern Methodist Mustangs - PARAMOUNT+ FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -153,12 +257,7 @@ https://chatgpt.hereisman.net/playlist/63764/load-playlist-multi?&.m3u8
 https://chatgpt.hereisman.net/playlist/63763/load-playlist-multi?&.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 UCLA Bruins vs Southern Methodist Mustangs - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=4x5bGXmWiZw4J4JYY13Nx19NBF9OduSOmnCoJ1UMmmUB4MbNeTqPdgQuZ-xcqJdtuRxmD6qJGZB7ERkehwLH978AwHeV1lnSe_MCETPqyc9lk5xQlmh-ZCvqpJ4qleD28zbEZtkGvEueIMga7-ztmlK2OjxFDopG1Byzl3AxKZgCp_b_vqBZ9kAcSlsH2wX23RpxAjF8dMkyo368xXExpanBt5drr6b_WtZDjOmrQbHuz9fhFESBR5Y96s4IPFDE33-ZE68Xtv2FjtYte9Rnl1-YEFs0sOoD3WhyAC8fTIznusduFb0fXo5L5WgEZ4uvyEL5sMyMdvKVnUIQGDHykwi-iNEUud4yGIvQQtclxFn3pbYS2s4zT6b2zgyPsi-l9Se9bzYqHvOpfsMk0RWqBg.S-6Qesum02mWPGykCgSDF7uaAf38Chs7cyFqVLFDkcw
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 UCLA Bruins vs Southern Methodist Mustangs - CBS SPORTS
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
-https://a151aivottlinear-a.akamaihd.net/OTTB/sin-nitro/live/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=8xAZX0hYM-VyD7zKgpptbAMsCRiEow7wfRHrvqwlBYYr6mrfsfN4h3st6P7aFd2w3bOULrOQCyyFgz0mFPL6rrJA5eWr6DCTr7LHbvRuYkvkYXOXIbpQr0KwGsY62Wr-JC5SsJHmx70qJKVPC5z1osVHdw3SBUOlU2iwyK3iS3mR21LUnzx4SmowZv8Oy6Mh5hdXknIuNQFR1_WaFkJAkA85blhdVsq9y6W7bSxoHRzsm5NCqwjIgD4l4WeOckra95ZQBToZRAHT8zcLGotoajMLysfpdlg3To4GaW4Yxnx4cphKAGzCPKlFqydIsCTKvYN6LxhsTifR0j6YVokVYpnn_vnQTH0EqjXKWCiwJHC-LSk77JX65EEb1Dhr-O2Df6Kjt0UOPgMJO0RekeQ-cQ.snul5-dXboVkqjI83czQoHjWoxQXTJL0pzwa6HjH3hI
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",🔥 Latvia U20 vs Switzerland U20 - TSN SPORTS FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -173,13 +272,35 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",🔥 Latvia U20 vs Switzerland U20 - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=Ers8ajM3-fMp-OA2RDc9vxkoswnfzKliTAA85qKwbM0_tETsUnB2QjPJe8vdm4vh55syV94oWPvfdyc3fHzS9LOFVPldHSdEs3jKoyU92EbjiMUEx7dp0IEjB2Qv5GQWCG9Wwb3Gw2La6QquNYyJBsPEiq3x3CFS-ZsXRQy3nXMOKSnmL1gwgCVSRl88bLppaxVr_AwpknEIT07bGUNm66TYJeXEa23YIdzB-t13G1Y3wa7fFhpVBW_f0ymIdvkJpoQqqxQ8zldBgGNgS3OzkwFD6vOAfv__D4P9jcaubaJ5ZVzc9VVlu7fUA1kpG_h2EP9gcWMLOLSAHsq6gxts75LE9fXA92pPye0yZKTdGhIV8vjuceeKSV_4PRdJEepmxSruC6NjRQuNIjxyFzPwnQ.sdftIqaNBow7bgSw8pBinJNruGiJlJSQ5yyBSs0eOtE
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=61n-KiWH0Aweh9NGBzLOP2HSQT6c20jyY9Kte3QceJSrudtGbyvSantzfAx7PuLN7B5LcrNXZ2YZJr-wRN18ZhJWVKbjy87gUoIhEOePVLpzSdzgihH7MZ5oLO3g7iVt3WnwNTq3SwINckqT0vwMR9_EPGsskYdjiNO1eK3FNC2ng7G5XyeN0s0kjZpwHrIgU6gmJ5dCFnB8sOWRsW5mo7SyWYg2xWRb92J8KfLnE3u-FduFdU0NvQUOp7yZ05UpKCgoXkKw-QSEVuguRDzSrBuCxT5JbLDzTxzeI272saUtQwDuH1sqEZKsu7NloLskg1kYV6Ej74a4CWUWMtq8JIF01t-xrn3-PxShZ46FSj8FgCQDuRtbek37M1rm0Tg4bRwFBpgcO50Q7VpYSesHGA.IiR79_xivVN_yxAKTEwUMtZjyTvkyOuiF91_WlICCrY
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",🔥 Latvia U20 vs Switzerland U20 - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
 #EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
 https://chatgpt.hereisman.net/playlist/63748/load-playlist
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Vegas Golden Knights vs St. Louis Blues - Live TV Live
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/63770/load-playlist-multi?&.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Vegas Golden Knights vs St. Louis Blues - SPORTCAST - AQ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
+https://live-ng.kinescopecdn.net/b05df00e-4cfe-42fa-97d4-63b60da0ca92/master.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Vegas Golden Knights vs St. Louis Blues - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
+#EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
+https://chatgpt.hereisman.net/playlist/63770/load-playlist
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Vegas Golden Knights vs St. Louis Blues - NOVA SPORTS
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; Pixel 3 XL) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Mobile Safari/537.36
+https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Columbus Blue Jackets vs Washington Capitals - Live TV Live
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net
@@ -220,18 +341,6 @@ https://bein-esp-xumo.amagi.tv/playlistR720P.m3u8
 # ==========================================
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="",--- UPCOMING MATCHES ---
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",⏳ Indiana Pacers vs Orlando Magic [NBA] (01 Jan 2027 - 02:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",⏳ Cleveland Cavaliers vs Los Angeles Clippers [NBA] (01 Jan 2027 - 02:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",⏳ Atlanta Hawks vs Milwaukee Bucks [NBA] (01 Jan 2027 - 02:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",⏳ Vegas Golden Knights vs St. Louis Blues [NHL] (01 Jan 2027 - 02:00 AM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",⏳ Finland U20 vs Slovakia U20 [World Junior Ice Hockey Championships] (01 Jan 2027 - 02:30 AM BD)
