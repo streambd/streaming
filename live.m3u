@@ -1,12 +1,12 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-31 00:05:40 UTC
+# Auto-Updated via Actions at: 2026-12-31 00:10:33 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Detroit Pistons vs New Orleans Pelicans - Live TV Live
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=23c38rGdSj1dpnqpX0UDv5JFe8gHYmNb2ioJGWNIEQDAY2dV1rNRvZicKkvLuZ0aKVcTbBSXDmfgwTiesvbAfW1YVN1ImpKYgIYsS_kJaDvwep4Wfi9qZTcGlljdh8Hx1zJ72th9y89QSPHH1tYW1dPwMj_sAxccFwEY-fYhWPZJuE7OkBSF8oMnupghWDIfLWOCiKqyBOp8tXQnYgkax6kN1aYyKRPUMaxAWjEKCpRdZyXiJdHT0XATakhaTD3jtDAFTHIDi_UMyFvYiTaJneUd6WbNYq2NWfM3HPj2zrKL_K4Mq1nQ--xijnDi9vtjCiVbD-W2PVDwaoKoBr2_Zw19VRjSQDHVr5YCj3VLA3rdMkl8YVGk_qKdVnZkb76k60EjoHXKfwoHmWWbcS78HQ.psGDmuGsW_0NcXb1PLl4aEGZM3iW84D0D6B067mSTyA
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=XJaVsgHCmQYf9xFz-xjxHORI-m0q5Uvot_FAMotkNUVSSUDls566EYkVU6z20qvTgFtJE5e2Jues8LP6cDUM27sC8oH01igwWmY94oIwrtCvo-4sjtj8I30jd_gKrHUPaJPhH4CV94UNXBPGQvkZFu2CCMUyFWBgbzu9sn_iMwRiQa7IgiltXtgHy6E-y9OUs0Nmgbge5MSiI2wutXBiRw79-eRC-yCbADaoK_g_FDwPbFYNXQ7sA2maN5MBdwiUDAUgYmagu1Taa5wrIrWYtHHRsHZ0BIAczbYM0obhTxFqWJSP3Oka5rIDgUqlawN2u6O8GE1gY1nAlpmSvrIqO9omWAiMPMKp5neV22zMfoXolxuyEHo7tELvSU1oRl1Lk4yTRhYa2mDb4Xf2QXkd-Q.PWIDDa1n8F16Sk5fyOY2a-ApVV-UMRmQE27L8osb5Wc
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Detroit Pistons vs New Orleans Pelicans - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -64,6 +64,9 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1
 #KODIPROP:inputstream.adaptive.license_key=9f327d24c66fbd84e15ab5c9ead7c7a4:83837185529c0c4048f81386c2d36426
 https://otte.cache.aiv-cdn.net/bom-nitro/live/dash/enc/fdx74zqzhu/out/v1/7d7a8c6981a842b98a683e9fbfe51d17/cenc.mpd
 
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Bulls%20vs%20Celtic.jpg" group-title="Sports Live", Bulls vs Celtic - Link 1
+https://no.link
+
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/GOLF%20EVENTOS%20vs%20GOLF%20EVENTOS.jpg" group-title="Sports Live", GOLF EVENTOS vs GOLF EVENTOS - SKY GOLF FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=5583887653a2df2531c22aa784c3f5fc:ab47a175b1912a7985daab1ac3ea160a
@@ -76,19 +79,6 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3eyutz3sbr/
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/GOLF%20EVENTOS%20vs%20GOLF%20EVENTOS.jpg" group-title="Sports Live", GOLF EVENTOS vs GOLF EVENTOS - SD SERVER
 http://193.47.62.59/hls/UUUU.m3u8
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Kentucky%20vs%20Penn%20State.jpg" group-title="Sports Live", Kentucky vs Penn State - TSN 3 FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Kentucky%20vs%20Penn%20State.jpg" group-title="Sports Live", Kentucky vs Penn State - ESPN DEPORTES FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7
-https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd
-
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Pistons%20vs%20Pelican.jpg" group-title="Sports Live", Pistons vs Pelican - Link 1
-https://no.link
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Raptors%20vs%20Wizard.jpg" group-title="Sports Live", Raptors vs Wizard - TSN 4 FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -105,6 +95,11 @@ https://bl.rutube.ru/livestream/d01241e9fd2bc2d65dbf6d74cca02f89/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Raptors%20vs%20Wizard.jpg" group-title="Sports Live", Raptors vs Wizard - 5Sport FHD
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Utah%20vs%20Miami%20Hurricane.jpg" group-title="Sports Live", Utah vs Miami Hurricane - TSN 3 FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd
 
 # ==========================================
 # ⏳ Upcoming Matches (BD Time)
