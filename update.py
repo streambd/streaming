@@ -117,8 +117,6 @@ https://bein-esp-xumo.amagi.tv/playlistR720P.m3u8
 # 📺 Movies Channel
 # ==========================================
 
-#EXTINF:-1 group-title="Movies Channel" tvg-name="Movies Now" tvg-logo="https://i.ibb.co.com/QvKnybgx/images-5.jpg",Movies Now
-http://27.124.71.27/Movies_Now/index.m3u8
 
 #EXTINF:-1 group-title="Movies Channel" tvg-name="Sony Movies" tvg-logo="https://i.ibb.co.com/zkFHw9d/download-2.jpg",Sony Movies
 https://a-cdn.klowdtv.com/live1/smc_720p/chunks.m3u8
