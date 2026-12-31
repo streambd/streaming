@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-31 02:30:46 UTC
+# Auto-Updated via Actions at: 2026-12-31 02:35:27 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -38,6 +38,9 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1
 #KODIPROP:inputstream.adaptive.license_key=abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd
 
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Toronto Raptors vs Washington Wizards - Live TV Live
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=669K0TYt3t-1wLeGD-V9vo7aCPUMm0ZBBmwnlMk4NEqK63WVNO4GESnQ9CPj0Wo_HlZvnwCptQokJbZOgKB0Z7G_hnrPj3eElgAZYUnTy6wq7dvA8nMoGkhNaIIg_i2mCZrlb12nNxJWAE0lCs10mpgmOHJnXZO6q0OmadEhD02IwA4PUx5tGZcotNUG5UzMNUlEI_GGQHcFtAVU46MDRZIGcHAZaog8KMmTZ8BJpl5GAhdtWxVPvvJZEbJtJTaWRR8OojDXKpudkz_99a05A6rsHhq_CQVchPYunbDTVW1HDmbkzYBTwyQxYHZsJcxYNaQHmKvj6JncnbQ7wyWD_IyOLH2TOQMSW7CLGhZyBvCOmLuEt8a4WaKbZ6TBCTLK6VIxmDjzHGBhSeOo-_jOkQ.-zDCDE8iRInP6JVuhtO3cxXJ90U6FzkTZ2mzy-wzUBs
+
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Toronto Raptors vs Washington Wizards - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false
@@ -45,29 +48,10 @@ https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=30000017986
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Toronto Raptors vs Washington Wizards - SERVER 1
 #EXTVLCOPT:http-referrer=https://player.on7z.com/
-https://live.vivo155.com/live/hd-en-2-3931914.m3u8?txSecret=5e79af9f0bc7df0488a4ffbd36534a3f&txTime=6B35C53E
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Utah Jazz vs New York Knicks - Live TV Live
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=WFuqDC32GfXNikCG10KsqGJVqBuFx_BPoXocAiRrBCbYYMuaPELBFAsdGk3ICGBh2Dnv1Rd-WK_QEorJtalSgRTgk46vTSNckJkiT3d8-I9uV4VQQsiJrIVekC2V9f1PL-e3eaTQf8sDC4MAgPu142jAZdJ8xcq4ukvRb7PcDHPa_BMh910xQzLR14yp2Pv5lz0447EKP565ododTxH1_AmuyihrUJRMSYujs1W85Y3JRXFMbj6PH71iMtG59xzCfvAMykegFUdXm1k2jD1zJ4R_zbnrCYAT8pLVFbmx8N8-PQKJ4sdp2mLNt5yK266ES6dIV-HdbBjj0dCODEkGF_EOe0qvciD7N4uQN1l05mXTA9tklZXhIfuP5nssgQjnAXaaX9Xv9d7_FLMFr_TutwTcd79Zpb7n15NBUXGlYhk.Z6Y28Ka6Y_nJH-ZZ96EOJHUXU4qXv4mN40bU6oRp1kg
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Utah Jazz vs New York Knicks - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false
-https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001798660920-0-0-75bfbdf0713b009770e8e8635bfac74e
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Utah Jazz vs New York Knicks - SERVER 1
-#EXTVLCOPT:http-referrer=https://player.on7z.com/
-https://live.vivo155.com/live/hd-en-2-3931917.m3u8?txSecret=37fe8441bbd8fbde16c74cf1669978aa&txTime=6B35C786
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Phoenix Suns vs Philadelphia 76ers - Live TV Live
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=bwRKEgrHGeRK8rJ9xo1os-UE9Bz7YA2fVh9S9EcbmhloxdtRWhrj0do5JeVwcIjB_1aZ0g1u2CKlnfwKf1qabh0odVOQM1qhqTzzobLNRqvZB4k2Due1J2_NMO10rSkBofGIYGkt_p7BHZvKgkUvVhrRtf8cxHmQsftMvn1no_le7I78MUbOs_hDHeAIzhZ6XKn1dgfKL7uZakYHWvN28Kj1Le92DFt-59n4xtEkp34Y4LChgss9Po20eS-P-A7-HV2cduYfO2eJ3oRs1qusbrnGhdfjATJ2vi2vhTHLAVRAhX-v5vGxmtT36zTBWZWhJH0QdJ9krfxmESm_Telhu0rgfOuJGrHx_0MNkowHAd9yuuu2O1F6SqgkuGpjgzBR-rXlHXUeWs1t64ghoHdAFEjVt3I4Trls29TRYq_A2GE.9miLx2e13luPGJbaaLpig6N-IWtGeBqQ_XdV27VWnIw
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Phoenix Suns vs Philadelphia 76ers - SERVER 1
-#EXTVLCOPT:http-referrer=https://player.on7z.com/
-https://live.vivo155.com/live/hd-en-2-3931916.m3u8?txSecret=48c6b7faf5094038d1a819011ddd7e27&txTime=6B35C786
+https://live.vivo155.com/live/hd-en-2-3931914.m3u8?txSecret=2814573c9d88c328ca138c635c63bb56&txTime=6B35D372
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Chicago Bulls vs Boston Celtics - Live TV Live
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=GEZhu9KSPtZeJShaDEgHO5z4pLr5snO4GBLN9_pDraRUDzvtC2w3W_M-azDk5A0VCfbEOjABX6LaLxwdJ_k6oaVOeaRQaJOMBrnnni-8LHnbuqLg5Ha6Xg4dB9qNETvdcFl0TiVblM5Fut94rkr_vsyoZLstfxNmYGDyiG4sCTVyUBCSDKb0jzZWZrJ4h77mFk0_tKsm7ZP6MRcURkaCw9aFhOCmv54xTpPPM24WlQ6-iluhTpOJLRYSbr6eF_m4plb7YFx-QvQA_M2-RzpkZoCRj_rzHgxgGpyVIHehZ6S_k5btTwGWJ_9Mrg-rUriq2x6qH8juDY16XPBVrFs9MgCeFkXoKRn359Sv5tPo7--lPcR36K8ySiCSDjZKm4OXFRyRGMAA-5GwCfh2Bw0dkQ.2VIHBjGZxbtCtbJuKmKhdSF-QbA-RXdLLFE8yflXnZU
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=a0jYvhY-PaTvcsh5Jt0xw1yNwWMCuGh8LDaTjxLOskkAyXSTTp0MaqOzuaSR7xKWcpARGlNXGgXGTL55sTgU0pTExDyYTfA5K4FFLFmN_X1h0eN1wvc8tVG24IOGdDK3pfvVwnh9_EBZ7thiDX_6L_aIW0mqdzV6W3Wn0UH5EdN7pXnv78SR7N0Z-_gXQX7OCbqxCyUla2blPAi0Mp8VNfxBMUHC711axqcJda-ZpTsxteyxQnFbdLRNfs0_gfHqgLgioRqrrh18alg2O6uoM8x3b0UPw62CM2pYXB-FthQ9oQyBKpb_D4ZB_uJ33dvnOL-5bYEAGNTSxWZXcoWIRMn2Kt4gKuqRXLfoYImK8K3_4tcjUqgieGYlfg1WVJXepbYStapcMNLAvvPvuxd2dw.j_SJdycZUC-qoiSwBPb-K6cvqDWJszHBYUP2QDayxJw
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Chicago Bulls vs Boston Celtics - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -76,7 +60,7 @@ https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=30000017986
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Chicago Bulls vs Boston Celtics - SERVER 1
 #EXTVLCOPT:http-referrer=https://player.on7z.com/
-https://live.vivo155.com/live/hd-en-2-3931915.m3u8?txSecret=5b75f4be0a5e490096164753d71d83cc&txTime=6B35C53E
+https://live.vivo155.com/live/hd-en-2-3931915.m3u8?txSecret=6817a1c3642a8bc75e6f15c86f20fbf2&txTime=6B35D372
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 New York Islanders vs Washington Capitals - SKY SPORTS MIX
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -94,18 +78,37 @@ https://chatgpt.hereisman.net/playlist/63708/load-playlist-multi?&.m3u8
 #EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
 https://pl.playlist6.space/playlist/63708/simplefuturetower92/caxi
 
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Utah Jazz vs New York Knicks - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false
+https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001798660920-0-0-75bfbdf0713b009770e8e8635bfac74e
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Utah Jazz vs New York Knicks - SERVER 1
+#EXTVLCOPT:http-referrer=https://player.on7z.com/
+https://live.vivo155.com/live/hd-en-2-3931917.m3u8?txSecret=37fe8441bbd8fbde16c74cf1669978aa&txTime=6B35C786
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Phoenix Suns vs Philadelphia 76ers - SERVER 1
+#EXTVLCOPT:http-referrer=https://player.on7z.com/
+https://live.vivo155.com/live/hd-en-2-3931916.m3u8?txSecret=48c6b7faf5094038d1a819011ddd7e27&txTime=6B35C786
+
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Boston Bruins vs Edmonton Oilers - PREMIER SPORTS - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Detroit Pistons vs New Orleans Pelicans - Live TV Live
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=rnokwzxuEA3pOk3yMmpt-2jE7DRUclellhPTXoQzs8xhv_sJWmIxYY606NeFw_IDiSmQN55SoyxZi0Qs5DhAEaWA3os4EIXUGU_JyvuB6aU-5u_LVL1_IYAbOwK5CYauLzV6dBYrHv9dEveuKNyavIei5Mxpt5AeOvyIu8XBsV-uNsZ5Jb2FbhP53OtrIErtyKv4gLibY3J8WabWpwpK4WMh1gqVqQVT-2qXIhll34gWb20Os3IPQM8HrdBtlqkiwdQsnIm3YsyNq8ehQof-3JuS8wvhseYnEMnz6yceb2iJPiQ9eklVllt5d0ipDjUUZfb_9vaA1J9mKNvxC-RLXR3-SJdIrl5EhTyA45kaq8HASIoENL45mRPm1EmRlk3vBR1OS7hzFttwuxg4P2iNPA.npiUWA5kNinFBJatB-HSEci4lBL5Zb9fkG2MQeAN-QU
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=_TvPicuTjeDo24FCdiGWjYVdAKkPvxcCxuinhr7Alm7sBJesNiHSgnqfGaYcHCW50E2vWO6hTJeKFHcPEYJwdwwOc7vYhRwjtexGwcmksb1dUSM6mIrownszySRmXClpAY27ARSNp0RJR9w2W7QGdY_vkyHrHa4SKJzZqfGc72SrDjsxNAhH_zxB8g9O5nVJ9SfRiMR-mi5yNcNVIpX9cRLZWt5c00xdJltxAl4oXduEiImsUznmJPiQuT2aUpR72lpr3Udzl-HEhWhPiUPtn5p14DvkOea_OZBdPaXpfcmnUex7hcKcYIn8WKnZF1Rsssd9lKjVWQTpCRDxHRVDe9Ehx7EL8qc-nJVfkxQ_2RbjYEahK9aXuNj0sHTRZPmwHk14InEkUCU62IpB3pZfNg.XwFLFRY5p02yJwADJN-zOftUQJSeZlANQnMFZR4kx_Q
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Detroit Pistons vs New Orleans Pelicans - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel29/off-tvc?is_off_add=false
 https://live1080.nyxelledgepipeline.com/live/channel29.flv
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Florida Panthers vs Buffalo Sabres - Live TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
+https://live-ng.kinescopecdn.net/363e7f8d-c91f-415e-acd7-ff3a44711f8b/master.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",🔥 Germany U20 vs Slovakia U20 - TSN SPORTS 5 AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -117,12 +120,7 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1
 https://streamer.st/embed/nhl/2026-12-30/sea-van
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 Utah Utes vs Miami Hurricanes - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=aLoM1GgsdCLUlEWVVTflghe60mcU9QPfGfiOSCCuAaLZ5I7KYS2daCIANebQ8ZgWV4V8IjvTBLZbanQjLlSbvbBMe0lOc-K5LK9Y8aytb0rzv-CbMHc4jLq5jWdEHoSLsnG6PQF0tsm2fXLdJZH-M0bHrdxbh84Xrbr6CmEnQKNIxnBOgxD-x2zUwxkEfZunn_zUhy3dPwWEQjyl-yaRufAQ985o9_8iEB9CcMYHei0Z9EQfANNNVkkf_K-luRItlYNvbxU-OzMrpstAdt10B5-XXvVfIAaIB7eN89s11-qI9gElBE0t45QvPJNTpxf0Fblb8wzvgX5VHJnALoWSQJWQkCzxSlN5k9GVl6mq5IU.HyvJjOGwEnWGGWlbkjSUkEnlGfT5Xd2ZVqu_qrX9k9A
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Florida Panthers vs Buffalo Sabres - LOW QUALITY
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-https://live-ng.kinescopecdn.net/363e7f8d-c91f-415e-acd7-ff3a44711f8b/master.m3u8
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=MXrgrohXJGpwtesl1QsYiDr0UBIm9-hEDC8HXnTnesWsJ7h2ARvhJ8S1wo2pgYRxSqVGRYSjhXKpByS5Wuqur8_Yqh_X1H_sNG1_W6cSyW6s_NIKQwzxvD8v5xDir2nM6xw63gtCoqp7JGKLEcY106lQ3rdai7eVmUHWvZgA1swufDbe9zaLT3wXiobRGXyQ_5iv5q_e6d-gVYnLMsr8pjTwaRvs1BER-XtNUlcNPyzJShBn6WvtBEFU4HfT2dt1Qr2FbAbPtfTBC7nBeZt4u5f8UdgsRsIYpfZL96EPe7Th4PDw-8aXSV5YDXxNl3nKXf1v4MDXA2DP3MIhgHenrQQfuPMSeLupBgvGR6SEKzI.Bzj4GCYWtf6y3tbfylldtOH_UuIbv1hCRB3OiAGm8I0
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/AEW%20vs%20AEW.jpg" group-title="Sports Live", AEW vs AEW - TSN SPORTS FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
