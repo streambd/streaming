@@ -1,9 +1,30 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-31 17:00:58 UTC
+# Auto-Updated via Actions at: 2026-12-31 17:05:24 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",🔥 Al-Ittihad vs Al-Taawoun - FOX Deportes
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",🔥 Al-Ittihad vs Al-Taawoun - FOX SOCCER+ HD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=f8fdf8031d531408db74b2d53586a6c6:a096cfe8d70581cbd649a0fb9e5c6c9f
+https://vi-cache02.atnicdn.com/live/edsche/fox_soccer_plus_hd/dash/fox_soccer_plus_hd.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",🔥 Al-Ittihad vs Al-Taawoun - TAPMAD - AQ
+https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",🔥 Al-Ittihad vs Al-Taawoun - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel18/off-tvc?is_off_add=false
+https://live1080.nyxelledgepipeline.com/live/channel18.flv
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",🔥 Al-Ittihad vs Al-Taawoun - SD STREAM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=f-Prth_A6-lSoPGvAtBX9AtVYwpu__CewDaDgCwP427857l15UGcdl-yec8ep2_9MoGaBu2jvcfGhZSS4Uk_zkfpU_e_9f7v3KiHwj9_0-0vcdCFV6OB8_8yRBOxxw69LVB-CYf6wZmR97zwYIGi6xMttXYBLtX9-aQg8tqCpoA0_pW4tOpvWYqKQgl0JgTQWg23cS7FVE0b4RYUmj00zHhEQfBaNpsM-3dbH18qADKmyPJ027kZSKWz53aS_rAZ_KKe172O4qy2AjalpFSrfyZU-frZaoOsjilHUxxCkpbSNhKwDDUQHHw83DluA6mVLQPN2txlGXmi0Fn-XK8IMdm-TkvkS58hOpXac45P-5TdVAxajOeJ2xrZDhaKpy7N3xAkJmKw7XT_zgCF5aqWMw.jZpqZSRNYB4CxdPSHkKJk40PwOuqcmb5v1J3U6ZuebU
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",🔥 Al-Kholood vs Al-Hazem - HD SERVER
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
@@ -13,11 +34,6 @@ https://live1080.nyxelledgepipeline.com/live/channel2.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://gavang33.live
 https://live2.zktsva.app/live/304565.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",🔥 Al-Ittihad vs Al-Taawoun - FOX Deportes
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://iili.io/CjUgT6G.th.jpg",T Sports
 https://tvsen5.aynaott.com/TndtrtnuAfsdg/tracks-v1a1/mono.ts.m3u8
