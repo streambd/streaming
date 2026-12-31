@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-31 19:15:33 UTC
+# Auto-Updated via Actions at: 2026-12-31 19:20:28 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -81,7 +81,7 @@ https://live1080.nyxelledgepipeline.com/live/channel25.flv
 https://chatgpt.hereisman.net/playlist/63753/load-playlist-multi?&.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Charlotte Hornets vs San Antonio Spurs - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=fvG7mPGVT77VJ5PsXQvvwtacF10JfpM244FcmGGIEjxPgv-rmus6UNA7UAcCy1VePSbWQWsVLnbt9tAGUAX8e-IKXL5zSYA96gBUzkv70QReRCZazBElWiAc6e1Z0VkF0jATmNFfAZCwAZ2hign_0c-C-klvcEpk7uhS6l-1o-Va-YawtvlYVGSkTEG5fWwJxiyh1BELEGIocVyif7lFvK65cMCYoM1gpBm2Gyfz3H9H5l8Ff6PUM3-0-w4PE7KkzYlSobmnheITgPwD2ePq9QVz0YkABEI1Jah1qvHEJR2BcOg70FZplbBbObIJmsIvnRrsx3DuhkUaCb0tDVVSx66AqYsQLXXz6Rue0zEhG8g4z9AN8IOFAzkkHMHE7ceDW_VNGqAlimusLlC102Fe_g.8PglHG2d9oXCzguZQDOn2CkLkoOW-2X_MAlJmObIzHs
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=BwhUa_PBpnUZLOBmDfvYyF8wkv5SuN8kYZs3iHYQjZ4e3Of8QbpPUVEmENoeYLmPLJHuxv3HGz8YQokEIUO0oYC8NWOc_QHCnIgVmWGJG0fSjyUdMaJKcK1b36m-5go2poVhDbh2Dgu63EViKTVjWOmhsuaRkW9c1KBneWjOpLIsTGW7vQJHInFap7h1uDyQCHsGF-a87mbzirbyVqE1OxWaFNvPOpSbguhvhAW3O6XZThIFwBdMIgY6WgzddedvQLx_1-dPRb-p0AWeOzm6UkM0zEvHwfwKvCiGMOFvBNnmEyOdjIFpLk2oQe6bLZTijM2ObbQmOfKqALOIDfhwmsHGceXbaevVRxciTkVttbaoSY8qTkJmWZdzKKGLagtQ7RZWwmynX6-F1M4JLY2vOA.jVRNb6LNObRjuU1UwQ0c01a6C1jJwMGxgQyM1S6X7UY
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Charlotte Hornets vs San Antonio Spurs - HD QUALITY
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
@@ -109,32 +109,6 @@ https://chatgpt.hereisman.net/playlist/63762/load-playlist
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Ottawa Senators vs Pittsburgh Penguins - SERVER 1 HD
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net
 https://chatgpt.hereisman.net/playlist/63762/load-playlist-multi?&.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",🔥 Al-Ittihad vs Al-Taawoun - DAZN SPORTS - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=ebba618c9afd4dc7939ea1e010f7e30a:a9dc79b0fa8a78b826796c59b3532159
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/txeqcabf8x/out/v1/92e464b8d85f4909a0fb036b4d6f09b1/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",🔥 Al-Ittihad vs Al-Taawoun - FOX Deportes
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",🔥 Al-Ittihad vs Al-Taawoun - FOX SOCCER+ HD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=f8fdf8031d531408db74b2d53586a6c6:a096cfe8d70581cbd649a0fb9e5c6c9f
-https://vi-cache02.atnicdn.com/live/edsche/fox_soccer_plus_hd/dash/fox_soccer_plus_hd.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",🔥 Al-Ittihad vs Al-Taawoun - TAPMAD - AQ
-https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",🔥 Al-Ittihad vs Al-Taawoun - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel18/off-tvc?is_off_add=false
-https://live1080.nyxelledgepipeline.com/live/channel18.flv
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",🔥 Al-Ittihad vs Al-Taawoun - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=7Wtc34meTFKpySHdViqcULzNi4xkXy_Pmp-tMsTO25EyUckK5pZuaTyxFjCAryAjbqYBSBZbT_EKgq9ajhOXpfonnibvFc5rImYcrBzJx2Gk2sHT4WTcd4ijtE_zipSpuFS0D0IV9Z9nD2MNcSYUN2cGq631yyLfRNPDeqkhD8Ad3IpEm9GER9ITiBaJ0KmrXjHs4z9jq_mLI8o6pCeKCsXgiglqprPlzL1C5eZD8-R0paAmVn5aPo36QNFm-g54um_jMhgUkY1PSpzvN6pq1NGklcODiAFl0AmqKISZ7c6XbQmR1CewJkh5n03JzlwjUZAvWg_i9nL5AIGNAJ_OCwAe3duL5X_MgdZ2Zndmhv1BryZ-APyY9y6OpAz8clNMxGjxrFEsyXSae09yuqcCXw.ZLrq5_ApWP6ViDoEtAyj_0wvTCKdMt0J-RDk0vy9uCU
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Columbus Blue Jackets vs Washington Capitals - SPORTCAST - AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
@@ -165,7 +139,7 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",🔥 Latvia U20 vs Switzerland U20 - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=lfRJZX80TcFPK3uitcsCmGGEiEZQAqiIwY0SObhy7k1Z7L-8_JlaMG1b9Ixs3NzbE0_FobA4zwKMMZhKdbZsZrEXgKmyuXvTOSDdcNsmPUEko9aLdsQls73YY3C-pSatGivGhMj-snysahyyjmCXcVURTqI5C09_V1ioECtSw8M695MS3SVEF3spJcC2Gcjdl-aHEYmdKZGns0rDx0rI7ro_MpBCaSGotp6LbqB7EzfPPGFpyFnp-7_QDgJwWCPXNhjGrj7UQYksVE4_wQa-iSRsqulUosLDroup-H16tjloQtp7AI4wxjAOxe49BwZPbY3KsL_T4raqlnWMBr0gUv0q5_xI9csaJxa-eGLuyXuGfyFe7nCoF5shztYdPBUHd5rL63Q-ZXUCzBkZSlzLXw.HfpIkXM_PEpk_-AZ9jIl0XP2yKj9Tn6amztjPryCkdc
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=lxD1_SeOKRm8MiSAjkrX7vbfSrOYfOcKXu91hgiKmeDELI0NgwY1MOpiCLc_EEYbZ9-dGthZnD-S3UlsnsFulFK78trjt1sOK8PPjzpsS4anhHbTBaG3PDnklItRgMxwTVzpLPl4Bj5IF3TcJnLxRfC6L8DhWXsdfiWKye3FldTxsK_8P5hL0j2zba2GIcvFsRfiBsTWPCjmYUraKQwuq09E5weqZQeMssNgxE6QzbTt6hQxGimRE5ev4f_-NhK_uWGV54fNBAkVNDC_OOr_GUJUq7rwyDfJslOOs0wfjTc9jDYJTsSY3GeuB_4Ro9gBmbFcb5Ia5KfIJ2QNOKzvbO6JwzfRWjcpIgNB1Fd5Q-5zDtB2ViW_jF9QbAl7-l6KxfklQZ0tBlfhZgiEWqIHIw.ehKjZXbu4CkbOL55Jt4D9jIOMblbirCKrzH3hi7g_Ec
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",🔥 Latvia U20 vs Switzerland U20 - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
@@ -354,9 +328,6 @@ https://viralclub.top/upcoming.m3u8
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",⏳ Stade Brestois vs Olympique de Marseille [Ligue 1] (02 Jan 2027 - 10:00 PM BD)
 https://viralclub.top/upcoming.m3u8
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",⏳ Stade Brestois vs Olympique de Marseille [Ligue 1] (02 Jan 2027 - 10:00 PM BD)
-https://viralclub.top/upcoming.m3u8
-
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",⏳ AS Roma vs Frosinone [Serie A] (02 Jan 2027 - 11:00 PM BD)
 https://viralclub.top/upcoming.m3u8
 
@@ -373,21 +344,6 @@ https://viralclub.top/upcoming.m3u8
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",⏳ AS Monaco vs OGC Nice [Ligue 1] (03 Jan 2027 - 02:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",⏳ Lorient vs AJ Auxerre [Ligue 1] (03 Jan 2027 - 02:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",⏳ Troyes vs Stade Rennais [Ligue 1] (03 Jan 2027 - 02:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",⏳ Toulouse vs Angers [Ligue 1] (03 Jan 2027 - 02:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",⏳ AS Monaco vs OGC Nice [Ligue 1] (03 Jan 2027 - 02:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",⏳ Lorient vs AJ Auxerre [Ligue 1] (03 Jan 2027 - 02:00 AM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/34/image/dark",⏳ Troyes vs Stade Rennais [Ligue 1] (03 Jan 2027 - 02:00 AM BD)
