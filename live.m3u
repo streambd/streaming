@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2026-12-31 11:00:34 UTC
+# Auto-Updated via Actions at: 2026-12-31 11:05:22 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -32,13 +32,23 @@ https://live.msnetworks.net/ten-sports/master.m3u8
 https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Adelaide Strikers vs Melbourne Stars - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=_QvmfaopcjaerTkXZ5YfQK3S0VTi_jzoHfk5jBYoey1-W4A2_TW7icmMBzt_Ok6o-v8YQlV7mvWe3IGhyp6AgcEK_FN4Z412IA2TCTZkrFGV4YnOfeOPW9KLyxzUsOsadkgFdbCJ_QGHMGem5xvYVITBtPmt3j8IFibjdijoj79wL-gHAEYN8G5JuQWY6e6zYk2RHPQq0pqqcJ7_nIQnfCm9-henHSXVygvulCv-CVXGU0Z3OwthtP8oXDd4aNYvQhdah3sccuGNxj8zBYFtepo1pJ6IhYWmKGmNzBVniV8OJPLZDj8LjRIT3U4WUF2XuMpN118x8_PzRqdTP_aAMKQsCS5mUcwEclZN7j_EFNPpCBXA6Vv6IQI9RerxAHGHAdw9Ei_Wx8LoG_Wh-zVIrw.-QBN7VVNWMxaP6MZpcgGpuBdZop16nHGi86ZZkOWnJw
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=yPvjDqCsVKHWocZytpGnW-J8tQY0MKR7trhyn7WxSnkhGzYHDJ63kaVLL_VE2tZR3rAUN78cUZUJZa6iR7L7Not5SZu2jHn6BeKQHlFJb-P-mt4ji-mBFpOd4V0QH2uYjcrTjfdXSbPUHH9ozlV8YFyy4h5Zete06UhSUO-l7Z1vRq_dOqk14QeSSRCNvvOZyTdiB64zH7sD0DvdFAjFi48jULlz6xdrC1LJJcMb8oelmiGfK9Qu9we4DFLRWGpes-UpEqoa8yU7ta5_EX_t9Jstd6kv4YX6T98Mq35yWI0tkr0PzNcWA9RhzVjMmxLtgNmuKuZstNG91x6rU7TSN5jn2GliEal6-BkPSFrCmnfZVbwBrZ0P7pTqiia25xEZqqlZ7oDmAVUac-P6CzxJ_Q.MgyudDPKEqMyXjPTCZUKXEQO2nGCgT1hQJY6wQSO8gI
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/336/image/dark",🔥 Felgueiras vs CF Estrela Amadora - Live TV Live
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=CanofEGZdl8DjjYMvr4MZ7B3RrSOxDgXYfQE3On5I1E_jHHNSAoa-XjbglF2jOu4gHbvCCLvacWvpoQXZcSdlVT3OniwWo8hw4mIfUPZ6pIEDg9LEeevc6kTmLyl-EzNvPmxVfcpXJ-Nyp8NkF2HnFZGMA19tyw3J6OR_5oiNY3BfV6kC4gPdJmrRdmCV0NdbbzeIoa4lS0Ja1qa28vfcTeURFKe2qdrhXqvUspyYfRoAsjtVMtTxYYWxa5HnVKDyNs8r6ZESyGocy0SZ3-xcn0WvKhUMXC74VrPDryakIHjBuqPLdsMgZTpNGnJANUnU7jJttqZ8EUdt0Cif_dZhCfFXvuzY0fkYuAK5MMiwIjcYyOuic3rFkkTylObZJ9PrpjBrM1WiisNSH9mIZ-NbA.smFJTm2nT38vv3TG1ra-C5d4PSl6OTp-2YX7I8LVb1I
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/336/image/dark",🔥 Felgueiras vs CF Estrela Amadora - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel16/off-tvc?is_off_add=false
+https://live1080.nyxelledgepipeline.com/live/channel16.flv
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/336/image/dark",🔥 Felgueiras vs CF Estrela Amadora - HD STREAM [BK[
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:http-referrer=https://gavang33.live
+https://live2.zktsva.app/live/303098.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/336/image/dark",🔥 Felgueiras vs CF Estrela Amadora - SD STREAM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=fana_vGHY-ESOlLjP37UTKiy9H9y5vp0xiUrB_emcaVr5yJsEZobuNGwzkqB50LfubXMhooMHr9nbiqku90j_nevprzr3RUF8BV-OaI_1_QHWAXLMVgFqT25h31H5Z_W3pjB4vAlVgVigzoLNyE6z9H8wv_0Wffl8w1WjBNXy9xVRMut3vz0W9NVUxE7IaKeZ4ZhtJNqIcgVDhwVA0OGuVUktNxQmqittqSj-tOAfzgoxu56w0wbJBG6BklRDPXpQ5DOfGHyFR6ABmurMIzVk27ZgERa_gNXsnXJssRElgQbYuYDNCe8BZmOuqDkY6s-e3MJx2jU7gp75aGc2xSudSJCKg55pIZuKxBpQpzBTwQgGoK4vds02pzbhVpZF3WQfFxGAHHzAV_815hedPNSIg.UQuS7ti_AdvoGuEWZJ3csQDz4nv0i4q5Hd62b0iHgUQ
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/336/image/dark",🔥 Felgueiras vs CF Estrela Amadora - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=UVQRpwHqBMGwoOsGbzInBOiJHCKtjdEyLxgTpmWc3BCex_cPSInO6HpRWD_15Vu0WpsHO8vSK5H8F2BTYqhi17MJuAWVPpYptdo23UOwEsqmDIHAILWWumbxqvQXERml2FqaGlj7FX6QcRYMCi15Z7NuvmMJCBg2lrX9N5OP9KGB8RqgURMBOLsfVeypAB6yCT5NOJT9jYRrf417t-3McYIIR1GEUeBfO_2aCgcRJy4G6N1Lsl4mf2Ur8o15CfhFvnaykJJMlHzgguO8Gpufpq7KKKmT4XhlSO74zSRvzLHitOu8f-TUuZ3cvuiKJk1k6Ug5Bzkbo-msIoJ96UamRdJmtvDbFyK1AYDa8lbr43c.KkVvOBz2q5AwmLpUJU_zI4iilzDremCUIiMd0BU-43I
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=ZB_jYfcEtXjGOnxc218GfUzPkhAMQnyu03w6-JMXFssiWgQuJ6RUgBqxI3E6r01tziPRpnREpV2I4qA1by4CFAXagf1ZoYoUcclfLTOaCWt2fICgCmcxo5KxvfubAxpbOWOrcI9d6b4g1ynbhNF-ODtjFbvVncPPVOhpomUyrLEYUdtqyuWfI6CFR-t-KKeU5kN9DyvQ3qHnrXs1q3-qDmkRA8sXU4iI2dwGJqykZfJPb7IBMn9QRtiFx3lUF3R2b2gc1u_52czss-aQNLmOvsWzuk_61Ma6mxnygLdrcih81KJTSRJeQqc_FzhJnafN24xY3ARL3dKRgjx2NF5lNxsxs5VrSlaxdGnOzbEnjzs.j2SyWB7Sxg9IbIDcg1LrvUsPMMtVlgtKs2mdviHNS-4
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/D3%20T20%20vs%20D3%20T20.jpg" group-title="Sports Live", D3 T20 vs D3 T20 - T SPORTS HD
 http://103.209.196.22:84/feed1001/index.m3u8
@@ -150,9 +160,6 @@ https://viralclub.top/upcoming.m3u8
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",⏳ Melbourne Renegades vs Sydney Sixers [Big Bash League] (01 Jan 2027 - 11:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",⏳ Western Sydney Wanderers vs Macarthur FC [A-League Men] (01 Jan 2027 - 02:00 PM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",⏳ Western Sydney Wanderers vs Macarthur FC [A-League Men] (01 Jan 2027 - 02:00 PM BD)
