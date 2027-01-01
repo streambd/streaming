@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2027-01-01 10:05:20 UTC
+# Auto-Updated via Actions at: 2027-01-01 10:10:22 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -45,7 +45,7 @@ https://live.msnetworks.net/ten-sports/master.m3u8
 https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Brisbane Heat vs Hobart Hurricanes - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=WjaaOCYiAe7DswwfOvqDF3DExb-vBK29WVroiDfDLSDWZPiISEXfDXnKgwyRZvN7ORIwyaGt1jqIBAFNwt4Glkj1s3GbI5tnBzKJlhzISqNqMaZsvYUpknS0DlrKX6vPVzBEkohlgG_f6IBTbQkn0v85HasO9LWroz8nfQ29X26KWp9VcD2toiIvqVxqPRljK3vCsYYXC2VzzTNxO_CZFU1vBJTia0uqvldtW4cCFNKy8YZehAxdtsH8i0AVyRnM_819LzuLs4l_g56KL9VFXbybW_zKRCiPk3N4df_JDx-duATJhwsKFgpKn1kkevh_tyYW1bQ2xx0zUgkozvd9dyH_mAX0UrP-Ft6oTJa_zkN3HzHZwAK6UNBSYPvI5OdK4o9Xxl8W7kMscI2KeWsraQ.8TZnrV33xuHXrK_QMnN7VDL99nMHUVI__WOsHq2ETFE
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=YKQYwrvpnNmXylxH00SLXhIE1li8wTvEAbf2LdRCf-yFmOLE_wF61xpdXS9BdETBrHmUd29Au2wYaLJHxx9CqfPipR--wml77-tA-8iliGv2OLHQFhKZze0g4TwyTK4K09QfsaoNeayJhXC70ktdzb7ebXn9tsmsG0OkGfC2raEI-KE5Phv7QuRjhhRXZ5ISYCgmWCT1KYhpDuogn5kKukVTdnfURtaGz4v6WoXSXu1523Pk_tuQbNBJfAVEv4TLruJZ2mLFs2ZhuyLOa8i6rmICKs2sH885ISzZ6RKY4-S9uXkf-7vlOQ_PvKXYeaNcgCduO1w8r9mb4js74-hzMzps70Gqgxyh-r0fzckLqH0ovL0P2ORDtt9gBeRHmmdXjr-yQ1jweiyvVfBuod6_Kg.IYcy5EFCHZBA57_QNifWGBQSgjoYuRLKaU9Mkq1BNPg
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Brisbane Heat vs Hobart Hurricanes - WILLOW
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -884,19 +884,19 @@ https://github.com/Mrbotrx/Mrbotrx/raw/refs/heads/main/IPTV_LINKS_VIDEO.mp4
 # ==========================================
 
 #EXTINF:-1 tvg-id="Pogo.in" tvg-name="Pogo" tvg-logo="https://i.postimg.cc/C1s5Hf5P/20240823_021444.png" tvg-chno="479" group-title="Kids",Pogo
-https://stream.ottplus.live/live/pogo_sd_abr/index.m3u8
+https://drk6xq0vhn.gpcdn.net/hls/pogo_sd.m3u8
 
 #EXTINF:-1 tvg-name="Disney" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Disney_Channel.png" group-title="Kids",Disney
 http://181.119.215.61:8000/play/a0g1/index.m3u8
 
 #EXTINF:-1 tvg-id="DiscoveryKids.in" tvg-name="Discovery Kids" tvg-logo="https://i.postimg.cc/C1s5Hf5P/20240823_021444.png" tvg-chno="480" group-title="Kids",Discovery Kids
-https://stream.ottplus.live/live/discovery_kids_abr/index.m3u8
+http://45.228.234.30:16000/play/a01s/index.m3u8
 
 #EXTINF:-1 tvg-id="ToonGoggles.us" tvg-name="Toon Goggles" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB1900004J9_20240520T214715SQUARE.png" tvg-chno="490" group-title="Kids",Toon Goggles
 https://d1eg24xrsfr6kv.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-b4b1bzxkt1uzo-prod/tg/tg/tg.m3u8
 
 #EXTINF:-1 tvg-id="SonyYay.in" tvg-name="Sony Yay" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SONY_YAY/images/LOGO_HD/image.png" tvg-chno="482" group-title="Kids",Sony Yay
-https://drk6xq0vhn.gpcdn.net/live/sony_yay_abr/index.m3u8
+https://drk6xq0vhn.gpcdn.net/hls/sony_yay_d8vp2xm7qc1nw5z.m3u8
 
 #EXTINF:-1 tvg-name="Mr Bean Animated" group-title="Kids",Mr Bean Animated
 https://amg00627-amg00627c29-rakuten-it-3989.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanitcc-rakutenit/playlist.m3u8
@@ -904,8 +904,8 @@ https://amg00627-amg00627c29-rakuten-it-3989.playouts.now.amagi.tv/playlist/amg0
 #EXTINF:-1 group-title="Kids" tvg-logo="https://iili.io/CjUNsJ1.th.png",Cartoon Network
 https://vodzong.mjunoon.tv:8087/streamtest/cartoon-network-87/playlist.m3u8
 
-#EXTINF:-1 group-title="Kids" tvg-logo="https://iili.io/CjUNsJ1.th.png",Sonic
-http://live.balajibroadband.com:3500/live/290.m3u8
+##EXTINF:-1 group-title="Kids" tvg-logo="https://iili.io/CjUNsJ1.th.png",Sonic
+#http://live.balajibroadband.com:3500/live/290.m3u8
 
-#EXTINF:-1 group-title="Kids" tvg-logo="https://imglink.cc/cdn/cZxNWhHkaZ.jpg",Oggy and the Cockroaches
-https://live20.bozztv.com/giatvplayout7/giatv-210728/tracks-v1a1/mono.ts.m3u8
+##EXTINF:-1 group-title="Kids" tvg-logo="https://imglink.cc/cdn/cZxNWhHkaZ.jpg",Oggy and the Cockroaches
+#https://live20.bozztv.com/giatvplayout7/giatv-210728/tracks-v1a1/mono.ts.m3u8
