@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2027-01-01 13:25:19 UTC
+# Auto-Updated via Actions at: 2027-01-01 13:30:28 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -39,7 +39,7 @@ https://chatgpt.hereisman.net/playlist/63819/load-playlist
 https://live1080.nyxelledgepipeline.com/live/channel15.flv
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",🔥 Millwall vs Wolverhampton - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=gKmfCg_F_5iKu7iDjvUR7HD-XO0I30CalZoBYu57RGWeBeAxcvCCHsWuOfktA8ON47KUluSoaRWlf4vdayzRyyVZnvFf5fttAxgDViNFbMbq_FdrhCNu6cbo-RnhvwZjVyBOO2BFPv0c-9KlBwIzrgbIm1wMAwOebUlRVDl7_dSP_0BY4TRrrjSMLS9Ln5dPCTaiN0KIL0T6Au5ZveCmvpLLCL2JKqY7ybVQqGKob29XDsVQkPis8QTYWUPv0SB78WK2dN2Ec4FM1qQF4I3cLNEmQE97EmF8N0zVfc8lU63vrHLS4WwhuIjce_irjXEUil20r2cF-i_GyuVdr-BMP-sQFBBgKcb_elhUh1zXfmcFlDCqLr8VvWMNeM82Tvs24gmFElgwPMotNn7qRP5RPXefaV7KqXkHzDgq4jHnaes.ON8u6mXsJ-ZoFGMYi2Vzqk4uDB1GknS0oqEwNKD5j8k
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=5-ABw2yVeDioOIxYN2RqqX4_lbQ1ozEzyHd5hEMhTX6hbzugpDiJaqFAaW8PLmLx78YzqJiZdn1wVrMUReUX154I6dQr8v7HH5RnFe7JIP4gedfdPJpuHDty0eoWUeqGwThsd7AodV_m2W-wFOeirUNpQSFvgB2iG0AOZKskakunJC6arvRfD2pflfV9Y7wHv4g-8zCb4OK30Akzv3jQxZp3-OOKwDMh8SdIerL62Fok6HX9gWPaE9zZwsm7jo4TrHRrfNlAD4zerclC02vZuClatnmZlU6OqgJhs59CsUlQh6djvcjuBt22CfDVJuMrtlTRess5NvJT7rkbDX4gsZSavd6RvUtdozZIIHLtjNglbQAvLctkwPV0srjahkN9oKOd2XszteVuM_yqY7uYcUM1w7v40AWK3li9Dx5dVQE.ce-ZxKldus0tOmbBSt9_4ipPa-BUB5McFaYmAdHDdZo
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",🔥 Millwall vs Wolverhampton - SD STREAM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
@@ -56,8 +56,24 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ymojggb3li/
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/19728/image/dark",🔥 United Cup - SONYLIV ENG - AQ
 https://sonyeventsglobal.akamaized.net/hls/live/2120299/Tennis_U0101/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798822858~acl=/*~id=78950476129451525671641463011262~hmac=3d38ceed96780d64e2e26644d8478588f1a00e37158d0fffa82a771ff786f865
 
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/20269/image/dark",🔥 ONE FRIDAY FIGHTS 184 - ONE PPV - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=308006101c8fd0262c0f529319b9c127:37683aadc75b1450efa82d62c647984d
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
+#EXTHTTP:{"Origin": "https://amazon.com"}
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kkfdbi2d1c/out/v1/a5b9b32dafd5499688240287ef8c9b90/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/20269/image/dark",🔥 ONE FRIDAY FIGHTS 184 - ONE FIGHT - AQ
+https://fastly.live.brightcove.com/1870589077269940904/ap-northeast-1/6195549636001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoidTBzYTJxLmVncmVzcy5pdjNqZDgiLCJhY2NvdW50X2lkIjoiNjE5NTU0OTYzNjAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MTk1NTQ5NjM2MDAxIl0sImp0aSI6IjE4NzA1ODkwNzcyNjk5NDA5MDQifQ.lXj1GmSg6qP5Vr089nM3lEvwAspkJUicfhIX0htOsRk/playlist-hls.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/20269/image/dark",🔥 ONE FRIDAY FIGHTS 184 - BEIN SPORTS AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd
+
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",🔥 Abha vs Al-Fateh - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=HtogMetEhQL7YWahGVZSgjIwIY8IxA9GuSHLa-mIjTbQSg2ub_ChgOoSw4FmeUPUSe7b5p6jxrc2z6wjqKdI1Jw8jcZZ-yCZA4aSxXyPkV8vXJNw0F2IIM-5iJUl3NixKMRnZa81yIR0QwBn3aADYUB1mvKCIcRhMeYpJ8CiDe5XBb5M1U_fxBDHQmJ5gruwB2FUtPTihbycflDizDTT5BWchE_6WAPRv1thSW8gn_mKLfmebPMx7ZfXTI-OSSVL62n1fV30ZsxrZZuiALmUrXfmHafury1SiUExU8_rVzGROMIgRyq50940dr4NtaNO4jS9rlfk5Xxw_AklijrM_uGaRhhwRD7OHJC-Ndw0hok1kynen9Xo7tR3uIzaIS1bhFyCaTtyos0SnZ46i_ef_Q.hIt1u8JlyNj6_WeuKsLVHebA12BJVv40sBSjL3JSQUA
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=WTQ-mix5B-6h9Mw1jwyJZgO87WnU-Ld44MZnN45Td6btPgRw74v5QqJYHeyDggzMgP_GC-hYsNQ2EMJnEBTTSyVQr67sy_Eprc6AopqsaDukzuvjzZU2edHQICBgouqDOzPpZ_ibp9-M8LqfH1Ru6xZHsk-wMxWScSlrm7h13Jsrct9Dp7WCD5-LMxDeoTd5KiBB-kkdxwKoq0JqGkfJuWZUDbri2RDUFd9W2KnUOEu6TRLuzNfCooy6VtEF3Sbviiqwfno6EkkSVz897msK4lIAmKoXCJZHoSGKi2yQOiYxSO8rx6aBchrHdsNSsEgyvCD3cz3ii0Rrt3ZqsZMKc3GmAPat0fOuGIekGa_1Mi0lz7wnz-Il7i5FCj6iEjbgvTwAvZjxU2jFRSnazBzLeg.GG0YbFO13u-5d9-GoTZzUNKjdrAW4pGhfJHLVBG5z_8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",🔥 Abha vs Al-Fateh - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -91,9 +107,6 @@ https://bein-esp-xumo.amagi.tv/playlistR720P.m3u8
 # ==========================================
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="",--- UPCOMING MATCHES ---
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/20269/image/dark",⏳ ONE FRIDAY FIGHTS 184 (01 Jan 2027 - 07:30 PM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",⏳ Neom SC vs Al-Ahli [Saudi Pro League] (01 Jan 2027 - 08:00 PM BD)
