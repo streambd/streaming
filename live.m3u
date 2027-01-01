@@ -1,55 +1,9 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2027-01-01 12:05:22 UTC
+# Auto-Updated via Actions at: 2027-01-01 12:10:29 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Brisbane Heat vs Hobart Hurricanes - WILLOW AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=8b54f8d471bb91db806cba9e6605fb57:9e23e4c5909d2b90a1426e984cd4e7fc
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mid2o9mr2e/out/v1/5c000b8c1eac4c9499f1fda7b2d4258c/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Brisbane Heat vs Hobart Hurricanes - KAYO PPV AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=3fde22d2acee6652aa6db76827cb9754:820fe0ab0e825c9478fc783caee46f3e
-https://otte.cache.aiv-cdn.net/iad-nitro/playback/m/cvvfy4sle2/cvvfy4sle2/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Brisbane Heat vs Hobart Hurricanes - WILLOW S2 - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=8b54f8d471bb91db806cba9e6605fb57:9e23e4c5909d2b90a1426e984cd4e7fc
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/mid2o9mr2e/out/v1/5c000b8c1eac4c9499f1fda7b2d4258c/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Brisbane Heat vs Hobart Hurricanes - FANCODE AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Brisbane Heat vs Hobart Hurricanes - TAPMAD - AQ
-https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Brisbane Heat vs Hobart Hurricanes - PTV SPORTS HD
-https://live.msnetworks.net/ptv-sports/master.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Brisbane Heat vs Hobart Hurricanes - SKY SPORT
-https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=7bnkGmSODWhSvD7xUkjZYw&e=2075749396&scheme=https
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Brisbane Heat vs Hobart Hurricanes - EUROSPORT EN AQ
-https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Brisbane Heat vs Hobart Hurricanes - TEN SPORTS HD
-https://live.msnetworks.net/ten-sports/master.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Brisbane Heat vs Hobart Hurricanes - SandBrix - HD
-https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Brisbane Heat vs Hobart Hurricanes - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=LFKvHXogNk-HGRBUfIYNDhc-NnPBuv3ZqaSjUVn3X2xipX-p29iFzcMCrbSujUp7-ov8Bo8N_770CkJU47Ocnx5q2MTH7r5Nlmml1hrA1nF3jmoryB0soo9e_RCb06SLO91kBXTS8RhmHZ3fBbIpCsozUzRGrjZArfFHjgFkayMTUUSknKD_Aw-Cwc2OybgCcIn8VbF2gz4yK7NYdQCFG5ifUnYMsL97k4dEXfhtwnxWoD3iXbXdP2w8FVEY29Umw62pAK04S0csFfhlVxt80IvMWXEmVNMI0Rod-JJ3-g4vTJjcopKV6wKmZCw8rWO0JP1K2yNQhpYvHVEiApNnP8XpNK8Vi61dOf0s0_pKEmGKKr08lCsqm0oVqmkweRT3c7ws9Vi19b031Bxq3cKVng.RUvc38854lycOmLVRO_l5i-K1ycMmWMhqEENj0UVaIU
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Brisbane Heat vs Hobart Hurricanes - WILLOW
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=8b54f8d471bb91db806cba9e6605fb57:9e23e4c5909d2b90a1426e984cd4e7fc
-https://a201aivottlinear-a.akamaihd.net/OTTB/pdx-nitro/live/clients/dash/enc/mid2o9mr2e/out/v1/5c000b8c1eac4c9499f1fda7b2d4258c/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/19728/image/dark",🔥 United Cup - SKY TENNIS AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -154,22 +108,10 @@ https://viralclub.top/upcoming.m3u8
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",⏳ Nashville Predators vs Florida Panthers [NHL] (02 Jan 2027 - 01:00 AM BD)
 https://viralclub.top/upcoming.m3u8
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",⏳ Nashville Predators vs Florida Panthers [NHL] (02 Jan 2027 - 01:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",⏳ Leeds United vs Everton [Premier League] (02 Jan 2027 - 02:00 AM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",⏳ Chicago Blackhawks vs Boston Bruins [NHL] (02 Jan 2027 - 02:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",⏳ Chicago Blackhawks vs Boston Bruins [NHL] (02 Jan 2027 - 02:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",⏳ San Jose Sharks vs Philadelphia Flyers [NHL] (02 Jan 2027 - 03:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",⏳ Anaheim Ducks vs New Jersey Devils [NHL] (02 Jan 2027 - 03:00 AM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",⏳ San Jose Sharks vs Philadelphia Flyers [NHL] (02 Jan 2027 - 03:00 AM BD)
@@ -182,9 +124,6 @@ https://viralclub.top/upcoming.m3u8
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",⏳ Washington Wizards vs San Antonio Spurs [NBA] (02 Jan 2027 - 04:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",⏳ Pittsburgh Penguins vs Minnesota Wild [NHL] (02 Jan 2027 - 05:00 AM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",⏳ Pittsburgh Penguins vs Minnesota Wild [NHL] (02 Jan 2027 - 05:00 AM BD)
@@ -212,6 +151,9 @@ https://viralclub.top/upcoming.m3u8
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",⏳ Wellington Phoenix vs Newcastle Jets [A-League Men] (02 Jan 2027 - 10:00 AM BD)
+https://viralclub.top/upcoming.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",⏳ Sydney Thunder vs Perth Scorchers [Big Bash League] (02 Jan 2027 - 02:15 PM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",⏳ Cagliari vs Genoa [Serie A] (02 Jan 2027 - 05:30 PM BD)
