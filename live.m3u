@@ -1,58 +1,9 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2027-01-01 22:15:22 UTC
+# Auto-Updated via Actions at: 2027-01-01 22:20:25 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Leeds United vs Everton - FUBO SPORTS FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Leeds United vs Everton - SKY SPORTS (DE/EN)
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Leeds United vs Everton - USA NETWORK HD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=2528301d406f268338c28689c988c81a:e99eef5ed70837235073405367690635
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://vi-cache02.atnicdn.com/live/edsche/usa_hd/dash/usa_hd.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Leeds United vs Everton - SKY TOP EVENT
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Leeds United vs Everton - SKY SPORTS EPL
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
-https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=Dxx13S3dlOjavbRFqRtQ6g&e=2075285630&scheme=
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Leeds United vs Everton - STAN SPORTS AQ (AUS)
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1d0bb1e36c033b4482346548985ddd6c:11859f485dbfde528ec353038e4064d9
-https://fastlylive.stan.video/out/v1/live/live-8669569B/CENCxHD/timeline.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Leeds United vs Everton - FUBO TV HD
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
-https://chatgpt.hereisman.net/playlist/63837/load-playlist-multi?.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Leeds United vs Everton - HD QUALITY
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
-https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558763_gqzm.m3u8?auth_key=1798836511-0-0-f02339b74903f9f826db4d0f7b2a6ac5&token=65638e497cabc39d&device=4&platform=rrty
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Leeds United vs Everton - BeIN Arabic HD
-https://education.wanzday.store/educations2/index.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Leeds United vs Everton - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=kM6AI2nGFbZGvtYr-gYUL72jTrN5WEnbMyPeo0L4a4G7pC0MMIOVoLcLxpgsPe5IgMc_pc91HV5gu02B7k2dP_rAVONtE8bWM8wO5AWbgVhoTIS4AB3kWlozC05Ek0NfbdHOPzBEtqTLbjKDOVQ1wuhxXabnczjQt16da5uFCzMezjqZxc1yA-KMvN4Fgzn5XscSEo32R1pxzo1rC3QM57QWtY-l4e_nMfRGSpmqY0HPkdfpQOICZzB0gQB_EqcNPSjzcZQZUswRdJp2rQ-9jSnHTARWUyhd-Df7pcSzrGnyhjLxDDz4bq4iVnWGd7NbLPEbofKncJJl8rg9Lu93X5GtcLizeGwDnp4KHAWA5M6qlAnlZWDgWRhB-kDA0_Ntqq0skQgkBN1qhkGl9WfLCQ.sg96FKSHilC7jI1LwV-aEOth3NmtU00EfswopRDlJBc
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Chicago Blackhawks vs Boston Bruins - Live TV Live
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net
@@ -91,7 +42,7 @@ https://live1080.nyxelledgepipeline.com/live/channel27.flv
 https://live2.vortexstreamnodecdn.com/livecdn/channel-27.flv?auth_key=3000001798829833-0-0-c8d19dd899be3a20ab3b1d21b643e2ef
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Washington Wizards vs San Antonio Spurs - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=Sk72wotkIei1IZkK-E374Jpn54LTABce-iqlf4rZsyA8HUiYNqJYFyg6KtuD0CrPkXps--nPGDQ3aYWt3L18nVI_sOquczjDTezgVFf2i4CnEol-NaQevUPipCyKyTKjxrslSJJUmCx7x1LwEdMsv-iRXzUGALcS0fhQAR9iYop0R17o0wpIvEQPg_FL-4chHozndvRseIfyf9nNocOuJJeGDgiziEltNtqgopqjt23TKA8AHVHrSmxaXmaMLHUASZrwPTjR4fWyRPBFG7Sf-ymBeBM7D3Xbe7WIilqci8RPAX6InK9XX2o2ihQb7pRidCXGn9uk_AIIct-UUa90kWbWzcUg_httck0djjj8ZA42RG4Qp6QLjNa98g3HdzKcW5wZCN-nBgmTm2jx_1yCRw.EZ5QMw83k6RRTdBLPYtlDzZZUqOuhprZfItMA1eTGn4
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=I2MncJkrs5Z-PUN-MQ4ZbQUFDuNeHgiuR_T3r_KhpYjZtrAKGBf1NXU4sZePXJ2rgxVw-OPQM8hjpVLIImBleriTJubi1Oz5GbUQhK-eeMKiVZsUHNEH5nYEdCZjqo9CoDNt-t7lUtl6ctHYbUIBvI7EN4e3oRWwtsq9c8cav2_7sOFwtu3S7fkJO1tSiK-6xwz1vks4xW6WTBtXhC9b1QwhA6-SfIUUEe6e_gSN3qJusoJu1gyfkU1ZMeOzrElF5FKoPyejx9gARioT_9TCowgE_x5VA7rgHNJRkIM5IVcbQZ2U6VBXX3JoGhQfoc9iy65ZyM7LgU9RIoo95ltX62fZsKiRT0PCAfb6_L6w-ZyKfVv4jCmCUejzNlFt6pa2D0IQQlMSxrivxruMldGMgA.R-7oyy6JhzprvciY8W9HznOPCJf2ddVcdcxPm1-_BTg
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Washington Wizards vs San Antonio Spurs - SERVER 1
 #EXTVLCOPT:http-referrer=https://player.on7z.com/
