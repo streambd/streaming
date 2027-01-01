@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2027-01-01 22:55:36 UTC
+# Auto-Updated via Actions at: 2027-01-01 23:00:37 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -42,7 +42,7 @@ https://live1080.nyxelledgepipeline.com/live/channel27.flv
 https://live2.vortexstreamnodecdn.com/livecdn/channel-27.flv?auth_key=3000001798829833-0-0-c8d19dd899be3a20ab3b1d21b643e2ef
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Washington Wizards vs San Antonio Spurs - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=nZFYT__CwhaCPQ_qK81VqqO6nT0Vp2cdX2HY08mKR2nPfyO5fMSGZzOY5mLjVnIjgVf_l_oIoDlGFgkjyKuJWoqrVGWiqG1nMs6l0vyblRenzReLUBeRafObVAUoolsPICW7uU8T90yFNoiiLsCV_AF88C1A3s-uFGFkxROPHSEIXh5HcKbcPLonzMGo17mgiD17jbDKN-y9wtrAfcIIBZ4Sq-MJaOrlpq7FEQ5K0TKISJALTKM3LDiM91VTVb3adHGjZZ14x5fJAXivTwXWQ7t40GOFm09JTbf6dALQTVKf4-_yigc9D64gRpl_Jmu4NvY2ftIIf4vPkYkPjVMGe-cwLsb4NeYulAkFRR9UPTdC1aa7wwEI0fqC-m74UsEMHjiLnMtzJ7J5196_02uD7g.XgumK3WJLO58TmQxBbV1qJFYC5knU5zO_PpuwhV_w8E
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=NaLuyCW20GWcmFl1u-GpAtC4pBsFdopPMFR1oiyos5y5weXjxhA9OWoSGfHKu729wTJFZ1rC1e_hTUTQR9CAl5aTwpRiTtjwlebr8rONpZgnZdHm6g2rufL-5t-vYIySblfHnXsHZD8NVWUj6Y605tv6c15O5RU_Y2PPjMpxYfunUpnwD0Eop79ND5a2MHiM7Rbg25vSiZKBrXtqkjMS6Imfr_YTnF81CQwuPJW4PZqJl9Mmmb_16HDjMFPDHJBnyYKnAX9z1cjXzVOcAbLUgq39WGA98Uyoi7GKTjH9QQgG-VRzvnOFXnUweMfxwMci_N72ReipLK6mmB17S_XKNZ8Tq5ilJ8TNLltndMJjAaRBqt3CZYyk4-T1kSYfEJWMt5eAP1Lc29e79DrI30xS4g.uMdMzvMtEm02GSQUyiFW9jBIrohjuVmZJo7DdjacUCA
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Washington Wizards vs San Antonio Spurs - SERVER 1
 #EXTVLCOPT:http-referrer=https://player.on7z.com/
@@ -77,6 +77,18 @@ https://chatgpt.hereisman.net/playlist/63843/load-playlist-multi?&.m3u8
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTHTTP:{"Origin": "http://www.fawanews.sc"}
 https://live-ng.kinescopecdn.net/e96e2f7c-358c-4f09-b3e8-7ab4d01aaab2/master.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Pittsburgh Penguins vs Minnesota Wild - PREMIER SPORTS FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Pittsburgh Penguins vs Minnesota Wild - SPORTCAST - AQ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
+https://live-ng.kinescopecdn.net/928b6ceb-8c3b-44bb-ad59-0f207c9f7101/master.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 Georgia Bulldogs vs Brigham Young Cougars - TSN SPORTS FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -113,9 +125,6 @@ https://bein-esp-xumo.amagi.tv/playlistR720P.m3u8
 # ==========================================
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="",--- UPCOMING MATCHES ---
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",⏳ Pittsburgh Penguins vs Minnesota Wild [NHL] (02 Jan 2027 - 05:00 AM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",⏳ Toronto Raptors vs Los Angeles Clippers [NBA] (02 Jan 2027 - 06:30 AM BD)
