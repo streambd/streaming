@@ -1,29 +1,9 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2027-01-01 23:00:37 UTC
+# Auto-Updated via Actions at: 2027-01-01 23:05:22 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Chicago Blackhawks vs Boston Bruins - Live TV Live
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
-https://chatgpt.hereisman.net/playlist/63836/load-playlist-multi?&.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Chicago Blackhawks vs Boston Bruins - SPORTCAST - AQ
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
-https://live-ng.kinescopecdn.net/9fe31e43-d3b0-493f-bc79-2ff634ba78ef/master.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Chicago Blackhawks vs Boston Bruins - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
-#EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
-https://chatgpt.hereisman.net/playlist/63835/load-playlist
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Chicago Blackhawks vs Boston Bruins - SERVER 2 HD
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
-https://chatgpt.hereisman.net/playlist/63835/load-playlist-multi?&.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Washington Wizards vs San Antonio Spurs - SPORTCAST - AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
@@ -42,7 +22,7 @@ https://live1080.nyxelledgepipeline.com/live/channel27.flv
 https://live2.vortexstreamnodecdn.com/livecdn/channel-27.flv?auth_key=3000001798829833-0-0-c8d19dd899be3a20ab3b1d21b643e2ef
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Washington Wizards vs San Antonio Spurs - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=NaLuyCW20GWcmFl1u-GpAtC4pBsFdopPMFR1oiyos5y5weXjxhA9OWoSGfHKu729wTJFZ1rC1e_hTUTQR9CAl5aTwpRiTtjwlebr8rONpZgnZdHm6g2rufL-5t-vYIySblfHnXsHZD8NVWUj6Y605tv6c15O5RU_Y2PPjMpxYfunUpnwD0Eop79ND5a2MHiM7Rbg25vSiZKBrXtqkjMS6Imfr_YTnF81CQwuPJW4PZqJl9Mmmb_16HDjMFPDHJBnyYKnAX9z1cjXzVOcAbLUgq39WGA98Uyoi7GKTjH9QQgG-VRzvnOFXnUweMfxwMci_N72ReipLK6mmB17S_XKNZ8Tq5ilJ8TNLltndMJjAaRBqt3CZYyk4-T1kSYfEJWMt5eAP1Lc29e79DrI30xS4g.uMdMzvMtEm02GSQUyiFW9jBIrohjuVmZJo7DdjacUCA
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=f5GmoV8diOfyCBYsZupe_K93M8EEawoSs1iE07EKa0hiaIVoI8wTxDTCC1SFGq_ErB3RdYkVFyHF7FoL22yrrfKznfuCtWs0pl2HHw6PhZ-WCzwOx6yk0K0TvNfL-K1e-v4a021ClAguADOrK2PIBzxF2VZP1GutIFVe1UR2S0sUIXx5TOaFAsUeoPSgsvwAmWKlw2XQTk9pfGkt0JfaRGKTAqwzcK8SoJQkEi7_WNQVQDzJG1favASoXYc3wLiOkIlgAhUAbsrIkYDxsTRXPYB82BcDY-ccleoNQQekR9JUbzz9x4-kZUiV21vtHPB4JqBuyiLJ2xmcFOn-vVheAedCzH0PmGk6bzufpY86DIMwDCwcXXpcRG0ECyNdTxdTuGpzidtP9mvxDoyDm4uq2Q.FaCRJKmqmDj00IzAS89tqQTMLtXMp8EVFElufJi5-tM
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Washington Wizards vs San Antonio Spurs - SERVER 1
 #EXTVLCOPT:http-referrer=https://player.on7z.com/
@@ -67,6 +47,26 @@ https://chatgpt.hereisman.net/playlist/63839/load-playlist-multi?&.m3u8
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTHTTP:{"Origin": "http://www.fawanews.sc"}
 https://live-ng.kinescopecdn.net/4111081b-e31d-4d7f-aa14-7f3a6638a52f/master.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Chicago Blackhawks vs Boston Bruins - Live TV Live
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/63836/load-playlist-multi?&.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Chicago Blackhawks vs Boston Bruins - SPORTCAST - AQ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
+https://live-ng.kinescopecdn.net/9fe31e43-d3b0-493f-bc79-2ff634ba78ef/master.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Chicago Blackhawks vs Boston Bruins - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
+#EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
+https://chatgpt.hereisman.net/playlist/63835/load-playlist
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Chicago Blackhawks vs Boston Bruins - SERVER 2 HD
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/63835/load-playlist-multi?&.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 San Jose Sharks vs Philadelphia Flyers - SERVER 1 HD
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net
