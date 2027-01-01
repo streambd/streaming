@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2027-01-01 07:00:30 UTC
+# Auto-Updated via Actions at: 2027-01-01 07:05:21 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -44,28 +44,6 @@ https://live.msnetworks.net/ten-sports/master.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Melbourne Renegades vs Sydney Sixers - SandBrix - HD
 https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/323/image/dark",🔥 Kashima Antlers vs Gamba Osaka - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel24/off-tvc?is_off_add=false
-https://live1080.nyxelledgepipeline.com/live/channel24.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/323/image/dark",🔥 Kashima Antlers vs Gamba Osaka - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=cAujBYyrcTduwz2bRUC102JmZqmAiNX2uNHJxZE1X2FyXxYeb2OKUlCCDB8Ne0t6k1Y9YMyy2KzFPEmQaB_TzhmlmXCTNVkzTWxqUN-g2YiHG4GKEm6k9GtLqfnxqCHcev9ZwNoTQKxSZheupRBfmwuR7FBvovg9GyvKLwYvorWB_IjQKO_roPU0tnMgQab-hDbX-RvID8WgOgXW2E0-J6VW_WrSupNETJBTaNwC3QUvu-OjX12gxa3rXhXbZvsOssfpF4UTvFVBj1dM642UmncZVjB6bunQG97EGF3JRVvJGHeovr4fIsKURKEVjnWXrVLx9uqFaF3BwDxJX31pdokwJyz68jkmtTdwipQmIkAduHYf8KC1PckQd40htORKTBMu1d2vIXDJWL3C1uHQSQ.ZnAR7j2HVr0AXcNsaiskIq0RPN14ImUMY-IzoY464tE
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/323/image/dark",🔥 Kashima Antlers vs Gamba Osaka - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-24/off-tvc?is_off_add=false
-https://live2.vortexstreamnodecdn.com/livecdn/channel-24.flv?auth_key=3000001798761554-0-0-1750de2543a7e205ceea78080b8e4428
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/323/image/dark",🔥 Kashima Antlers vs Gamba Osaka - HD STREAM [BK[
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://gavang33.live
-https://live2.zktsva.app/live/307240.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/323/image/dark",🔥 Kashima Antlers vs Gamba Osaka - SERVER 1
-#EXTVLCOPT:http-referrer=https://player.on7z.com/
-https://live.vivo155.com/live/sd-1-4689634.m3u8?txSecret=7bbe0da7ea39e6e226a62d9849513fa3&txTime=6B375BBC
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/19728/image/dark",🔥 United Cup - SKY TOP EVENT AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
