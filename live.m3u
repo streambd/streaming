@@ -1,63 +1,9 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2027-01-01 18:45:24 UTC
+# Auto-Updated via Actions at: 2027-01-01 18:50:23 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",🔥 Al-Nassr vs Al-Hilal - DAZN SPORTS - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=e7975ba65e4793daf36adf7352eef83a:388d523c8278deb83553fc97ee38265c
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rzuhtntmdc/out/v1/27703b768d1b412e8cf056bf215682dd/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",🔥 Al-Nassr vs Al-Hilal - FOX SPORTS - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",🔥 Al-Nassr vs Al-Hilal - FANCODE - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",🔥 Al-Nassr vs Al-Hilal - FOX DEPORTES
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",🔥 Al-Nassr vs Al-Hilal - SportDigital Fussball
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",🔥 Al-Nassr vs Al-Hilal - TAPMAD - AQ
-https://t-prod-bd.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",🔥 Al-Nassr vs Al-Hilal - BeIN Arabic HD
-https://19iptv.s3.us-east-1.amazonaws.com/ssc1/720p/manifest.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",🔥 Al-Nassr vs Al-Hilal - BeIN Arabic
-https://cdn.ylpkooralive.online/live1/master.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",🔥 Al-Nassr vs Al-Hilal - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-5/off-tvc?is_off_add=false
-https://live2.vortexstreamnodecdn.com/livecdn/channel-5.flv?auth_key=3000001798817557-0-0-33b861deb778d9379756f35ebc05b95f
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",🔥 Al-Nassr vs Al-Hilal - BeIN Arabic SD
-https://education.wanzday.store/educations4/index.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",🔥 Al-Nassr vs Al-Hilal - HD STREAM
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
-https://rrty-sound.hunbiad.cn/rrty/sd-1-4599690_gqzm.m3u8?auth_key=1798823419-0-0-4a91e5ed0b0169ed2191bf72226c709b&token=cbe89daa8d057bad&device=4&platform=rrty
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",🔥 Al-Nassr vs Al-Hilal - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=_ZT1p_Rn0k4y2X1dzl6atDu2mx_J70vpBI7p3hB3fwvTLkQWcERVNDU13TnKobhb-s_QLi0nz2bzk4WvtY_dlLrwKVn06_LWIzs61D_h5eDhQ3hwksAMG25l_5-YrpjrOd8aGtpp8gJu0WEuuCNh0uesTh09d3DNQ-umRyOsrfg5yYDVhuwa8Sk4HC1vY3rKZuq67QoCmMdGPy3qHEQNbrpCmppB6nUncEDpFEmOBiLVMx-VqDD5BgBnOeJXP0QZ1KnTneQd72LIT0ksSlfNbmOlGAzR89oQwFj25N03-9ou-Y7u0Y5fPI1AjTMyR1zjkPhhmNSUomVjEF1-T72qjZZ5H_8MhmrSNgjOpgy5-WSQ4006PEMM5B3GKU-eHqfkUEJleCApSRZWrM8ShNsF0g.QNsup9L067gVuNLyjLgP_XcDmKd0ziTtdIAY4d30ZM8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",🔥 Burnley vs Sheffield United - DAZN SPORTS - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -102,7 +48,7 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1
 https://rrty-sound.hunbiad.cn/rrty/sd-1-4563794_gqzm.m3u8?auth_key=1798825794-0-0-92bfa38e674aa211be07a150c949dd1f&token=141e7fd8fdd3659f&device=4&platform=rrty
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",🔥 Burnley vs Sheffield United - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=uW6dbTCvNPT_Myl-tdyxO1NDB25XOCpHtrggA8g1fSyGf7U2luPJoxl6fuwSEIQVOfd3Vl3ibW58_7U1GDY6iQ0t7ZFDKEeHCSQGol7nW5PDciAL-cC6RMQxbF7gWP92UvwDN54GERtHqqLYJr0PKNXU20PTwlvqEFr3VPsOA5c7navhsE6iLiA6Kb8nrXGwLh9sB4i7KtjPHPAsz6kwJA0JHApSjXaywdTgJN291DEQa_0yDsQt28J8IM_p-izN7shRMIRqaKj6ECBBRA90S53EBQF6v_Ba-O2hrc4eGns5SA-x_7oBFATz6uzWh5pDwIgxPGfkI8hV7xYO1rW91JzQiZdLtZIWzXBBx6YY_0U4Cki-LsXne4xJuXfZxoNaC2JxzLHGRku2y_Fijg2Xrg.vZIk_RyVairWNkzI5zntAjoTnBDWqSdncjVEbpSVItc
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=Ig1vtH61dy1zeT32IKxEfX-yb_nR0ifOIZ_IwBpiJhgdpueTP1SUyo6OUbFrQ_cI0Hfj3neQbaHcb9wtSGAcjd-yFfjfYe6u_28B8A6tbhw7yO70KagcyQBFTRxwRO21ursshwXWeOwI37Vbr0PBv1WPy4IKL_Uh8TsbH03773MGHSKDiD5OIeOeXZiC3TlXarq26Dw_ro1z2ERRcb0agBTvS6qWPPCULSzXK4hRvHsnWduloZKCM_cesy3cpnd7omlPjJPCQwrmz7C6LxXggeDL_2KuZTYvVYVL-mwH4BRIYAxe02Nl9ldNezqbDHt7QJDJWHOOF6hC5dfmGH2FsUrEwEzATXdtNAAgiuAUtHxNxcl8YwhZtZ6HcVUvalfQHMpxTeKqyYpLGVV6b6mvFg.LJ-jgpYMSsMYYujdoeIRvNNEPbVI5AOUZV-ajL3wMiI
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 Notre Dame Fighting Irish vs Iowa Hawkeyes - HBO MAX FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
