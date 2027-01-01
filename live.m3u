@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2027-01-01 14:15:23 UTC
+# Auto-Updated via Actions at: 2027-01-01 14:20:24 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -39,13 +39,38 @@ https://chatgpt.hereisman.net/playlist/63819/load-playlist
 https://live1080.nyxelledgepipeline.com/live/channel15.flv
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",🔥 Millwall vs Wolverhampton - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=dkNkZ-2croecN9B2SM_VMgHJDANdSbyno5jKIP4qznCFSP7mACwhfbWwUub9kdgvCGZzINwR44pKeRZ0P5VGbx01ndLCUXMN-YCYmgzTjfPFrdj1HALek755V4X-sW0wcWgKKZIGlS9561-Fy6eZpcJT46I_N4tyewDgHEfpoemPRjNJwPLer83UbDJg2dhIQJ1oN_WAo1LQQpNh_URjfZYf2DfBcipTScw23eZAoqXlzeqm3VpAUw_5IV7P-YeKxPBqd1YSBTmN3yeEqxPQ6QTGwrOH_vyYFwLJudBrBMDwmiUww0fD3LpjLKNTxn6G_6eyyyMHwVA8RSZAsbrJ-rtaidnb_H09QdM8qn3unMkgB_AaOheh2B9pkutN41TdJv_b8tUpZb_YE6ih8iUylCN5chZT-147MYApXkndj7g.AS4LwwG0PTA-r9s9Nk3v2XbBIRZL-DefivAdvbvpngQ
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=wZRlSspCASA9hjPRGzpeCneXLm1ZP4DBqleyXvLevh_7AwSNu1AlvaQJy7lN32wAYbokV97Uo1lI3grog9DF2VDF86PpnkVKz-dY1QTTMyRkyHR7sagk_LwUb2UzqfAxC7-Qe66LmqdmoKimc7EzroSPVXmR-ruRiNLxOct4JoF_BWBRSJexBnavuuUecTaA3m1L5Rdnrt74MjpmklNOzbIK-RqxnZN5brFoGG_RgzDbi1eG4AltVA-GHlVrjt1jrQjfuuD5UQlvi86I44a7a4sDfsH__g47luDBq5tPNB3cj_e_sg-ZmUB__crtT_OcVU6o9YilHREaXxlFbyYtz2-2nBmYeZf3HXLIvoed2WATBo2Zg_yQU1Nb_qnjszotI1tavpWIHoXHVXQXSVJN-UPpI2xhWYmK_ZOLs_-KSdY.XslWExzopv5201JIfMrp8hCsj1KaXJnfgiVvfniH2n8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",🔥 Millwall vs Wolverhampton - SD STREAM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTHTTP:{"Origin": "http://www.fawanews.sc"}
 https://rrty-sound.hunbiad.cn/rrty/sd-1-4563797_gqzm.m3u8?auth_key=1798809133-0-0-4fe253b79eb318d171b0f5998716cc57&token=ad7d3cff26e48185&device=4&platform=rrty
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",🔥 Neom SC vs Al-Ahli - SPORTDIGITAL FUSSBALL AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
+https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",🔥 Neom SC vs Al-Ahli - TAPMAD - AQ
+https://t-prod-bd.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",🔥 Neom SC vs Al-Ahli - TAPMAD - AQ
+https://t-prod-bd.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",🔥 Neom SC vs Al-Ahli - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel18/off-tvc?is_off_add=false
+https://live1080.nyxelledgepipeline.com/live/channel18.flv
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",🔥 Neom SC vs Al-Ahli - SD STREAM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=Q1GdHDivupmk_e8hiAcfwbY4XPyQhuos4R30nfh6lG8GX4q_V-yo1eiF3iSuKj5Fweh84JX7Ds7eLXRQL6mvr6HYQ7Sa6pmxzMCuXbwG2quFYY9gnAYS6RCGVEKest8Z7p5wIB3hyqp8-jNprPIwMrrwwynEQ1lRChsaxVVHprMf2rRmB3I4LLFpQCthnTl2t5YZex-Yqqa-zO4DccoWlLaoQFTS8_K4AlGd-Q2ACLx7t_KHECfRWIpZ1wCLNipJ_49ZjT1AMkVuVxaWNLYk7_-La0eE0JoBSIhT2TchP-WY2vNlnIT5j7j9NQyUNs_Ah6JGvRygpw6fKuyGaunw0MmT3HPEwrhf1GM_Sk30V9o_S1AsIeNAoaj_wgEbyQ4h1j2V-Mjw0En3OuL50EEmZA.Y4TbCjMDvRpVRFc7RoP_abwrE_XxM5r6TNxLDV52B3w
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",🔥 Neom SC vs Al-Ahli - SportDigital FussBall
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; Pixel 3 XL) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Mobile Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/19728/image/dark",🔥 United Cup - SKY TENNIS AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -55,22 +80,6 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ymojggb3li/
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/19728/image/dark",🔥 United Cup - SONYLIV ENG - AQ
 https://sonyeventsglobal.akamaized.net/hls/live/2120299/Tennis_U0101/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798822858~acl=/*~id=78950476129451525671641463011262~hmac=3d38ceed96780d64e2e26644d8478588f1a00e37158d0fffa82a771ff786f865
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",🔥 Neom SC vs Al-Ahli - FOX SPORTS - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=8836fb04d62dc64c9f8a39ef8640d5eb:d4f05ce56c5231b7cdf53455bea58621
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tepjqej1ys/out/v1/c9c9159baee749a19612b1598495859a/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",🔥 Neom SC vs Al-Ahli - SPORTDIGITAL FUSSBALL AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
-https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",🔥 Neom SC vs Al-Ahli - SportDigital FussBall
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; Pixel 3 XL) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Mobile Safari/537.36
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/20269/image/dark",🔥 ONE FRIDAY FIGHTS 184 - ONE PPV - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -89,7 +98,7 @@ https://fastly.live.brightcove.com/1870589077269940904/ap-northeast-1/6195549636
 https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",🔥 Abha vs Al-Fateh - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=MhSuRzj1Qu9cn6rG6-xdhNQr45P49KgflypXHITeWg1p7wcGw2Cicr9i8vCQYsue2c8caV7V5Gy8N7fN7KBSVxlvnRJmR88qIRVUGtLcTwxIuk_uc178Wb2Zd12mGmXeYHBwNDQearMyaXslXGyWKEiAfrh-LPADwvnW82tA0WkKnuabmUiFunYjqTWOh2TpfXJuqOUhgxhIpVi_4GO0DJWOwzi1Q9EMTh09ueMm3LgK7Xwwg6g0hHsTYlpPQxIlBQijPr6d04UrZJooyzJtQeNhpraFptqZlo6GGdDfBwa4umA3ZMfd-5trgHUt1MLx7jjTiX_BEq8_YAz9j64LLNoKJuF25t88L3wU8bSFMOc993UjhjCcMiKyl4GFYgyl-Po9IcitRPxqVluihvJkug.KKoyCWOUjAe09sDnCkHwLc7j6jjks_14yl4XJh8z2XY
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=8QtEGF5Pp9NB0QmTH-OVFcoFJYHUKpUNdMvDn1KfQP-Y2oM0eNe1W8WNt_ocZhyJZCz7QAxYe1E-4yp56tLR-3HRnS53KWSyWuH8Ghqn4_MaAx2plg_tRV41uZgxLWScJgFdxoLsJ-wHAcmsfxxc-9lUXlAk3dXNABF4sgXe83U8tMrqWt20Soy4d5Qw8xNGprY9ojw8Cw2lU4P5_M8Vx0Fn4HYyC76PM1MJndePilgi5j8PWc07r-6KNWIisIwbURJi-5pClRc_thv9xtpVKQOMctLVdtw9SyJEOkYyZJ9h_U1cdAQEij6C0KYot-jbR6zOcrNvPCRHNu2oIQJXw30RqWlY9N_qm5VgDWlU-wzdvBHvSPsZGVEGprVt6yU9h8-R1r7W50boHJA8ynSF6A.QdenU0QdVUwmZbskHCRuKNA3uHGvR7DLM8UQomibe1E
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",🔥 Abha vs Al-Fateh - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
