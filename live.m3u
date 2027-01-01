@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2027-01-01 20:55:22 UTC
+# Auto-Updated via Actions at: 2027-01-01 21:00:36 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -52,7 +52,7 @@ https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558763_gqzm.m3u8?auth_key=1798836511
 https://education.wanzday.store/educations2/index.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Leeds United vs Everton - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=hs-nnxgU42Jc_vMzGcwVnPs7t8JXIna8YiCoAb4lSmw3de72hwfGulBMQmzHdw1pb4tHmZ3rPk-7J3PmZXurzbtz7bxYZ-MmQls0TAA9iwFPkpSkwNTjPEKNR_RQk792PIHSQyGeoMy8eHBsmffp1X8UWlD4CCCZNCsqC0MxspxGo0qdYsH1tc9ojzL4sV7iFNkYOuBuY9m4khib7lOvf3Tis0D0PuSEPKjb_VeytCPnsWKv_OK4km8hpE2B2R2WpVolozbJZah_tHJHGtsYOJSSTCzugDhjhOsPMWecApjdplvqA7yshBaU-W3l9PS4Xc4NzJHIDAB1Fnibztbg9otOJTIxSREdGAI3_r3H3ivXcGxomMeCEl4gIa7ndnaqTlqdIsnYtLxk3iiI76B7SA.g85R1vvCw-UP4w3ValGBin98sdzguBmYoWulUlhm7nI
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=RhrSTXXuwdaBmf0MaW_EukgYoTET0P_rfD3i5x1k9LmliiQQv6aMKIiPMOqRISA_G8I0nW-YgJXn1R9H61tf6HepK5uGAmAKLGK4Qhl5tvlr2KP7Zw-iCcQynwCpu6MiAHDkJiW8JeWx5NV_wSp5ZE5zJBOHMZJcKhGPeLlwRcABCdd7FWb2QgBh5ajvDm4r5IxDYoLsmwRtKlICDHphogSxVloys9Ih7dc9gtnX6nNF-kPNdd4omlKue7Y_6yRbtKdB1w-q40S2M2_l9sTNtRd4Vywfl59O9evbyEXymgzJgx4G8jKE1dyIajT4n5AAQq1MQr9l__QaxkGVU8E4kreSkWDuFWA3BoczAyWUEsMlSU5GzRs4BLGNueAgN8EsDBD4IyyT-VUTmXiKM66okw.-FV0bvb1Mapb-ogEVwHxwpkoqYiWQDxSqeUcdWCxBH8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Chicago Blackhawks vs Boston Bruins - Live TV Live
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net
@@ -95,6 +95,33 @@ https://live-ng.kinescopecdn.net/92c84a0f-51b5-486e-bf81-75b7c6bfd5e5/master.m3u
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net
 https://chatgpt.hereisman.net/playlist/63828/load-playlist-multi?&.m3u8
 
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 San Jose Sharks vs Philadelphia Flyers - Live TV Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
+https://live-ng.kinescopecdn.net/e96e2f7c-358c-4f09-b3e8-7ab4d01aaab2/master.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 San Jose Sharks vs Philadelphia Flyers - TV QUALITY
+https://streamer.st/embed/nhl/2027-01-01/phi-sj
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 Georgia Bulldogs vs Brigham Young Cougars - TSN SPORTS FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 Georgia Bulldogs vs Brigham Young Cougars - TSN 3 SPORTS FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Anaheim Ducks vs New Jersey Devils - PREMIER SPORTS FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd
+
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://iili.io/CjUgT6G.th.jpg",T Sports
 https://tvsen5.aynaott.com/TndtrtGfsRGB546hf/index.m3u8
 
@@ -118,15 +145,6 @@ https://bein-esp-xumo.amagi.tv/playlistR720P.m3u8
 # ==========================================
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="",--- UPCOMING MATCHES ---
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",⏳ San Jose Sharks vs Philadelphia Flyers [NHL] (02 Jan 2027 - 03:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",⏳ Anaheim Ducks vs New Jersey Devils [NHL] (02 Jan 2027 - 03:00 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",⏳ Georgia Bulldogs vs Brigham Young Cougars [NCAA Division FBS] (02 Jan 2027 - 03:00 AM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",⏳ Washington Wizards vs San Antonio Spurs [NBA] (02 Jan 2027 - 04:00 AM BD)
