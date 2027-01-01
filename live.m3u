@@ -1,9 +1,14 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2027-01-01 12:40:24 UTC
+# Auto-Updated via Actions at: 2027-01-01 12:45:23 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",🔥 Millwall vs Wolverhampton - PARAMOUNT+ - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=5fbe6d825359885b0302297857006e83:91810b0e60486e45c2aef429cf4d240b
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/jxueylggri/out/v1/e78b971a4dba4e03a889e21b9ab22031/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",🔥 Millwall vs Wolverhampton - BEIN SPORTS AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -34,7 +39,7 @@ https://chatgpt.hereisman.net/playlist/63819/load-playlist
 https://live1080.nyxelledgepipeline.com/live/channel15.flv
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",🔥 Millwall vs Wolverhampton - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=RdTq0DDkIv0q7zieMASCRbPrHjVMVciO4sAENiEwqSMqI6YkGK4KT3V14XZW2XBDx1zNPLtyM5ZLVO8M3jqwU6U8DesoDECbp5PjLsP__fGP3kUfeC_dW7KpPwjEGvahABmYCdwXMQZooAh3nr_Ecede-1kpmz7IelUz9xjoflJSVZYmngBCSbI1Zx9OTtzG67x7VwzXQGgfKROAJSeBBRSqzke1E2yA1RrEcFYQKRYFXfmk3k_6tfAHO75cj4XNtSoC9IKDplg1XhYs3zK2ylD03lsmUGCPQ3yCrxrHo9ukuGXviYbRdgYlfIUlmKArD870Oi5fhh7W6lZ7ZWVXrl1lTkRBV9xIKutOMdtNmKOcp3cFPcIUYSwWubnF_vSPl3A77w3sDOW5jOba4Rf2L3mA6RqODHH3rHaf9GBylWo.whfAMGXHR7i_QcQ6biOdGr0IWOUTz5JtzUCPT4GSVa0
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=94fbLSEZ0vEO1zhOuF10PUPVn814MscEWg01pQl40kbdLNzsZR99aJFzJmW0lxmPOrDxd-mHfVi4I_zndQbUtoR8DEQuqrC_WTpTjgahimk-vS5SRm5QFi5P_ypWN2uyCBJBdqkm_xiAbnMaImyYCp4w7yfg6DVyEeyEp3agChYTgpfwhO0xqZWr4HHxyyM1hDavOTfNLvVmH8KvSBzWydJuSqpgpi0AwKVuU8Ob-zTBMmJqNXGNSmVvvbZBBsYTlQSd8vHOQAl2KpPo1hY8H2ylve7SReTKiYEGcn2VlmJaFVt2rbnJMzu9G8jGNtTKwl7RWEo3RotswJkUxDjq_bRg4PF-wI8icZ1nfi-_GuSzj6-U7iUpHKyhqPTjRR5f2SZ0tOIdkYlj92qdqr_0IrgBNqC9DVKWnyeEJfw-Lf0.4whEvpHxqFaID1dJAaPRTpxVn1jBwtOic9X3cCnrpIE
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",🔥 Millwall vs Wolverhampton - SD STREAM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
