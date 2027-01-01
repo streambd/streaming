@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2027-01-01 20:00:34 UTC
+# Auto-Updated via Actions at: 2027-01-01 20:05:21 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -37,6 +37,19 @@ https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=Dx
 #KODIPROP:inputstream.adaptive.license_key=1d0bb1e36c033b4482346548985ddd6c:11859f485dbfde528ec353038e4064d9
 https://fastlylive.stan.video/out/v1/live/live-8669569B/CENCxHD/timeline.mpd
 
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Leeds United vs Everton - FUBO TV HD
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/63837/load-playlist-multi?.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Leeds United vs Everton - HD QUALITY
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558763_gqzm.m3u8?auth_key=1798836511-0-0-f02339b74903f9f826db4d0f7b2a6ac5&token=65638e497cabc39d&device=4&platform=rrty
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Leeds United vs Everton - LOW QUALITY
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=rGr-rDZhwu25rPkz4Sb4YxaouoCJk7Z9vke5QcretN_yRzIznAtypiC60RcbLZzfTRW_fSnkV7iWQJ1uPjHoPNZ1_xSUErC3A4p78W7iSeljMqeHIowQN5tmgVVpol1kBsS44MJFiUae6MhX9Y2U3XgMQExpd5vO3W7g3dDadn9SXFUJbCujXJcY-BFx5PYrbaAS6XrLu1j2ouIQ1EswFBYLMy80lpJ3AR7op_i4FfucP9HUFkD-Sxu6LHK60yUJj87I49LYyWc9g12KV7mAbTZ8tTLakm9W1Av7nZO6-lpdOvxpPwF5OkV87-kVkmfCmRB1zcUjX-xaFwKXETL76hiVg4GB56v5wxK9K6d7htwvS38SfelmMmcCfn7Zs-LR8rfp02T2jZJfZH0mGItIkQ.0TUUAg8qNKwglSb2QNG7gxhe1pmMD9tPTFJM0tn40yE
+
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Chicago Blackhawks vs Boston Bruins - Live TV Live
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net
 https://chatgpt.hereisman.net/playlist/63836/load-playlist-multi?&.m3u8
@@ -56,6 +69,9 @@ https://chatgpt.hereisman.net/playlist/63835/load-playlist
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Chicago Blackhawks vs Boston Bruins - SERVER 2 HD
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net
 https://chatgpt.hereisman.net/playlist/63835/load-playlist-multi?&.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Chicago Blackhawks vs Boston Bruins - TV QUALITY
+https://streamer.st/embed/nhl/2027-01-01/bos-chi
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 Notre Dame Fighting Irish vs Iowa Hawkeyes - HBO MAX FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
