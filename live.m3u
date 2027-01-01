@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2027-01-01 19:05:23 UTC
+# Auto-Updated via Actions at: 2027-01-01 19:10:23 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -48,7 +48,7 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1
 https://rrty-sound.hunbiad.cn/rrty/sd-1-4563794_gqzm.m3u8?auth_key=1798825794-0-0-92bfa38e674aa211be07a150c949dd1f&token=141e7fd8fdd3659f&device=4&platform=rrty
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",🔥 Burnley vs Sheffield United - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=ovW7Gj_NpMppbLPDE0erLCg31Dbx5KBOeMs85qt6JMxAnX4_zx-SwliTPwuFx13iTjV4j_Yq7lErnR2fUcVpe58FKjSd41Cbpshy--x5VYS8owI9F9HLpTwQdlzBFoOHonmAEe12WqmwK0VwT2MGlUx7NjiZT8IxjEdo0y7fjM-jVIvDeDsaSDLknHHHMYda62Q1xO0Ra22meqvFeqv0E4z1JLMsa3ekghqvCFpFgrrYmhJONXgo72ShUpzX4MiXjjOdiXhs_zo_cEescQFHm24nM5GhifJNtQeQTXhAha6NVOcc6HOmWtUDX1qUes3pRq9jGvRCtD-VeqBe6Y-4oY1ziiBKwBqB3_VqQGAQVKTDgivjysG8jNqy6sdi71uBJL4g1bmcDXIC2I_e9Kj94g.48LEIS1FajGKgzpUaKeOmDI5zNQu19DGtcjdURj50yM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=2bz--8iktiiI-z4n7TDQPflP8BUzhaYV4XhdkVeqBpOrtghyPi70VMiHsxRIgJUCaeVpV5TsviQO6HUAmDoLQCBZyaAaKPp3GFgJQ1P0oLVd_kEANGdGvYY9523ffVR3gDma8B-PMCmBR2Lbg4jwfOeDSlHiPTygXsNpOrI3SxoQmj0aJmQ2A-vG2b_IVpUEPV5sLMSuWzFWIfmBbwn-mZaw3xsHlchDkRIteSIlJrjopPQgr6VEjka-fEoBVOxHRcfcy13XxwDiwbl02Lb5-hWqy5EyiNGs9GKi75Q9MHQJ1gciDtHHixH3c9rEBqqFYh8Lw62qn53xSN2YASpa4o7XpouDAcFznvc0vIAewkPwZIdLa6MAzG3hJlz733fz-5I8ftnZ7M16qgYaxaaL7g.FT-zcLObNna8m6dfSoXnUZgjejbX-kIvYn0Upcz1rFw
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 Notre Dame Fighting Irish vs Iowa Hawkeyes - HBO MAX FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -79,6 +79,11 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1
 #KODIPROP:inputstream.adaptive.license_key=fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Nashville Predators vs Florida Panthers - NOVA SPORT CZ AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
+https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Nashville Predators vs Florida Panthers - SPORTCAST - AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
