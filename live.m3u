@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2027-01-01 21:05:31 UTC
+# Auto-Updated via Actions at: 2027-01-01 21:10:41 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -52,7 +52,7 @@ https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558763_gqzm.m3u8?auth_key=1798836511
 https://education.wanzday.store/educations2/index.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Leeds United vs Everton - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=3uN-Na1QeJ_ra7LE1JsQPVIDIaaxvjgtMpW0Uxd52vPSA67DUhWN6KylmBX7LInaMF13y_g9ywfWvzqznTzfVQqAOlZXrqvmpVggwpaZKil0HMlEor0geKlqqDd-vwIzaUGlLddvTMfnIoDUQN3R_7GnnSDtLKUxX9EGoaZ8Y7cCjz4svsk_pGF7Xh7MTlmSjqb71JLW6cBo6fRMcwIdSKzeYEwNA9hA8wy2MzLkxM9fC21HlXRyaIL6lFQRdLX7Y6xsfgVZPaFlr1Lx9JIk09_23mxFZbCljD-XMTy1i9P79OOGo48DAZ289U3h-TQ_V2uQDZ3e-FuWNl5turZq5-SP6iaA5J5lDLPeglXyJ86IbA3f2SpRsdfH4KhP_1zVsg6hobPRI1NfEvQTUYYfMw.KNqxiTnr_d6L5ruCR0fLpGvWkePCy4KC08CqNR7CEoY
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=8cTG03ToIJF_FiarZTgSzlzwf3pzjSZ3OfI87NVFXQ0FRg0MleLkFyDkf9qf9PyY0RczFpEPZ9aS0NWVAn4u2MKeacc4NIs9RyBUGnAjML5LxaNMYBOd7uPHWfFagACIr6JhaEkP0XL59aUbNatKwDfedrWaD8XzGkNCNXOQQoLXb7mnweJ_6teehmDR30T74Xe_PVJYI99CNOCvlH_D9eCqCPZDdtwBdIPMOxmoygnrfY4SQ6ZE0n-PSjmRbWb_tAs0cslj6kehOix_49VZaUEgBp0mRkaTCzaKl_9wZ9gb_h2HuUumB2kDn_3BYEbUai0kZrIC42AecABE4-KRQusdWZQc0HsyU3C7IywOJlsMBQZ5wjY9wSQL4_t0Z0X5b4-8PwpF5acZMMF-R9YX-Q.pTIsBjDCDyY3saubM3R_ZxzDzQ7BJ18S_mdcUz9-fw0
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Chicago Blackhawks vs Boston Bruins - Live TV Live
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net
@@ -73,6 +73,26 @@ https://chatgpt.hereisman.net/playlist/63835/load-playlist
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Chicago Blackhawks vs Boston Bruins - SERVER 2 HD
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net
 https://chatgpt.hereisman.net/playlist/63835/load-playlist-multi?&.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Anaheim Ducks vs New Jersey Devils - PREMIER SPORTS FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Anaheim Ducks vs New Jersey Devils - SERVER 1 HD
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/63840/load-playlist-multi?&.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Anaheim Ducks vs New Jersey Devils - SERVER 2 HD
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/63839/load-playlist-multi?&.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Anaheim Ducks vs New Jersey Devils - LOW QUALITY
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
+https://live-ng.kinescopecdn.net/4111081b-e31d-4d7f-aa14-7f3a6638a52f/master.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Nashville Predators vs Florida Panthers - SKY SPORTS MIX DE AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -95,7 +115,11 @@ https://live-ng.kinescopecdn.net/92c84a0f-51b5-486e-bf81-75b7c6bfd5e5/master.m3u
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net
 https://chatgpt.hereisman.net/playlist/63828/load-playlist-multi?&.m3u8
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 San Jose Sharks vs Philadelphia Flyers - Live TV Live
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 San Jose Sharks vs Philadelphia Flyers - SERVER 1 HD
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/63843/load-playlist-multi?&.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 San Jose Sharks vs Philadelphia Flyers - SPORTCAST - AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=http://www.fawanews.sc/
 #EXTHTTP:{"Origin": "http://www.fawanews.sc"}
@@ -115,12 +139,6 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1
 #KODIPROP:inputstream.adaptive.license_key=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Anaheim Ducks vs New Jersey Devils - PREMIER SPORTS FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://iili.io/CjUgT6G.th.jpg",T Sports
 https://tvsen5.aynaott.com/TndtrtGfsRGB546hf/index.m3u8
