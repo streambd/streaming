@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2027-01-01 18:55:30 UTC
+# Auto-Updated via Actions at: 2027-01-01 19:00:33 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -48,7 +48,7 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1
 https://rrty-sound.hunbiad.cn/rrty/sd-1-4563794_gqzm.m3u8?auth_key=1798825794-0-0-92bfa38e674aa211be07a150c949dd1f&token=141e7fd8fdd3659f&device=4&platform=rrty
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",🔥 Burnley vs Sheffield United - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=83ZQGIcnkTlN9X3dxUs-YU-OLEPvqzNn54QjLnY4C9ufvwjz0_Zu5dwiiLUu9cxxMd6uiH6dIo01hsESTlVFg8_2e8mGeIUt1kZ1_x50fz2n7308Wx5epLO1XeWnxUSwDw9v7nQZgqOlWFJ-E3nnspDIABMylWnE9vwye0OIaA_Q-rDIzlMSqIqbFNT4UO_i4AwStpWy42NnR3Vxr6ynyHwF7CY7eBXvhtxxCQT5BP6WiXsf2KZffrxAI05HT_4_uW4YF-e5NUhHtdwKk-CLDdQ63bs8fPxOrX0cz7gCYRqOyYGsWo42gFJ1ApHoyy99psO7a0mLNzXXMbKm4YzkvYAHksbBo8AzqjKnlN3pZ9oSeSxJcrky7tQYiqoxwQGSwrtPWkqKsCHJ_azYOuY0NA.Ln-xLEHa-5UA5OkMZYwwNdInmCKhkV7lDvwN0V5Xv2E
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=y3ljkzWLgPxpyYRxf-H3fOpS_MqXazHqwDHDLxfWvC2H3sCRUTSlNelnQwR_PbOPinhhwIDKxLz8ABuPfO8x44xaWQ0Xt4MwBXCV0N1K_khS4YDPuwleSyvnJnwtaT5je11L0Wm0vOci7804CI_qj13PL3_jhOMEGS7133_qL94L1Fq-DhGyDb8aJe9-vqrU69Lwr2e5gpuXFaFFmRkwJlFV9av_hZERWKspyzK4xi9u34fJxScMgssXkfdEoqdWib6vAskzfyN9k6UOSkV3WPmEUhlprZ9Z_F5eRgRABe8gKhhnzS9AeIBFZdhbM9dPYcLvoF-QX4m51grj887xJ6AIwT3bAEol4hvO9Z-lWCOLoJ2cqHv3N6Xg85xBjyd3qxz33upKmys1KyqYRuxj0w.YvvnWZuqKiCSnng5HpGZUkL7f7Ro-gZySZwtADOBlzc
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 Notre Dame Fighting Irish vs Iowa Hawkeyes - HBO MAX FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -74,6 +74,22 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd
 
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Nashville Predators vs Florida Panthers - SKY SPORTS MIX DE AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=fa23a7c0d9c82f0c7b113506e202af8c:a883237ef30932b731f71aa59a0805c0
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Nashville Predators vs Florida Panthers - SPORTCAST - AQ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
+https://live-ng.kinescopecdn.net/92c84a0f-51b5-486e-bf81-75b7c6bfd5e5/master.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Nashville Predators vs Florida Panthers - SERVER 1 HD
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/63828/load-playlist-multi?&.m3u8
+
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://iili.io/CjUgT6G.th.jpg",T Sports
 https://tvsen5.aynaott.com/TndtrtGfsRGB546hf/index.m3u8
 
@@ -97,9 +113,6 @@ https://bein-esp-xumo.amagi.tv/playlistR720P.m3u8
 # ==========================================
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="",--- UPCOMING MATCHES ---
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",⏳ Nashville Predators vs Florida Panthers [NHL] (02 Jan 2027 - 01:00 AM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",⏳ Leeds United vs Everton [Premier League] (02 Jan 2027 - 02:00 AM BD)
