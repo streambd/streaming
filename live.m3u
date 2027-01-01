@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2027-01-01 17:30:26 UTC
+# Auto-Updated via Actions at: 2027-01-01 17:35:21 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -57,7 +57,13 @@ https://education.wanzday.store/educations4/index.m3u8
 https://rrty-sound.hunbiad.cn/rrty/sd-1-4599690_gqzm.m3u8?auth_key=1798823419-0-0-4a91e5ed0b0169ed2191bf72226c709b&token=cbe89daa8d057bad&device=4&platform=rrty
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",🔥 Al-Nassr vs Al-Hilal - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=ZozxxtoQQCGhXQRfKu3Hs0fY6XjkiIEn_XgW04GUXYh0t2Tr_RVikvJHl4t4rzC5I865WjIwyAqfQAzGlfEg1Q-XD3Ip1vQhjLefii1xzoNYG2mt56TL0ARo2_YNKE_jM9Q19Z-nR7BU6ci9NiBYmKNFV_v1RqT5qQmze4BEwA-SNoHEDscnI3AOyM1g66nZaCUDhqS7X5qgWpXSaEBfC5YXjo6YfBJ_1BPq32Lqqp6rdlIDylOTgpOAGC99F0uJf7WUe_ARQDFrkMco2cHVltiPLOp_ZWRazEq8AxSrEQR24DqH_sHlFoZ5eJy888YGnkfgHbjZCAjkyTJXecM0zNrhxKg6D51rNi_4pWwY1VTv7HNvi7EW7mYgMGtXvucTsekMkmgnDJ2XUKOfQXodZA.yMeDwU3mll5WtDGQCZjS5-lyaBJujVfvzHgstiePuwo
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=1kJ8Qf4fLuvynBsBoUftt-y8vAQH2ypCwqJ8EFaViusNWEnlLut6zIUv_0aCEhDjdYJK7c-rGttU1RvQzLwR7pRqNqb92IrpnNbbmqhUPJtlTl6tuJijbtz6lLkrXGjeJ37O2xe-tZeCBqRhDJe9mPCOYUY6c28uVRa_N6xj817suMTNGHyvbHveKGoGI08AeEWS5GNIeariDob1d6SpBVUmSkBbtkbonPJjJNC_OGfVoqdB6s1INrpyvaemdQkmlO6El06wDgocGbHCzUWdg8ONrpOSAl_NNzzgkOWmbMEWdBZGPOnz_dyXJf8wCBTTtSM1jJQRttl4etCRXo5SgjQwgCfyEK0MODdW6sHS4lcjTo_Dx1OlPX_zqwU_wc1wFFIu8IQCIo_ZtkpbIOUb-Q.c8kDhCL0B_26lae_hnyv874QwW-ZI4moRXYXl3TJ2zA
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",🔥 Burnley vs Sheffield United - DAZN SPORTS - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=4e0045ef41a8e44db1c5708bdb504d7e:735d6e9cf4122b1fae91f2a60e039b7a
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lprbjvcxj4/out/v1/78daf26fa9fa4b268dcb15ba8f8da07a/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",🔥 Burnley vs Sheffield United - PARAMOUNT+ - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -69,6 +75,18 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/f6db8pyvew/out/v1
 #KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",🔥 Burnley vs Sheffield United - SKY SPORTS (DE/EN)
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1106fb025da5b31657618344099c6c14:788284538616a73b56214e90196a6e0f
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",🔥 Burnley vs Sheffield United - SKY TOP EVENT
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",🔥 Burnley vs Sheffield United - CBS SPORTS - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -84,7 +102,7 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1
 https://rrty-sound.hunbiad.cn/rrty/sd-1-4563794_gqzm.m3u8?auth_key=1798825794-0-0-92bfa38e674aa211be07a150c949dd1f&token=141e7fd8fdd3659f&device=4&platform=rrty
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark",🔥 Burnley vs Sheffield United - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=wJWXA6fZTI-_dg94iu93LhdFx4nAPEIwpsTbQx-Z3jNTJOR2buw6_g8azAHBr6OgYpfWkng8h2cDZ4JYonv9mXBA3X4RdIFv1dC3N2YUZGCVSwPVhQA5LYyx5CrKsVVLDFNT8sRitPUB0kmZmans3044eCQDa1uQu-uh3ScGR_f8-nVLnhKYSoMEDT1OWXAwub5atHfvCtQmVQ2D-pobD8g11_jQUTcUwbggqx6agBxX4CoKy7ybiuR3GHd_QKNCRb2O5TxHxSKEdBBe83_MZubVO00xcfSN9Q4r__V-CZ6o2g6eCsr8xbhXTvXdQlYi66x_H8yZ5Uyp7FJbXRq6FDzvyqSM9VRtCYaHP3c0lZqV_O9Iemp1KWQdbDTWJtAP7PHas4ld28HQhkfTPf0YWg.KftNij2N6fdaZdMw6mgZQuVc68VtUg7Hfdbj54pqukU
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=SIjYo474x_JgZ9prmpj9sSmIsXMzZHeaUg7NTNrfv01X3XuPLOQu2Xs4QROmHiDQRJDd_caID-EeHdrFqXM3W_YqFb51jzyDnWeaxCnCvEU3fCE_liwE7o4zZmLuxo2aSbrGqsx-YP9-T9vZL2_lzQV5rqLiCF-WMNVhrYm6YA5nSrT2-gx-hiBK2MDvBvbdLGvgvTb1cRr5kJ3ZckMnItSI43z0Cp0sY3RFlVhVsGg-21ufI_68pyNuTnC_gBsN5n6QrwjDem6bE2DOL_8MZiAcbzr_3FnsvobatfbARNdSUWSvARIYEL-OXqsmejStTnPphyuwnEstN0VeWbqLyH_WoLlU-J-pehcNskCdbCebMWRVGv6XR6_1RnND2lfhIuusOeySQcqA8OV2xEdmnQ.Ui3b7qY_fQm2Jxd8NubF0wP7yT8lUQhvC_wachgkVd4
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 Notre Dame Fighting Irish vs Iowa Hawkeyes - HBO MAX FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
