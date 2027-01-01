@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2027-01-01 05:20:37 UTC
+# Auto-Updated via Actions at: 2027-01-01 05:25:23 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -9,6 +9,11 @@
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=9eb0e46fb18a0c9ad5bdacfc07985698:eefba0941cceb8419e7eabf5ad3b6831
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ixkkslpgh6/out/v1/601bbd2d2deb408bbd841c5b662cf199/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Melbourne Renegades vs Sydney Sixers - KAYO PPV AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=3fde22d2acee6652aa6db76827cb9754:820fe0ab0e825c9478fc783caee46f3e
+https://otte.cache.aiv-cdn.net/iad-nitro/playback/m/cvvfy4sle2/cvvfy4sle2/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Melbourne Renegades vs Sydney Sixers - FANCODE AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -46,7 +51,7 @@ https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.
 https://live1080.nyxelledgepipeline.com/live/channel24.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/323/image/dark",🔥 Kashima Antlers vs Gamba Osaka - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=q3tZrl5LuPV3_z1F4mAuqWnU0UETXXBxXDE3OuTOG1Nm7Wnd69rNdaK92Kl1eHrX9e2w1RpuOdt-HDNuujxk2XCDNs6Eh2Gkn33n91UoQYAz_d6E1AatzhSTNupxvYRwqgb2T3Y_Ut4FwYpsvQJ1IsSPB0-kHGQ0I5wHnuiYI2UfPX79SFFKrii5hN4eqacSYqKzmFlJygjt2mX7fmxwXmxD7GVqdSZmdeT7p0zayoY8c4_ASzkXBGdkiR9-wYcY9jRU4XuHwvtQ_A4oy6s0xKu8gKcVDbKiLFqHr_WvGJ4nMo_ZFiXZayXzaMVnn5urX6JHq9vmV97agm32pU_YVbFC1Uumjx5lphAaYeKkCQmrTivEY2n_GTKzkXLBB4LDSnAIymtuCJcYsMfiO8KOmg.6Iy5e2N71DG9ff78_jSa7r4COVeCyFgG8AZRABGgkn4
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=VYiv3e1vHhtgrwdmI6obCKnCBAAgr4Ys5pPm4rsLgri91sllAE5VHNeck2gOAdHMrIUIsEs2fYytCIZVvcZ0AUIL6pOXNOUUsl-lK5alaxm03UZbiPVDkmechd54Lu-0mdyf6B4boUmEkXHEYl8YrLzvJii1B4cvnfUcc2ysCIWJ7fujCYQ7blwkeIHBL5idLRHJAW4LyNHKGTysKXuBd6anAMses8tZz_5CITk4f2TYkjMrzOpnjWLdWLCG1HmlIGkNvyeXtcjgVSbrvr0vIiV49DxP5uzPT-cEBUltHZRAqQusfvZHs0Oa4lY5kI0nr73raPpT2EtUdyP1t8kmuflgA2lLj2Bfc2U3HD9NgBuxfP8p-Uy6piPHwGC0CHUn0so0Jx4jGnE6PkL9BmZI5w.Z4e2Xf5ccfWuxy2SAXqr7-AxBKbL8PyRTtzWSZZn_RY
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/323/image/dark",🔥 Kashima Antlers vs Gamba Osaka - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
