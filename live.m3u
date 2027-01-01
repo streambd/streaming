@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2027-01-01 05:00:32 UTC
+# Auto-Updated via Actions at: 2027-01-01 05:05:24 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -29,13 +29,17 @@ https://live.msnetworks.net/ten-sports/master.m3u8
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Melbourne Renegades vs Sydney Sixers - SandBrix - HD
 https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8
 
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Melbourne Renegades vs Sydney Sixers - SKY CRICKET
+#EXTVLCOPT:http-user-agent=Mozilla
+https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https
+
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/323/image/dark",🔥 Kashima Antlers vs Gamba Osaka - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel24/off-tvc?is_off_add=false
 https://live1080.nyxelledgepipeline.com/live/channel24.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/323/image/dark",🔥 Kashima Antlers vs Gamba Osaka - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=eoNKU4CwGPdimTf-cAXDtj3Bku6zUCjETU1c283R3doZBbmITgZ0pnZUfeUtYBGSuqMq_BkCvCHEezj8oAVTF7GhWRGochDC5_aVFi840QavUmt__R4VEF6K2i_Mox7ZfEvBRWy9eeNHzsDJP99LcNRl1_q8E0KQcI8WP96SEN9OpS7V-PhEdGuT61d3YOPIroGdXYbnp4ZZCOtnQ-I_O6kmyOO-WS9eCz6jOOmVeeofg1Hr0IC4nHU3tv_BQzJyXdEyUzpfjrNKTs6N8NDK9gmCjzkWjJrtA6STsnmud6c0ljXtYjacY7Ipsw9UvFIaXEK3egmLjsvgNhthPupYc0oCKn6xNibckzh6c-6WJkFrkcxmUTL0g5j5XiYpo6ZlsJy6hIKPwgF7ZVVuBeNK6g.ymczjqj53ruI9R5BDEoVEOGOuWYSQxGX_oHhU9kjwr8
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=hiA2nO218hIQZme5Pdj9Ti6nsQCnfpmoskHqXZqi52QojX87aQdBFVtpAf4A9R1xu_4_qeCjJdG12TC4ysBoBvNX4NAKADkcEKiObs7NerXsuBpxGmfsGiLLVSm7NK9fzpXgcxtQgcvZ60jLsjBC4zhSSc7TXGE_ffiJ1ex33X9Mns3bmEDDxmpzwCizhrpTseB9cXfg6tRcMdWSlWGyxQOLbMuUAH32QbHatkNpfgVdh8llbnZk8xSMLs0H1MxEdoGCIHNt63pZhZPJEPJkLVSH7PCMVcJVryu8HRMcIxcPkoGXhrEmCn7w54UfabLEjXaCZdYOKVdOxUdAbcx_Tq_H-lFew800brGiDUNUMb09DgX-ao96ozmFPGMhsIWWEMPaVjMgCakI1CFCrO4KxQ.XAOdOKWcLeQlzDr73X1CdTtSvcPJPrT7xMUKGxPwyb4
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/323/image/dark",🔥 Kashima Antlers vs Gamba Osaka - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -60,11 +64,6 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",🔥 USA U20 vs Sweden U20 - TSN SPORTS - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=85b277daf5aae05833fe43a68f587968:d52d7e9bc0bcd98787efd547ac91eca0
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://iili.io/CjUgT6G.th.jpg",T Sports
 https://tvsen5.aynaott.com/TndtrtGfsRGB546hf/index.m3u8
