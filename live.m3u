@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2027-01-01 06:15:28 UTC
+# Auto-Updated via Actions at: 2027-01-01 06:20:22 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -51,7 +51,7 @@ https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.
 https://live1080.nyxelledgepipeline.com/live/channel24.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/323/image/dark",🔥 Kashima Antlers vs Gamba Osaka - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=s7D-gftgN77opZ69G24n7wBy1_MaLhEJscPazSsY8COqsfWMUW6qzH4s9_gIGAXWKnt1pmzk7jpmCvpWwDJzdxpS-v6soynT8N65c_-x9j8hU9-qi4Ki_ER2y8Kak3vgCsPo1VN7toiU1caCdQxVpXsbe6ZkYUbE2kqXyu-Inak205pKTKlYoiYII1LyYZxelgCbZFHVj9GAwn5doJ8R_iwdKMfsmeItY98T37LPBz59w-zJS_QrlR6J0VVMoOufHiaU-OeKQPrGy9EJesdYoxVG-npJ38FjUHOEDMoG1Eoz__8yolJldZ5tGUzbREmdnAM2Ecxb6Yxd7vd3IP_5-iu5VeFIgbQtcoAxIPggjhMhMQhxnvRE5N0h1t7dxHGTZIqwQrQoCKU7ulR3Ogua2A.57tOjt3hwDxSBdOAAhpVsJI9ovSST1m72-fpIZGmGVc
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=brBa48gHBxPe4U1QZ9Me7b2iSPB4l5UOfb7xnKuKyA3n_8zVhRnJvZ5YMnt03kyCsheCdXQuiUlFroyHro-4UPSKbKTbsqjzut1wGGrcBk-BtLrZ3hs-jYJYXvO0M6SlekxCBxK_Cg8zeT3Ad2YnRRVXLzapMatSC7QbMQQlol5_XP2hozHbZRI9HSPAwQYmlMEapvh_HNOMbrrBGFbTk-VJPGB8fgO9ZhWHKoWnDhy4zbZ2l1sLmt25aB229N6bc62nU0zSprJHqwqgOZ_Mt3NJ3f2p1FXwVJF4Qtvt-m--xA6pJsCxN-2jOrT57oOYI-n2WRadwpezm7RtL_M5lo5-W0Fu4lnv0WksBB7qnPGm6GvXxZtzkmDIyvdrPo_2njcnPJesTgzfOGTipo9vqg.H1uXximxo41pd6mfBmDfJUIEBx9OjjDB374qrYJh92Y
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/323/image/dark",🔥 Kashima Antlers vs Gamba Osaka - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -66,16 +66,6 @@ https://live2.zktsva.app/live/307240.m3u8
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/323/image/dark",🔥 Kashima Antlers vs Gamba Osaka - SERVER 1
 #EXTVLCOPT:http-referrer=https://player.on7z.com/
 https://live.vivo155.com/live/sd-1-4689634.m3u8?txSecret=7f039526c2829f26e3be438bcae08be0&txTime=6B374DB6
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",🔥 Auckland FC vs Adelaide United - TNT SPORTS - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/136/image/dark",🔥 Auckland FC vs Adelaide United - FANCODE - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/19728/image/dark",🔥 United Cup - SKY TOP EVENT AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
