@@ -1,14 +1,39 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2027-01-01 03:30:31 UTC
+# Auto-Updated via Actions at: 2027-01-01 03:35:41 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Cincinnati Bengals vs Baltimore Ravens - TSN SPORTS - AQ
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Cincinnati Bengals vs Baltimore Ravens - PRIME VIDEO FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=f270e94fca33e75dd1a0dc10415c75ea:2c79e7d0b3123247c95ee5cba8ee2ae1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/tdnuutc8hb/out/v1/961c117d39684450a653dcc6dedff7a6/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Cincinnati Bengals vs Baltimore Ravens - PRIME VISION FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=f637ce0bb15555395a2481cf9974e2b7:f28910b68298ae708d5479fe23ca814c
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ixpd88y7ml/out/v1/183f8eb0aca5413a83f8bb1926755aa3/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Cincinnati Bengals vs Baltimore Ravens - TNF EN ESPANOL
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=c24fac888ae296eed094866ac43f017c:0c94bc348ae3b02a4cf2244880596549
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/xzwy2q7w4z/out/v1/979e3c3434cc4fe8bc8b5d07ad18798b/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Cincinnati Bengals vs Baltimore Ravens - TSN SPORTS FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Cincinnati Bengals vs Baltimore Ravens - PRIME VIDEO ALT
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1080fb9875d8ba34631bf6d8940cb2c7:d9a661fcb888b5aafafc56cbe6db30e9
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/sjcuzp55nf/out/v1/2d31fb8e0bee439f849bfc009edc711f/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Cincinnati Bengals vs Baltimore Ravens - SKY TOP EVENT
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -22,25 +47,84 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd
 
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Cincinnati Bengals vs Baltimore Ravens - Live TV NFL HD
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/63810/load-playlist-multi?&.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Cincinnati Bengals vs Baltimore Ravens - SERVER 1 HD
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/63797/load-playlist-multi?&.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Cincinnati Bengals vs Baltimore Ravens - SERVER 2 HD
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/63798/load-playlist-multi?&.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Cincinnati Bengals vs Baltimore Ravens - SERVER 3 HD
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/63799/load-playlist-multi?&.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Cincinnati Bengals vs Baltimore Ravens - HD QUALITY
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=Ta8Zc84E359E8Wsvs0BwWJniJOGSLz46H4r1RWpg3cLHNANRvPAAETYh0U0oQq62UUKQ-PdKReHOx42pvRqeft133q2PoLugW15jN_Hfa6a_23uOisXtBNm5uK9RVXkeEXAPVkSVdmeHmzAkvp2io6k13_nwlQmCUOZ0TCeusf5uY4sRUyZZTMwgAh3zr_qu0P67P5YIcf-F4PcGFVbUzVuxTQvJnwvVe-RMl775Fc2tO8hVPJjZoOMEGQM9mE44gM6Y9n8FfC5R_5P_hQ4SjRnIK90BsgyMcCi4ul83zg35Rnn8nOuxp1t8JKIFFjTke1xGRE74Fh6sHnyC6ziNGQDl5wIIeeE8tXslj5gCCh7RgTyepy47xTZ7y3y5qtVvRmrK9M2rC88Gvjbsp_8iUg.jwZJ80QcrJpowDqecn7OdKrIRxfBOPglSboqI9irgqs
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Cincinnati Bengals vs Baltimore Ravens - LOW QUALITY
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=9Anv-8Wqp8z8WIm0xwDOM77f9zahic0jktkT7-uy0Sx-v5TZHLVIPqmNucfcITjLzUDwXcnUI7XTDr3zWAbEw3Cg8j4I-bLglWaYVBdK0Bwm1CRnDFqAVMRYwRzpnrECCNqlq1IYHL1Zxmg0EgnueOm_Wc6e74VvLdAnuNmURoEqECKV9R5pyvl9iWDmnvA4lXMfTTHumT44qLP-LG4u4L7ZAi7h8Xd8MbQjqAMtfzB8dDlPO72E1NUlwSRai5Kg8w3n9p3TkjLBCaodA4XdKOSUIrpwVUGu1tKhO9jSzEWoS1S_iLXDt6KxxHW0juybmqPPq4gpJznLks9mStCSD80MFW-0P6k4RC7l6Ljvs-RCPeHb2Xo4Maxz1yqOl1tX5hqU9Y1Uczu9KpEmyUQiZw.ikO4cEEQ1eDZ_vJLbgRUaPlZD2z__ABGI6VVeQlmJXA
+
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",🔥 Cincinnati Bengals vs Baltimore Ravens - TSN SPORTS
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",🔥 Finland U20 vs Slovakia U20 - TSN SPORTS - AQ
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 New Orleans Pelicans vs Los Angeles Lakers - LAKERS CAM. FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://digitalstream.nba.com/s/q/iq__2Q8rgPo3sEH8JzrWShkVte4x6iWS/rep/playout/default/hls-clear/playlist.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 New Orleans Pelicans vs Los Angeles Lakers - PELICANS CAM. FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://digitalstream.nba.com/s/q/iq__4KfUnSjmSvN17z7edQhvZrxnHkkk/rep/playout/default/hls-clear/playlist.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 New Orleans Pelicans vs Los Angeles Lakers - SERVER 1 HD
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/63809/load-playlist-multi?&.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 New Orleans Pelicans vs Los Angeles Lakers - HD QUALITY
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
+https://live-ng.kinescopecdn.net/fd34effa-a798-4943-861e-631b6c241e3d/master.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 New Orleans Pelicans vs Los Angeles Lakers - LOW QUALITY
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=UE1VZ9uy2ppWd5hZRzQ5wG1k3z9afsUBtNk4SNisjaLCJUXDuMWGSkaE1gdnPZzs3rv0B9wQ_kMPun4ahhNyT6QixVCCp2x-7G1hk0P97UV_Ta7yBKCEZK7LratGwu2I2-YvI7LzyIIwhEBw1ioW2XLBbVQ8y2cZjMdbIM66ToaHfmXkO6qa6IC03--B-gYJrokKTywgzUMHT1wmf4oCcrSUznO-hdYkHltig-Dg5S0od2opCvJvrjB_XciYQ9VtKSPKVlApe01BdQSWYeIcZOMWWYfsKy_SeZwKS-_BB1SrnB3MYdgP5VNcaxZyZUp998wuGh5jFsBjW5wSaLYwQhi7QgQotYRAIew6j6BJM9HOkCU9ZbvGKx0U0u6eYWVLmrD-f_YpLn1YpPsIybLCxQ.HmHp29_u93nQrjZ15tWUHlH6qo_kVgAt3Do-bo5y3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Oklahoma City Thunder vs Miami Heat - HEAT CAM. FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://digitalstream.nba.com/s/q/iq__4AugRoapCjamswJ6m6MQTXdHKa6u/rep/playout/default/hls-clear/playlist.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Oklahoma City Thunder vs Miami Heat - THUNDER CAM. FHD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://digitalstream.nba.com/s/q/iq__2ZKobJBezHQwLn282EWHQ5nntFbJ/rep/playout/default/hls-clear/playlist.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Oklahoma City Thunder vs Miami Heat - SERVER 1 HD
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/63808/load-playlist-multi?&.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Oklahoma City Thunder vs Miami Heat - HD QUALITY
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
+https://live-ng.kinescopecdn.net/8696a979-b055-4817-8076-f99e87032fb6/master.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Oklahoma City Thunder vs Miami Heat - LOW QUALITY
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=PZr9D1r29m_EwYLDMeInIY0qAclMYUu-T9mRlI60hEneORmUy4MOVg64q5IOvaaHOp_a0bwWTdeSGbYmthXIecm2PFXW9oZXhlIEDTv1h1_kse0-YryBcpGrCFvHKVO0zqFGDWbbK0JIa1064LYlZUCHXDGjqLBSOiEjH9JH_wxvivqK8lb8MN7SKP_XFA83VCA3G6Wy3u3CA-u-egsLXW0P1VkUWxStqlC-p9CPOcip99cKfKqHT7iZZ-1XB__3xuqU_AcvUWeaX9P51Uhdezb8ewMhGPcp-fV2i4OAOHiazewYPnLHWtxHkku4Me_Wdsot9taq4RFSg0gLhA3irBECx8VyWfpwpb9zJsVygJdlJVzfCHt40sz_ctQMEyDdNhDzXfInO4KxaEyOhlDw7g.LTAPHcHeLuoQj4PRDMrnGlbEYr4GZcQ_rIhMvQAwGOQ
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Calgary Flames vs Winnipeg Jets - TSN SPORTS - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",🔥 Finland U20 vs Slovakia U20 - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
-#EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
-https://chatgpt.hereisman.net/playlist/63779/load-playlist
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/769/image/dark",🔥 Finland U20 vs Slovakia U20 - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=GVqzWI73lF2NWTYPrgmmydmYs6O5WL5ht5TCavV7QTo4Hi3iR4XAIrRhjtPfVHhLomnMMNUDCu6iAJX1PK37U7aehkLwTKEh9gCCatZgXSLFGHLald0We5QyuXJjuvAOJfTZZd-3U6w13wG8VKX3TeihdpjEyaJhLHnvbv8KeUq8PinMve6k-1qSTjY8CAphXClxhXmP9uhlMOXPzPYphYNZBZk_pR8oNKUIAKYVg6c6R5sJTVyoTMfXsfMSJrOBQrMfFgFD0YJcrq89YROqkwpuOVFoS8vKq9vW-c98MnXG83uMAtKSeX-ogtcOTqWAlp_x6lxGJnGxP3MpD-wQlvaZscepegayefmBOQVDnHPbFrcYuFnqTuFipgWQd93mcL90GPTyvt_i-giuw5MPDg.gVlBaqw04gmV6OhCKy6aCYHB-t5pwvgM4uyaALOJnM8
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Calgary Flames vs Winnipeg Jets - SERVER 1 HD
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/63807/load-playlist-multi?&.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Calgary Flames vs Winnipeg Jets - Live TV Live
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
@@ -48,13 +132,8 @@ https://masfi-tanha.la9730137.workers.dev/v1/play?t=GVqzWI73lF2NWTYPrgmmydmYs6O5
 #EXTHTTP:{"Origin": "http://www.fawanews.sc"}
 https://live-ng.kinescopecdn.net/1e94c7a3-c51e-4a73-a274-829b48db16ef/master.m3u8
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Utah Mammoth vs Colorado Avalanche - PREMIER SPORTS - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd
-
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Phoenix Suns vs New York Knicks - Live TV Live
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=5RRGLqkVr7wf_MKMLn57TexW37K9yEIBrKFiD78vZOzuWXa0P5hZPjnR6I0PPr22AeMIC_EbCyNrHzxV8F9G1H2Io2rSfoVVJsj7-OrKKOHz0skY6O0yDm3rX9NcCzujvBnsBQhpLBSY-HkRtl8tIN4-TWMpH_XJcyr57hYGG3JzEidRa-73kIRqd9XcL8nrxxNq3tUBbRNg9r0EmUXAM4eywOUpKJjZHN9wqnwTzw6KIboqFRgxr0hY-jxKn3z-KpU34AXrTATeTl0xxnvYB3WZJeiAJo5KWhMIM1nXFPZ2iGXBa7k_2t2zs96zca7pEkWzL5M3MNDNL2PydC6HOG2bb53vpiDEP2k92KgoMnwvpzEL6Z5-SYuRqmNGXn1geq-Wf6f00HyARUSKEwW_BA.xn6Z7-Qvs2RZmcGlncmhectCkbujSGfqslBNFCqATqg
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=l6QGFeK5FHtVTKQeMp2UkDPq9f3WSZA26TSkBG20RxVcTdN8nxIrCWsWhAEseKfvi5Cj5YKAHCfcnwi8wGYNYEv4Igag_7W1zw3kkmf7oHbZ7aYaYtKGliNIO7_V5XBwnR_-Byj5uooTV8K35O-UaE0DUI95rH14RJaEG5ZoeL6LfnZFTDVmAa5LjSIqwjliSGXYFvSLlYIZXTniJKYS3MfGCjXRl2s_eQ3JKM_2-XFwDpNDxjijsQpmOJwTHnRt34SR-QKQBoQ7uy2zPX-1xGHqCIjIv8pWnOIPGGstnP2gKzAfm5wnPfwSTsU6MXjhognhIhEy4K4ZyVqhl1YgHcawjLU9K54oEMXVwR5UDblNKL4XEOZZFOsOnf_5W7m9nyCeiCnqbxRx2Q9t7pzsfQ.hHUw5-7NTY3VIqItVuUnABygYdatnurl7_c8XNpTlfI
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Phoenix Suns vs New York Knicks - SERVER 1
 #EXTVLCOPT:http-referrer=https://player.on7z.com/
@@ -88,12 +167,6 @@ https://vi-cache02.atnicdn.com/live/edsche/viya_espn_hd/dash/viya_espn_hd.mpd
 #KODIPROP:inputstream.adaptive.license_key=65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; Pixel 3 XL) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Mobile Safari/537.36
 https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 New Orleans Pelicans vs Los Angeles Lakers - Live TV Live
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=-t6iDo0Wa6qQwr0lDgjcHk9ei18xQJkvGS7d4AQO4pbaJedZCtYjlOnNj5OIenYiuUXw7ZYHXgSXJPFmiFw_aN96rgZoJlPE85dZASFYhQisaLhOlWk6trvMViwofosJMqsqgHGWN0JK_pe-Q3pcnuk3PY8tGxtldTsGTn_hSaAkGhNrdU3uxEBW9PKh16wCzvLMpxExbn8DzQNCXlMAb9r6lBia0d6vPnKD-jeFfdIkugXCEE4s1CE-5pPuQdWV4pyjIOJtz6FScVWkTraM0qNp9h9ixp192F03IAe4jEXtaKojv3Vkxqg-UUhuY_pWgpWqXuIFXC5BmwA3y1ANk7LS3l9W8ILWXBIIkXIw_FuRcAf9LIdJ4KnfyRP5dNPdUd5BgA96SQYwaGH15KeS-A.tAeuBnAK0g0l82pTsFBFJaVsEJaxtlol9xwwnZIx8cM
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Oklahoma City Thunder vs Miami Heat - Live TV Live
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=PsddPmB-06ynVcCzOJj3URDrFfNGHoigxlskTcAQElMWn-K3cGEyK84N7Mk6wu7L61R8Ls8SXOaiEgVfoMDgJgfUtFIw7MnFpHAkT3j07q95Mrhh0t_4urCWWOJ8GjV2Rz2JvaKQ1rEq1rPuC_3UMvnNzaPAPypUL4x6BOUokjOl6CqHwQDXGCDjFIsKL1n70P29qQhjs84Ub7qXlO2rFMdIhB3xWw3IzrRRGqp4LBjduueLan3AK7J0sQ5R7rJRuSGdDVvPpRvWnfSI4PfNGvMBPfwOW5bY5SZzpZPa4kMiPy17h6dXP1lcM3hQX9zq0tsS2sr9Ls4T7gfDGZ_G1cvOntIsbcJMacnuteJPiUdEvLiqwqcOequsfi9WrKmnQ9E55w2omwg7E5M8gbPP6w.ERyY7W_MD6bNYzeOeBsfbXqpP6DiXVF_OWLw6XhFO74
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://iili.io/CjUgT6G.th.jpg",T Sports
 https://tvsen5.aynaott.com/TndtrtGfsRGB546hf/index.m3u8
