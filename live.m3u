@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2027-01-01 08:30:30 UTC
+# Auto-Updated via Actions at: 2027-01-01 08:35:25 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -7,8 +7,19 @@
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Brisbane Heat vs Hobart Hurricanes - WILLOW AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=9eb0e46fb18a0c9ad5bdacfc07985698:eefba0941cceb8419e7eabf5ad3b6831
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ixkkslpgh6/out/v1/601bbd2d2deb408bbd841c5b662cf199/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=8b54f8d471bb91db806cba9e6605fb57:9e23e4c5909d2b90a1426e984cd4e7fc
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mid2o9mr2e/out/v1/5c000b8c1eac4c9499f1fda7b2d4258c/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Brisbane Heat vs Hobart Hurricanes - WILLOW S2 - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=8b54f8d471bb91db806cba9e6605fb57:9e23e4c5909d2b90a1426e984cd4e7fc
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/mid2o9mr2e/out/v1/5c000b8c1eac4c9499f1fda7b2d4258c/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Brisbane Heat vs Hobart Hurricanes - TAPMAD - AQ
+https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Brisbane Heat vs Hobart Hurricanes - PTV SPORTS HD
+https://live.msnetworks.net/ptv-sports/master.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Brisbane Heat vs Hobart Hurricanes - KAYO PPV AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -27,23 +38,14 @@ https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=7b
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Brisbane Heat vs Hobart Hurricanes - EUROSPORT EN AQ
 https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Brisbane Heat vs Hobart Hurricanes - TAPMAD - AQ
-#EXTVLCOPT:http-referrer=https://tapmad.com/
-https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Brisbane Heat vs Hobart Hurricanes - WILLOW S2 - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=9eb0e46fb18a0c9ad5bdacfc07985698:eefba0941cceb8419e7eabf5ad3b6831
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ixkkslpgh6/out/v1/601bbd2d2deb408bbd841c5b662cf199/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Brisbane Heat vs Hobart Hurricanes - PTV SPORTS HD
-https://live.msnetworks.net/ptv-sports/master.m3u8
-
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Brisbane Heat vs Hobart Hurricanes - TEN SPORTS HD
 https://live.msnetworks.net/ten-sports/master.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Brisbane Heat vs Hobart Hurricanes - SandBrix - HD
 https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Brisbane Heat vs Hobart Hurricanes - SD STREAM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=ux5HK_HVO3vCqm11W_xBDILyGRhQ7McAWpGNeu246OkQpW5K3u7a7GTXEtJCB6DMmemnrhAM3e73jSQ17g29h24RNZzcH91dhqlrWm60HKTE2w2y_sqZib10MSA-iz4QCKSjHPemwoYxrkD1tHZ7xrSyt-cVsY23do4dj_mmIKVWo9nNd4QpU7Ln7PgVusWVgZmsD7Ai3C3f6o7DEPvBFcyi0gqmKB5XWt5vcl1JhWwLl8R9SUMcvXNIb-HkB5Ung4US5psSBj-zaOc0-h8jskdbEBJ9R78WJ1Ty6diax9XNdCyhNewQFe3IJATtskmhzG3BDhnRuTlkdn5mKILNdZRLoQuxk48OULKINTA7wYj5gvxf5Cso6DmT55SXVMf-oXFru_eU9m3-zjk5RMldGQ.iJ9HAVoLD7M6RpAEApIv-pfXEDRe-_Z1tnQd38bKX5U
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Brisbane Heat vs Hobart Hurricanes - WILLOW
 #KODIPROP:inputstream.adaptive.license_type=clearkey
