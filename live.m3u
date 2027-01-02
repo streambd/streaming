@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2027-01-02 05:10:22 UTC
+# Auto-Updated via Actions at: 2027-01-02 05:15:26 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -17,10 +17,13 @@ https://chatgpt.hereisman.net/playlist/63863/load-playlist
 https://live1080.nyxelledgepipeline.com/live/channel29.flv
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Utah Jazz vs Boston Celtics - Live TV Live
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=VIT9woWY4zGaTZJneGgDcVy9ZdrGjCH6qADV_oZzD_uNgV5Jr0z_AZcu7dcbdZNsLQ9CXDfgjLic0oUMa_TXYNQrqpuEH7sZfWA9fCsTaj1tnO55m9UF2qt33QagCdosFDjgp7YPuRdzxIkdyp6PI07dHp45ufva58V2F0zFQzMyduqtxOW3JpCNf7GtTwSCro4fcUWm9eKmuc6B6iwyYc8zpnoaZ8WexT37eV6GN5tnLOqApHQjJQS1biI3DV3x73JWzDLK2wzcsDwJRkUhOJkvtHgiuu2GEgDUVaCPe6tJq8nnzc5DPLqYVZyihIDSWPyYwc7XTzwY5LiAotx56EWNJWzIDTm31a4YCk4SCRGG3Y_i9YAis6PaL1UTA7OcvtnUQCAG3UoHMsDGLzycnw._mSNe-sF-o5WwnMshC9b1LM9pyppnpOhc5HXO5Kmkvo
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://sportsbite.org
+#EXTHTTP:{"Origin": "https://ppv.ppprb.workers.dev"}
+https://sportsbite.org/selfhost/cdn/s-df1696ec2ef6c893752c.m3u8?cdn=1
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Utah Jazz vs Boston Celtics - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=SaLbfQIo3kprok51RGFjVO4u3SNMtzlKFVD-bCVTCteQz1YNVXHgaO6XYJOOhDcCxr1U7OCuv3b-mjAvdY8G9B7ilkH9hPDaQx7tZPddxBQHWhlAdqnhL9cM1TmYqVPysy19wyaHJgnAHohfh8VoYQrKmwh8AUJp1mjPRrnB4vyL0m2CoDRTbVaP1qfOy-9YrZrU2A7qHnzPMz6yEkpO59mLTSgMZ2vIVRSm8BnWZbUk1-f7-OV6qbc2cb1ZiS2_tDhve5k7ppBj3vq9TJsBi271Ac3xol9n3iAaYzJ13-dJsENQEXfDyeftP9dkyueJI1-CTuY8YVmEVThIU3jg4y_--W9oGTwFzdDf2AuCUu9AEqfa1f2dWuFtqEf_xZzUvclFzXQzIrUCSirjamoFmw._BAsx_y9QJbYmFHzKTkW3f0Y2b-_M0kegLYVQ_FV_Ig
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=Fvp9Ow1Ep2rHH-kTJ5_lV8oQEYYyGuZiCY1-K4GaP5IGisDHzqfvlmOEmzQWesgMT0PCB4lNeYPgM0NEsnJeXAC7YxZWfMFrGKUd8QagG1zYp_juI2Ax1g0j-ln1HOtSrzH5orAGGcP5H2h7qeLNO4K73Y8ZcJFQXO2aMJ4sY6XBHSWipTvWXcJ5YtzfNubV12G5WD32Qfetyv7C4Myv5uGmNm3dFldcJPISdGD6mD4g_0V1kMFINm1Kvq9DR4_lLnfyN7YXthVhG6Sz2vCrALRDeojIaBcL15KSpUNQXQMFry9XK68l951EUos2ATEl_rjH22LQRLN31LrfM8S6lVqJ7i9hNyuqDz0jXiGfpEA3rhaF7U_A1_0K7H3RU-pdsAKy3gjWs4Ie77D4cxRe_A.oaea5rq_igZnyI5t99k6KENWfz8pqhKF2_znf04teQw
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Utah Jazz vs Boston Celtics - SD STREAM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
@@ -44,7 +47,7 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/
 https://sonyeventsglobal.akamaized.net/hls/live/2120300/Tennis_U0101/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798893712~acl=/*~id=84315582325382598114754014495406~hmac=c9389743d0a8d237b7f7624334e08d36c852587596634ddca160cd406e19609a
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/19728/image/dark",🔥 United Cup - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=jGiuej-qH19hGaPSfpTN-GGqfMS1CfsUvUhnnzGsAaSH9bxlreP6pzTTG0DcCy4ZqIrKvq2qHmZR4_LauCfbAMA7tzEp_mm43hu7Zy4M3jGZXtC-fCmAoRotet9BRI_IyAP5c6UzAQhZ9bVXfmV6vTSheFrhXlLdt4cOOxOABDFZnhPscp2XWzDws6mmTx-zMdmYhynaB-ATZhEfSonm8ov3jgwhn1Zp5sRsUWr4F4heBXImabC1FwO6jNUEXPDeeBrWfYidQ5oUuS3pRyXi-4D-AQOx2pPw1qskkdsJSEcL9SiYYm64cJl5ZdS2Z5GMuqEOUTqMtJlpqFdtLWWCHI8tInMWhgks5pRCdmnq5eL7QMe15PRAbQB5iAhgHALL834dodwA1FwzfMYdVnCKLg.4yaKkJwRKsmnS4fDAgd8kOJLWzsYQJuRJkrY49xfj-E
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=SftTyFHdqIaj6JirZWHMHR9m8HpJEmiz5Mo6jKutHZK5Lj5dkv9nVrcByQ7dygfh_ErM7QijHCXZ2YIxai3mCJrv6vJc_ZWGtg74WhuvrRXTN4JjKCIerDBVSLDMxK-oao501UlyQ773Kw53BPnCMcX0jKo_ExabwL0dcXx3fnsrPoquihOauIKUwp08bw6YcRcCJozu6JB6dIfpF-fCCbsjqm2r4mUPzgfKrow0Ii1tVuPBjySWGHvC_fj-jYbeLWH76dPQGwUiOOd4ZGILW6F9TYWk6pUD56SOmfwnpUG5gIFMszBecr5QO7YH45UZcp2MDADqltBtyyD6kNN93lCArq6MznlYCc5NPWUR-5fk5CCW2aD_ZXlHz0i24ue5Uv_5EczNJfzWjFz3hOgXUQ.CiMamXyiDR5AjD5Yr-u53O_a7RDlSOiRMOcZvwg_JY8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Pittsburgh Penguins vs Minnesota Wild - PREMIER SPORTS FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
