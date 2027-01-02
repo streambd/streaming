@@ -1,29 +1,9 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2027-01-02 00:30:29 UTC
+# Auto-Updated via Actions at: 2027-01-02 00:35:24 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Chicago Blackhawks vs Boston Bruins - Live TV Live
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
-https://chatgpt.hereisman.net/playlist/63836/load-playlist-multi?&.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Chicago Blackhawks vs Boston Bruins - SPORTCAST - AQ
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
-https://live-ng.kinescopecdn.net/9fe31e43-d3b0-493f-bc79-2ff634ba78ef/master.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Chicago Blackhawks vs Boston Bruins - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
-#EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
-https://chatgpt.hereisman.net/playlist/63835/load-playlist
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Chicago Blackhawks vs Boston Bruins - SERVER 2 HD
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
-https://chatgpt.hereisman.net/playlist/63835/load-playlist-multi?&.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Toronto Raptors vs Los Angeles Clippers - TSN SPORTS FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -62,27 +42,7 @@ https://live1080.nyxelledgepipeline.com/live/channel27.flv
 https://live2.vortexstreamnodecdn.com/livecdn/channel-27.flv?auth_key=3000001798829833-0-0-c8d19dd899be3a20ab3b1d21b643e2ef
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Washington Wizards vs San Antonio Spurs - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=F8p2bCXI2hjZf5FGF6L-FoRh7W8ynrDa0fyatkg3aXoVnfyBdHtlJS-ncuvMmsprKMEUdQDb6b1fm6ZBCfPeV1fWNgKmgXTejJzcXIy2gcViT1gzICWMot9FeU7Wj_lVW6lZgiAixRvQzIA7bDodZ9W3DPn8I-o2Ao4wVGAV7E_3BrkamzOLM2uSD_-5iLIRNi24-4dUxPM3ov4USVfC8cfX8YVDapRyq6cGqWojYIfBKU3h7HbGCU6SP0aZwLou9t4c5rBjtf_pi-ydL9t4yMAzWqgP9eIm4wlh7ggDQ7_4wpGvxZqwEaWZ8mdBKn45cQR2RNTy8ATz1S2yoC3vadA91FDAZopUBJQcRrCK-w4yvuQgZnHZJex9b6T9h6kj8pXkfeHnbpvXxVoHV52PEQ.Li44bgVVK2_WErZeWdnP-mjrD_2z6gCUH4TpGZiqKvM
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Anaheim Ducks vs New Jersey Devils - PREMIER SPORTS FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Anaheim Ducks vs New Jersey Devils - SERVER 1 HD
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
-https://chatgpt.hereisman.net/playlist/63840/load-playlist-multi?&.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Anaheim Ducks vs New Jersey Devils - SERVER 2 HD
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
-https://chatgpt.hereisman.net/playlist/63839/load-playlist-multi?&.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Anaheim Ducks vs New Jersey Devils - LOW QUALITY
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
-https://live-ng.kinescopecdn.net/4111081b-e31d-4d7f-aa14-7f3a6638a52f/master.m3u8
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=0vYusW2b9ZFYTW9clmMkxNYySxklkd5JV6U3BixNS8GWJt1RnOz8gScROlOtGbyUujfrCZlVn7xfxmCtDD0Go1nVptT6FFu1q6rxoh9SM_l4uWClKydspK_3w3SSHIDtBtMCu-7BR7TWt-UWfsYx-ELGCwR1s-zbMnS_MDGzUgPu46_2a5t1txpc-wlcCw4huOtRs53OKVDVlok086hqM91JtM6-g7CazrxBa0VV7KAMFs6S0CWcL85Cxb-sQr-rni543_jkHZe8EDfhXwVShWB3S6xAttJUbBVI6h0IDkRAqmIQMtj2YGc_YrV0MIaOC7EIjw8DtOqaB28fwPmTCym_XWByoKUKdmOet_gSrxKFPdiamOYJL6f6XyFMWHX6K5Fq0OhFo11DpFufnKrKFQ.sEBpAjHqVPkhxoquc8HZhgGxAx1f42OLo-sytdOKUlE
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Pittsburgh Penguins vs Minnesota Wild - PREMIER SPORTS FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -96,18 +56,8 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1
 #EXTHTTP:{"Origin": "http://www.fawanews.sc"}
 https://live-ng.kinescopecdn.net/928b6ceb-8c3b-44bb-ad59-0f207c9f7101/master.m3u8
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 San Jose Sharks vs Philadelphia Flyers - SERVER 1 HD
-#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
-https://chatgpt.hereisman.net/playlist/63843/load-playlist-multi?&.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 San Jose Sharks vs Philadelphia Flyers - SPORTCAST - AQ
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
-https://live-ng.kinescopecdn.net/e96e2f7c-358c-4f09-b3e8-7ab4d01aaab2/master.m3u8
-
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Detroit Pistons vs Orlando Magic - Live TV Live
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=rKD-nnDkHCh4HrsQ_xRhOBGar47m7tTWCFyE8Bz2nZ9zHAorJUZE21J6V2YRdO-amR0pXYxroNqZ5gfYsYqnOryi7HyDq-IhVmhBj1zkiyP8u4drjm5tVsZX06EClBNelG9E26UhXTIA55z9aEEUW2JPEELWeRSMwhOXCYgbZAtSN1hz86CjyM-FAYY-OedA23Nb91QTXXohgDwXnVD28I-eTSDxeI4u3wS_bRR3WM_qg2edULatlI4xZ6ZJtPfFa1ASYxODE4P7OAnvWCJ0eN_B5DJUWfSCC_BrceHmzvCXttjTeS_RCTom6bOLaQqtakyZP4xf_bNo6Z9NpzfJ1zuWdwppaw6pAIjKI2yG-spPgiwCegwHLxTXb6sZF3UBw4YNo651ff05_pwUKvxV4Q.mCRwhPgaHZ4D3y9CYQZWvi0SZiJilOEv8Zn5oZoe4wA
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=_BPm2EH4TxsOtLy4g4MDqbduX1_D8AhjyUTzUg5R8NJfjWdXrbcOm42rW7mUX7qkMBPGW9Xo4lv0pQM9yWXXLafN1-Ud_3Csrlnbxaa_k7GB9U6Q8RyZViwaWNCAqCsWCW3OWo1o-TSGVjl2xiQnYP1sOnGdi3GGbN6J4PlWCE6j3Ui7GF2UZMsDUNdzqHRiqpIhxqJo41cbN0nv9NNX6kFTJbvgX5a32nKpPU6mYrki8Sh1kkERc226u_6GqnXE22j7ZkTWG8QZ4JWmBOK-aGVt73IZOnNJDuygpJkYAUinW2sZ5ujM5DNVDDpoysx-FpPIWi0IEsySS5p-X65bIjpws16gnhceHGmeDx_ERwcpCpFrB3M17MWmiTvvI3wK9cscXslIs63Ws5Y8SPdkhA.Y7P5xxArPc5x3gcU88cEEwKukW6TIDeAkK1LPvOSxek
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Detroit Pistons vs Orlando Magic - HD QUALITY
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
