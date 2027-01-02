@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2027-01-02 12:30:27 UTC
+# Auto-Updated via Actions at: 2027-01-02 12:35:23 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -37,7 +37,10 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/worucjnctz/out/v1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36 Edg/141.0.0.0
 https://bl.rutube.ru/livestream/e5bacac3b8e730791d4cab20ae81cd8f/index.m3u8?s=Dxx13S3dlOjavbRFqRtQ6g&e=2075285630&scheme=
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Brighton & Hove Albion vs Manchester United - HD SERVER
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Brighton & Hove Albion vs Manchester United - STAN SPORTS FHD
+https://dovomin.cyou/web712?x=.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Brighton & Hove Albion vs Manchester United - Live TV LIVE
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
 #EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
@@ -58,7 +61,7 @@ https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558759_gqzm.m3u8?auth_key=1798895707
 https://cdn.ylpkooralive.online/live1/master.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Brighton & Hove Albion vs Manchester United - LOW SERVER
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=5r8kem0SHfeNIzbHVm5wQ-NKdTpmw923LH5kBzuezhd77K07lWQaOEkZc-lIbiRHj3PCl0dHOXUThD02OHggrW2tu7LXL3bHmdtoFUV0Zk2b0HLNmTexbQe2cVTCWYQ2rvedLwUCR5ztG4pV0YYhvPZGirriSB3ljGVq7h18AJUCs2Z-d2MdF-er1z8SSDeubqNnyShAsVJElJG6xL_qicTTLI0p_XDCiK-F7IBDA-dxw3NxnyIvgVFfRVsuxmxWMFxUD2ep_WVE-lmG0Cvt5TS7R-bx1ShjEv8rjshKRHEVqWHNbwZX-julCoq5KCBEoPToNO1mJvHwQLgjWgqFLOAC8TP9dgWlZF3vjvtJtYM6dm9PZUcgMMEdWj80L3vV-Scjms5BSK2mx-sjuYcTnA.jXTql62_1uEIzXcEOMO5bImYJooxz6bdaWZjsp3_KC4
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=2Ric0zLzlw9illO1QJbTEB4UAkNvp4aCsKo2Xa2BE69OACDm2pklqOFIaXkJA5dgyiIQAhNBvVwR1KfPX-y_6Z8sYJ76U-c-oO-sOfzG7ENe45bCT6h_9X8FwvxX16gDzxs8ZxEb9MZHa6lW2zF9FkEjjdSLef_UJ6L2TRYYVitOCqPZP7BvLg7-k1kkh57Q9PZIVQCZfp_4Cyag174bSyo8alcW1neWkYweMwIje_oQ3jI6v7-YKsstMLNqmmLRk_U86fz_6_VgO5JlCQUTnynAmyoecYNKLDP21aQXKYHJs3BYe7crLMgXvCQ6gOpVleWOK1K0HXMUV0cKambSiMNKO2gozr6njVGsAYKjEcEau6P75QNKBf-1T55TOuatiEMWO05_Fumqw2BYoy-bJg.57NBx1fxBEkkHKfuXGzDsbB2J96HJxQbi6aTbQLC8Rs
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",🔥 Cagliari vs Genoa - PARAMOUNT+ EN/IT AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -101,7 +104,7 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1
 https://chatgpt.hereisman.net/playlist/63867/load-playlist-multi
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",🔥 Cagliari vs Genoa - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=XCcw9VMrD5yZJNyqRu_FJ4pyVnmC32ytVOMIQZimdq6aBz3TTcYdWn-7Fgipm0GK4lV8Or0ZgzssujEiQB9ogcODVrTjFfB1KbU3X9P9YbNmTJakflkSfaJZcREI-T2fNDIBoHYK6zdbOv7-qeBMRZBby0VZZVuKOspeLRhOoXkDMfaFSttJCj9m48yBSa2oS2bVzr_JXuClqi7oYI-2BJ4DWyaZtv9boB6IdUMqq8vCaSeXW_Iflegpea0F6-8ezf3H1MxU-OTKQAp7n5-dCysYi1uunvJwCx9_-lkq5l4-TrLuDZlBBdzB9HARHBX2o0ET8IpLYcLzGuNVXcg7EGoJVdU3fP0U03QQ44wSPFSJQWhldxMn_cVdhJCzckXnN120XePeyW75O6uKffwiqQ.8YOt7Up9DTxuhxdc0OoVtWWnGDF2yGzk5Rj3OZyirsE
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=FGVEFezA5S01JtpxcCZtq-3ZCL__yrsOLhNfG3c97epPZMg4QPL5LZRcz2A4LGcracBI0Ix25pmTOESv2dTLza7TaGAEGZD9VM5mV7v46UmTT-a2soD8rOZEWgrvZfHRtRHF7Nb32wRpL3S7TRi7vqrF00gEI5zpv3H6H0OkrX8hXBv_5ayFfX82BIKimCokjvDK1DPe94pXRmySMvyrNn4n3Mae3GhAPBHAxA9uhHMEC3be7ZRe1yqJev-zqEwZ2dkISjjCgKokDcL16s_OEwXxX4FDl2z-J_h6H-mJarj3flrX2WZk7wabNe5QSs2hwwsOm3f9s5UXOrmj0x7QAglA1HhwxcPGra5G3Hwx0EPW8-pllmE4tkivUesvEtQnaMyuGmXuLLnLsinGq6tZeQ.pE7DvpCux2yXPo1l8PaVY_cDEFJE5mwAeuD4MALNvJU
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/19728/image/dark",🔥 United Cup - SKY TENNIS AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -119,7 +122,7 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/
 https://sonyeventsglobal.akamaized.net/hls/live/2120300/Tennis_U0101/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798893712~acl=/*~id=84315582325382598114754014495406~hmac=c9389743d0a8d237b7f7624334e08d36c852587596634ddca160cd406e19609a
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/19728/image/dark",🔥 United Cup - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=jgR-4-WtRrnrp_Wbi57hQVgU1Ea9Be90RE2zjtxlsU4XPp0QFtn4vSuiWfUex9yAr6S61ofowzG-c1Ux-oDSFrFYr_3QbN44oJHuAyRdDlOsAioi1fBzEYUS9TvnB-2ka7DFs80-VOde2wFxdIJARcKcRsQunsA2oQFjl4U_qNFfKE923h_uF1WQkJqV0tM63X6Vqo7ekAO9zK835RDNaL-jsbBVPvjd2sbVz5mz3rol3bFIj1MM3akV2DZ-gUCPmbq0AJiFxCEfto2F1OhkxCRnujyEcoi0XZuCb17XSS9oFZaBRliQ8RUsnU3lqDOel0zA_zvSw-ct0emz1pXsvUnGirrNLyKs_nIWnfsy7XdEVmMRHAAPu0w4-o4s4TGgiftftt0iQN04RcuNLjwpWQ.iIYKUk94w6cMf4al3hWFUmQSv8oNN5dd3XQYGPUx4PQ
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=mJKLOhE-BoqidlFkfjlGxGeQkN1CkWqxKhFNR82GiwMILNvRmRHtUe3mA9PDWtp7N-3yw11wK3CTOy2Vu4aNttz_rirX3oqdfvbd_JjKd2_P5hnyhgxHXO5YHAKnPBbT4V8a8TMaksaezXIax314ZY5ki_0g-8Juhm_nHpzZY5HRzRIwPaNohE_Yz3knvg9irurBmVZOBjggVicO4cL0wy7KjX9J7mQiwdPTaF1S314n_MJUaFOOWubAxXXjArSM797mG69zzfy41FIUWCJZ3eKtK8PNzHnin9cFtYJvblhJqiVJtYogJMaJVPEpfthp8m4epOJ2DZfXpjeC2QkFK0--4ZgiQhA4MlUkudzRZUhDJvPENloDgvhaaZuemts6FBZPfuLc-GzJwbCqVgbZnQ.z00K-h-JLSq5vDnBippGzt7fU0YbzSQqaehC-AAAwuI
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://iili.io/CjUgT6G.th.jpg",T Sports
 https://tvsen5.aynaott.com/TndtrtGfsRGB546hf/index.m3u8
