@@ -1,29 +1,29 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2027-01-02 12:05:20 UTC
+# Auto-Updated via Actions at: 2027-01-02 12:10:24 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",🔥 Cagliari vs Genoa - PARAMOUNT+ FHD
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",🔥 Cagliari vs Genoa - PARAMOUNT+ EN/IT AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=39ecca626783815e0d2734a9bed10a91:7cd5dd8e3100b325fe2c6e57c3d0c2b1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/e7wuq6rxze/out/v1/41f76dc5394546589b0215d2bf6abc7b/cenc.mpd
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",🔥 Cagliari vs Genoa - FUBO SPORTS FHD
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",🔥 Cagliari vs Genoa - FUBO SPORTS EN AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/yukpgzjukf/out/v1/e9584c6de0d145a9ac1b36ddf7795081/cenc.mpd
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",🔥 Cagliari vs Genoa - DAZN ITALIA FHD
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",🔥 Cagliari vs Genoa - DAZN IT AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=0698e130502b18e4622e5fb781756ee8:c75066664d70fd50efe7e34379eef6ce
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/r1dyxbkcqt/out/v1/5fb43b2ba9234d94969cd276d042a121/cenc.mpd
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",🔥 Cagliari vs Genoa - BeIN Sports - AQ
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",🔥 Cagliari vs Genoa - BEIN SPORTS EN AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd
@@ -34,7 +34,7 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",🔥 Cagliari vs Genoa - CBS SPORTS FHD
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",🔥 Cagliari vs Genoa - CBS SPORTS EN AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
@@ -46,7 +46,7 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1
 https://chatgpt.hereisman.net/playlist/63867/load-playlist-multi
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",🔥 Cagliari vs Genoa - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=X9QAOxLyu93QZs4xL2BNDWgTrhoFogCjD28E-4Jbby0lwiOLHpbcjsGpkIuMk2FDA_QidAIZJMlOcdccZzLeaopu_CAdtbQ7SFm9j3X6xlWVdXobBCt6TzXcPHrdEXf4MBzZLQkJKYfZTi1llxZ1Ko7qEmstbC6RowK3LE75k8QThTBAKlckrh5bZEzf3moexlu-XK18owJHQJc9d_u73fzT3FZJdyKivaMpDjDR7xDTq5PYKIT8ePb3gi3_L07WW7XaUQaF5ueseqkXiF_zQoM48-J85yL3dlHBN3ULgvmIVtM-p795hO8MyFyPLcaGpRLD2V8xSofUYkCG8_DA5t4I7z21qPltgvg1xD5ZW3Iu1ERpzqLOx0SyrmbTRBh-l7zjY7hw3HD7o31n2jV-jw.5v1FPcmplidcsemPbrtlVbePZ16XMGkTKKIHIYjr7Ck
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=0rd99d3xYeH8Ct3L3U_SJ8m1wW4FwjLApHOvqT4VMmtoAagNtRIr23xQ1RRvcScf0B-EMiRhpoNIfAheVjHx5bIMOICH4nnLNERHOUhIBj4wMRlFVKRudqBwMnuq9yahPr2HTUk_t0CL6jWMg7jFBnsD65pOXoAa9WA86lLb9AbVHa3O3--RRXQI0Rl0EhzNyqFDDgRfNmBP-l1I3joiEMBopOsnvNGiWCgRy73mrg8ICteCGOmqejz_JK8B_FvWZiIXu_iRbS3VIjXJo9unOsyNOh-MGwr6j2ymFlhFYY_bHB4QplhtfKRwYj0uV33RYaS15szhPyP1z6A3jUoJE61RBX4N7uWH8oX-5-78HhgUDbtXBy7q2B_4zMrr2MBOwi0NM394pyRyNQ3nrufdBg.NF1G4WcFIUjfmmkSCFCQmaVyqoX-RbsMu0htc8y-dlM
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/19728/image/dark",🔥 United Cup - SKY TENNIS AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -64,7 +64,7 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/
 https://sonyeventsglobal.akamaized.net/hls/live/2120300/Tennis_U0101/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798893712~acl=/*~id=84315582325382598114754014495406~hmac=c9389743d0a8d237b7f7624334e08d36c852587596634ddca160cd406e19609a
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/19728/image/dark",🔥 United Cup - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=JKfcWnlyeQGcP5H4zzsMYaCkY_-g4EhpwpdmnLpAhO0KzmbjEJzk0YoYt8rGbuLdlU9PKl3XqVc_ygBJLaHZOBxT_vZmrVua7n8i6WAepHC_jpo78iivbKU3rb7H-PARdeJ-bE_38A5pICz9lifEfv-6pTKJiajhgfMCRX7j7NvyePLv519THDYa56zOeLB-GYEXpEtkjz6173QcWZB1iiuXG9zaNcxSrZN6MokUQB1mMt1sgZbqxuMGCuE-tx6Fo-j7I1cc7XSGZ1CNg55RMIziP_dO3ZqFJOKA1ypeOBp9QCA7_8N5G1gwC92mVz66dqiHkGFTrtS3cUc1ePC0HLpigts6H4NO0n4IzjekjEqBB5pnymOEes3vJRKFp6GqsI1IioX8D-xpuEP5eMl8lg.UAA-Gv1nVqOX3XdJtsEIUnFSO_tLKI7ypH8pkeV8gUU
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=t8T_w6LmEqbSZmVupZaATu7GYzKx3Co5-cFNFMiNx2Qjybp_gGntkomyf5hWTR8iPJUQLgzZewKaclVqO94piDJb5gUF7TFr31aPR85On7bNjIodlWqym68UvxqcYbHDCVrOGzJxB92OnumdaNHa-4vSgvGD0C-WdalfhR_LB5r44fdQGsnok9pCFLnC5PZl7jVnwATCqtfQdf9-gbSjxb2YUej5chnqXSmKlHyiI6yGePVeN0jGRV-uGrLlZlWVRbf4PqmMORwN4Le-UCK0umNBgdkIIhLR3CfLXQ8xCA9RkZOQSy7dHMh8WzFb7v9QERtZy1m1FJVCGTZFZihfA1UWRMocqK1dqQIT9fqkhdWdqe9qDwzYYthGE2xZ3sbRPOB6icfHAznPb0iAWzPCAA.xMXL-8_O-QGrMAOzNFC5MRxs1_2oPmj7uD-7OciWAoc
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://iili.io/CjUgT6G.th.jpg",T Sports
 https://tvsen5.aynaott.com/TndtrtGfsRGB546hf/index.m3u8
