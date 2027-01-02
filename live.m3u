@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2027-01-02 12:55:20 UTC
+# Auto-Updated via Actions at: 2027-01-02 13:00:30 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -61,7 +61,51 @@ https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558759_gqzm.m3u8?auth_key=1798895707
 https://cdn.ylpkooralive.online/live1/master.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark",🔥 Brighton & Hove Albion vs Manchester United - LOW SERVER
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=E4lXuSIc4EHAFRXAOqoHqGv14nxqrnbwNwMJpSRG_kGuvzu0_2aqRI_BY_5yKK9I0bTb5A3TEAPTL5B7J3KhXxRKlwdniUms4D3sePfBgvYfqvJacK1neVaHJXwa7EbI1aQyTv9D5ZD3ugMqr11J6CovZtX8r6PDdlJpG1aWBmUD0mbBLkGIuoH1ZPze-wi3jNJV-aMqej3j8XfrMNudGWX2cjqO6_NJuDxuTI-h7Iu8Ww_bmZof_sc3vb8NPwFuoPkG7_TUGvBiLc3u6m5b0t7JncdwwpOFiF2f_B5P4vrinxJuSTOj7_hxM8cgMHPI_9ldfIhXfP4dt69yWS6LWLss1d5GOTmTJhy94yJtHelKoT_eDQA-7jcLTWIVNodYZ-vJz1JYBGQhu4bPyhjMHg.pEurh64MSXitjfGeADIVhLeKARC9tfWgqmt_aYEb110
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=4u2wEtgQdtSueawBoqcSMW9vmqWldSq-4GrxXaDs4XPtTKhay0MnRALrJifBswLhoebk_RMOHD5d24vgOzhnHCXaLorTiskKjpklJpudMv_XTQ1o_OCn5lbhkKSJZNY427-GavIVGoRl_OXWW3MuOYFkSOuOt3FHqgpijH-wRVtaEKboOcLndyxt3jJw9KD3kbqQlFTBK5JaUwYDcL3X2naKk82yGUtqkqxde2_VuAuDz7mDqSsLhyd3O037GDyBX2DRYM6IQly8_4c7wNEkLTew9WTtGigxPAdrwTV0WYJDF2P4tDxIBXNay1NAPseSBBY07-BvskPv5h-G9FAE0wZYu0c8zNSshN9A5QQw4PiplYXU55S3SdFSwNieVphJmb_fe98TbqzudHTtUcCDbg.M3KZ-7GYpa4RpK17hzNv4cyX00ioJT6HAzYVkWi680g
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",🔥 Rayo Vallecano vs Atlético Madrid - DAZN [Multi Audio]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=42abe3670cb60a0360df0701e990ff55:3c0c1d28a3e78d1339832a51b03bc3a5
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/2mwcybldte/out/v1/18b4a6dd47b944e6952464925988b083/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",🔥 Rayo Vallecano vs Atlético Madrid - BeIN Sports - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",🔥 Rayo Vallecano vs Atlético Madrid - D SPORTS FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",🔥 Rayo Vallecano vs Atlético Madrid - CAZE TV FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=ac7abaa9c9481aacfbdac64fc3ec3312:c0c504a2ed2e70b879a650b8770a38c6
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/gru-nitro/live/clients/dash/enc/vzeco5ty0v/out/v1/44c6b8f31a2544e3b2a9bb41ed5e241e/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",🔥 Rayo Vallecano vs Atlético Madrid - beIN LaLiga FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=14c480a4e02b511c2686238e497770a1:3a48af6173a9a12fcd56e5a0f82e1305
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5pcujat5qp/out/v1/9549c38c8ecb4920bb9a86274fb23c82/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",🔥 Rayo Vallecano vs Atlético Madrid - ESPN DEPORTES HD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7
+https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",🔥 Rayo Vallecano vs Atlético Madrid - ESPN DEPORTES ALT
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/63869/load-playlist-multi
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",🔥 Rayo Vallecano vs Atlético Madrid - HD QUALITY
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4565689_gqzm.m3u8?auth_key=1798897591-0-0-5b6cf793f44204c0a628ad41b664a8cf&token=16b0cb0bcdd6bda8&device=4&platform=rrty
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",🔥 Rayo Vallecano vs Atlético Madrid - LOW QUALITY
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=tETLKc6gmebsUlY2p5i-MzZqzKaLCdUZ5ZUzhtT6DLjgKDKsGE_ILYPU59aj0dSuAIsYA_PWyzpCbgt8-sjBLeQg3KV-WofDHYhpT-tpthSCa21LjfAx9MIfWdNikJGqctTTbitjoti31sNQKZpmPM4eV1X2pzCWuqNWBqlerkl_lSkGlLK5j_E4SSs0hoXeZZgUvDL1HwKHRrRM_do7-r_z0OgE_9aMhAV8iCyVTPoubTQwSAdC7u0Pv8xNiKdr7RIY1KoeBZkw5xY70UeqDDNagWK-2rYx_FkAITIsYyO-kMZaEzib1KflE6AGEi3SXPYhal4eaZA0jvSopqGQvYxNqfWQcy101-8Ac87qkfIcZ6_2NMcpDK0ib3atvYiTTVu7FNE-IXP-qQ3q3wrTuQ.msHm2lodkvlVzDQwISQ5Prxu-vjhtqfqnwJj-vD5_Fw
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",🔥 Cagliari vs Genoa - PARAMOUNT+ EN/IT AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -104,7 +148,7 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1
 https://chatgpt.hereisman.net/playlist/63867/load-playlist-multi
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/23/image/dark",🔥 Cagliari vs Genoa - LOW QUALITY
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=Uz5BOnO6808uSSJApyioBDuFbfUPtFl38kUt-zwODvlCDprwOwnrwMTxMln4yEFQArRfpoA_rKduFowI93jsWOQdt7TbI31twn5cGJVBhJI2aOyBgyokoH2DCUuIraySPRul16iTdOiiFY-GZkdtZLvPK2A87XeFgyRb_mr-esEvcHhtnXjucFsrhDwsLLkmm7zw1nakT7O3UKFqhN9cgaRvwL1_SsD2LyAf9Nj9HvXHy2xUiR2hQon8W3T5o9MjgbaFwugDnngKNBK30qSzn4Q0PRykakkZuEul9HIgfYjeUHSWjeNRJVBt4CMPCiA61J0QUGcKZeFfqjTVngzdTubAiQA8w9DPmpvNh7kvuXqHwJNKQSm-WwA1pJeO_k369hEPGAiEsecz45-dzd1BsQ.wJaYiP_WlZA5pVJFxl6pYskGCof3-N97TfAFCQ810o8
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=QvbtW3spi2sMvkNYIkUSbVs7dojptyNIo1InpAYp3yiHKhj5qwraOJ2plJnClnLPeARXzy13kxVPozCA_9KfTtTmgk6_pP5EUgvKheJsZXsVpQhYgG4PLjkQZyi8_Gk-eQbn-9_KSm17kuuewg-WwMCCoKCyLTd6tMtMgCvk-AZazVv6qPVLwbEw9JvJ3NjEerhpfm0ISS-Nh2r8mMu9oGfsioyfMcdP__DLev09nqBP_GJpJhvFYZ13D2hQNxFm45cKul2BitBvSlgxa1sQomsy9ki3fBFpDj7NyB8s9NWy_lHAQiC9b4Ft_4EllQ_FgN-Cs1QGz6KgGKWY6YG2qPTLG7U3wXwNAOylKjkTdWqg8xmzR20tWz5nwRg2Lri1RxtVTUC66Uy7AwcQ0oj3Dg.FCVMskyUBr5tkibWF8tcXACoUhaT7PDoboQs6Ujn7lo
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/19728/image/dark",🔥 United Cup - SKY TENNIS AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -122,7 +166,21 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/
 https://sonyeventsglobal.akamaized.net/hls/live/2120300/Tennis_U0101/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798893712~acl=/*~id=84315582325382598114754014495406~hmac=c9389743d0a8d237b7f7624334e08d36c852587596634ddca160cd406e19609a
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/19728/image/dark",🔥 United Cup - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=PPrjB94bks5a_ZDifqAJq4Z5ooz8gzfUw6TlU3bmDTjBDzovere3hXdILbHOLPxNzE4QCuC7UsSxjn25TFghlmpz-Q3LSc1j7uECYSCe6q9rIMIdsomjSDzinYuvejLDX6odFnczh3V5jMLSY0amv2NUDcUUvrvqAmLfJNl0jCL3sI-8H1yseRikZg73DAbcGeta60NB8xwEbf-EHQzTaqRgFUFVS2FzlEFU_x4TJg2J6GVJgMcZKxXkncPS-tc9rD4ZfO_aXZQRBj9KUdoIzjz86Nj_r89PtjCrfValIZUyIzzgKqh7IvVFX6Yykt0jaVjvBayos8t005gNf-BbdE5nnkhDFEvo1e5VW7ajQuL1EAv5GMUvGJUkDD2NAT6fil6tEgxO8oXYtJkaCPiI-w.A07H67j7SR5drF7yOT3PklgPTjFDERYBZbywpO1Bo20
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=fqpscGbLOQfQm__-as14mtGroFBPcyK3Y2NYyUgGfFAyA_xbcVUT3c5X-ud0yXVagoeoO6eAqASBm950Bo_txdMk7VgDvu7Vqn3eLdRWNP-sgJ9PROLubrK2p-v_jBToocuAYI4tloucIZ53qegm830gBdCCNu_pKnnVxlzn2i-vgqd6S41qA-iN8jYXPsxj6EB-X2SfoFkFwlSN9m3mexY1Z4nA1C0uOV6Mw86SeeyjP65Zv0PdLKVhhTrNFDb2nmTHhOh1FISjn6fgT4ZrEHPLRAC-FYREqggxSFJFQ5GyIKEBhAdD5_kiqCERI_8xHQRBh5nuSsQ3zvHzeBjUirZUV2FMCURtsftpPgzc-VhSYxnH4TfbkZQRz7ocpZqFWsJbsVR-bgv3wp3bhT4D4g.m-5xZvlWIWNMh6pT4InnEXiaLe1aU7x-0KqBOcSpWoE
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",🔥 Eibar vs Real Sociedad B - LALIGA HYPEMOTION ES - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a
+https://cache4.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",🔥 Eibar vs Real Sociedad B - Live TV Live
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=-f5_cR44JlUW3zDp-xPEUqsfnIy9oeK9cR48icqxVSPHwA9nlTM2BJy4MajiKkpgOvM8YArxIxpxJGviCr-OsHVC3Uf4g_C7Sx5PKVGRF8OiSL9mTPCwR2CnfYjK3RwxnTIwe8jXuI0qDg4JJrUkhzM0IHPNLWULh3YQ8B_iRgN4kBWrirdy8PBYGrtRniPi9u9Krm7_qzxqKQ5vQ-H2O2pNjYqDDQjHlxgP6Sr2_WhVDuBZIYmzmtnQXI3DrDMvlIt5nM9g70vSKFu2u0TvZDW1FerT5FUHPPPuknWgpDpMejzL46fS6DK2PHP0428g8L-WnKbDedd42qBmWni8BPoebcVibjaWChva-ndRC6SRwsNduMcXmgiNAOApCiB2vipjvGhZOdqnBCPRG-PkMQ.L9HuKRjxmHb7FkJGkhp3FvzvCkjz0XYyGvQX4vN1GZM
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",🔥 Eibar vs Real Sociedad B - LaLiga Hypermotion
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; Pixel 3 XL) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Mobile Safari/537.36
+https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://iili.io/CjUgT6G.th.jpg",T Sports
 https://tvsen5.aynaott.com/TndtrtGfsRGB546hf/index.m3u8
@@ -147,12 +205,6 @@ https://bein-esp-xumo.amagi.tv/playlistR720P.m3u8
 # ==========================================
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="",--- UPCOMING MATCHES ---
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark",⏳ Rayo Vallecano vs Atlético Madrid [LaLiga] (02 Jan 2027 - 07:00 PM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/54/image/dark",⏳ Eibar vs Real Sociedad B [LaLiga 2] (02 Jan 2027 - 07:00 PM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark",⏳ Al Faisaly vs Al-Riyadh [Saudi Pro League] (02 Jan 2027 - 07:30 PM BD)
