@@ -1,5 +1,5 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2027-01-02 00:35:24 UTC
+# Auto-Updated via Actions at: 2027-01-02 00:40:40 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
@@ -18,12 +18,68 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Toronto Raptors vs Los Angeles Clippers - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
+#EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
+https://chatgpt.hereisman.net/playlist/63857/load-playlist
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Toronto Raptors vs Los Angeles Clippers - HD SERVER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel31/off-tvc?is_off_add=false
 https://live1080.nyxelledgepipeline.com/live/channel31.flv
 
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Toronto Raptors vs Los Angeles Clippers - SD STREAM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=0xhs6JujQbVJrapjY1RY8K36BAqdU61Ax-j1ZxmIZ_UBTakDSbJ_x7mZjm9R2VIDF7FLybdcKvsXk4bW96cfvVtn2_vwjwkLNVKqxPxcgSK-LNO6tq3Sp9wilAF0dFwQcwA5furEvXG5bOGhDhz93e81lAD_9lE2PucgtDMhJ1ZAchlIFLKZtAlH-S7rQ0UBj3HIFL73cEcjSx65FFxrRUmKxDhM_Exsvt764GlPxZDTK6RBj_mmeVbtMhfVs6tzkaK3ITvk8Nn5-9HfAbjhD5ztjVr5BC9S2iepX79tu_fBU_H2yZnaRdCIvKPtxfhXf3TsBqdVBeyC3e_fqAr6u15HBM-hqzvP0YjoE1IvuGkPfFrzJTF6KhNiaE4zWd751_uAzb3Y807nkguIjgTo9A.fgKgUH8BU_WPRoZR9PRv3Yw5yhPD0VC2eIIVlp1_XOY
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Toronto Raptors vs Los Angeles Clippers - SD STREAM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
+https://live-ng.kinescopecdn.net/b76744ad-cbf1-4780-b0d8-7c7c0ec34393/master.m3u8
+
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Toronto Raptors vs Los Angeles Clippers - TV QUALITY
 https://streamer.st/embed/nba/2027-01-01/lac-tor
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Detroit Pistons vs Orlando Magic - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
+#EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
+https://chatgpt.hereisman.net/playlist/63856/load-playlist
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Detroit Pistons vs Orlando Magic - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-1/off-tvc?is_off_add=false
+https://live2.vortexstreamnodecdn.com/livecdn/channel-1.flv?auth_key=3000001798849087-0-0-ff2d4d48113e1991018ef32f4c582840
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Detroit Pistons vs Orlando Magic - Live TV Live
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=z_TUCwTdPojBX72KUabatSdPMIrDbYPkPl274oSONzMn2UcxC0fXoAlsPnvy5lsjeuGMcKy-sDDkMSSdUdefFcgWK4FKLDwV7PQqvYCNzAl2yR3bWfdEGujif65gPeSDIqWVOV2Wt-ygz0nwujFjDaGty4lgBcdvgcLCO96g8zOe1Ihlwuk-C3l4zRHbY0KQSZjDMAjsMVRaWR3NtmXdug2juGt8-hP_yBc53QKXcW442Pzfe0nzTpHHMJXBSmX1-Sdu676qN-4z2FIIPyPQ3n7i7sgeNe0MyFsIgsbMt_ONKuPvV-Mxf2fYuyScK4gC_MdnHtRNCHhqG8BRlUnQ2JVf63wbas_0B7JRLj0aoErgZ2dXPQzw8mT_Gez3cxo7B9bT0ExDqJlgxGMip9TfHg.zaQxgz0jMtPGfMC4IVSMwG0-UXPADmUR9WpT7JSi5jE
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Detroit Pistons vs Orlando Magic - SD STREAM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=PGj0IZgiiRgpFZvaaLPM_y7FiKtUH2hLed6uM6NYThxS1yjUHP_EhdmC8akVqL30JlEnTdIAN007S4zLJTIcvT5hIvUZqxkE0yBX7D2Po3TAid3mp-Xa_htm8cXhx61QHFaDnvPTHmcuLeUx3GxLzdEBhb-1itW0G4UL1b5G_X6mG5wxzXtU6qba2aOYrzj5_TfVXdZAcGpSFxFkkbGG3cLTtiLYGcN6NmU6CmP1aduyc2cXSSmgMIu5L7K2V7DGVJGeS_MZa_ErwIdyUdgMQxk1M2LyDJi0upUqIi2BRMlAc9jiRv7gv9U0JuCx6rjjmMZdk1F4WJCEIZPI3x8zlPVOANy7E9pAOFXM2sYc2NiOu0rQaN2uNB2mP3O-eA5ZLAtvwMHRauT1GZw3yvLq0w.J6kIOKkgdCcwexlDx3YiGNVs0RVLeyhYUP-uwsysSu8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Detroit Pistons vs Orlando Magic - SD STREAM
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
+https://live-ng.kinescopecdn.net/40a0b468-312c-42b7-bf90-cb465241300a/master.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Pittsburgh Penguins vs Minnesota Wild - PREMIER SPORTS FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Pittsburgh Penguins vs Minnesota Wild - SPORTCAST - AQ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
+https://live-ng.kinescopecdn.net/928b6ceb-8c3b-44bb-ad59-0f207c9f7101/master.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Pittsburgh Penguins vs Minnesota Wild - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://gooz.aapmains.net/
+#EXTHTTP:{"Origin": "https://gooz.aapmains.net"}
+https://chatgpt.hereisman.net/playlist/63852/load-playlist
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Washington Wizards vs San Antonio Spurs - SPORTCAST - AQ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
@@ -42,27 +98,7 @@ https://live1080.nyxelledgepipeline.com/live/channel27.flv
 https://live2.vortexstreamnodecdn.com/livecdn/channel-27.flv?auth_key=3000001798829833-0-0-c8d19dd899be3a20ab3b1d21b643e2ef
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Washington Wizards vs San Antonio Spurs - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=0vYusW2b9ZFYTW9clmMkxNYySxklkd5JV6U3BixNS8GWJt1RnOz8gScROlOtGbyUujfrCZlVn7xfxmCtDD0Go1nVptT6FFu1q6rxoh9SM_l4uWClKydspK_3w3SSHIDtBtMCu-7BR7TWt-UWfsYx-ELGCwR1s-zbMnS_MDGzUgPu46_2a5t1txpc-wlcCw4huOtRs53OKVDVlok086hqM91JtM6-g7CazrxBa0VV7KAMFs6S0CWcL85Cxb-sQr-rni543_jkHZe8EDfhXwVShWB3S6xAttJUbBVI6h0IDkRAqmIQMtj2YGc_YrV0MIaOC7EIjw8DtOqaB28fwPmTCym_XWByoKUKdmOet_gSrxKFPdiamOYJL6f6XyFMWHX6K5Fq0OhFo11DpFufnKrKFQ.sEBpAjHqVPkhxoquc8HZhgGxAx1f42OLo-sytdOKUlE
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Pittsburgh Penguins vs Minnesota Wild - PREMIER SPORTS FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Pittsburgh Penguins vs Minnesota Wild - SPORTCAST - AQ
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
-https://live-ng.kinescopecdn.net/928b6ceb-8c3b-44bb-ad59-0f207c9f7101/master.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Detroit Pistons vs Orlando Magic - Live TV Live
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=_BPm2EH4TxsOtLy4g4MDqbduX1_D8AhjyUTzUg5R8NJfjWdXrbcOm42rW7mUX7qkMBPGW9Xo4lv0pQM9yWXXLafN1-Ud_3Csrlnbxaa_k7GB9U6Q8RyZViwaWNCAqCsWCW3OWo1o-TSGVjl2xiQnYP1sOnGdi3GGbN6J4PlWCE6j3Ui7GF2UZMsDUNdzqHRiqpIhxqJo41cbN0nv9NNX6kFTJbvgX5a32nKpPU6mYrki8Sh1kkERc226u_6GqnXE22j7ZkTWG8QZ4JWmBOK-aGVt73IZOnNJDuygpJkYAUinW2sZ5ujM5DNVDDpoysx-FpPIWi0IEsySS5p-X65bIjpws16gnhceHGmeDx_ERwcpCpFrB3M17MWmiTvvI3wK9cscXslIs63Ws5Y8SPdkhA.Y7P5xxArPc5x3gcU88cEEwKukW6TIDeAkK1LPvOSxek
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Detroit Pistons vs Orlando Magic - HD QUALITY
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-https://live-ng.kinescopecdn.net/40a0b468-312c-42b7-bf90-cb465241300a/master.m3u8
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=dZIhYM_FMPlaIlomXpZFYggVQjK7WaaMO_0exFWS3j-JQpsjzVuXZieFZLfpduaHK1S2YdzTOhZyIYEFhfL3XleLGFWDscX_7x-wyuFcdD9HvDO6BjdSZguRVGgaCQxMc-WsKxDSduegbPvQ_Wvz6_-qb0ICkfA9H1sx60MyrM227Sfm4Un9QhcbbPsvUzgimcjeB8gUf2Kb6-4MmYyL4kua9nStDWs-ozxm_zMMGr4Qvl_dC_GFia6pUtjvihtLB40nBG6NI-M-UnRNAhy4ssaOukAPk5ooqDBmbGp8PXuxzitbIRODhRqT0K7dDo6sfFSSbge9DZkm1eahGQNctx0mbD8mPYbDJ52JuHpGyfwM_-5SayH3wstk3RH2cjCQBKrAf2gyTs6zph7gVynsww.cddcof8QgOVHA9xr1SoucK7aGCBP4PHUbFi9co92VRo
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://iili.io/CjUgT6G.th.jpg",T Sports
 https://tvsen5.aynaott.com/TndtrtGfsRGB546hf/index.m3u8
