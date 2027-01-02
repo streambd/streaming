@@ -1,32 +1,9 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2027-01-02 00:25:24 UTC
+# Auto-Updated via Actions at: 2027-01-02 00:30:29 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Washington Wizards vs San Antonio Spurs - SPORTCAST - AQ
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
-#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
-https://live-ng.kinescopecdn.net/24e56fab-b65f-4712-9c10-9999560f99e7/master.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Washington Wizards vs San Antonio Spurs - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel27/off-tvc?is_off_add=false
-https://live1080.nyxelledgepipeline.com/live/channel27.flv
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Washington Wizards vs San Antonio Spurs - HD SERVER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-27/off-tvc?is_off_add=false
-https://live2.vortexstreamnodecdn.com/livecdn/channel-27.flv?auth_key=3000001798829833-0-0-c8d19dd899be3a20ab3b1d21b643e2ef
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Washington Wizards vs San Antonio Spurs - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=4qX0EIRpADB8Y3sMOmSdxUL5YH7rl727Xhn6JafFUBZpAWhrhobcyDGYRJyPbBHbu3sR-QqaJY_6UUpfUnUXxBthW9IDfOrIjekhRV1ObUfbJzYKhJ7SRW4uO1P5p-RZlw7J0BkxBfFSq_prtXk7_TEEpqqzDXdX_BbQdBBMcrNZvKvtOwg1Vv0kua4pMUUIcWWMeGfIMp2ZgWQ4sdrDN0zopLUAgvsdqO9K3G-60i0Bvu7xTQxTthHcxIWxbIWRGitU-c4HrABHXhyw0Ms4Wsq85mgUcrecTqsYYpMtSFiJl0ozu8nEMn0bEU27SftGS1VC-4uiYtrO4ZxSJyaFl4rZtz4cJ0VZ6nQYst9KoJ2WIduDbZTFlSCZBM-KkBz559mSjz6BrtzKX04oxEm9RA.z2VHyxLz6gleWEFkZaZpKcKYqs0j5s8aHVym5uDG2OI
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Washington Wizards vs San Antonio Spurs - SERVER 1
-#EXTVLCOPT:http-referrer=https://player.on7z.com/
-https://live.vivo155.com/live/hd-en-2-3931928.m3u8?txSecret=856251fcf13cc474ff3887daa431e678&txTime=6B3821B0
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Chicago Blackhawks vs Boston Bruins - Live TV Live
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net
@@ -47,6 +24,45 @@ https://chatgpt.hereisman.net/playlist/63835/load-playlist
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Chicago Blackhawks vs Boston Bruins - SERVER 2 HD
 #EXTVLCOPT:http-referrer=https://gooz.aapmains.net
 https://chatgpt.hereisman.net/playlist/63835/load-playlist-multi?&.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Toronto Raptors vs Los Angeles Clippers - TSN SPORTS FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Toronto Raptors vs Los Angeles Clippers - TSN 5 SPORTS FHD
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Toronto Raptors vs Los Angeles Clippers - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel31/off-tvc?is_off_add=false
+https://live1080.nyxelledgepipeline.com/live/channel31.flv
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Toronto Raptors vs Los Angeles Clippers - TV QUALITY
+https://streamer.st/embed/nba/2027-01-01/lac-tor
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Washington Wizards vs San Antonio Spurs - SPORTCAST - AQ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+#EXTHTTP:{"Origin": "http://www.fawanews.sc"}
+https://live-ng.kinescopecdn.net/24e56fab-b65f-4712-9c10-9999560f99e7/master.m3u8
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Washington Wizards vs San Antonio Spurs - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel27/off-tvc?is_off_add=false
+https://live1080.nyxelledgepipeline.com/live/channel27.flv
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Washington Wizards vs San Antonio Spurs - HD SERVER
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-27/off-tvc?is_off_add=false
+https://live2.vortexstreamnodecdn.com/livecdn/channel-27.flv?auth_key=3000001798829833-0-0-c8d19dd899be3a20ab3b1d21b643e2ef
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Washington Wizards vs San Antonio Spurs - SD STREAM
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=F8p2bCXI2hjZf5FGF6L-FoRh7W8ynrDa0fyatkg3aXoVnfyBdHtlJS-ncuvMmsprKMEUdQDb6b1fm6ZBCfPeV1fWNgKmgXTejJzcXIy2gcViT1gzICWMot9FeU7Wj_lVW6lZgiAixRvQzIA7bDodZ9W3DPn8I-o2Ao4wVGAV7E_3BrkamzOLM2uSD_-5iLIRNi24-4dUxPM3ov4USVfC8cfX8YVDapRyq6cGqWojYIfBKU3h7HbGCU6SP0aZwLou9t4c5rBjtf_pi-ydL9t4yMAzWqgP9eIm4wlh7ggDQ7_4wpGvxZqwEaWZ8mdBKn45cQR2RNTy8ATz1S2yoC3vadA91FDAZopUBJQcRrCK-w4yvuQgZnHZJex9b6T9h6kj8pXkfeHnbpvXxVoHV52PEQ.Li44bgVVK2_WErZeWdnP-mjrD_2z6gCUH4TpGZiqKvM
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/234/image/dark",🔥 Anaheim Ducks vs New Jersey Devils - PREMIER SPORTS FHD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -90,17 +106,13 @@ https://chatgpt.hereisman.net/playlist/63843/load-playlist-multi?&.m3u8
 #EXTHTTP:{"Origin": "http://www.fawanews.sc"}
 https://live-ng.kinescopecdn.net/e96e2f7c-358c-4f09-b3e8-7ab4d01aaab2/master.m3u8
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 Georgia Bulldogs vs Brigham Young Cougars - TSN SPORTS FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Detroit Pistons vs Orlando Magic - Live TV Live
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=rKD-nnDkHCh4HrsQ_xRhOBGar47m7tTWCFyE8Bz2nZ9zHAorJUZE21J6V2YRdO-amR0pXYxroNqZ5gfYsYqnOryi7HyDq-IhVmhBj1zkiyP8u4drjm5tVsZX06EClBNelG9E26UhXTIA55z9aEEUW2JPEELWeRSMwhOXCYgbZAtSN1hz86CjyM-FAYY-OedA23Nb91QTXXohgDwXnVD28I-eTSDxeI4u3wS_bRR3WM_qg2edULatlI4xZ6ZJtPfFa1ASYxODE4P7OAnvWCJ0eN_B5DJUWfSCC_BrceHmzvCXttjTeS_RCTom6bOLaQqtakyZP4xf_bNo6Z9NpzfJ1zuWdwppaw6pAIjKI2yG-spPgiwCegwHLxTXb6sZF3UBw4YNo651ff05_pwUKvxV4Q.mCRwhPgaHZ4D3y9CYQZWvi0SZiJilOEv8Zn5oZoe4wA
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",🔥 Georgia Bulldogs vs Brigham Young Cougars - TSN 3 SPORTS FHD
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",🔥 Detroit Pistons vs Orlando Magic - HD QUALITY
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=http://www.fawanews.sc/
+https://live-ng.kinescopecdn.net/40a0b468-312c-42b7-bf90-cb465241300a/master.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://iili.io/CjUgT6G.th.jpg",T Sports
 https://tvsen5.aynaott.com/TndtrtGfsRGB546hf/index.m3u8
@@ -125,12 +137,6 @@ https://bein-esp-xumo.amagi.tv/playlistR720P.m3u8
 # ==========================================
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="",--- UPCOMING MATCHES ---
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",⏳ Toronto Raptors vs Los Angeles Clippers [NBA] (02 Jan 2027 - 06:30 AM BD)
-https://viralclub.top/upcoming.m3u8
-
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark",⏳ Detroit Pistons vs Orlando Magic [NBA] (02 Jan 2027 - 06:30 AM BD)
 https://viralclub.top/upcoming.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://pbs.twimg.com/profile_images/1383079031805972485/3sWoMX-R_400x400.jpg",⏳ Friday Night SmackDown (02 Jan 2027 - 07:00 AM BD)
