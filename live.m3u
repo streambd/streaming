@@ -1,24 +1,24 @@
 #EXTM3U
-# Auto-Updated via Actions at: 2027-01-02 09:25:18 UTC
+# Auto-Updated via Actions at: 2027-01-02 09:30:26 UTC
 
 # ==========================================
 # 🏆 Sports LIVE
 # ==========================================
+
+#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Sydney Thunder vs Perth Scorchers - WILLOW - AQ
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=c1cdab187b167188717c4e5fa145cb50:141eec8fe0aa94d0c613f29d02f451bd
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xifqedbeup/out/v1/abf10e66f4834e73bc641b767d57eb29/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Sydney Thunder vs Perth Scorchers - KAYO PPV AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=3fde22d2acee6652aa6db76827cb9754:820fe0ab0e825c9478fc783caee46f3e
 https://otte.cache.aiv-cdn.net/iad-nitro/playback/m/cvvfy4sle2/cvvfy4sle2/cenc.mpd
 
-#EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Sydney Thunder vs Perth Scorchers - WILLOW - AQ
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd
-
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Sydney Thunder vs Perth Scorchers - WILLOW S2 - AQ
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=c1cdab187b167188717c4e5fa145cb50:141eec8fe0aa94d0c613f29d02f451bd
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/xifqedbeup/out/v1/abf10e66f4834e73bc641b767d57eb29/cenc.mpd
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Sydney Thunder vs Perth Scorchers - EUROSPORT EN AQ
 https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
@@ -36,7 +36,7 @@ https://live.msnetworks.net/ten-sports/master.m3u8
 https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Sydney Thunder vs Perth Scorchers - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=8G4gnyIpomaN7FXNKutcHvUppbZZ--umxgccuK_wAmajAW4lMaNYhmR2dATUKp3MtOkdVCn23gB_YzbotQG6vao61G6LFpGf8UTNXPprvYU95WJmLbA5mqtKkWUsj9L32dtZONE-DLhTZS4W6faqMAMwaZSWezFmjfQEH2xKpbPkHuvW4HPIUfGoVOho-RdDcIcppJ73KtSHcPAdUwMEDFqoToE5UpZb5CbhEnSXiI2NIea0prmFnlrqOK6QkJqrc3QJtCGoy1sIiKfXhljYprmi_Drk7-BFR91DhXsxrR9RMZP0taeJjOMwA0nzN1IkcMApPd5MzSPAr_lHIHlvdPNB33nlxoxiOcplWMfV14pNWe_uqT9X9vvQM0KszzVS1PVP3DhOSiidXN8kJy4x3A.zxzHGKTSwPcYUPFJIsoPF_gJokGDvujPqot6LEP3SDE
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=pbzPJHpBpEjD7yCEoKepvKt1uJATaGLfb-PnYzLKSaDHxfeEy45njyvp9iXoOpS5RcwkjqPCs26lS9LW9ylT7Js3XAZ0BJBsXSeOPEOUkNskFANr8aet2q1TArgEsWbZ2gjhzt3qbSFcgkNdTkudL4HdmZNsVk9Fc3yZy1RwFbAVt4TDsadWFWJFdh2H6F-pOkDgyyvVRG_FUcXmYJQT8aUNNLEz94vtqW3cTtrEnoALlrHVUN47r7mMKQfgSuhW_eaHtzsLXi2_YoFJMa5N_H26IXoJqsu2Ke8U_1rBf9UOOz2eY-nbI3VUPMf-0tiCOa7TiLbrjgKTw6XHTFrWkCAVjqDUq61SKQXv-4bAv4LG2Kq5NjGQABVQp8U-CVsDgmZhj3dohCf1Qzx2Vn5fbQ.6bhS3Ebwo63BgWK7Fp89f6Wr94pKwwbZ3Lw--vLhs-c
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark",🔥 Sydney Thunder vs Perth Scorchers - WILLOW
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -59,7 +59,7 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/
 https://sonyeventsglobal.akamaized.net/hls/live/2120300/Tennis_U0101/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798893712~acl=/*~id=84315582325382598114754014495406~hmac=c9389743d0a8d237b7f7624334e08d36c852587596634ddca160cd406e19609a
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/19728/image/dark",🔥 United Cup - SD STREAM
-https://masfi-tanha.la9730137.workers.dev/v1/play?t=grUnXFMTBgwf1JhuLnkOeJLc5UAZ7jsujWBSJcqjvzmTt4nPoiBwIHpIp7BC4yaP3uC7mQ63rZ2Ipn2WnTPYeuqFWepkk3ypKdAX-pRV5NW_ogVDI4qQEcUETvkIctDllbe3tXQEeqyJXz-saW8U0lKDiOCqFn_Hq8JC2eao2RwMleCRYqkWOqRzEVQchU29GBvLHWQ1i2qc54YbclWz_Q3WPdC0TQj7mOlcVTxi7hK1VRJ9-DovT3hYLQrV9hBEYTrWZQxYxYLJ8UBB4tOA4PxEV32g7r1WC1QwQEFWbm_sqnO-3atPhFilGp13dfm29cjcp84nIf32ApiNZq_EMndtLC-ds94o9qJCPJSO8BBmC5WaHnwPiRJkF0os_ieNeESOq568tULtgUvtaPzbLA.GNa-TncOFvwvkAMsW7k1ryI25rj9TeZCxUtSTcD-EjQ
+https://masfi-tanha.la9730137.workers.dev/v1/play?t=xxM_X-0K4a5SQOYJQS6b-FKy6GPIyImmpJKQD_5qZUq-XeJXydlK-kJ36s8bLh-8DtSKcTxcCcoEnbmvp5W7_FrBrh7r01U-tJAr5oXWYEpemhDcRkmr3RVKXpJ3GD1krom7R5AaVyd3cJ0IVGxZk7Q2l5WqjlzV4KPFPKdAwlLf43r6GBgAZTd60gdOZx5D0vOVFcjOUahPX9lzJl3KmsDmZEGBBouHqdMX8es2FlW9N5sQKTOPWDTWqjo_v_vZVnYpLABEJbzQm3Qrpc6UOnRK-yoDmewDlLVBj4xZWhgd11ZEyu7SgzzyXwjSedxkNItg8MMrgP1IH38z-yFQhgTXAzOJpTvsbfzOwc0_yZPHjdJW5UM0_Ntoo8MyHZCqlz29-zmiuSdQVeTJ5wNckQ.L2oUZfYfGC3m8PViwEyzrS9lGwhrZltkAiQblyXGTrU
 
 #EXTINF:-1 group-title="Sports Live" tvg-logo="https://iili.io/CjUgT6G.th.jpg",T Sports
 https://tvsen5.aynaott.com/TndtrtGfsRGB546hf/index.m3u8
